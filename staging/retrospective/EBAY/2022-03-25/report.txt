@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  EBAY  ·  eBay Inc.  ·  $57.42  ·  RETROSPECTIVE as of 2022-03-25
+  Signal: ◉ BUY   Ratio B: 0.40x   Adj gap: -0.08  [FAIRLY VALUED]
+  Point-in-time: 13 sources, latest published 2022-03-25; latest print Q4 FY21 (EB113, released after the close of 2022-02-23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Marketplace                   $ 10.40  $10.40  $11.23    +0.00    +0.83
+    +17.2% revenue in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 10.40  $10.40  $11.23    +0.00    +0.83
+  FY2022E = FY21 $10.420B × (1 − 0.2%: FY22 revenue guide ($10,300-10,500M, Q4 FY21 release, 2022-02-23)); split pro rata to FY21 net revenues, one segment (EB114)
+  Q4 FY21 (EB113, released after the close of 2022-02-23): revenue $2.613B +5.4% YoY (+4.5% QoQ); GMV $20.726B -10.4%; S&M + product development + G&A -2.5%;
+  gross margin 73.44% (-444.5bp); operating margin 26.33% (-34.5bp); EPS $(1.47) vs $1.11
+  Revenue: $2,613.0M against $2,478.0M; transaction revenues $2,450.0M (+6%), marketing services and other $163.0M (-4%); gross merchandise volume $20,726M against $23,130M (U.S. $9,724M, International $11,002M); active buyers 147M against 162M; GAAP diluted EPS from continuing operations $(1.47) against $1.11; 606.0M diluted shares (a loss: the basic count); net income holds $1,573.0M of losses on the stake in Adevinta and $29.0M of losses on warrants and $275.0M of losses on other investments and $71.0M of gains on other items, before tax; operating income holds $23.0M of charges for other operating items; Classifieds and eBay Korea are in discontinued operations in both years; the stake in Adevinta, $5,391.0M, is not in the cash and investments figure
+  Q1 FY22 outlook: Q1 FY22 net revenues $2,430-2,480M ('Net Revenue | $2.43 - $2.48 | $2.43 - $2.48') against Q1 FY21's $2,638.0M: -7.9% to -6% YoY; quarter EPS $0.79-0.83 GAAP, $1.01-1.05 non-GAAP (display only); FY22 guide (Q4 FY21 release, 2022-02-23): GAAP diluted EPS $3.15-3.35 (the row 'Diluted EPS from continuing operations | $3.15 - $3.35 | $4.20 - $4.40'; $4.20-4.40 non-GAAP, display only); net revenues $10,300-10,500M ('Net Revenue | $10.3 - $10.5 | $10.3 - $10.5'; the segment bridge only); no guided margin step
+
+  FY2022E EPS check:  $10.400B × 25.6% pre-tax × (1−17.4%) ÷ 0.606B  =  $3.63  (FY2022E EPS, guide midpoint (GAAP $3.15-3.35, Q4 FY21 release, 2022-02-23))
+  FY2024E BEAR check: $10.400B × 25.6% ÷ 0.514B  =  $4.28  (scenario $1.98)
+  FY2024E BULL check: $11.230B × 26.0% ÷ 0.514B  =  $4.69  (scenario $4.03)
+  Every 1pp of pre-tax margin ≈ $0.142 EPS ≈ $3.05/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -10.0%    ≥29.0%    ≥68.0%   ≥161.0%     +5.4%  ⚠ BEAR  █░░░
+  Gross merchandise volume growth       -29.0%    ≥18.0%    ≥66.0%  ≥1257.0%    -10.4%  ⚠ BEAR  █░░░
+  Gross margin change                 -1450.0bp  ≥-690.0bp   ≥60.0bp  ≥410.0bp  -444.5bp  ◦ BASE  ██░░
+  Opex growth less revenue             +82.0pp   ≤37.0pp   ≤-7.0pp  ≤-27.0pp    -7.9pp  ▲ BULL  ███░
+  Operating margin change             -3420.0bp  ≥-1630.0bp  ≥160.0bp  ≥1060.0bp   -34.5bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.75 / 4.00
+  Market composite:   1.93 / 4.00  (back-solved from $57.42 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 1.84  →  Gap -0.08  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net revenues +17.2%, gross margin 74.6%; Q4 merchandise volume -10.4% YoY  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 17.7x FY22E vs a 21.5x 10-yr ex-FY14 ex-FY16 ex-FY17 ex-FY21 median (33rd percentile of its own range)  (+0.28 × 25%  =  +0.070)
+    -  Growth vs own history: Q1 FY22 revenue guide (Q4 FY21 release, 2022-02-23) -7.9% to -6% vs a 6.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and investments $9.898B (Q4 FY21), short-term debt $1,355.0M and long-term debt $7,727.0M, FY21 free cash flow $2.649B (cash from continuing operations $3,093.0M less purchases of property and equipment $444.0M, FY2021 10-K), a dividend of $0.88 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     +5.4%    -10.0%  -15.4%  Transaction fees and marketing servic…
+  Gross merchandise volume growth       -10.4%    -29.0%  -18.6%  Sellers and buyers trade elsewhere
+  Gross margin change                 -444.5bp  -1450.0bp  -1005.5bp  Payment processing costs outgrow fees
+  Opex growth less revenue              -7.9pp   +82.0pp  +89.9pp  Marketing, R&D and G&A outgrow revenue
+  Operating margin change              -34.5bp  -3420.0bp  -3385.5bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$44.46  (model)  /  $27.32 (defined)
+  Bear probability (proxy model):  33.0%
+
+  KEY TRIGGER: revenue went from +10.8% (Q3 FY21) to +5.4% YoY (Q4 FY21), +4.5% on the quarter before;
+  the bear case needs merchandise volume (-10.4% YoY now) and the operating
+  margin (-34.5bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  merchandise volume and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.25  (FY2022E EPS, guide midpoint (GAAP $3.15-3.35, Q4 FY21 release, 2022-02-23))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2012 24.1x, 2013 31.1x, 2015 15.0x, 2018 12.2x, 2019 16.9x, 2020 7.6x, 2022 15.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $48.75/share
+  Current $57.42 vs Updated EPP $48.75:  +18%  moderate distance to floor
+  Bear $27.32 vs Updated EPP $48.75:  -44%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                            29.0      +23.6   BASE floor (vs +5 now)
+  Gross merchandise volume growth               18.0      +28.4   BASE floor (vs -10 now)
+  Gross margin change                         -690.0     -245.5   BASE floor (vs -444 now)
+  Opex growth less revenue                      37.0      +44.9   BASE floor (vs -8 now)
+  Operating margin change                    -1630.0    -1595.5   BASE floor (vs -34 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.25 × (1+0.0%)² = $3.25
+  At 21x P/E (conservative):  $68.25/share
+  + Cumul. dividends (2yr):  +$1.81/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $68.25  (▲10.83 from $57.42)
+  Conservative total return:  +22% over 2yr  = +11%/yr
+
+  At 17.7x the multiple is already near its 21x median, so the conservative
+  case is a growth question: breakeven at 21x needs FY2024E EPS of $2.65,
+  i.e. -9.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $49.53  –  $81.19  (at 25th pct of range)
+  Annual dividend:      $0.88/share  (yield 1.5%)
+  Realized vol:         33% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.86
+  1-sigma range (1yr):  $38.70  –  $76.14  ($57.42 ± 33%)
+  2-sigma range (1yr):  $19.98  –  $94.86
+  ────────────────────────────────────────────────────────────
+  Bear $27.32 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  An online marketplace, read year on year: the stock is +15% off its March
+  low (52 weeks) while revenue went from +10.8% (Q3 FY21) to +5.4% YoY (Q4 FY21), +4.5% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.98   13.8x  $  27.32    33.0%     21.3%   +11.7pp  EPS -21.9%/yr (worst year FY12-FY20 ex-FY14 ex-FY16 ex-FY17, capped at 0%); P/E to its 10th pct
+  BASE        3.31   21.5x  $  71.17    50.0%     58.7%    -8.7pp  EPS +0.9%/yr (Q1 FY22 guide YoY + margin + buyback); P/E at its 10-yr ex-FY14 ex-FY16 ex-FY17 ex-FY21 median
+  BULL        4.03   33.1x  $ 133.39    14.3%     16.8%    -2.5pp  EPS +11.3%/yr (FY12-FY20 ex-FY14 ex-FY16 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.23   35.4x  $ 185.14     2.7%      3.2%    -0.5pp  EPS +26.9%/yr (best 2-yr run FY12-FY20 ex-FY14 ex-FY16 ex-FY17, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $68.71  /  Market EV: $75.94  /  Current: $57.42
+  Conservative EV (2yr, ④): $68.25 + $1.81 divs = $70.06 total value
+  Downside (→ Bear $27.32): 52.4%   Upside (→ Bull $133.39): 132.3%   Ratio B 0.40x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $57.42 the market needs $75.94 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.93 against a model
+  read of 1.84: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.40x     +18%    -0.08  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.30x     +18%    +0.31  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.22x     +18%    -0.61  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.37x     +18%    -0.03  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.43x     +18%    -0.16  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.40x     +18%    +0.22  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.40x      -2%    +0.11  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.40x     +18%    +0.07  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY22 release, for the quarter ending March 31, 2022 — revenue against the Q1 FY22 revenue guide (Q4 FY21 release, 2022-02-23): -7.9% to -6% YoY
+  (2) Gross merchandise volume — -10.4% YoY in Q4 FY21: what users trade on the marketplaces, the base of the fees
+  (3) The FY22 EPS guide — $3.15-3.35 GAAP (Q4 FY21 release, 2022-02-23)
+  (4) Operating expenses — marketing, product development, G&A and transaction losses -2.5% against revenue +5.4% in Q4 FY21 (-7.9pp)
+  (5) Capital structure at 18x — FY21 stock repurchases $7,055.0M and dividends $466.0M; 'In February 2022, we declared a quarterly cash dividend of $0.22 per share of common stock to be paid on March 18, 2022 to stockholders of record as of March 10, 2022.' (FY2021 10-K); 'In February 2022, our Board authorized an additional $4.0 billion stock repurchase program, with no expiration from the date of authorization.'
+  ◉ BUY  |  EPP floor $48.75  |  ADD below ~$60.49  |  TRIM above $133.39
+════════════════════════════════════════════════════════════════════════
+
