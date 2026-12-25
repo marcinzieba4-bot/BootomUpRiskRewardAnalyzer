@@ -21,3 +21,5 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | FNMA | 2008-2009 | session_01XUZFMj1Myj3VXNeg8E8vAA | 12-25 12:52 | running |
 
 ## Decisions given to sessions
+
+- 2026-12-25, FNMA (its own answer to the first question, accepted): usable years 1998-2006; FY2007 and FY2008 are losses, so FY2006's EPS of 3.64 anchors every date of 2008-2009; 105 dates, none refused. From September 2008 the P/E is about 0.2-0.5x a 2006 EPS: the classes say little there. Tell the owner.
