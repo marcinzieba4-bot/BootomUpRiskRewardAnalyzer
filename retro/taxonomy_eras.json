@@ -9726,6 +9726,36 @@
     "note": "FedEx's order fulfillment service (FDX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 14 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
    },
    {
+    "term": "FedEx Forward Depots",
+    "first_seen": "2018-03-21",
+    "approx": true,
+    "note": "FedEx's critical inventory storage business (FDX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 27 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "FedEx Freight Direct",
+    "first_seen": "2020-07-20",
+    "approx": true,
+    "note": "FedEx Freight's delivery to and through the door (FDX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 27 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "FedEx Surround",
+    "first_seen": "2020-07-20",
+    "approx": true,
+    "note": "FedEx's shipment visibility platform (FDX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 11 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "SenseAware ID",
+    "first_seen": "2021-07-19",
+    "approx": true,
+    "note": "FedEx's sensor-based package tracking (FDX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 10 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "FedEx International Connect Plus",
+    "first_seen": "2021-07-19",
+    "approx": true,
+    "note": "FedEx's contractual cross-border e-commerce service (FDX 2018-2021); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 10 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
     "term": "KEVZARA",
     "first_seen": "2017-02-01",
     "approx": true,

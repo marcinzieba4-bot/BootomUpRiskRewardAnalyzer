@@ -10798,6 +10798,8 @@ try:
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
                                     "quote": "PLANTED"})
             f["quarter_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
+            f["guides"] += [{"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", **kw} for kw in (      # (FDX 2018-2021) a
+                {"rev_growth": [-99.0, -99.0], "op_margin": 99.0, "op_margin_base": 1.0, "margin_quote": "PLANTED"}, {"eps_status": "suspended"})]   # later guide, a suspension
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]) + 1
         q4 = copy.deepcopy(last)
