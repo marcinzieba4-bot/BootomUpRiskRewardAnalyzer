@@ -21,6 +21,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | ALL | 2008-2009 | session_01XUZFMjD4gxDRPd3HVyqHVx | 12-25 20:49 | merged: 105 dates, CHEAP 105, BUY 105 (FY2008 a loss and out, FY07's $7.77 stands for all of 2009: the label does not discriminate; a three-year P/E window 16 classes; FY2008 at the company's $3.22 6; operating income basis 4) |
 | ALL | 2010-2013 | session_01XUZFMmeDpwi4tMT9WRTBuB | 12-25 21:11 | running |
 | GLW | 2010-2013 | session_01XUZFMnLq6dNrBmZ3fHwzWm | 12-25 21:13 | running |
+| GD | 2010-2013 | session_01XUZFMkvbJQzEgcG9XtXF9h | 12-25 21:15 | running |
 
 ## Decisions given to sessions
 
