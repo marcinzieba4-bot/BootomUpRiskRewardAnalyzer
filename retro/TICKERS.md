@@ -6281,6 +6281,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   distribution: Yahoo's 2202:1000 is undone before 2015-11-02, prices as traded. All 113 dates after it turn RICH if the factor is kept, so read those classes as an effect of the seam. The 8-K of 2016-04-27 restates FY2011-FY2015
   from continuing operations (a vintage; FY2012 returns at $0.90); FY2010 and earlier keep the enterprise businesses, and that step sets BEAR at -66%/yr. GAAP ranges set EPS; no revenue guide. Inventory growth is n/r for
   Q1-Q3 FY16. No theme in scope after the separation. Dividends $0.16, $0.176, $0.124, $0.1327, $0.1393. A later range starts with the Q1 FY18 release (February 2018), source ids from HQ111.
+  2018-2021 (209 dates, none refused; `gen_hpq_2018.py`, `sens_hpq_2018.py`): CHEAP 181, FAIR 28, still an effect of the separation: 187 classes move if Yahoo's factor is kept, 161 with a window after it. FY2018's $3.26 stays: its
+  $2,270M of net tax adjustments are under the $3,057M without them (on the 10-K's gross $2.8 billion it would go, 22 classes); FY2021's $5.33 stays with the Oracle proceeds. The May 2020 release withdraws the fiscal 2020 outlook
+  (`withdrawn`), so FY2019's $2.07 stands. The Xerox offer is text only. EV and CRYPTO out of scope. FY2010 leaves with the Q4 FY20 release: BEAR -66.4 to -36.5%/yr. Dividends $0.1602, $0.1762, $0.1938, $0.25. A later range starts
+  with the Q1 FY22 release (February 2022), source ids from HQ144.
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
   MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 522 weekly dates 2008-01-04 to 2017-12-29, none refused). Method and checks: `retro/README.md`, "MDT".
