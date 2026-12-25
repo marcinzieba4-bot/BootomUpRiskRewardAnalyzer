@@ -116149,10 +116149,10 @@ no split record and no price factor is due.
   ended, without currency where they state it (+16%, -5%). The year they guide becomes current with the Q4 release (the SYK rule). Four dates.
 - **The fiscal-year revenue guides** set the segment bridge only (display), as does net revenue by segment.
 - **8-Ks between two releases** (`notes`) are shown until the next release and enter no figure.
-- **Dividend:** $0.08 a quarter throughout. Buybacks enter through the diluted share count (+3.0 to +3.8%/yr).
+- **Dividend:** $0.08 a quarter throughout. Buybacks enter through the diluted share count (+3.1 to +3.9%/yr).
 - **Signals:** the set fixed by precedent for hardware makers (AVGO, NVDA, MU, INTC, CSCO) with its weights: revenue growth, the gross-margin change, growth of R&D and SG&A less revenue growth, inventory growth less revenue
   growth, and the operating-margin change, each against the year-ago quarter in the same release. Segment revenue and profit and unit growth are not signals: the segments change with the Compaq merger and
-  four recasts, so rule T has no decade to measure them on.
+  with later reclassifications, so rule T has no decade to measure them on.
 - **Rule T** over FY1998-FY2007, each change from the latest 10-K public on 2008-01-04 that reports both years. Seams stay in: FY1998 inventories still hold Agilent's, and FY2002-FY2003 hold the Compaq merger.
 
   | Signal | FY1998-FY2007 | BEAR / BASE / BULL / XBULL |
@@ -116187,7 +116187,7 @@ no split record and no price factor is due.
 | 2009-11-25 to 12-31 (6) | Q4 FY09 | $3.70 | $50-53 | 13.5-14.3x (16-24) | 16x | +4% to +10% | +7.2% |
 
 - The upper scenarios start in FY2003-FY2005, years of merger and restructuring charges: BULL is +34.0, +31.4, then +24.8%/yr, XBULL (FY2005-FY2007) +80.8%/yr. BEAR is FY2005's -28.7%/yr.
-- The marginal dates are 2009-11-13 and 11-20: the year has ended, $3.09 still stands and the price is at the 45th-50th percentile.
+- The marginal dates are 2009-11-13 and 11-20: the year has ended, $3.09 still stands and the price is at the 50th percentile.
 
 How far each call moves the classes (`sens_hpq.py`; no outcome consulted):
 
