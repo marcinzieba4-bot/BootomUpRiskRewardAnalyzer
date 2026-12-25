@@ -6266,6 +6266,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY2012 ($(6.41), goodwill impairments) is out by itself and stays a gap: the $4.05 also removes amortization. 'At least $4.27' is a bound ($4.50 stands), a guided loss no guide (FY2011's $3.32 stands).
   No revenue guide from November 2011: the latest quarter's growth stands in. The Q1 FY10 print is revised in March 2010 (`print_revisions`), fiscal 2012's segments recast on 2013-02-21 (a vintage). Dividends
   $0.12, $0.132, $0.1452 from the release that states each. CLOUD on the watch list from 2012-11-02, company-acknowledged. A later range starts with the Q1 FY14 release (February 2014), source ids from HQ73.
+  2014-2017 (208 dates, none refused; `gen_hpq_2014.py`, `sens_hpq_2014.py`): CHEAP 117, FAIR 52, RICH 39. The separation of 2015-11-01 (one Hewlett Packard Enterprise share for each share; HP Inc. from 2015-11-06) is a
+  distribution: Yahoo's 2202:1000 is undone before 2015-11-02, prices as traded. All 113 dates after it turn RICH if the factor is kept, so read those classes as an effect of the seam. The 8-K of 2016-04-27 restates FY2011-FY2015
+  from continuing operations (a vintage; FY2012 returns at $0.90); FY2010 and earlier keep the enterprise businesses, and that step sets BEAR at -66%/yr. GAAP ranges set EPS; no revenue guide. Inventory growth is n/r for
+  Q1-Q3 FY16. No theme in scope after the separation. Dividends $0.16, $0.176, $0.124, $0.1327, $0.1393. A later range starts with the Q1 FY18 release (February 2018), source ids from HQ111.
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
   MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 314 weekly dates 2008-01-04 to 2013-12-31, none refused). Method and checks: `retro/README.md`, "MDT".
