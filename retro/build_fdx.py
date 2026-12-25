@@ -26,6 +26,12 @@ From fiscal 2013's releases (retro/README.md, "FDX 2010-2013"):
     reads their printed total, the export line ('ip_line'), and the text takes that name;
   - operating margin: where a release prints operating income without the listed charges, that figure ('oi_own', the ACN rule);
   - an EPS range guided as growth on the last full year's EPS ('eps_growth', the NKE and WMT rule): that year's EPS times the midpoint rate.
+From fiscal 2014's 10-K on (retro/README.md, "FDX 2014-2017"):
+  - a recast 8-K that moves a consolidated figure is a vintage from its own day (June 12, 2015: mark-to-market pension accounting);
+  - fiscal 2017 stands as reported and its ranges are those before the year-end pension remeasurement only: the company's adjusted figures of that year also leave
+    out recurring amortization, so they do not remove one-off items alone;
+  - FedEx SmartPost is merged into FedEx Ground: the U.S. packages line reads the printed total from fiscal 2016's first release;
+  - ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as out of scope; the 'why' carries the 10-K's own words on e-commerce ('ecommerce_quote', text only).
 The kind is CYCLICAL: each 10-K's risk factors say "The transportation industry is highly cyclical and especially susceptible to trends in
 economic activity" (the CB rule). No disruption theme in taxonomy_eras.json covers package delivery on these dates (OFFSHORE is scoped to IT
 services, CLOUD to hardware, storage, databases and data-center outsourcing), so the builder refuses events, and any other live theme, until an encoding is decided.
@@ -291,12 +297,21 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text: no disruption theme in the registry covers package delivery on these dates (OFFSHORE is scoped to IT services) ──
     live = [k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of]
-    assert sorted(live) in ([], ["OFFSHORE"], ["CLOUD", "OFFSHORE"]), (as_of, "a live theme needs its scope reading for FDX first", live)
+    late = [(k, w) for k, w in (("ECOMMERCE", "ECOMMERCE to the retail it displaces"), ("STREAMING", "STREAMING to pay television"),
+                                ("ENERGY_TRANSITION", "ENERGY_TRANSITION to oil, gas and coal")) if k in live]
+    assert sorted(live) in ([], ["OFFSHORE"], ["CLOUD", "OFFSHORE"]) or (late and sorted(live) == sorted(["CLOUD", "OFFSHORE"] + [k for k, _ in late])), (as_of, "a live theme needs its scope reading for FDX first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers package delivery"
     theme_summary = "no theme in the registry covers a package and freight carrier on this date (OFFSHORE is scoped to IT services)"
     if "CLOUD" in live:    # from 2012-10-30: read as out of scope (the UPS wording); the 10-Ks name the cloud only as a way to send documents to print
         theme_summary = "no theme in the registry covers a package and freight carrier on this date (CLOUD and OFFSHORE are scoped to IT)"
+    why = h["why"]
+    if late:               # from 2015-01-01: the 10-K's own words read e-commerce as a source of volume, not as something that displaces the carrier (text only)
+        theme_summary = ("no theme in the registry covers a package and freight carrier on this date (CLOUD and OFFSHORE are scoped to IT, " + ", ".join(w for _, w in late) +
+                         "); e-commerce is a source of its volume")
+        why += f" On e-commerce the same 10-K says '{h['ecommerce_quote']}': a source of its volume, not the retail that ECOMMERCE's scope says it displaces"
+        if h.get("shipper_quote"):
+            why += f"; its risk factors add that '{h['shipper_quote']}' (competition in delivery, outside that scope)"
     key_tail = ("By the 10-K, missed volume projections\n  can leave too much capacity: the bear needs lower volume and lower yields together.")
     cat3 = (f"(3) The {fy_now} outlook — EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no fiscal-year EPS range so far, FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
@@ -341,6 +356,10 @@ def build(as_of, facts, raw, spx, engine, out):
         a = "# reported, one-off charges in (no release prints operating income without them)"
         assert engine.count(a) == 1
         engine = engine.replace(a, "# reported, or without the listed one-off charges in a quarter whose release prints it that way")
+    if any(g[2] is None and g[1] > 0 for g in h["groups"]):      # a segment acquired in the year: no year-earlier revenues in the release's table
+        a = 'if lc is not None else "between the segments",'
+        assert engine.count(a) == 1
+        engine = engine.replace(a, 'if lc is not None else "between the segments" if v < 0 else "no year-earlier revenues",')
     head = f'''#!/usr/bin/env python3
 """
 {listed} Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
@@ -368,7 +387,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 PIT_PROFILE = {{
     "kind": "{h["kind"]}",
     "risk": 2,
-    "why": {R(h["why"])},
+    "why": {R(why)},
     "theme_watch": {R(watch)},
     "evidence": [],
 }}

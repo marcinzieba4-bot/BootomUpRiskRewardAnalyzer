@@ -9714,6 +9714,18 @@
     "note": "FedEx's data organization (FDX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 77 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
    },
    {
+    "term": "FedEx CrossBorder",
+    "first_seen": "2016-04-04",
+    "approx": true,
+    "note": "the renamed cross-border e-commerce company (FDX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 10 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "FedEx Fulfillment",
+    "first_seen": "2017-07-17",
+    "approx": true,
+    "note": "FedEx's order fulfillment service (FDX 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 14 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
     "term": "KEVZARA",
     "first_seen": "2017-02-01",
     "approx": true,

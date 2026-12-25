@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FDX",
+ "company": "FedEx Corporation",
+ "as_of": "2015-03-19",
+ "price_date": "2015-03-19",
+ "price": 173.85,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); package delivery signals with FedEx's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'FedEx Corporation (“FedEx”) provides a broad portfolio of transportation, e-commerce and business services through companies competing collectively, operating independently and managed collaboratively, under the respected FedEx brand.' 'The transportation industry is highly cyclical and especially susceptible to trends in economic activity.' (the FY2014 10-K's own words: its risk factors call the industry highly cyclical, so CYCLICAL, the CB rule) On e-commerce the same 10-K says 'E-commerce continues to be a catalyst for the other three trends and is a vital growth engine for businesses, as the Internet is increasingly being used to purchase goods and services.': a source of its volume, not the retail that ECOMMERCE's scope says it displaces",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'FedEx Corporation (“FedEx”) provides a broad portfolio of transportation, e-commerce and business services through companies competing collectively, operating independently and managed collaboratively, under the respected FedEx brand.' 'The transportation industry is highly cyclical and especially susceptible to trends in economic activity.' (the FY2014 10-K's own words: its risk factors call the industry highly cyclical, so CYCLICAL, the CB rule) On e-commerce the same 10-K says 'E-commerce continues to be a catalyst for the other three trends and is a vital growth engine for businesses, as the Internet is increasingly being used to purchase goods and services.': a source of its volume, not the retail that ECOMMERCE's scope says it displaces. cyclical (obsolescence risk 2/5); price rich; Ratio B 12.10x; +40% to EPP floor; model-vs-market gap -1.24; conservative 2yr -15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 12.1,
+  "ratio_b_fmt": "12.10x",
+  "epp": 124.25,
+  "epp_gap_pct": 39.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.05,
+  "sca": -0.082,
+  "adj_composite": 1.968,
+  "market_composite": 3.21,
+  "adj_gap": -1.24,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -14.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.69,
+    "pe": 13.7,
+    "price": 51,
+    "desc": "EPS -35.5%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.52,
+    "pe": 16.9,
+    "price": 161,
+    "desc": "EPS +3.6%/yr (Q3 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.61,
+    "pe": 19.1,
+    "price": 184,
+    "desc": "EPS +4.1%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 15.55,
+    "pe": 20.7,
+    "price": 322,
+    "desc": "EPS +32.4%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 12.1,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 4.73,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 8.04,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 30.08,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 12.1,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -0.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 12.1,
+   "epp_gap_pct": 15.2,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 12.1,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -1.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "FDX (retrospective, 2015-03-19) ✕ AVOID — Ratio B 12.10x (70.7% downside to Bear $51 / +5.8% upside to Bull $184) | Adj composite 1.97 vs market 3.21: gap -1.24 [OVERVALUED] | +40% above the EPP floor $124 (14x FY15E $8.88) | Conservative 2-yr case: -14.8% total (-7.4%/yr) | At 19.6x FY15E the 15% hurdle price $230 sits above the BULL case; U.S. domestic packages +5.5% and international export +1.1% in Q3 FY15, forward revenues +3.7% (no FY15 revenue guide in numbers, Q3 FY15 revenues as reported); no theme in the registry covers a package and freight carrier on this date (CLOUD and OFFSHORE are scoped to IT, ECOMMERCE to the retail it displaces); e-commerce is a source of its volume.",
+ "sources": [
+  {
+   "id": "FX68",
+   "published": "2014-07-15",
+   "filed": "accepted 2014-07-14 17:06 ET, after the close: counts from 2014-07-15",
+   "title": "FedEx Corporation 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312514267851/0001193125-14-267851.txt",
+   "supports": "history vintage FY2014; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX53",
+   "published": "2014-06-18",
+   "filed": "accepted 2014-06-18 07:46 ET, before the open",
+   "title": "FedEx Q4 FY14 results (8-K exhibit 99.1, the press release of June 18, 2014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312514240047/0001193125-14-240047.txt",
+   "supports": "Q4 FY14: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX48",
+   "published": "2013-07-16",
+   "filed": "accepted 2013-07-15 17:29 ET, after the close: counts from 2013-07-16",
+   "title": "FedEx Corporation 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312513290858/0001193125-13-290858.txt",
+   "supports": "history vintage FY2013; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX47",
+   "published": "2012-07-17",
+   "filed": "accepted 2012-07-16 17:07 ET, after the close: counts from 2012-07-17",
+   "title": "FedEx Corporation 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312512303558/0001193125-12-303558.txt",
+   "supports": "history vintage FY2012; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX46",
+   "published": "2011-07-13",
+   "filed": "accepted 2011-07-12 17:20 ET, after the close: counts from 2011-07-13",
+   "title": "FedEx Corporation 10-K for fiscal 2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095012311065246/0000950123-11-065246.txt",
+   "supports": "history vintage FY2011; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX45",
+   "published": "2010-07-15",
+   "filed": "accepted 2010-07-15 15:33 ET, during the session",
+   "title": "FedEx Corporation 10-K for fiscal 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095012310065730/0000950123-10-065730.txt",
+   "supports": "history vintage FY2010; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX42",
+   "published": "2013-06-19",
+   "filed": "accepted 2013-06-19 08:01 ET, before the open",
+   "title": "FedEx Q4 FY13 results (8-K exhibit 99.1, the press release of June 19, 2013)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312513263455/0001193125-13-263455.txt",
+   "supports": "Q4 FY13: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX38",
+   "published": "2012-06-19",
+   "filed": "accepted 2012-06-19 07:49 ET, before the open",
+   "title": "FedEx Q4 FY12 results (8-K exhibit 99.1, the press release of June 19, 2012)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312512274567/0001193125-12-274567.txt",
+   "supports": "Q4 FY12: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX30",
+   "published": "2010-06-16",
+   "filed": "accepted 2010-06-16 08:00 ET, before the open",
+   "title": "FedEx Q4 FY10 results (8-K exhibit 99.1, the press release of June 16, 2010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095012310058498/0000950123-10-058498.txt",
+   "supports": "Q4 FY10: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX22",
+   "published": "2009-06-17",
+   "filed": "accepted 2009-06-17 08:07 ET, before the open",
+   "title": "FedEx Q4 FY09 results (8-K exhibit 99.1, the press release of June 17, 2009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095012309014534/0000950123-09-014534.txt",
+   "supports": "Q4 FY09: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX18",
+   "published": "2008-06-18",
+   "filed": "accepted 2008-06-18 08:06 ET, before the open",
+   "title": "FedEx Q4 FY08 results (8-K exhibit 99.1, the press release of June 18, 2008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000136231008003275/0001362310-08-003275.txt",
+   "supports": "Q4 FY08: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX13",
+   "published": "2007-03-21",
+   "filed": "accepted 2007-03-21 08:07 ET, before the open",
+   "title": "FedEx Q3 FY07 results (8-K exhibit 99.1, the press release of March 21, 2007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000136231007000308/0001362310-07-000308.txt",
+   "supports": "fiscal 2006 EPS excluding the lease accounting charge"
+  },
+  {
+   "id": "FX11",
+   "published": "2009-07-15",
+   "filed": "accepted 2009-07-15 15:08 ET, during the session",
+   "title": "FedEx Corporation 10-K for fiscal 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095012309022417/0000950123-09-022417.txt",
+   "supports": "history vintage FY2009; segments, cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX54",
+   "published": "2014-09-17",
+   "filed": "accepted 2014-09-17 07:38 ET, before the open",
+   "title": "FedEx Q1 FY15 results (8-K exhibit 99.1, the press release of September 17, 2014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312514343729/0001193125-14-343729.txt",
+   "supports": "Q1 FY15: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX55",
+   "published": "2014-12-17",
+   "filed": "accepted 2014-12-17 07:39 ET, before the open",
+   "title": "FedEx Q2 FY15 results (8-K exhibit 99.1, the press release of December 17, 2014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312514444570/0001193125-14-444570.txt",
+   "supports": "Q2 FY15: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX56",
+   "published": "2015-03-18",
+   "filed": "accepted 2015-03-18 07:35 ET, before the open",
+   "title": "FedEx Q3 FY15 results (8-K exhibit 99.1, the press release of March 18, 2015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312515096123/0001193125-15-096123.txt",
+   "supports": "Q3 FY15: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX14",
+   "published": "2007-06-20",
+   "filed": "accepted 2007-06-20 08:10 ET, before the open",
+   "title": "FedEx Q4 FY07 results (8-K exhibit 99.1, the press release of June 20, 2007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000136231007001087/0001362310-07-001087.txt",
+   "supports": "Q4 FY07: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-03-19",
+   "title": "Yahoo Finance daily prices, FedEx Corporation (NYSE: FDX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FDX/history",
+   "supports": "close $173.85 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2005-03-21"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
