@@ -139,7 +139,7 @@ and hypotheses, as above. The 209 rows are about one long decline, not 209 tests
 
 - **CHEAP was wrong on all 112 dates.** The largest block is 2012 with the first six weeks of 2013: 58 dates in a row, 41 of them (from May 2012) at 6.6x to 8.1x FY2011's $11.47. A low multiple of a record year was
   the market pricing lower earnings: FY2012's came in at $4.92.
-- **RICH was right on all 76,** for two different reasons: the price ran ahead of flat earnings (January 2010, and December 2010 to July 2011 at $115 to $133: 29 dates), and the
+- **RICH was right on all 76,** for two different reasons: the price ran ahead of flat earnings (January and February 2010, and December 2010 to July 2011 at $115 to $133: 29 dates), and the
   earnings fell (47 dates from February 2013).
 - **FY2012 kept at GAAP decided 47 of those 76.** On FY2011's $11.47 all 47 would have read CHEAP, and none would have held. The rule kept the year at 52% against
   its line of 50%, so this is luck as much as method, and no evidence for the rule.
