@@ -28,6 +28,8 @@ was built or scored):
   - the distribution of Brighthouse Financial (2017-08-04, after the close) is a 'distributions' record: Yahoo's 1122:1000 of 2017-08-07 is no
     split, so it is undone for the days before that day and every price stays as traded (the SO, HON, ABT, COP and HPQ rule); the history
     keeps the business until a filing restates a year without it ("MET 2014-2017");
+  - a quarter a later filing revises takes that filing's figures from its date ('restated', the BNY and PNC encoding): Q4 2017, for the
+    reserve errors; a revised year is a vintage of its own ("MET 2018-2021");
   - buybacks, the split-off, the 2008 offering and the 2009 capital statements are text ('capital', the latest public).
 
 The builder refuses events, listings, company names, splits, any other factor of Yahoo's and every live theme without a reading until an encoding is
@@ -39,6 +41,7 @@ Usage
   python3 retro/build_met.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_met.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_met.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_met.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MET/<AS_OF>
 """
 import argparse
@@ -122,11 +125,23 @@ def derived(r):
                 pretax_margin=None if m is None else round(m + 0.0, 2), pretax_margin_bp=None if None in (m, m0) else r1((m - m0) * 100))
 
 
-def check_print(p):
-    """Re-derive a print's growth rates, ratios and margins from its raw figures; they must match the fact sheet."""
-    for k, v in derived(p["raw"]).items():
-        assert p[k] == v, (p["quarter"], k, p[k], v)
-    assert p["sales_pct"] is not None, (p["quarter"], "total revenue growth has no value: decide its encoding first")
+def check_print(p, as_of="9999"):
+    """Re-derive a print's growth rates, ratios and margins (and its restatements', once public) from its raw figures; they must match the
+    fact sheet."""
+    for x in [p] + [r for r in p.get("restated", []) if r["published"] <= as_of]:
+        for k, v in derived(x["raw"]).items():
+            assert x[k] == v, (p["quarter"], k, x[k], v)
+        assert x["sales_pct"] is not None, (p["quarter"], "total revenue growth has no value: decide its encoding first")
+
+
+def as_restated(p, as_of):
+    """A print with its restatements applied, in order, once each is public (a quarter from the latest filing that reports it)."""
+    q = p
+    for rs in p.get("restated", []):
+        if rs["published"] <= as_of:
+            q = {**q, **{k: v for k, v in rs.items() if k not in ("published", "source", "rows")}}
+            q["extra_sources"] = list(q.get("extra_sources", [])) + [rs["source"]]
+    return q
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -151,7 +166,7 @@ def build(as_of, facts, raw, spx, engine, out):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the MET builder has no encoding for {kind}; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
-        check_print(p)
+        check_print(p, as_of)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -165,7 +180,7 @@ def build(as_of, facts, raw, spx, engine, out):
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
-    public = [p for p in facts["prints"] if p["published"] <= as_of]
+    public = [as_restated(p, as_of) for p in facts["prints"] if p["published"] <= as_of]
     prints = [p for p in public if guide_fy(p) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
@@ -188,6 +203,10 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_pfo_growth=a["pfo_growth"], book_value_ps=a["book_value_ps"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+    # (2018-2021) the year-end book value beside the history is the one a restatement of that year's fourth quarter gives, once public
+    for p in public:
+        if any(r["published"] <= as_of for r in p.get("restated", [])) and p["q"] == 4 and f"FY{p['fy'] % 100:02d}" == h["fy_label"]:
+            h["book_value_ps"] = p["bvps_now"]
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     i = public.index(latest)
@@ -235,8 +254,9 @@ def build(as_of, facts, raw, spx, engine, out):
     outlook = guides[-1]["text"] if guides else f"no {fy_now} outlook in numbers in any filing"
     guide_text = (f"{next_q}: no guide of total revenues or of a margin in any filing; the latest quarter's {basis} stands in (the UNP rule). "
                   f"{fy_now}: {outlook}")
+    own = "adjusted" if "the company's adjusted figure" in latest["eps_note"] else "operating"     # its name for them until the end of 2017
     cat3 = (f"(3) The {fy_now} outlook — " + (f"net income of ${guide['eps_lo']:.2f} to ${guide['eps_hi']:.2f} per share guided on {guide['published']}" if guide else
-            "a net loss guided" if guides and guides[-1].get("loss") else "operating earnings only, where any is given") +
+            "a net loss guided" if guides and guides[-1].get("loss") else f"{own} earnings only, where any is given") +
             f": {short} says net investment gains and losses cannot be forecast reliably, and they decide net income")
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]

@@ -1,0 +1,273 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MET",
+ "company": "MetLife, Inc.",
+ "as_of": "2021-05-07",
+ "price_date": "2021-05-07",
+ "price": 67.16,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums and fees, benefit ratio, investment income, book value and pre-tax margin signals with MetLife's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'MetLife is one of the world’s leading financial services companies, providing insurance, annuities, employee benefits and asset management.' (FY2020 10-K); 'The life insurance industry remains highly competitive.' (Item 7); the filing calls neither the company nor its business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance and employee benefits group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2020 10-K does not mention cloud computing; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2020 10-K names e-commerce only as a risk to businesses it invests in; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2020 10-K has no word on it: insurance is no television network; ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2020 10-K names climate rules and changes in energy technology only as a risk to its investments: the company owns no reserves or refineries; EV, live from 2020-01-01, to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2020 10-K has no word on it: insurance sells no powertrains, parts or fuel; CRYPTO, live from 2020-10-21, to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2020 10-K has no word on it), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'MetLife is one of the world’s leading financial services companies, providing insurance, annuities, employee benefits and asset management.' (FY2020 10-K); 'The life insurance industry remains highly competitive.' (Item 7); the filing calls neither the company nor its business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance and employee benefits group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2020 10-K does not mention cloud computing; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2020 10-K names e-commerce only as a risk to businesses it invests in; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2020 10-K has no word on it: insurance is no television network; ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2020 10-K names climate rules and changes in energy technology only as a risk to its investments: the company owns no reserves or refineries; EV, live from 2020-01-01, to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2020 10-K has no word on it: insurance sells no powertrains, parts or fuel; CRYPTO, live from 2020-10-21, to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2020 10-K has no word on it), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.88x; +18% to EPP floor; model-vs-market gap -0.43; conservative 2yr +7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.88,
+  "ratio_b_fmt": "3.88x",
+  "epp": 56.8,
+  "epp_gap_pct": 18.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.033,
+  "adj_composite": 2.033,
+  "market_composite": 2.46,
+  "adj_gap": -0.43,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 7.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.32,
+    "pe": 6.9,
+    "price": 2.21,
+    "desc": "EPS -76.3%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.28,
+    "pe": 12.0,
+    "price": 51.36,
+    "desc": "EPS -13.2%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.67,
+    "pe": 14.8,
+    "price": 83.92,
+    "desc": "EPS -0.1%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 17.54,
+    "pe": 20.9,
+    "price": 366.59,
+    "desc": "EPS +75.7%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.88,
+   "epp_gap_pct": 18.2,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.26,
+   "epp_gap_pct": 18.2,
+   "adj_gap": -0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 7.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 74.17,
+   "epp_gap_pct": 18.2,
+   "adj_gap": -0.81,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.36,
+   "epp_gap_pct": 18.2,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.56,
+   "epp_gap_pct": 18.2,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.88,
+   "epp_gap_pct": 18.2,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.88,
+   "epp_gap_pct": -9.0,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.88,
+   "epp_gap_pct": 18.2,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "MET (retrospective, 2021-05-07) ✕ AVOID — Ratio B 3.88x (96.7% downside to Bear $2.21 / +25.0% upside to Bull $83.92) | Adj composite 2.03 vs market 2.46: gap -0.43 [MODESTLY OVERVALUED] | +18% above the EPP floor $56.80 (10x FY21E $5.68) | Conservative 2-yr case: +7.1% total (+3.6%/yr) | At 11.8x FY21E the 15% hurdle price $88.82 sits above the BULL case; revenue -15.0% YoY in Q1 2021, forward revenues -15% (Q1 2021 revenue growth (no Q2 2021 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "ME156",
+   "published": "2021-02-19",
+   "filed": "accepted 2021-02-18 19:36 ET, after the close: the next trading day",
+   "title": "MetLife FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921921000050/0001099219-21-000050.txt",
+   "supports": "2018-2020 EPS and revenue, the 2018-2020 diluted share counts, the business"
+  },
+  {
+   "id": "ME78",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-26 20:38 ET, after the close: the next trading day",
+   "title": "MetLife FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783414000011/0000937834-14-000011.txt",
+   "supports": "2009-2013 EPS and revenue, the 2011-2013 diluted share counts, the business; the first quarter 2014 dividend"
+  },
+  {
+   "id": "ME89",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-26 19:20 ET, after the close: the next trading day",
+   "title": "MetLife FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783415000009/0000937834-15-000009.txt",
+   "supports": "2010-2014 EPS and revenue, the 2012-2014 diluted share counts, the business; the first quarter 2015 dividend"
+  },
+  {
+   "id": "ME99",
+   "published": "2016-02-25",
+   "filed": "accepted 2016-02-24 21:18 ET, after the close: the next trading day",
+   "title": "MetLife FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783416000077/0000937834-16-000077.txt",
+   "supports": "2011-2015 EPS and revenue, the 2013-2015 diluted share counts, the business; the first quarter 2016 dividend"
+  },
+  {
+   "id": "ME120",
+   "published": "2017-11-20",
+   "filed": "accepted 2017-11-20 06:20 ET, before the open",
+   "title": "MetLife 8-K of 2017-11-20 (Item 8.01, exhibit 99.1: the FY2016 10-K revised)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783417000036/0000937834-17-000036.txt",
+   "supports": "2012-2016 EPS and revenue without the separated business"
+  },
+  {
+   "id": "ME127",
+   "published": "2018-03-02",
+   "filed": "accepted 2018-03-01 16:22 ET, after the close: the next trading day",
+   "title": "MetLife FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000093783418000005/0000937834-18-000005.txt",
+   "supports": "2013-2017 EPS and revenue, revised, the 2015-2017 diluted share counts, the business; the fourth quarter of 2017 revised; the first quarter 2018 dividend"
+  },
+  {
+   "id": "ME138",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 18:02 ET, after the close: the next trading day",
+   "title": "MetLife FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921919000008/0001099219-19-000008.txt",
+   "supports": "2014-2018 EPS and revenue, the 2016-2018 diluted share counts, the business; the first quarter 2019 dividend"
+  },
+  {
+   "id": "ME146",
+   "published": "2020-02-21",
+   "filed": "accepted 2020-02-20 19:45 ET, after the close: the next trading day",
+   "title": "MetLife FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921920000064/0001099219-20-000064.txt",
+   "supports": "2015-2019 EPS and revenue, the 2017-2019 diluted share counts, the business; the first quarter 2020 dividend"
+  },
+  {
+   "id": "ME155",
+   "published": "2021-02-04",
+   "filed": "accepted 2021-02-03 16:35 ET, after the close: the next trading day",
+   "title": "MetLife slides of 2021-02-03 (8-K, exhibit 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921921000036/0001099219-21-000036.txt",
+   "supports": "the 2021 to 2023 outlook, by segment (display only)"
+  },
+  {
+   "id": "ME154",
+   "published": "2021-02-04",
+   "filed": "accepted 2021-02-03 16:35 ET, after the close: the next trading day",
+   "title": "MetLife Q4 2020 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921921000036/0001099219-21-000036.txt",
+   "supports": "the Q4 2020 print and the 2020 year"
+  },
+  {
+   "id": "ME157",
+   "published": "2021-05-06",
+   "filed": "accepted 2021-05-05 16:39 ET, after the close: the next trading day",
+   "title": "MetLife Q1 2021 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921921000173/0001099219-21-000173.txt",
+   "supports": "the Q1 2021 print"
+  },
+  {
+   "id": "ME114",
+   "published": "2017-08-07",
+   "filed": "accepted 2017-08-07 08:16 ET, before the open",
+   "title": "MetLife release of 2017-08-07 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312517249328/0001193125-17-249328.txt",
+   "supports": "the spin-off completed"
+  },
+  {
+   "id": "ME158",
+   "published": "2021-05-07",
+   "filed": "accepted 2021-05-06 17:24 ET, after the close: the next trading day",
+   "title": "MetLife Q1 2021 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921921000177/0001099219-21-000177.txt",
+   "supports": "the first quarter 2021 dividend; the property and casualty business sold"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-05-07",
+   "title": "Yahoo Finance daily prices, MET and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MET/history",
+   "supports": "close $67.16 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2011-05-09"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2023 after 2021 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

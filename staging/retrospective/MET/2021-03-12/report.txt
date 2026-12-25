@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  MET  ·  MetLife, Inc.  ·  $61.09  ·  RETROSPECTIVE as of 2021-03-12
+  Signal: ◐ WATCHLIST   Ratio B: 1.17x   Adj gap: +1.03  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2021-03-12; latest print Q4 2020 (2021-02-04)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 47.62  $47.62  $47.26    +0.00    -0.36
+    -0.5% in FY20
+  Policy fees                   $  6.35  $ 6.35  $ 6.30    +0.00    -0.05
+    +0.0% in FY20
+  Net investment income         $ 19.39  $19.39  $19.24    +0.00    -0.15
+    -9.3% in FY20
+  Other revenues                $  2.09  $ 2.09  $ 2.08    +0.00    -0.01
+    +0.4% in FY20
+  Net investment gains (losses  $ -0.12  $-0.12  $-0.12    +0.00    +0.00
+    negative in FY20 or the year before, no growth rate
+  Net derivative gains (losses  $  1.53  $ 1.53  $ 1.52    +0.00    -0.01
+    +114.8% in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 76.86  $76.86  $76.28    +0.00    -0.58
+  FY2021E = FY20 $67.842B × (1 + 13.3%: the Q4 2020 revenue growth (no Q1 2021 guide), YoY, applied to the year (no FY21 revenue guide)); split pro rata to FY20 total revenues by line (FY20 growth)
+  Q4 2020 (2021-02-04): total revenues $19.418B +13.3% YoY (+21.2% QoQ); premiums, fees and other +14.6% (premiums alone +16.6%); investment income +12.8%;
+  benefits 90.2% of premiums and policy fees (+188.1bp); pre-tax margin 0.84% (+106.0bp); book value per share +14.6%; EPS $0.14 vs $0.58
+  Revenue: total revenues $19,418M vs $17,143M a year earlier (+13.3%; the release's statement of operations), net investment gains (losses) of $(33)M vs $207M and net derivative gains (losses) of $(1,561)M vs $(1,465)M in; premiums, fees and other revenues $15,772M (+14.6%), premiums alone $13,897M (+16.6%); net investment income $5,240M (+12.8%); policyholder benefits and claims $13,772M, 90.2% of premiums and policy fees; quarter net income (loss) per diluted share $0.14 vs $0.58; the company's adjusted figure $2.03 vs $1.98; pre-tax income (loss) from continuing operations $164M vs $(37)M; 906.0M average diluted shares in the quarter; book value per share $78.67 vs $68.62 a year earlier ($54.18 vs $48.97 without accumulated other comprehensive income other than foreign currency translation adjustments); the ratio counts policyholder benefits and claims alone, in both columns
+  Q1 2021: no guide of total revenues or of a margin in any filing; the latest quarter's revenue growth stands in (the UNP rule). FY21: the outlook slides of 2021-02-03 speak of adjusted earnings and of growth and margins by segment for 2021 to 2023, with no figure for the year's net income or EPS: display only
+
+  FY2021E EPS check:  $76.860B × 10.2% pre-tax × (1−21.8%) ÷ 0.906B  =  $6.78  (FY2021E: no net income or GAAP EPS guide in any filing, FY20's $5.68 stands)
+  FY2023E BEAR check: $76.860B × 10.2% ÷ 0.874B  =  $7.02  (scenario $0.32)
+  FY2023E BULL check: $76.280B × 10.6% ÷ 0.874B  =  $7.24  (scenario $7.52)
+  Every 1pp of pre-tax margin ≈ $0.664 EPS ≈ $7.96/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums, fees and other revenues      -6.0%     ≥1.0%     ≥8.0%    ≥32.0%    +14.6%  ▲ BULL  ███░
+  Benefits to premiums and fees       +630.0bp  ≤240.0bp  ≤-140.0bp  ≤-530.0bp  +188.1bp  ◦ BASE  ██░░
+  Net investment income growth          -15.0%    ≥-4.0%     ≥7.0%    ≥21.0%    +12.8%  ▲ BULL  ███░
+  Book value per share growth            -4.0%     ≥4.0%    ≥12.0%    ≥18.0%    +14.6%  ▲ BULL  ███░
+  Pre-tax margin change               -680.0bp  ≥-310.0bp   ≥60.0bp  ≥300.0bp  +106.0bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   1.88 / 4.00  (back-solved from $61.09 + 15% hurdle)
+  SCA adjustment:    +0.26  ·  EPP-distance adj +0.00  →  Adj composite 2.91  →  Gap +1.03  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 total revenues -2.6%, premiums, fees and other revenues -0.4%, benefits 87.0% of premiums and policy fees; Q4 90.2% (+188bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 10.8x FY21E vs a 12.0x 10-yr median (41st percentile of its own range)  (+0.15 × 25%  =  +0.037)
+    +  Growth vs own history: Q4 2020 revenue growth (no Q1 2021 guide) +13.3% vs a -0.0% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Book value $78.67 a share (+14.6% YoY) at the end of Q4 2020 (FY20 $78.67), dividend $1.84 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums, fees and other revenues     +14.6%     -6.0%  -20.6%  Premiums and fees shrink
+  Benefits to premiums and fees       +188.1bp  +630.0bp  +441.9bp  Benefits take more of premiums and fees
+  Net investment income growth          +12.8%    -15.0%  -27.8%  Yields and invested assets fall
+  Book value per share growth           +14.6%     -4.0%  -18.6%  Investment marks and losses erode cap…
+  Pre-tax margin change               +106.0bp  -680.0bp  -786.0bp  Investment losses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$30.98  (model)  /  $2.21 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: revenue went from -14.3% (Q3 2020) to +13.3% YoY (Q4 2020), +21.2% on the quarter before;
+  the bear case needs benefits to take still more of premiums and fees (+188.1bp YoY now)
+  and book value (+14.6% YoY) shrinking under losses and marks. Investment marks show up in book value before they reach earnings;
+  lower yields show up in net investment income first.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.68  (FY2021E: no net income or GAAP EPS guide in any filing, FY20's $5.68 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2011 4.6x, 2012 20.5x, 2013 13.6x, 2014 11.2x, 2015 13.4x, 2016 11.2x, 2017 10.3x, 2018 7.8x, 2019 6.7x, 2020 4.1x, 2021 8.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $56.80/share
+  Current $61.09 vs Updated EPP $56.80:  +8%  moderate distance to floor
+  Bear $2.21 vs Updated EPP $56.80:  -96%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums, fees and other revenues              1.0      -13.6   BASE floor (vs +15 now)
+  Benefits to premiums and fees                240.0      +51.9   BASE floor (vs +188 now)
+  Net investment income growth                  -4.0      -16.8   BASE floor (vs +13 now)
+  Book value per share growth                    4.0      -10.6   BASE floor (vs +15 now)
+  Pre-tax margin change                       -310.0     -416.0   BASE floor (vs +106 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.68 × (1+13.1%)² = $7.26
+  At 12x P/E (conservative):  $87.12/share
+  + Cumul. dividends (2yr):  +$3.79/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $87.12  (▲26.03 from $61.09)
+  Conservative total return:  +49% over 2yr  = +24%/yr
+
+  At 10.8x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2023E EPS of $4.77,
+  i.e. -8.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $22.85  –  $62.05  (at 98th pct of range)
+  Annual dividend:      $1.84/share  (yield 3.0%)
+  Realized vol:         53% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.38
+  1-sigma range (1yr):  $28.96  –  $93.22  ($61.09 ± 53%)
+  2-sigma range (1yr):  $-3.18  –  $125.36
+  ────────────────────────────────────────────────────────────
+  Bear $2.21 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A life insurer whose earnings follow underwriting, investment spreads and markets: the stock is +160% off its March
+  low (52 weeks) while revenue went from -14.3% (Q3 2020) to +13.3% YoY (Q4 2020), +21.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.32    6.9x  $   2.21     6.7%     24.2%   -17.4pp  EPS -76.3%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        7.52   12.0x  $  90.24    23.5%     56.6%   -33.1pp  EPS +15.1%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        7.52   14.8x  $ 111.30    58.7%     16.2%   +42.5pp  EPS +15.1%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      17.54   20.9x  $ 366.59    11.1%      3.1%    +8.0pp  EPS +75.7%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $127.33  /  Market EV: $80.83  /  Current: $61.09
+  Conservative EV (2yr, ④): $87.12 + $3.79 divs = $90.91 total value
+  Downside (→ Bear $2.21): 96.4%   Upside (→ Bull $111.30): 82.2%   Ratio B 1.17x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $61.09 the market needs $80.79 in two years —
+  at or below the BASE case. That is a market composite of 1.88 against a model
+  read of 2.91: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.17x      +8%    +1.03  UNDERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.61x      +8%    +1.27  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.03x      +8%    +0.55  UNDERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.10x      +8%    +1.07  UNDERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.26x      +8%    +0.99  UNDERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.17x      +8%    +1.33  UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.17x     -17%    +1.23  UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.17x      +8%    +1.13  UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 earnings (start of May) — revenue against the Q4 2020 revenue growth (no Q1 2021 guide): +13.3% YoY
+  (2) Underwriting — benefits were 90.2% of premiums and policy fees in Q4 2020 (+188.1bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY21 outlook — adjusted earnings only, where any is given: MetLife says net investment gains and losses cannot be forecast reliably, and they decide net income
+  (4) Book value — $78.67 a share at the end of Q4 2020 (+14.6% YoY): investment marks reach capital here first
+  (5) Capital at 11x — dividend $1.84 a year, four times the quarterly $0.46 ('declared a second quarter 2020 common stock dividend of $0.46 per share'); book value $78.67 a share at the end of Q4 2020; the company 'agreed to sell its property & casualty business to Farmers Group, Inc. ("Farmers Group"), a subsidiary of Zurich Insurance Group, for approximately $3.94 billion in cash', and the Board approved 'a new $3 billion authorization to repurchase its common stock' (ME153, 2020-12-11)
+  ◐ WATCHLIST  |  EPP floor $56.80  |  ADD below ~$76.70  |  TRIM above $111.30
+════════════════════════════════════════════════════════════════════════
+
