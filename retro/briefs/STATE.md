@@ -29,7 +29,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | FDX | 2010-2013 | session_01XUZFMjNv1sEZPwBry7xDJr | 12-25 18:22 | merged: 209 dates, CHEAP 97, FAIR 46, RICH 66 (EPS at the company's figures without one-offs for FY2011-13: at GAAP 5 classes, FY2008-09 at GAAP 22, every year at GAAP 53; EPS ranges without the announced items 29) |
 | APA | 2014-2017 | session_01XUZFMn1Af5FRhi1Tsi7TKr | 12-25 18:38 | running |
 | BNY | 2014-2017 | session_01XUZFMiQobfkA2WqjNCDkd7 | 12-25 18:41 | running |
-| TRV | 2014-2017 | session_01XUZFMkamvnsS2997CrbrTg | 12-25 18:41 | running |
+| TRV | 2014-2017 | session_01XUZFMkamvnsS2997CrbrTg | 12-25 18:41 | merged: 208 dates, RICH 176 (every date from 2014-10-22), FAIR 29, CHEAP 3 (FY2004 out 46 classes; FY2005 kept 21; FY2011 kept 11; GAAP rather than core EPS 10) |
 | PNC | 2014-2017 | session_01XUZFMmZdVn8JYANfLdcfMA | 12-25 18:43 | running |
 | FDX | 2014-2017 | session_01XUZFMhsf6kVNo8MniSuWPC | 12-25 18:46 | running |
 | BIIB | 2014-2017 | session_01XUZFMi6T3XD1VcPDkx3GvR | 12-25 18:48 | running |
