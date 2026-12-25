@@ -9756,6 +9756,11 @@
     "first_seen": "2015-10-30",
     "note": "The name CVS gives its retail segment after buying Omnicare (CVS 2014-2017); first in the Q3 2015 release under CIK 64803; no other ticker's fact sheet, builder or engine contains it"
    },
+  {
+    "term": "health insurer Aetna",
+    "first_seen": "2018-11-28",
+    "note": "How the CVS models name the insurer CVS bought (CVS 2018-2021); the closing 8-K of November 28, 2018 under CIK 64803; no other ticker's fact sheet, builder or engine contains the phrase"
+  },
    {
     "term": "Kaycan",
     "first_seen": "2022-05-31",

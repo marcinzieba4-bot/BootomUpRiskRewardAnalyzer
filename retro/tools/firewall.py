@@ -10345,6 +10345,9 @@ try:
         f["events"].append({"id": last["source"], "published": later, "theme": "ECOMMERCE", "kind": "PLANTED", "doc": "PLANTED"})
         f["splits"].append({"published": later, "effective": later, "ratio": 99, "source": last["source"], "note": "PLANTED"})
         f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"]})     # a later name (CVS 2014-2017)
+        v.update(eps_excluded={str(max(rep_y)): "PLANTED"}, base_published=later)                          # an excluded year, a notice and a dollar guide (CVS 2018-2021)
+        f.setdefault("notices", []).append({"published": later, "text": "PLANTED", "line_tail": "PLANTED", "source": last["source"]})
+        f["guides"].append({"fy": max(rep_y) + 1, "published": later, "source": last["source"], "doc": "PLANTED", "rev_guide_usd_b": [0.1, 0.2], "rev_guide_note": "PLANTED", "quotes": ["PLANTED"]})
     # </CVS firewall block>
     # <USB firewall block>
     if TICKER == "USB":    # (the WFC block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before

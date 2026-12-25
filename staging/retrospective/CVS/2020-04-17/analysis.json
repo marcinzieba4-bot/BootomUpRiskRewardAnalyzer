@@ -1,0 +1,252 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CVS",
+ "company": "CVS Health Corporation",
+ "as_of": "2020-04-17",
+ "price_date": "2020-04-17",
+ "price": 63.36,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); drugstore and pharmacy-benefit signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "CVS: 'is the nation’s premier health innovation company helping people on their path to better health'; 'The retail pharmacy business is highly competitive.' (the FY2019 10-K's own words): drugstores, a pharmacy benefit manager and long-term care pharmacies, and since November 28, 2018 the health insurer Aetna; most retail revenues, by its own account, 'generally are not seasonal in nature'; the pressure is on reimbursement; ECOMMERCE is live (from 2015-01-01) and its section on retail competition puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for the company",
+  "theme_watch": [
+   {
+    "theme": "ECOMMERCE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the company's own FY2019 10-K says 'In the areas it serves, the Company competes with other drugstore chains (e.g., Walgreens and Rite Aid), supermarkets, discount retailers (e.g., Wal-Mart), independent pharmacies, restrictive pharmacy networks, membership clubs, internet companies, and retail health clinics (including urgent care centers), as well as mail order dispensing pharmacies.' At the same time the retail and long-term care segment runs its own 'online retail pharmacy websites'. The stock trades at 11.4x FY20E: a discount to its own history. The theme registry dates the market's pricing of e-commerce to 2017-06-16 (Amazon agrees to buy Whole Foods; grocers and food retailers sell off the same day), evidence that names no drugstore chain. Re-file as DISRUPTION_EXPOSED (ECOMMERCE) only if dated evidence shows the market pricing online substitution of the company's store sales specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "CVS: 'is the nation’s premier health innovation company helping people on their path to better health'; 'The retail pharmacy business is highly competitive.' (the FY2019 10-K's own words): drugstores, a pharmacy benefit manager and long-term care pharmacies, and since November 28, 2018 the health insurer Aetna; most retail revenues, by its own account, 'generally are not seasonal in nature'; the pressure is on reimbursement; ECOMMERCE is live (from 2015-01-01) and its section on retail competition puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for the company. durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.01x; -5% to EPP floor; model-vs-market gap +2.15; conservative 2yr +87%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.01,
+  "ratio_b_fmt": "-0.01x",
+  "epp": 66.42,
+  "epp_gap_pct": -4.6,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.7,
+  "sca": 0.35,
+  "adj_composite": 3.25,
+  "market_composite": 1.1,
+  "adj_gap": 2.15,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 87.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.54,
+    "pe": 11.6,
+    "price": 64,
+    "desc": "Flat EPS (worst year FY10-FY19 ex-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.44,
+    "pe": 14.9,
+    "price": 126,
+    "desc": "EPS +23.5%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 8.44,
+    "pe": 19.1,
+    "price": 161,
+    "desc": "EPS +23.5%/yr (FY10-FY19 ex-FY18 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.44,
+    "pe": 21.5,
+    "price": 181,
+    "desc": "EPS +23.5%/yr (best 2-yr run FY10-FY19 ex-FY18); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -4.6,
+   "adj_gap": 2.15,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.06,
+   "epp_gap_pct": -4.6,
+   "adj_gap": 2.24,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -4.6,
+   "adj_gap": 1.78,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.03,
+   "epp_gap_pct": -4.6,
+   "adj_gap": 2.03,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.01,
+   "epp_gap_pct": -4.6,
+   "adj_gap": 1.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -4.6,
+   "adj_gap": 2.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -23.7,
+   "adj_gap": 2.15,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -4.6,
+   "adj_gap": 2.15,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "CVS (retrospective, 2020-04-17) ◉ BUY — Ratio B -0.01x (-1.0% downside to Bear $64 / +154.1% upside to Bull $161) | Adj composite 3.25 vs market 1.10: gap +2.15 [UNDERVALUED] | -5% above the EPP floor $66 (12x FY20E $5.54) | Conservative 2-yr case: +87.0% total (+43.5%/yr) | At 11.4x FY20E the 15% hurdle price $84 sits at or below the BASE case; same-store sales +3.2% in Q4 FY19, forward revenue +22.9% (no FY20 revenue guide in numbers, Q4 FY19 total revenues); e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "CV93",
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-18 06:26 ET, before the open",
+   "title": "CVS Health Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480320000007/0000064803-20-000007.txt",
+   "supports": "history vintage FY2019 (2015-2019); the 'why'; its section on retail competition"
+  },
+  {
+   "id": "CV86",
+   "published": "2019-02-28",
+   "filed": "accepted 2019-02-28 07:02 ET, before the open",
+   "title": "CVS Health Corporation FY2018 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480319000013/0000064803-19-000013.txt",
+   "supports": "history vintage FY2018 (2014-2018, interest income moved into revenues, a loss for 2018); the 'why'; its competition risk factor"
+  },
+  {
+   "id": "CV81",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-14 17:30 ET, after the close: counts from 2018-02-15",
+   "title": "CVS Health Corporation FY2017 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000155837018000707/0001558370-18-000707.txt",
+   "supports": "history vintage FY2017 (2013-2017); the 'why'; its competition risk factor; the quarterly closing prices of 2017"
+  },
+  {
+   "id": "CV58",
+   "published": "2017-02-10",
+   "filed": "accepted 2017-02-09 16:03 ET, after the close: counts from 2017-02-10",
+   "title": "CVS Health Corporation FY2016 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480317000006/0000064803-17-000006.txt",
+   "supports": "history vintage FY2016 (2012-2016); the 'why'; its competition risk factor"
+  },
+  {
+   "id": "CV57",
+   "published": "2016-02-10",
+   "filed": "accepted 2016-02-09 16:29 ET, after the close: counts from 2016-02-10",
+   "title": "CVS Health Corporation FY2015 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480316000074/0000064803-16-000074.txt",
+   "supports": "history vintage FY2015 (2011-2015); the 'why'; its competition risk factor"
+  },
+  {
+   "id": "CV56",
+   "published": "2015-02-11",
+   "filed": "accepted 2015-02-10 16:48 ET, after the close: counts from 2015-02-11",
+   "title": "CVS Health Corporation FY2014 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480315000008/0000064803-15-000008.txt",
+   "supports": "history vintage FY2014 (2010-2014); the 'why'; its competition risk factor"
+  },
+  {
+   "id": "CV35",
+   "published": "2013-02-19",
+   "filed": "accepted 2013-02-15 17:28 ET, after the close: counts from 2013-02-19",
+   "title": "CVS Caremark Corporation FY2012 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000110465913011354/0001104659-13-011354.txt",
+   "supports": "history vintage FY2012 (2008-2012); the 'why'"
+  },
+  {
+   "id": "CV92",
+   "published": "2020-02-12",
+   "filed": "accepted 2020-02-12 06:48 ET, before the open",
+   "title": "CVS Health Corporation Q4 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480320000004/0000064803-20-000004.txt",
+   "supports": "Q4 FY19: total revenues, cost of products sold, benefit costs, operating income, same-store sales, inventories, diluted EPS from continuing operations, the full year, the fiscal-year EPS guide"
+  },
+  {
+   "id": "CV9",
+   "published": "2006-03-15",
+   "filed": "accepted 2006-03-14 16:38 ET, after the close: counts from 2006-03-15",
+   "title": "CVS Corporation FY2005 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312506053756/0001193125-06-053756.txt",
+   "supports": "2001 net sales; the two-for-one stock split of June 2005; rule T: 2002 against 2001, 2003 same-store sales; year-end 2004 and 2005 inventories"
+  },
+  {
+   "id": "CV91",
+   "published": "2019-11-06",
+   "filed": "accepted 2019-11-06 06:37 ET, before the open",
+   "title": "CVS Health Corporation Q3 FY19 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000006480319000047/0000064803-19-000047.txt",
+   "supports": "Q3 FY19: total revenues, cost of products sold, benefit costs, operating income, same-store sales, inventories, diluted EPS from continuing operations, the fiscal-year EPS guide"
+  },
+  {
+   "id": "CV0",
+   "published": "2020-04-17",
+   "title": "Yahoo Finance daily prices, CVS and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CVS/history",
+   "supports": "close $63.36 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY18 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

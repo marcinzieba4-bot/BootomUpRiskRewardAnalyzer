@@ -118600,7 +118600,7 @@ whether a filing gives a GAAP EPS range; the fiscal year in which fiscal 2015's 
 
 <!-- end of MDT -->
 
-## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging, 2008-2017
+## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging, 2008-2021
 
 The CVS series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/CVS.json`), generator
 (`retro/generators/cvs/gen_cvs.py`), builder (`retro/build_cvs.py`, from TGT's) and engine (`retro/templates/cvs_engine.py.tmpl`, the LOW signal
@@ -118857,6 +118857,91 @@ Judgement calls that could carry hindsight:
 
 **For the next range (2018-2021).** Start at the Q4 FY17 release (8-K of 2018-02-08, before the open) and the FY2017 10-K (accepted 2018-02-14 after the close). A release of 2018-01-04 (items 2.02 and 7.01) comes first: check it for guidance. The ten years
 then start at fiscal 2008, whose diluted shares are in the FY2010 10-K. Fiscal 2017 may hold a Tax Act benefit: test it on the release. The new revenue standard and the pending purchase of Aetna follow; test each year for one-offs on its own release.
+
+### CVS 2018-2021: a loss year out, the insurer in growth, total revenues
+
+209 more dates (2018-01-05 to 2021-12-31), none refused. `gen_cvs_2018.py` loads the committed sheet, checks its hash and only appends. The builder gains five encodings (below); the engine template is
+unchanged, and all 522 earlier models rebuild byte for byte.
+
+```bash
+python3 -I retro/generators/cvs/gen_cvs_2018.py --filings <dir> --check     # the docstring lists the downloads
+python3 retro/build_cvs.py --weekly 2018-01-01 2021-12-31                   # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/cvs/controls_cvs.py 2018-01-01 2021-12-31
+python3 retro/generators/cvs/sens_cvs_2018.py <scratch>
+```
+
+Read: the FY2017 to FY2020 10-Ks, the 16 earnings releases, the outlook release of 2018-01-04, the investor-day releases of 2019-06-04 and 2021-12-09, the store-closure release of 2021-11-18, and the 8-Ks on the
+closing of the Aetna purchase (2018-11-28), the segment recast (2019-08-08) and the guidance (2020-06-10, 2020-09-15, 2021-05-18). The other 8-Ks were screened by item and exhibit. 391 strings pass `verbatim.py`. Yahoo matches the
+FY2017 10-K's quarterly closing prices and the closes of December 31 in the next three 10-Ks to the cent (they print no price table). Decided on 2026-12-25, before any outcome of these dates was computed:
+
+- **Fiscal 2018 is out of the EPS history.** It is a loss of $0.57 a share after $6,149 million of goodwill impairments in the long-term care business. The company's figure without them, adjusted EPS of $7.08, also adds
+  back amortization, so no figure excludes only the one-offs (the BMY FY2020 rule). It is the latest year when it leaves (the Q4 FY18 release, 2019-02-20) and a gap after: its days leave the P/E window ("10-yr ex-FY18"), and its
+  revenues and shares stay. Every vintage keeps at least nine of its ten years.
+- **Fiscal 2017 stays at $6.45** with a $1.5 billion income tax benefit from the tax law, under a quarter of the year's income. The AVGO FY2018 test for one-off benefits is not met.
+- **EPS stays GAAP from continuing operations, one-offs in, and so do the ranges.** The August 2018 range falls from $5.11-5.32 to $1.40-1.50 with the first impairment, and 2018's dates trade on it at 44 to 55 times to 2019-02-15. The range of 2020 follows
+  a loss on debt (8-K of 2020-09-15), that of 2021 the impairments of long-term care and stores ($6.35-6.45 to $5.46-5.67, then $5.50-5.61).
+- **February to May 2018 has no GAAP figure for the year:** the releases of January 4 and February 8 guide adjusted operating profit only. So 2017's $6.45 stands, tax benefit included.
+- **Revenue guides, the first in CVS's filings.** 0.75-2.5% for 2018 (2018-01-04, without Aetna) sets BASE from the Q4 FY17 print. $251.2-254.4 billion for 2019 (2019-06-04) is read as growth on 2018's revenues, +29.1 to +30.7% (the LOW, PFE and BMY
+  dollar rule). "At least $290.3 billion" for 2021 (2021-12-09) is a bound, so it is words (the UNH and CAT rule), and the "prior range" named beside it is not back-filled. All other dates take the latest quarter's growth.
+- **Aetna stays in growth, as published** (the Caremark, Omnicare and Target rule). It closed on 2018-11-28 after the close, so it enters on 2018-11-29 as a notice, in words only. It is in the figures from the Q4 FY18 print: +12.5% for five weeks of it, then +34.8 to +36.5%, then +22.9%.
+- **Signals: the set of 2008, decided before the first build with the insurer.** Every one is still published or follows from published lines, so no rule replaces it.
+  - Same-store sales are the Retail/LTC segment's total.
+  - From the Q4 FY18 release the statement shows no gross profit. The same release splits the old cost of revenues into cost of products sold and benefit costs, so gross profit is total revenues less those two. The insurer's business earns
+    more on this line, which lifts the change by 144 to 264 basis points in its first four quarters.
+  - The medical benefit ratio is shown and is not a signal: it has no history on the company's statements for rule T.
+- **Total revenues** replace net revenues from the same release, which moves interest income into them. Years 2014-2017 take the new basis from the FY2018 and FY2019 10-Ks; the step is $15 to $21 million a year.
+- **The segment recast of 2019-08-08 is a vintage of its own day:** SilverScript moves from Pharmacy Services to Health Care Benefits. Only the display lines change.
+- **The share-count term** is a buyback of 2.7 to 4.1 points a year to 2020-02-07: the shares of a decade of repurchases, before Aetna's 274 million new shares fill a year. It is 0.3 to 1.1 points from the Q4 FY19 print.
+- **BEAR is flat from the FY2019 10-K (2020-02-18).** The gap at 2018 leaves no one-year fall in the history: 2017's $6.45 to 2019's $5.08 is not a change between consecutive years.
+- **ECOMMERCE stays on the watch list.** The FY2017 and FY2018 10-Ks keep the risk factor on "on-line" and "online" discount retailers. The later ones drop it, and their section on retail competition names
+  "internet companies", in the FY2020 10-K "(e.g., Amazon)". No dated evidence in a filing ties the multiple to it, so nothing is re-filed.
+- **Other themes,** no event: EV (2020-01-01) and CRYPTO (2020-10-21) do not reach the company, and its 10-Ks of the range name neither. CLOUD appears in a few risk factors as a service the company buys.
+- **Dividends:** $0.50 a quarter throughout; $0.55 from 2021-12-09.
+- **Adds nothing:** the reaffirmations of 2020-06-10 and 2021-05-18, the debt offerings and tenders, Aetna's statements and pro forma figures (2019-02-04), the officer and director 8-Ks, the 8-K of 2021-12-13.
+- **Anachronism list:** "health insurer Aetna" (2018-11-28).
+
+**Checks.** `run` passes on 209 of 209 dates; its only warnings are the year 2022 in the dividend and guide words of December 2021. `leak_scan --show 9999`: 2 hits, read, both closing prices ($63.43 on 2018-04-13, $69.55 on 2020-12-18).
+`forward_refs`: 1, the payment year the dividend announcement states itself. `selftext`: 0 misses in 604 tokens. Controls: 47 altered facts, none changes an earlier date, 44 change the first weekly date on or after publication, 2 are inert (the Q4 FY20
+full-year revenue, replaced by the 10-K of the same morning; the 2022 guide), and one acts later (the 2018 revenue guide, once 2018 is the current year). Firewall: 0 files changed at 30 cutoffs (every source date of the range, 2018-01-01, 2020-01-01,
+2020-10-21, 2022-01-01).
+
+Seen in the build (method behaviour, not tuned):
+- **172 dates CHEAP and 37 RICH; 175 BUY, 28 AVOID, 4 WATCHLIST, 2 ACCUMULATE.** RICH are the five dates of January and early February 2018, the 28 dates on the impaired 2018 range (2018-08-09 to 2019-02-15) and the four from 2021-12-10.
+- **BASE** is +4.6 to +6.2%/yr in 2018, +16.0 to +38.5% on Aetna's quarters, +3.6 to +8.9% from May 2020 and +10.3 to +11.4% from August 2021. It lifts BULL and XBULL to its own rate on some Aetna dates.
+- **The CHEAP dates do not rest on Aetna's growth,** unlike those of the Caremark and Omnicare years: the multiple itself is low (9.4 to 16.7x against a median of 14.7 to 15.1x), and the price is below the EPP floor (12-13x) on 82 dates.
+- **43 of the 209 dates change class in at least one robustness variant,** 35 of them in 2021.
+- The display-only EPS check means little in 2019: 2018's effective tax rate is 142%.
+
+How far each call moves the classes (209 dates re-run with one encoding changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a five-year P/E window | 57 (53 to RICH) | 35 |
+| every data signal at its BEAR value | 55 (45 to RICH, 10 to FAIR) | 0 |
+| 2012-2021 without the one-offs (adjusted EPS less the amortization after tax, worked out here), 2018 in at $6.37 | 35 (32 away from RICH) | 34 |
+| 2008-2021 on adjusted EPS, amortization added back, 2018 in at $7.08 | 32 (to CHEAP) | 34 |
+| the 2018 ranges of August and November without the impairment ($5.25-5.35) | 22 (away from RICH) | 28 |
+| only 2018 in, at that $6.37 | 9 (away from CHEAP) | 20 |
+| every data signal at its XBULL value | 9 (away from RICH) | 0 |
+| the 2021 ranges of November and December without the impairments | 4 (to CHEAP) | 6 |
+| gross margin not scored from the Q4 FY18 print on | 4 (away from CHEAP) | 0 |
+| EPP floor at the 10th-percentile P/E | 3 (to FAIR) | 0 |
+| every quarter's growth at same-store sales, no revenue guide | 2 (to FAIR) | 1 |
+| 2017 without the tax benefit ($4.98) | 1 (to RICH) | 1 |
+| the 2021 bound read as a revenue guide | 0 | 1 |
+| Aetna's five quarters at same-store sales; or its four whole-company signals not scored | 0 | 0 |
+| no 2018 or 2019 revenue guide; no share-count term; no segment recast; no ECOMMERCE watch | 0 each | 0 each |
+
+Judgement calls that could carry hindsight:
+- the ten-year P/E window (frozen rule; 57 classes);
+- GAAP ranges with their impairments as the current year's EPS (22 classes in 2018-2019, 4 in December 2021);
+- 2018 excluded rather than kept at a figure worked out from the adjusted one (9 classes);
+- 2017 kept with its tax benefit, which also stands for 2018 until May (1 class);
+- the signal set of 2008 kept for a company with an insurer, with gross profit worked out from the new lines (at most 4 classes);
+- ECOMMERCE company-acknowledged and not re-filed (no price state moves; the class label would). Press reports of 2018 on Amazon's purchase of an online pharmacy are not company filings and were not searched.
+
+**For the next range (2022-2026).** Start on 2022-01-03 with the Q4 FY21 release and the FY2021 10-K (February 2022). The ten years then start at fiscal 2012, whose diluted shares are in the FY2014 10-K. The 2022 ranges of 2021-12-09 (EPS $7.04-7.24, total
+revenues $304.0-309.0 billion) are in the sheet. FY2021 takes the store and goodwill impairments: test it on its own release. The FY2020 10-K has no five-year table, so later vintages supply three years each. Load the sheet by its hash.
 
 <!-- end of CVS -->
 
