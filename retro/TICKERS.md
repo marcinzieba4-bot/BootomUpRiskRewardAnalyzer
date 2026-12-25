@@ -6681,7 +6681,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   A three-year window moves 116 classes, a five-year one 60, reported EPS 11, last year's EPS 11.
 <!-- BAX notes end -->
 <!-- GLW notes start -->
-  GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2013, 314 weekly dates (2008-01-04 to 2013-12-31), none refused. `gen_glw.py`, `gen_glw_2010.py`, `build_glw.py`, own rule-T thresholds.
+  GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2017, 522 weekly dates (2008-01-04 to 2017-12-29), none refused. `gen_glw.py`, `gen_glw_2010.py`, `gen_glw_2014.py`, `build_glw.py`, own rule-T thresholds.
   Closes as traded; the annual reports' 48 quarterly highs and lows of 2003-2008 equal Yahoo's to the cent. The split of 2000 precedes the P/E window (from 2006).
   EPS is GAAP diluted from continuing operations: the company's figure excluding special items also removes the asbestos settlement's quarterly change in value, which recurs (the PPG rule, same settlement).
   2005 ($0.38 against $0.86) is distorted and takes the losses of 2001-2004 with it; 2008 ($3.32 against $1.53, valuation allowances released) is distorted by benefits and out from 2009-01-28. History: $1.16 and $1.34.
@@ -6693,6 +6693,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   The 8-K of 2013-04-05 restates 2010-2012 for pension accounting ($2.26, $1.78, $1.09): a vintage from 2013-04-08. No sales guide exists; 2013's growth less currency is that of core net sales (the yen alone).
   Notes of topic `outlook` hold words on the quarter under way and the preliminary Q3 2013 figures. CLOUD read and out of scope. The Samsung agreements of 2013-10-22 are a note: not closed in the range.
   CHEAP 171, FAIR 13, RICH 25 (all FAIR and RICH from 2013-04-12); BUY 170. The company's EPS basis moves 38 classes, the yen left in 11, 2008 at $1.53 16.
+  2014-2017 (208 dates): the Korean display venture is consolidated from Q1 2014 and its sales stay in growth (the AVGO rule): all 22 CHEAP dates rest on them. EPS stays GAAP: $1.34, $1.73, $1.00.
+  2016 ($3.23 against a core $1.55, a $2,676M untaxed gain on the Dow Corning exchange) is out by the mirror test, so 2015's $1.00 is the anchor to the end of 2017. CHEAP 22, FAIR 53, RICH 133 (every date from 2016-01-27).
+  No sales guide. Growth less currency is that of core net sales (yen and won); a fourth quarter, which has no 10-Q, takes its release's figure from the release's day (`stated_in`). Four themes read on every 10-K, all out of scope.
 <!-- GLW notes end -->
 <!-- AMAT notes start -->
   AMAT (Applied Materials, Inc., Nasdaq, CIK 6951, two-hundredth ticker) **2008-2009** (105 dates from 2008-01-04, none refused; `gen_amat.py`, `build_amat.py`, own rule-T thresholds). The fiscal year ends on the last Sunday of October.

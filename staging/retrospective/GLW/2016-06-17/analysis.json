@@ -1,0 +1,320 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GLW",
+ "company": "Corning Incorporated",
+ "as_of": "2016-06-17",
+ "price_date": "2016-06-17",
+ "price": 20.29,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); technology-hardware signals with Corning's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Corning operates in five reportable segments: Display Technologies, Optical Communications, Environmental Technologies, Specialty Materials and Life Sciences, and manufactures and processes products at approximately 89 plants in 17 countries.' 'We believe Corning is the largest worldwide producer of glass substrates for LCD displays.' 'Corning is a leading competitor in the segment’s principal product groups, which include carrier and enterprise networks.' 'In 2015, Corning’s ten largest customers accounted for 45% of our sales.' 'For the year ended December 31, 2015, we recognized $299 million of equity earnings, of which approximately 94% came from Dow Corning (which makes silicone and high purity polycrystalline products).' (FY2015 10-K). The 10-K does not call its business cyclical, so the kind is the default (the MU, CAT and PPG rule). No disruption theme in the registry covers a maker of LCD glass, optical fiber and ceramic substrates on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', has no footing in the FY2015 10-K, which never uses the word: it names data centers as a use of the company's products ('the optical fiber, cable and hardware and equipment that enable fiber-to-the-premises, and next generation data centers'); ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', has no footing in the FY2015 10-K, which never uses the words 'e-commerce' or 'online': the company sells to panel makers, carriers, vehicle makers and laboratories and runs no stores; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', has no footing in the FY2015 10-K, which never uses the word: the company runs no network or channel, and calls video a source of demand for fiber ('As global bandwidth demand driven by video usage grows exponentially, telecommunications networks continue to migrate from copper to optical-based systems'); ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', has no footing in the FY2015 10-K: the company owns no oil, gas or coal reserves and no refinery, and says of its own emissions: 'We have taken steps to control the amount of greenhouse gases created by our manufacturing operations')",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Corning operates in five reportable segments: Display Technologies, Optical Communications, Environmental Technologies, Specialty Materials and Life Sciences, and manufactures and processes products at approximately 89 plants in 17 countries.' 'We believe Corning is the largest worldwide producer of glass substrates for LCD displays.' 'Corning is a leading competitor in the segment’s principal product groups, which include carrier and enterprise networks.' 'In 2015, Corning’s ten largest customers accounted for 45% of our sales.' 'For the year ended December 31, 2015, we recognized $299 million of equity earnings, of which approximately 94% came from Dow Corning (which makes silicone and high purity polycrystalline products).' (FY2015 10-K). The 10-K does not call its business cyclical, so the kind is the default (the MU, CAT and PPG rule). No disruption theme in the registry covers a maker of LCD glass, optical fiber and ceramic substrates on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', has no footing in the FY2015 10-K, which never uses the word: it names data centers as a use of the company's products ('the optical fiber, cable and hardware and equipment that enable fiber-to-the-premises, and next generation data centers'); ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', has no footing in the FY2015 10-K, which never uses the words 'e-commerce' or 'online': the company sells to panel makers, carriers, vehicle makers and laboratories and runs no stores; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', has no footing in the FY2015 10-K, which never uses the word: the company runs no network or channel, and calls video a source of demand for fiber ('As global bandwidth demand driven by video usage grows exponentially, telecommunications networks continue to migrate from copper to optical-based systems'); ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', has no footing in the FY2015 10-K: the company owns no oil, gas or coal reserves and no refinery, and says of its own emissions: 'We have taken steps to control the amount of greenhouse gases created by our manufacturing operations'). durable franchise (obsolescence risk 2/5); price rich; +125% to EPP floor; model-vs-market gap -1.96; conservative 2yr -35%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 9.0,
+  "epp_gap_pct": 125.4,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.0,
+  "sca": -0.1,
+  "adj_composite": 1.7,
+  "market_composite": 3.66,
+  "adj_gap": -1.96,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -35.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.33,
+    "pe": 8.1,
+    "price": 2.67,
+    "desc": "EPS -42.2%/yr (worst year FY06-FY15 ex-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.83,
+    "pe": 12.1,
+    "price": 10.04,
+    "desc": "EPS -8.8%/yr (Q1 revenue YoY less currency + margin + buyback); P/E at its 10-yr ex-FY08 median"
+   },
+   "BULL": {
+    "eps": 0.97,
+    "pe": 17.6,
+    "price": 17.07,
+    "desc": "EPS -1.6%/yr (FY06-FY15 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.59,
+    "pe": 19.5,
+    "price": 31.01,
+    "desc": "EPS +26.0%/yr (best 2-yr run FY06-FY15 ex-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 125.4,
+   "adj_gap": -1.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -35.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 125.4,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -35.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 125.4,
+   "adj_gap": -2.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -35.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 125.4,
+   "adj_gap": -1.89,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -35.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 125.4,
+   "adj_gap": -2.12,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -35.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 125.4,
+   "adj_gap": -1.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -35.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 69.1,
+   "adj_gap": -1.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -35.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 125.4,
+   "adj_gap": -1.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -35.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "GLW (retrospective, 2016-06-17) ✕ AVOID — Ratio B infx (86.8% downside to Bear $2.67 / -15.9% upside to Bull $17.07) | Adj composite 1.70 vs market 3.66: gap -1.96 [OVERVALUED] | +125% above the EPP floor $9.00 (9x FY16E $1.00) | Conservative 2-yr case: -35.4% total (-17.7%/yr) | At 20.3x FY16E the 15% hurdle price $26.83 sits above the BULL case; revenue -9.6% YoY in Q1 FY16, forward revenues -10.7% (Q1 FY16 revenue growth less currency (no Q2 FY16 revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "GL94",
+   "published": "2016-02-12",
+   "filed": "accepted 2016-02-12 15:31 ET, before the close",
+   "title": "Corning Incorporated, 2015 Form 10-K (accession 0000024741-16-000077)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474116000077/form10k2015.htm",
+   "supports": "the 2015 history vintage"
+  },
+  {
+   "id": "GL42",
+   "published": "2011-02-11",
+   "filed": "accepted 2011-02-10 16:06 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2010 Form 10-K (accession 0001193125-11-030621)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000119312511030621/d10k.htm",
+   "supports": "the 2010 history vintage"
+  },
+  {
+   "id": "GL52",
+   "published": "2012-02-14",
+   "filed": "accepted 2012-02-13 16:08 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2011 Form 10-K (accession 0001193125-12-056163)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000119312512056163/d262610d10k.htm",
+   "supports": "the 2011 history vintage"
+  },
+  {
+   "id": "GL59",
+   "published": "2013-02-14",
+   "filed": "accepted 2013-02-13 16:06 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2012 Form 10-K (accession 0001308179-13-000024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000130817913000024/lcorningincorporated_10k.htm",
+   "supports": "the 2012 history vintage"
+  },
+  {
+   "id": "GL72",
+   "published": "2014-02-10",
+   "filed": "accepted 2014-02-10 12:09 ET, before the close",
+   "title": "Corning Incorporated, 2013 Form 10-K (accession 0001308179-14-000032)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000130817914000032/lglw2013_10k.htm",
+   "supports": "the 2013 history vintage"
+  },
+  {
+   "id": "GL83",
+   "published": "2015-02-13",
+   "filed": "accepted 2015-02-13 10:22 ET, before the close",
+   "title": "Corning Incorporated, 2014 Form 10-K (accession 0000024741-15-000015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474115000015/form10k2014.htm",
+   "supports": "the 2014 history vintage"
+  },
+  {
+   "id": "GL13",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 16:04 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2006 Form 10-K (accession 0001206774-07-000512)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677407000512/corning_10k.htm",
+   "supports": "the 2006 history vintage; rule T: 2005-2006; the losses of 2002-2004"
+  },
+  {
+   "id": "GL12",
+   "published": "2007-01-24",
+   "filed": "accepted 2007-01-24 06:45 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2006 results (8-K) (accession 0000024741-07-000082)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474107000082/ye068k.txt",
+   "supports": "Q4 2006 sales, the year-ago base of the Q4 2007 guides; the special items of 2005 and 2006"
+  },
+  {
+   "id": "GL9",
+   "published": "2006-05-10",
+   "filed": "accepted 2006-05-09 16:37 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2005 Form 10-K/A, restated (accession 0000024741-06-000223)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474106000223/ka0510k.txt",
+   "supports": "rule T: 2004 sales, costs and operating income, 2005 inventories; the loss of 2001"
+  },
+  {
+   "id": "GL25",
+   "published": "2009-01-27",
+   "filed": "accepted 2009-01-27 07:12 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2008 results (8-K) (accession 0000024741-09-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474109000003/q4088k.htm",
+   "supports": "the Q4 2008 print, the 2008 figures and their special items"
+  },
+  {
+   "id": "GL93",
+   "published": "2016-01-26",
+   "filed": "accepted 2016-01-26 07:04 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2015 results (8-K) (accession 0000024741-16-000068)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474116000068/form8k.htm",
+   "supports": "the Q4 2015 print, the 2015 figures and their special items; Q4 2015 sales growth without currency"
+  },
+  {
+   "id": "GL82",
+   "published": "2015-01-27",
+   "filed": "accepted 2015-01-27 07:50 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2014 results (8-K) (accession 0000024741-15-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474115000003/form8k.htm",
+   "supports": "the Q4 2014 print, the 2014 figures and their special items; Q4 2014 sales growth without currency"
+  },
+  {
+   "id": "GL88",
+   "published": "2015-10-27",
+   "filed": "accepted 2015-10-27 06:52 ET, before the open",
+   "title": "Corning Incorporated, Q3 2015 results (8-K) (accession 0000024741-15-000054)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474115000054/form8k.htm",
+   "supports": "the Q3 2015 print; a further $4 billion of repurchases authorized"
+  },
+  {
+   "id": "GL95",
+   "published": "2016-04-26",
+   "filed": "accepted 2016-04-26 06:52 ET, before the open",
+   "title": "Corning Incorporated, Q1 2016 results (8-K) (accession 0000024741-16-000082)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474116000082/q120168k.htm",
+   "supports": "the Q1 2016 print"
+  },
+  {
+   "id": "GL84",
+   "published": "2015-04-28",
+   "filed": "accepted 2015-04-28 07:11 ET, before the open",
+   "title": "Corning Incorporated, Q1 2015 results (8-K) (accession 0000024741-15-000020)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474115000020/form8k.htm",
+   "supports": "the Q1 2015 print"
+  },
+  {
+   "id": "GL97",
+   "published": "2016-04-29",
+   "filed": "accepted 2016-04-29 10:51 ET, before the close",
+   "title": "Corning Incorporated, Q1 2016 Form 10-Q (accession 0000024741-16-000086)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474116000086/q1201610q.htm",
+   "supports": "Q1 2016 sales growth without currency"
+  },
+  {
+   "id": "GL96",
+   "published": "2016-04-27",
+   "filed": "accepted 2016-04-27 07:30 ET, before the open",
+   "title": "Corning Incorporated, Form 8-K of April 27, 2016 (accession 0001299933-16-002354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000129993316002354/htm_53416.htm",
+   "supports": "the Pittsburgh Corning plan of reorganization effective"
+  },
+  {
+   "id": "GL98",
+   "published": "2016-05-17",
+   "filed": "accepted 2016-05-16 17:00 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, Form 8-K of May 16, 2016 (accession 0001299933-16-002472)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000129993316002472/htm_53529.htm",
+   "supports": "a plea agreement and a fine of $66.5 million"
+  },
+  {
+   "id": "GL99",
+   "published": "2016-06-06",
+   "filed": "accepted 2016-06-03 16:01 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, Form 8-K of June 3, 2016, press release of June 1 (accession 0000024741-16-000090)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474116000090/form8kjune3.htm",
+   "supports": "the exchange of the interest in Dow Corning completed"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-06-17",
+   "title": "Yahoo Finance daily prices, GLW and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/GLW/history",
+   "supports": "close $20.29 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY08 P/E distribution from 2006-06-19"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2022 after 2016 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "GLW",
+ "as_of": "2015-04-29",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (GLW, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2015-10-29",
+   "price": 18.85,
+   "dividends": 0.24,
+   "total_return_pct": -10.6,
+   "benchmark_total_return_pct": 0.2,
+   "excess_pct": -10.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2016-04-29",
+   "price": 18.67,
+   "dividends": 0.49,
+   "total_return_pct": -10.3,
+   "benchmark_total_return_pct": 0.0,
+   "excess_pct": -10.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2017-04-28",
+   "price": 28.85,
+   "dividends": 1.05,
+   "total_return_pct": 40.0,
+   "benchmark_total_return_pct": 17.3,
+   "excess_pct": 22.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2018-04-27",
+   "price": 27.23,
+   "dividends": 1.7,
+   "total_return_pct": 35.4,
+   "benchmark_total_return_pct": 33.1,
+   "excess_pct": 2.3,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2017-04-27",
+   "price": 29.02
+  },
+  "low": {
+   "date": "2015-08-25",
+   "price": 15.97
+  },
+  "max_drawdown_pct": -26.8,
+  "return_to_avg_price_m12_m24_pct": 10.9
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ }
+}

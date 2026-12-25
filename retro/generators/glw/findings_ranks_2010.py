@@ -37,4 +37,7 @@ def rho(k, rs):
 for n, rs in [("all", R)] + [(y, [z for z in R if z["d"][:4] == y]) for y in YEARS]:
     print(n, len(rs), {k: round(rho(k, rs), 2) for k in ("price", "P/E", "ratio B", "EPP gap", "adjusted gap", "proxy", "BASE growth")})
 for n, rs in (("at or under the floor", [z for z in R if z["EPP gap"] <= 0]), ("above it", [z for z in R if z["EPP gap"] > 0])):
+    if not rs:
+        print(n, 0)
+        continue
     print(n, len(rs), "median", statistics.median_high([z["r"] for z in rs]), "cleared", sum(z["ok"] for z in rs), "beat", sum(z["x"] > 0 for z in rs), {y: sum(z["d"][:4] == y for z in rs) for y in YEARS})

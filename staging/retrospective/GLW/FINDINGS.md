@@ -1,10 +1,11 @@
 # GLW retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 314 GLW weekly dates from 2008-01-04 to 2013-12-31 (Corning Incorporated, NYSE: GLW). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
+Patterns seen in `outcome.json` for the 522 GLW weekly dates from 2008-01-04 to 2017-12-29 (Corning Incorporated, NYSE: GLW). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
 The dates were scored only after the point-in-time build (b629e65b0d), its README section and sensitivities (58066a0793) and the firewall result (afadf33d5d) were committed and pushed; the outcomes were computed on 2026-12-25. Every date has a two-year and a three-year result.
 Total returns include dividends. The 15%/yr hurdle is 32.2% over two years. "Call held" means: a CHEAP call cleared the hurdle or beat the benchmark (SPY); a RICH call did neither. Medians of an even count take the upper middle value.
 For 2010-2013 the same order held: build (47ff22a7b), sensitivities and firewall plant (2a9efe87d), README section and firewall result (2d76552c6), then the outcomes, on 2026-12-25.
-The tables come from `python3 retro/generators/glw/findings_tables.py 2008,2009` and `... 2010,2011,2012,2013`; the ranks of 2010-2013 from `findings_ranks_2010.py`.
+For 2014-2017 likewise: build (e73704691e), sensitivities (9f38c52ab3), README section, checks and firewall result (a2d52840d0), then the outcomes, on 2026-12-25.
+The tables come from `python3 retro/generators/glw/findings_tables.py 2008,2009` and `... 2010,2011,2012,2013`, `... 2014,2015,2016,2017`; the ranks from `findings_ranks_2010.py`, with the years as its argument from 2014.
 
 ## 2008 (52 dates)
 
@@ -144,3 +145,96 @@ The tables come from `python3 retro/generators/glw/findings_tables.py 2008,2009`
 - One stock through one price reset in one product: weekly entries overlap, so 209 dates hold far fewer independent observations.
 - Hypotheses to test on other tickers and periods, not to adopt: (1) a P/E that halves because a record year enters the history is a warning and not a discount; (2) after a rebound quarter against a distorted year-ago base, BASE growth says nothing; (3) RICH from an anchor lowered by an accounting restatement
   or a charge says more about the anchor than about the price.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-04-25) | 16 | +3.8% | -5.4% to +13.6% | 0 | 0 | +1.5% | 16 |
+| class FAIR, legacy tier ACCUMULATE (2014-04-29 to 2014-09-26) | 15 | +2.0% | -7.2% to +20.7% | 0 | 6 | -9.5% | 11 |
+| class FAIR, legacy tier WATCHLIST (2014-06-20 to 2014-12-26) | 11 | +11.6% | -9.0% to +20.0% | 0 | 4 | -9.0% | 10 |
+| class CHEAP, legacy tier ACCUMULATE (2014-10-03 to 2014-10-29) | 5 | +32.3% | +19.0% to +37.5% | 3 | 5 | +7.4% | 5 |
+| class CHEAP, legacy tier WATCHLIST (2014-11-07 to 2014-12-12) | 4 | +19.4% | +16.6% to +22.8% | 0 | 4 | +0.2% | 4 |
+| FY13E $1.09 (2014-01-10 to 2014-01-24) | 3 | -1.4% | -5.4% to -1.3% | 0 | 0 | +9.5% | 3 |
+| FY14E $1.34 (2014-01-29 to 2014-12-26) | 48 | +8.0% | -9.0% to +37.5% | 3 | 19 | -5.5% | 43 |
+| latest print Q3 FY13 (2014-01-10 to 2014-01-24) | 3 | -1.4% | -5.4% to -1.3% | 0 | 0 | +9.5% | 3 |
+| latest print Q4 FY13 (2014-01-29 to 2014-04-25) | 13 | +4.3% | -0.2% to +13.6% | 0 | 0 | -2.1% | 13 |
+| latest print Q1 FY14 (2014-04-29 to 2014-07-25) | 13 | -2.2% | -9.0% to +2.6% | 0 | 0 | -13.3% | 8 |
+| latest print Q2 FY14 (2014-07-30 to 2014-10-24) | 13 | +19.1% | +11.6% to +37.5% | 3 | 12 | -5.0% | 13 |
+| latest print Q3 FY14 (2014-10-29 to 2014-12-26) | 9 | +19.0% | +10.6% to +22.8% | 0 | 7 | -1.8% | 9 |
+
+- **RICH held on all 16 dates** (to 2014-04-25): -5% to +14%, all behind SPY. The anchor and a flat quarter gave the call.
+- **FAIR held on 21 of 26 dates, CHEAP on all 9.** Only three CHEAP entries, 2014-10-10 to 10-24 at $18-19, cleared the hurdle; the other six beat SPY.
+- **The model's signals had the right sign here:** the adjusted gap ranks the two-year return at +0.70 and the proxy composite at +0.81.
+- Over three years 19 of 51 cleared the hurdle and 50 beat SPY.
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2015-01-02 to 2015-12-31) | 23 | +74.2% | +9.4% to +87.9% | 20 | 20 | +54.7% | 3 |
+| class FAIR, legacy tier AVOID (2015-01-23 to 2015-01-23) | 1 | +8.1% | +8.1% to +8.1% | 0 | 0 | -9.5% | 1 |
+| class CHEAP, legacy tier ACCUMULATE (2015-01-28 to 2015-04-24) | 11 | +22.9% | +14.4% to +26.9% | 0 | 9 | -1.0% | 9 |
+| class CHEAP, legacy tier WATCHLIST (2015-02-13 to 2015-02-20) | 2 | +14.9% | +11.0% to +14.9% | 0 | 0 | -10.9% | 0 |
+| class RICH, legacy tier AVOID (2015-04-29 to 2015-12-24) | 16 | +54.1% | +40.0% to +80.7% | 16 | 16 | +23.8% | 0 |
+| FY14E $1.34 (2015-01-02 to 2015-01-23) | 4 | +9.9% | +8.1% to +11.6% | 0 | 0 | -7.9% | 4 |
+| FY15E $1.73 (2015-01-28 to 2015-12-31) | 49 | +64.1% | +11.0% to +87.9% | 36 | 45 | +34.8% | 9 |
+| latest print Q3 FY14 (2015-01-02 to 2015-01-23) | 4 | +9.9% | +8.1% to +11.6% | 0 | 0 | -7.9% | 4 |
+| latest print Q4 FY14 (2015-01-28 to 2015-04-24) | 13 | +21.2% | +11.0% to +26.9% | 0 | 9 | -2.0% | 9 |
+| latest print Q1 FY15 (2015-04-29 to 2015-07-24) | 13 | +47.9% | +40.0% to +77.3% | 13 | 13 | +19.3% | 0 |
+| latest print Q2 FY15 (2015-07-29 to 2015-10-23) | 13 | +74.2% | +63.6% to +87.9% | 13 | 13 | +54.8% | 0 |
+| latest print Q3 FY15 (2015-10-28 to 2015-12-31) | 10 | +80.7% | +73.3% to +86.0% | 10 | 10 | +56.2% | 0 |
+
+- **CHEAP held on 9 of 13 dates** (2015-01-28 to 04-24), with none over the hurdle (+11% to +27%). It rested on 2014's $1.73 and on growth that the Korean company's sales made.
+- **RICH held on none of 16 dates and FAIR on 4 of 24.** Every entry from 2015-04-29 on returned +40% or more, at 10 to 12 times earnings and with falling sales. The FAIR entries of July to October, at the lowest prices, returned most, and FAIR says they should not have.
+- **BASE growth and the proxy had the wrong sign** (-0.83 and -0.88), the P/E the right one (-0.93).
+- Over three years 27 of 53 cleared the hurdle and 40 beat SPY.
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier WATCHLIST (2016-01-08 to 2016-01-22) | 3 | +109.8% | +103.7% to +112.3% | 3 | 3 | +73.3% | 0 |
+| class RICH, legacy tier AVOID (2016-01-27 to 2016-12-30) | 49 | +48.6% | +21.6% to +98.4% | 47 | 49 | +39.6% | 0 |
+| FY15E $1.73 (2016-01-08 to 2016-01-22) | 3 | +109.8% | +103.7% to +112.3% | 3 | 3 | +73.3% | 0 |
+| FY16E $1 (2016-01-27 to 2016-12-30) | 49 | +48.6% | +21.6% to +98.4% | 47 | 49 | +39.6% | 0 |
+| latest print Q3 FY15 (2016-01-08 to 2016-01-22) | 3 | +109.8% | +103.7% to +112.3% | 3 | 3 | +73.3% | 0 |
+| latest print Q4 FY15 (2016-01-27 to 2016-04-22) | 13 | +58.3% | +35.2% to +98.4% | 13 | 13 | +54.6% | 0 |
+| latest print Q1 FY16 (2016-04-27 to 2016-07-22) | 13 | +46.2% | +37.2% to +56.3% | 13 | 13 | +47.2% | 0 |
+| latest print Q2 FY16 (2016-07-28 to 2016-10-21) | 13 | +51.5% | +34.7% to +61.6% | 13 | 13 | +31.8% | 0 |
+| latest print Q3 FY16 (2016-10-26 to 2016-12-30) | 10 | +38.9% | +21.6% to +52.7% | 8 | 10 | +29.4% | 0 |
+
+- **RICH held on none of 49 dates.** 47 cleared the hurdle and all 49 beat SPY (+22% to +98%). The anchor fell from $1.73 to $1.00 with the January release, and the P/E rose from about 10 to 18 times in a week with little move in price: the reverse of January 2011.
+- **FAIR held on none of its 3 dates,** the best entries of the range (+104% to +112%, at $17).
+- The class does not depend on the anchor alone: on the company's core figures ($1.40 for 2015, $1.55 for 2016) every date from here to the end of 2017 stays RICH, because the median near 12 times comes from the years of falling glass prices.
+- Over three years 29 of 52 cleared the hurdle and 30 beat SPY.
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +10.0% | -9.1% to +38.3% | 3 | 15 | +10.2% | 37 |
+| FY16E $1 (2017-01-06 to 2017-01-20) | 3 | +26.4% | +24.6% to +29.0% | 0 | 3 | +23.0% | 0 |
+| FY17E $1 (2017-01-25 to 2017-12-29) | 49 | +7.8% | -9.1% to +38.3% | 3 | 12 | +9.9% | 37 |
+| latest print Q3 FY16 (2017-01-06 to 2017-01-20) | 3 | +26.4% | +24.6% to +29.0% | 0 | 3 | +23.0% | 0 |
+| latest print Q4 FY16 (2017-01-25 to 2017-04-21) | 13 | +29.9% | +18.8% to +38.3% | 3 | 12 | +13.8% | 1 |
+| latest print Q1 FY17 (2017-04-26 to 2017-07-21) | 13 | +10.7% | +2.0% to +23.4% | 0 | 0 | +9.2% | 13 |
+| latest print Q2 FY17 (2017-07-27 to 2017-10-20) | 13 | +2.5% | -2.7% to +19.4% | 0 | 0 | +10.6% | 13 |
+| latest print Q3 FY17 (2017-10-25 to 2017-12-29) | 10 | -4.1% | -9.1% to +1.4% | 0 | 0 | -2.1% | 10 |
+
+- **RICH held on 37 of 52 dates.** The first 16, to 2017-04-21 at $25-28, returned +19% to +38%, and one of them held; all 36 from 2017-04-26 on trailed SPY and missed the hurdle (-9% to +23%).
+- The entry price and the P/E rank the year at -0.82; the adjusted gap has the right sign (+0.54).
+- Over three years none of the 52 cleared the hurdle or beat SPY (-22% to +31%).
+
+## Across 2014-2017
+
+- **The calls held on 96 of 208 dates:** CHEAP 18 of 22, FAIR 25 of 53, RICH 53 of 133. A RICH call was followed by a cleared hurdle on 66 dates, half of them.
+- **CHEAP missed most of the gains:** 92 dates cleared the hurdle, 3 of them CHEAP, 23 FAIR and 66 RICH.
+- **From 2016-01-27 to 2017-04-21 the RICH call held once in 65 weeks; after that on all 36.** The class did not change in between, and nothing in the model marked the turn except the price.
+- **The entry price and BASE growth rank the range at -0.56 and -0.61,** the second with the wrong sign. The adjusted gap says little (-0.13), Ratio B nothing (+0.03).
+- **No date was at or under the EPP floor,** which is set by the panic multiples of 2009-2013. The lowest gaps, +6% to +22% from 2015-07-29 to 2016-01-22, came before +64% to +112%.
+- **The scenarios landed nearest XBULL on 88 dates, BULL on 60 and BASE on 60.** None landed nearest BEAR.
+- **The largest encoding call was right by its label:** without the Korean company's sales the 52 dates of 2014-04-29 to 2015-04-24 would all be RICH. 3 of them cleared the hurdle and 28 beat SPY.
+- One stock through one re-rating: weekly entries overlap, so 208 dates hold far fewer independent observations.
+- Hypotheses to test on other tickers and periods, not to adopt: (1) a P/E that jumps because a year of hedge losses or charges becomes the anchor is no more a warning than a P/E that halves on a record year is a discount; (2) a window whose multiples come from years of falling prices keeps a stock RICH through
+  its whole re-rating; (3) one quarter's growth, taken for a year, is worst when it is negative at a low price; (4) sales bought in a purchase should be looked at apart before a CHEAP call is used.
