@@ -294,7 +294,7 @@ def main():
              "pe_window_start": "2002-01-01", "fiscal_year": "years ended December 31", "rows": ROWS[sid]}
         v["prev_fy_pretax_margin"], v["prev_fy_pretax_margin_note"] = v["prev_fy_op_margin"], v["prev_fy_op_margin_note"]
         groups = [[n, round(t[k][y] / 1000, 3), r1(pct(t[k][y - 1], t[k][y])) if min(t[k][y], t[k][y - 1]) > 0 else None] for k, n in
-                  (("prem", "Premiums"), ("fees", "Universal life and policy fees"), ("nii", "Net investment income"), ("other", "Other revenues"), ("gains", "Net investment gains (losses)"))]
+                  (("prem", "Premiums"), ("fees", "Policy fees"), ("nii", "Net investment income"), ("other", "Other revenues"), ("gains", "Net investment gains (losses)"))]
         assert abs(sum(g[1] for g in groups) - t["rev"][y] / 1000) < 0.002
         v.update(groups=groups, groups_basis=f"{lbl} total revenues by line ({lbl} growth)", **extra)
         return v
@@ -321,7 +321,7 @@ def main():
     vs = [vintage("ME7", 2006, {"business_line": BL, "kind": "DURABLE", "why": why6, "normalization": base + from_("ME7", "2002-2006"), "book_value_ps": round(BS[2006]["bvps"][1], 2)}),
           vintage("ME14", 2007, {"business_line": BL, "kind": "DURABLE", "why": why7, "normalization": base + from_("ME14", "2003-2007", ", 2002 from the FY2006 10-K"), "book_value_ps": 43.94}),
           vintage("ME22", 2007, {"business_line": BL, "kind": "DURABLE", "why": why7, "book_value_ps": 43.94,
-                  "normalization": base + from_("ME22", "2003-2007", ", with Reinsurance Group of America in discontinued operations; 2002, which no filing restates, from the FY2006 10-K")}),
+                  "normalization": base + from_("ME22", "2003-2007", ", with Reinsurance Group of America in discontinued operations; 2002 from the FY2006 10-K, on the basis before that change")}),
           vintage("ME25", 2008, {"business_line": BL, "kind": "DURABLE", "why": why8, "book_value_ps": 27.33,
                   "normalization": base + from_("ME25", "2004-2008", "; 2003 from the 8-K of 2008-11-13 and 2002 from the FY2006 10-K, both with businesses since reclassified still in continuing operations")})]
     assert [v["eps_normalized"]["2002"] for v in vs] == [1.35] * 4
@@ -421,7 +421,7 @@ def main():
         {"published": pub("ME23"), "source": "ME23", "fy": 2009, "eps_lo": None, "eps_hi": None,
          "text": "the investor day release of 2008-12-08 guides 2009 on operating earnings only (" + Q("ME23", "MetLife expects to generate between $3.0 billion, or $3.60 per share, and $3.3 billion, or $4.00 per share, in operating earnings for the year.") +
                  " and " + Q("ME23", "The company’s plan for 2009 includes revenue growth of 4% to 5%") + ", which is premiums, fees and other revenues): display only"},
-        {"published": pub("ME31"), "source": "ME31", "fy": 2009, "eps_lo": None, "eps_hi": None,
+        {"published": pub("ME31"), "source": "ME31", "fy": 2009, "eps_lo": None, "eps_hi": None, "loss": True,
          "text": "the investor day release of 2009-12-07 guides a 2009 loss (" + Q("ME31", "MetLife expects a full year 2009 net loss between $2.2 billion and $2.3 billion ($2.64 to $2.82 per share).") +
                  "), which has no P/E, and 2010 on operating earnings only (" + Q("ME31", "or $4.00 to $4.40 per share") + "), display only"},
     ]

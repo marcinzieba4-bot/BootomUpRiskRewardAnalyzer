@@ -1695,6 +1695,14 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                                admin_prior_m=1, pretax_m=-99, pretax_prior_m=99, delinquency=99, delinquency_prior=1)),   # (FNMA 2008-2009)
          # </FNMA plant>
          # <MET plant>
+         "MET": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                     seq_pct=-60.0, pfo_pct=-60.0, prem_pct=-60.0, ben=199.0, ben_bp=9999.0, nii_pct=-60.0, bvps_pct=-60.0,
+                     bvps_now=0.01, pretax_margin=-50.0, pretax_margin_bp=-9999.0, eps_q=0.01, eps_q_prior=9.99, op_eps_q=0.01,
+                     op_eps_q_prior=9.99, diluted_shares_m=1.0, sales_note="PLANTED", pfo_note="PLANTED", eps_note="PLANTED",
+                     shares_note="PLANTED", next_print="PLANTED", note="PLANTED", rows=["PLANTED"],
+                     raw=dict(revenue_m=1, revenue_prior_m=99, revenue_prev_q_m=99, premiums_m=1, premiums_prior_m=99, fees_m=1,
+                              fees_prior_m=99, other_m=1, other_prior_m=99, nii_m=1, nii_prior_m=99, benefits_m=99, benefits_prior_m=1,
+                              pretax_m=-99, pretax_prior_m=99, bvps=0.01, bvps_prior=99.0)),   # (MET 2008-2009)
          # </MET plant>
          # <BNY plant>
          # </BNY plant>
@@ -2177,6 +2185,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <FNMA guide plant>
                # </FNMA guide plant>
                # <MET guide plant>
+               "MET": dict(eps_lo=0.01, eps_hi=0.02, text="PLANTED"),   # (MET 2008-2009)
                # </MET guide plant>
                # <BNY guide plant>
                # </BNY guide plant>
@@ -10504,6 +10513,31 @@ try:
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </FNMA firewall block>
     # <MET firewall block>
+    if TICKER == "MET":    # (the AIG block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print)
+                           # before CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later guided loss and a later
+                           # range for every guided year and the next, a later annual dividend, a later capital note, and a later vintage
+                           # excluding a year with every text and figure planted (MET 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max(int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]) + 1
+        fa = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+              "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
+              "pretax_margin_note": "PLANTED", "benefit_ratio": 199.0, "sales_growth": -99.0, "pfo_growth": -99.0, "tax_rate": 0.99,
+              "tax_note": "PLANTED", "book_value_ps": 0.01}
+        last["fy_actual"] = fa
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
+        q4["fy_actual"] = {**fa, "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
+        f["prints"].append(q4)
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "eps_lo": None, "eps_hi": None, "loss": True, "text": "PLANTED"})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "eps_lo": 0.01, "eps_hi": 0.02, "text": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "annual": 9.99, "note": "PLANTED"})
+        f["capital"].append({"published": later, "source": last["source"], "text": "PLANTED"})
+        v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ != "published"})
+        v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_benefit_ratio=199.0, prev_fy_sales_growth=-99.0,
+                 prev_fy_pfo_growth=-99.0, tax_rate=0.99, book_value_ps=0.01, groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02",
+                 eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2000": "PLANTED"},
+                 revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </MET firewall block>
     # <BNY firewall block>
     # </BNY firewall block>

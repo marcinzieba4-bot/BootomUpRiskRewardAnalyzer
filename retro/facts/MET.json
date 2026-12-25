@@ -309,7 +309,7 @@
      6.2
     ],
     [
-     "Universal life and policy fees",
+     "Policy fees",
      4.78,
      24.9
     ],
@@ -430,7 +430,7 @@
      5.6
     ],
     [
-     "Universal life and policy fees",
+     "Policy fees",
      5.311,
      11.1
     ],
@@ -551,7 +551,7 @@
      4.2
     ],
     [
-     "Universal life and policy fees",
+     "Policy fees",
      5.31,
      11.1
     ],
@@ -576,7 +576,7 @@
    "kind": "DURABLE",
    "why": "'MetLife, Inc. is a leading provider of insurance and other financial services with operations throughout the United States and the regions of Latin America, Europe, and Asia Pacific.' (FY2007 10-K); 'The life insurance industry remains highly competitive.' (Item 7); the 10-K calls neither the company nor its business cyclical, so DURABLE (label only)",
    "book_value_ps": 43.94,
-   "normalization": "diluted EPS from continuing operations available to common shareholders, before the cumulative effect of accounting changes, GAAP; the company's operating earnings also leave out net investment gains and losses, net of tax ('both of which can fluctuate significantly from period to period'), which recur, so they are not used; 2003-2007 from the 8-K of 2008-11-13, with Reinsurance Group of America in discontinued operations; 2002, which no filing restates, from the FY2006 10-K"
+   "normalization": "diluted EPS from continuing operations available to common shareholders, before the cumulative effect of accounting changes, GAAP; the company's operating earnings also leave out net investment gains and losses, net of tax ('both of which can fluctuate significantly from period to period'), which recur, so they are not used; 2003-2007 from the 8-K of 2008-11-13, with Reinsurance Group of America in discontinued operations; 2002 from the FY2006 10-K, on the basis before that change"
   },
   {
    "published": "2009-03-02",
@@ -678,7 +678,7 @@
      12.8
     ],
     [
-     "Universal life and policy fees",
+     "Policy fees",
      5.381,
      2.7
     ],
@@ -1464,6 +1464,7 @@
    "fy": 2009,
    "eps_lo": null,
    "eps_hi": null,
+   "loss": true,
    "text": "the investor day release of 2009-12-07 guides a 2009 loss ('MetLife expects a full year 2009 net loss between $2.2 billion and $2.3 billion ($2.64 to $2.82 per share).'), which has no P/E, and 2010 on operating earnings only ('or $4.00 to $4.40 per share'), display only"
   }
  ],
