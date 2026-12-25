@@ -1,6 +1,6 @@
 # FDX retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 105 FDX weekly dates from 2008-01-04 to 2009-12-31 (2010-2013 is a section of its own below), all FedEx Corporation (NYSE: FDX). They are **labels and hypotheses**: never feed them back into the method or the fact
+Patterns seen in `outcome.json` for the 105 FDX weekly dates from 2008-01-04 to 2009-12-31 (2010-2013 and 2014-2017 are sections of their own below), all FedEx Corporation (NYSE: FDX). They are **labels and hypotheses**: never feed them back into the method or the fact
 sheet, and never into another ticker's. The batch was scored on 2026-12-25, only after its point-in-time build, validation outputs, README section and firewall result were committed and pushed (4ac9bd80e, 0190076b6,
 0a4b9ddc5, 416f300f8). Every date has its 6-month, 1-, 2- and 3-year horizons, with the dividends paid in each. The 15%/yr hurdle is +32.2% over two years. "Call held" is `call_check_2y`: CHEAP should clear the
 hurdle or beat the benchmark (SPY), FAIR should land within 15 points of SPY, RICH should miss the hurdle and lag SPY. The tables come from `retro/generators/fdx/findings_tables.py 2008,2009`.
@@ -177,3 +177,113 @@ Deepest fall inside the two years: -23.9% to -10.0%.
 
 **What could be used from this, once tested elsewhere:** for this cyclical, weigh the distance to the panic floor above the class, and distrust a class that rests on peak or trough reported revenue growth. The floor
 pattern now holds in both ranges, but on one stock with overlapping two-year windows (perhaps four to six independent observations in six years). It is not evidence for a rule, and nothing here goes back into the method.
+
+# 2014-2017 (hindsight)
+
+The 208 weekly dates from 2014-01-10 to 2017-12-29, scored on 2026-12-25, only after the models, validation outputs, README section and firewall result were committed and pushed (ac94e2e1e, 51a3b2fc1).
+Labels and hypotheses, as above. Every date has its four horizons. The tables come from `retro/generators/fdx/findings_tables.py 2014,2015,2016,2017`.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-26) | 51 | +9.8% | -8.5% to +25.6% | 0 | 16 | +3.7% | 35 |
+| FY14E $6.92 (2014-01-10 to 2014-03-14) | 10 | +0.9% | -8.5% to +6.7% | 0 | 0 | +19.1% | 10 |
+| FY14E $6.67 (2014-03-20 to 2014-06-13) | 13 | +21.3% | +15.3% to +25.6% | 0 | 13 | +14.3% | 0 |
+| FY15E $8.75 (2014-06-19 to 2014-12-26) | 28 | +9.3% | -2.2% to +14.0% | 0 | 3 | +0.1% | 25 |
+| latest print Q2 FY14 (2014-01-10 to 2014-03-14) | 10 | +0.9% | -8.5% to +6.7% | 0 | 0 | +19.1% | 10 |
+| latest print Q3 FY14 (2014-03-20 to 2014-06-13) | 13 | +21.3% | +15.3% to +25.6% | 0 | 13 | +14.3% | 0 |
+| latest print Q4 FY14 (2014-06-19 to 2014-09-12) | 13 | +9.3% | -2.2% to +13.7% | 0 | 2 | +2.0% | 11 |
+| latest print Q1 FY15 (2014-09-18 to 2014-12-12) | 13 | +8.5% | +1.4% to +14.0% | 0 | 0 | -6.4% | 13 |
+| latest print Q2 FY15 (2014-12-18 to 2014-12-26) | 2 | +14.0% | +10.4% to +14.0% | 0 | 1 | -7.8% | 1 |
+
+3y (51 dates with one): 0 of 51 cleared, 45 beat SPY; range +24.9% to +51.7%
+1-year total returns: -17.4% to +33.5%. 2-year return less SPY: -15.1 to +10.2 points.
+Deepest fall inside the two years: -33.4% to -27.2%.
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-08-07) | 31 | +12.9% | +6.7% to +31.6% | 0 | 8 | +1.7% | 23 |
+| class FAIR, legacy tier WATCHLIST (2015-07-24 to 2015-12-31) | 18 | +43.2% | +27.9% to +69.7% | 16 | 18 | +27.9% | 11 |
+| class CHEAP, legacy tier ACCUMULATE (2015-09-25 to 2015-12-11) | 3 | +57.7% | +53.9% to +67.7% | 3 | 3 | +35.3% | 3 |
+| class CHEAP, legacy tier WATCHLIST (2015-12-18 to 2015-12-18) | 1 | +66.7% | +66.7% to +66.7% | 1 | 1 | +39.8% | 1 |
+| FY15E $8.75 (2015-01-02 to 2015-03-13) | 11 | +10.5% | +6.7% to +15.7% | 0 | 0 | -4.2% | 11 |
+| FY15E $8.88 (2015-03-19 to 2015-06-12) | 13 | +12.7% | +10.9% to +19.0% | 0 | 1 | +2.4% | 12 |
+| FY16E $10.8 (2015-06-18 to 2015-09-11) | 13 | +28.7% | +19.3% to +46.6% | 4 | 13 | +13.3% | 6 |
+| FY16E $10.7 (2015-09-17 to 2015-12-31) | 16 | +47.9% | +34.2% to +69.7% | 16 | 16 | +30.0% | 9 |
+| latest print Q2 FY15 (2015-01-02 to 2015-03-13) | 11 | +10.5% | +6.7% to +15.7% | 0 | 0 | -4.2% | 11 |
+| latest print Q3 FY15 (2015-03-19 to 2015-06-12) | 13 | +12.7% | +10.9% to +19.0% | 0 | 1 | +2.4% | 12 |
+| latest print Q4 FY15 (2015-06-18 to 2015-09-11) | 13 | +28.7% | +19.3% to +46.6% | 4 | 13 | +13.3% | 6 |
+| latest print Q1 FY16 (2015-09-17 to 2015-12-11) | 13 | +45.8% | +34.2% to +67.7% | 13 | 13 | +28.4% | 8 |
+| latest print Q2 FY16 (2015-12-18 to 2015-12-31) | 3 | +69.3% | +66.7% to +69.7% | 3 | 3 | +39.3% | 1 |
+
+3y (53 dates with one): 12 of 53 cleared, 48 beat SPY; range +5.9% to +74.7%
+1-year total returns: -27.7% to +37.3%. 2-year return less SPY: -9.8 to +34.7 points.
+Deepest fall inside the two years: -33.4% to -17.3%.
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier ACCUMULATE (2016-01-08 to 2016-11-18) | 26 | +48.7% | +23.2% to +104.0% | 20 | 20 | +45.8% | 20 |
+| class CHEAP, legacy tier BUY (2016-01-15 to 2016-02-19) | 4 | +116.8% | +89.2% to +117.3% | 4 | 4 | +67.1% | 4 |
+| class FAIR, legacy tier ACCUMULATE (2016-03-04 to 2016-12-30) | 4 | +70.0% | -15.0% to +73.6% | 2 | 2 | +52.0% | 0 |
+| class FAIR, legacy tier WATCHLIST (2016-03-18 to 2016-12-16) | 18 | +53.8% | -4.1% to +65.0% | 14 | 14 | +36.8% | 4 |
+| FY16E $10.7 (2016-01-08 to 2016-03-11) | 10 | +90.9% | +70.0% to +117.3% | 10 | 10 | +62.9% | 8 |
+| FY16E $10.8 (2016-03-18 to 2016-06-17) | 14 | +55.1% | +43.3% to +65.0% | 14 | 14 | +40.7% | 2 |
+| FY17E $12 (2016-06-23 to 2016-09-16) | 13 | +50.1% | +48.0% to +63.3% | 13 | 13 | +46.9% | 13 |
+| FY17E $11.1 (2016-09-22 to 2016-12-16) | 13 | +24.4% | -4.1% to +44.8% | 3 | 3 | +38.9% | 5 |
+| FY17E $11.2 (2016-12-22 to 2016-12-30) | 2 | -12.3% | -15.0% to -12.3% | 0 | 0 | +28.2% | 0 |
+| latest print Q2 FY16 (2016-01-08 to 2016-03-11) | 10 | +90.9% | +70.0% to +117.3% | 10 | 10 | +62.9% | 8 |
+| latest print Q3 FY16 (2016-03-18 to 2016-06-17) | 14 | +55.1% | +43.3% to +65.0% | 14 | 14 | +40.7% | 2 |
+| latest print Q4 FY16 (2016-06-23 to 2016-09-16) | 13 | +50.1% | +48.0% to +63.3% | 13 | 13 | +46.9% | 13 |
+| latest print Q1 FY17 (2016-09-22 to 2016-12-16) | 13 | +24.4% | -4.1% to +44.8% | 3 | 3 | +38.9% | 5 |
+| latest print Q2 FY17 (2016-12-22 to 2016-12-30) | 2 | -12.3% | -15.0% to -12.3% | 0 | 0 | +28.2% | 0 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -18.8% to +48.7%
+1-year total returns: +11.7% to +50.4%. 2-year return less SPY: -27.5 to +64.1 points.
+Deepest fall inside the two years: -44.3% to -13.2%.
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier ACCUMULATE (2017-01-06 to 2017-04-21) | 6 | -2.4% | -11.3% to +9.7% | 0 | 0 | +22.2% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2017-01-20 to 2017-09-15) | 10 | -19.6% | -24.0% to -2.4% | 0 | 0 | -7.3% | 0 |
+| class FAIR, legacy tier WATCHLIST (2017-01-27 to 2017-06-16) | 17 | -5.6% | -21.8% to +0.1% | 0 | 0 | +12.7% | 0 |
+| class CHEAP, legacy tier BUY (2017-07-28 to 2017-08-25) | 4 | -18.5% | -24.6% to -13.6% | 0 | 0 | -5.7% | 0 |
+| class RICH, legacy tier AVOID (2017-09-21 to 2017-12-29) | 15 | -29.8% | -38.8% to -22.9% | 0 | 0 | -21.7% | 15 |
+| FY17E $11.2 (2017-01-06 to 2017-03-17) | 11 | -5.2% | -11.3% to -2.4% | 0 | 0 | +18.2% | 0 |
+| FY17E $11.1 (2017-03-23 to 2017-06-16) | 13 | -4.7% | -21.8% to +9.7% | 0 | 0 | +11.9% | 0 |
+| FY18E $13.6 (2017-06-22 to 2017-09-15) | 13 | -20.8% | -24.6% to -13.6% | 0 | 0 | -7.3% | 0 |
+| FY18E $12.4 (2017-09-21 to 2017-12-15) | 13 | -29.3% | -33.6% to -22.9% | 0 | 0 | -21.6% | 13 |
+| FY18E $13 (2017-12-21 to 2017-12-29) | 2 | -36.9% | -38.8% to -36.9% | 0 | 0 | -33.2% | 2 |
+| latest print Q2 FY17 (2017-01-06 to 2017-03-17) | 11 | -5.2% | -11.3% to -2.4% | 0 | 0 | +18.2% | 0 |
+| latest print Q3 FY17 (2017-03-23 to 2017-06-16) | 13 | -4.7% | -21.8% to +9.7% | 0 | 0 | +11.9% | 0 |
+| latest print Q4 FY17 (2017-06-22 to 2017-09-15) | 13 | -20.8% | -24.6% to -13.6% | 0 | 0 | -7.3% | 0 |
+| latest print Q1 FY18 (2017-09-21 to 2017-12-15) | 13 | -29.3% | -33.6% to -22.9% | 0 | 0 | -21.6% | 13 |
+| latest print Q2 FY18 (2017-12-21 to 2017-12-29) | 2 | -36.9% | -38.8% to -36.9% | 0 | 0 | -33.2% | 2 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -47.5% to +37.9%
+1-year total returns: -35.9% to +48.7%. 2-year return less SPY: -62.6 to -18.5 points.
+Deepest fall inside the two years: -49.6% to -44.3%.
+
+## What the 2014-2017 labels suggest (hypotheses only)
+
+- **The call held on 116 of 208 dates: CHEAP 28 of 48, FAIR 15 of 63, RICH 73 of 97.** By year: 35 of 51, 38 of 53, 28 of 52, 15 of 52.
+- **RICH and AVOID never missed the hurdle test:** none of the 97 dates earned 15% a year (-39% to +32%). The 24 that failed did so by beating SPY, not by clearing the hurdle.
+- **CHEAP split by what drove it.** The 28 dates that held (September 2015 to 2016-10-07, $127 to $175) returned +39% to +117%. The other 20 (2016-10-14 to 2017-09-15, $170 to $219) returned -25% to +32%, and all lie in the
+  year in which TNT Express's acquired revenue counted as growth and lifted BASE to about 20% a year. The sensitivity made before any outcome shows that all 23 of that year's CHEAP dates leave the class once the TNT Express
+  segment is taken out.
+- **2017 was missed until late September.** All 37 FAIR and CHEAP dates to 2017-09-15 returned -25% to +10%, behind SPY by 18 points or more. RICH came back on 2017-09-21, when reported growth fell to 4.3%, and held on
+  all 15 dates (-39% to -23%).
+- **FAIR was too cautious on the way up, too kind at the top:** 32 of 63 dates cleared the hurdle, all of them between August 2015 and June 2016.
+- **Distance to the panic floor ordered the dates again.** At or under it 13 of 13 dates cleared the hurdle (median +89%); up to 20% above, 45 of 64 (+46%); 20 to 40% above, 2 of 84 (+1%); further above, 0 of 47 (+11%).
+  Rank correlation with the two-year return -0.63, and -0.58 with the return over SPY (2008-2009: -0.51 and -0.74; 2010-2013: -0.70 and -0.59).
+- **The adjusted gap ordered them weakly** (rank correlation 0.22), and the proxy composite pointed slightly the wrong way for the third range running (-0.15).
+
+**What could be used from this, once tested elsewhere:** before trusting a CHEAP on a company that has just made a large acquisition, take the acquired revenue out of the growth figure; and, as in both earlier ranges, weigh
+the distance to the panic floor above the class. The floor pattern now holds in three ranges of one stock with overlapping two-year windows (perhaps six to eight independent observations in ten years). It is not evidence for a
+rule, and nothing here goes back into the method.
