@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "CVS",
+ "company": "CVS Caremark Corporation",
+ "as_of": "2010-01-15",
+ "price_date": "2010-01-15",
+ "price": 33.91,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); drugstore and pharmacy-benefit signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "CVS: 'is the largest provider of prescriptions and related health care services in the United States'; 'The retail drugstore business is highly competitive.' (the FY2008 10-K's own words): drugstores and a pharmacy benefit manager, whose sales are mostly prescriptions paid by third parties and, by its own account, 'generally not seasonal in nature'; the pressure is on reimbursement; no disruption theme is live for it",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "CVS: 'is the largest provider of prescriptions and related health care services in the United States'; 'The retail drugstore business is highly competitive.' (the FY2008 10-K's own words): drugstores and a pharmacy benefit manager, whose sales are mostly prescriptions paid by third parties and, by its own account, 'generally not seasonal in nature'; the pressure is on reimbursement; no disruption theme is live for it. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.38x; -0% to EPP floor; model-vs-market gap +0.80; conservative 2yr +58%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.38,
+  "ratio_b_fmt": "0.38x",
+  "epp": 34.09,
+  "epp_gap_pct": -0.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.95,
+  "sca": 0.32,
+  "adj_composite": 2.47,
+  "market_composite": 1.67,
+  "adj_gap": 0.8,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 57.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.83,
+    "pe": 12.7,
+    "price": 23,
+    "desc": "EPS -13.3%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.04,
+    "pe": 18.4,
+    "price": 56,
+    "desc": "EPS +11.8%/yr (Q3 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.09,
+    "pe": 20.5,
+    "price": 63,
+    "desc": "EPS +12.7%/yr (FY99-FY08 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.54,
+    "pe": 23.9,
+    "price": 85,
+    "desc": "EPS +20.6%/yr (best 2-yr run FY99-FY08); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.38,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.52,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 0.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 0.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.4,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.38,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 1.1,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.38,
+   "epp_gap_pct": -18.1,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.38,
+   "epp_gap_pct": -0.5,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "CVS (retrospective, 2010-01-15) ◉ BUY — Ratio B 0.38x (32.2% downside to Bear $23 / +85.8% upside to Bull $63) | Adj composite 2.47 vs market 1.67: gap +0.80 [UNDERVALUED] | -1% above the EPP floor $34 (14x FY09E $2.44) | Conservative 2-yr case: +57.6% total (+28.8%/yr) | At 13.9x FY09E the 15% hurdle price $45 sits at or below the BASE case; same-store sales +5.7% in Q3 FY09, forward revenue +18.1% (no FY09 revenue guide in numbers, Q3 FY09 net revenues); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "CV12",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 16:46 ET, after the close: counts from 2009-03-02",
+   "title": "CVS Caremark Corporation FY2008 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312509041089/0001193125-09-041089.txt",
+   "supports": "history vintage FY2008 (2004-2008); the dividend of January 2009; the 'why'"
+  },
+  {
+   "id": "CV11",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 15:33 ET, during the session",
+   "title": "CVS Caremark Corporation FY2007 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312508040019/0001193125-08-040019.txt",
+   "supports": "history vintage FY2007 (2003-2007); the 'why'"
+  },
+  {
+   "id": "CV10",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 16:25 ET, after the close: counts from 2007-02-28",
+   "title": "CVS Corporation FY2006 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000110465907014431/0001104659-07-014431.txt",
+   "supports": "history vintage FY2006 (2002-2006); rule T: 2003-2006; the 'why'"
+  },
+  {
+   "id": "CV9",
+   "published": "2006-03-15",
+   "filed": "accepted 2006-03-14 16:38 ET, after the close: counts from 2006-03-15",
+   "title": "CVS Corporation FY2005 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312506053756/0001193125-06-053756.txt",
+   "supports": "2001 net sales; the two-for-one stock split of June 2005; rule T: 2002 against 2001, 2003 same-store sales; year-end 2004 and 2005 inventories"
+  },
+  {
+   "id": "CV8",
+   "published": "2005-03-17",
+   "filed": "accepted 2005-03-16 17:07 ET, after the close: counts from 2005-03-17",
+   "title": "CVS Corporation FY2004 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312505052880/0001193125-05-052880.txt",
+   "supports": "2000 net sales; rule T: 2001 against 2000, 2002 same-store sales; year-end 2003 and 2004 inventories"
+  },
+  {
+   "id": "CV7",
+   "published": "2004-03-15",
+   "filed": "accepted 2004-03-12 16:33 ET, after the close: counts from 2004-03-15",
+   "title": "CVS Corporation FY2003 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312504040575/0001193125-04-040575.txt",
+   "supports": "1999 net sales and EPS; 2001 EPS before nonrecurring items; rule T: 2000 against 1999, 2001 same-store sales, 2003 net sales growth without the 53rd week; year-end 2002 and 2003 inventories"
+  },
+  {
+   "id": "CV6",
+   "published": "2003-03-19",
+   "filed": "accepted 2003-03-18 17:30 ET, after the close: counts from 2003-03-19",
+   "title": "CVS Corporation FY2002 10-K, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000110465903004471/0001104659-03-004471.txt",
+   "supports": "1998 net sales; 2000 EPS before nonrecurring items; rule T: 1999 against 1998, 2000 same-store sales; year-end 2001 and 2002 inventories"
+  },
+  {
+   "id": "CV5",
+   "published": "2002-03-21",
+   "filed": "filed 2002-03-21 (EDGAR gives the date only; counted as before the open)",
+   "title": "CVS Corporation FY2001 10-K405, with Exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000110465902000809/0001104659-02-000809.txt",
+   "supports": "1997 net sales; 1999 diluted shares; rule T: 1998 against 1997, 1999 same-store sales, 1999 and 2000 net sales growth without the 53rd week; year-end 2000 and 2001 inventories"
+  },
+  {
+   "id": "CV22",
+   "published": "2009-02-19",
+   "filed": "accepted 2009-02-19 08:28 ET, before the open",
+   "title": "CVS Caremark Corporation Q4 FY08 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312509032608/0001193125-09-032608.txt",
+   "supports": "Q4 FY08: net revenues, gross profit, operating profit, same-store sales, inventories, diluted EPS from continuing operations, the dividend, the full year"
+  },
+  {
+   "id": "CV23",
+   "published": "2009-05-05",
+   "filed": "accepted 2009-05-05 08:01 ET, before the open",
+   "title": "CVS Caremark Corporation Q1 FY09 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312509098874/0001193125-09-098874.txt",
+   "supports": "Q1 FY09: net revenues, gross profit, operating profit, same-store sales, inventories, diluted EPS from continuing operations, the dividend"
+  },
+  {
+   "id": "CV24",
+   "published": "2009-08-04",
+   "filed": "accepted 2009-08-04 07:49 ET, before the open",
+   "title": "CVS Caremark Corporation Q2 FY09 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312509163007/0001193125-09-163007.txt",
+   "supports": "Q2 FY09: net revenues, gross profit, operating profit, same-store sales, inventories, diluted EPS from continuing operations, the dividend"
+  },
+  {
+   "id": "CV25",
+   "published": "2009-11-05",
+   "filed": "accepted 2009-11-05 07:55 ET, before the open",
+   "title": "CVS Caremark Corporation Q3 FY09 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312509224705/0001193125-09-224705.txt",
+   "supports": "Q3 FY09: net revenues, gross profit, operating profit, same-store sales, inventories, diluted EPS from continuing operations, the dividend"
+  },
+  {
+   "id": "CV29",
+   "published": "2009-01-09",
+   "filed": "accepted 2009-01-08 17:21 ET, after the close: counts from 2009-01-09",
+   "title": "CVS Caremark Corporation announcement of a 2009 guidance call (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312509003316/0001193125-09-003316.txt",
+   "supports": "a conference call on 2009 earnings guidance, no figure"
+  },
+  {
+   "id": "CV21",
+   "published": "2008-10-30",
+   "filed": "accepted 2008-10-30 10:59 ET, during the session",
+   "title": "CVS Caremark Corporation Q3 FY08 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312508219891/0001193125-08-219891.txt",
+   "supports": "Q3 FY08: net revenues, gross profit, operating profit, same-store sales, inventories, diluted EPS from continuing operations, the dividend"
+  },
+  {
+   "id": "CV26",
+   "published": "2009-11-05",
+   "filed": "accepted 2009-11-05 10:34 ET, during the session",
+   "title": "CVS Caremark Corporation share repurchase program of November 5, 2009 (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312509224940/0001193125-09-224940.txt",
+   "supports": "a new repurchase program of up to $2.0 billion"
+  },
+  {
+   "id": "CV0",
+   "published": "2010-01-15",
+   "title": "Yahoo Finance daily prices, CVS and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/CVS/history",
+   "supports": "close $33.91 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
