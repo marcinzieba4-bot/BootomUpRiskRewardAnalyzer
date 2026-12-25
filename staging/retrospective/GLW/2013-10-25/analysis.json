@@ -1,0 +1,321 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GLW",
+ "company": "Corning Incorporated",
+ "as_of": "2013-10-25",
+ "price_date": "2013-10-25",
+ "price": 17.35,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); technology-hardware signals with Corning's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Corning operates in five reportable segments: Display Technologies, Telecommunications, Environmental Technologies, Specialty Materials and Life Sciences.' 'Corning, including Samsung Corning Precision Materials, is the largest worldwide producer of glass substrates for active matrix LCD displays.' 'Corning is a leading competitor in the segment’s principal product lines, which include optical fiber and cable, and hardware and equipment.' 'In 2012, Corning’s ten largest customers accounted for 50% of our sales.' 'For the year ended December 31, 2012, we recognized $810 million of equity earnings, of which 97% came from our two largest investments: Dow Corning (which makes silicone and high purity polycrystalline products) and Samsung Corning Precision Materials (which primarily makes liquid crystal display glass).' (FY2012 10-K). The 10-K does not call its business cyclical, so the kind is the default (the MU, CAT and PPG rule). No disruption theme in the registry covers a maker of LCD glass, optical fiber and ceramic substrates on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', has no footing in the FY2012 10-K, which never uses the word: it names data centers as a use of the company's products ('the optical fiber, cable and hardware and equipment that enable fiber-to-the-premises, and next generation data centers'))",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Corning operates in five reportable segments: Display Technologies, Telecommunications, Environmental Technologies, Specialty Materials and Life Sciences.' 'Corning, including Samsung Corning Precision Materials, is the largest worldwide producer of glass substrates for active matrix LCD displays.' 'Corning is a leading competitor in the segment’s principal product lines, which include optical fiber and cable, and hardware and equipment.' 'In 2012, Corning’s ten largest customers accounted for 50% of our sales.' 'For the year ended December 31, 2012, we recognized $810 million of equity earnings, of which 97% came from our two largest investments: Dow Corning (which makes silicone and high purity polycrystalline products) and Samsung Corning Precision Materials (which primarily makes liquid crystal display glass).' (FY2012 10-K). The 10-K does not call its business cyclical, so the kind is the default (the MU, CAT and PPG rule). No disruption theme in the registry covers a maker of LCD glass, optical fiber and ceramic substrates on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', has no footing in the FY2012 10-K, which never uses the word: it names data centers as a use of the company's products ('the optical fiber, cable and hardware and equipment that enable fiber-to-the-premises, and next generation data centers')). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.62x; +59% to EPP floor; model-vs-market gap -0.59; conservative 2yr -4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.62,
+  "ratio_b_fmt": "2.62x",
+  "epp": 10.9,
+  "epp_gap_pct": 59.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.5,
+  "sca": 0.104,
+  "adj_composite": 2.504,
+  "market_composite": 3.09,
+  "adj_gap": -0.59,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -3.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.41,
+    "pe": 7.9,
+    "price": 3.24,
+    "desc": "EPS -38.8%/yr (worst year FY06-FY12 ex-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.37,
+    "pe": 12.2,
+    "price": 16.71,
+    "desc": "EPS +12.1%/yr (Q2 revenue YoY less currency + margin + buyback); P/E at its 7.8-yr ex-FY08 median"
+   },
+   "BULL": {
+    "eps": 1.37,
+    "pe": 16.6,
+    "price": 22.74,
+    "desc": "EPS +12.1%/yr (FY06-FY12 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.52,
+    "pe": 19.2,
+    "price": 29.18,
+    "desc": "EPS +17.9%/yr (best 2-yr run FY06-FY12 ex-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.62,
+   "epp_gap_pct": 59.2,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.48,
+   "epp_gap_pct": 59.2,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -3.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 59.2,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.3,
+   "epp_gap_pct": 59.2,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.02,
+   "epp_gap_pct": 59.2,
+   "adj_gap": -0.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.62,
+   "epp_gap_pct": 59.2,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.62,
+   "epp_gap_pct": 22.4,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.62,
+   "epp_gap_pct": 59.2,
+   "adj_gap": -0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "GLW (retrospective, 2013-10-25) ✕ AVOID — Ratio B 2.62x (81.3% downside to Bear $3.24 / +31.1% upside to Bull $22.74) | Adj composite 2.50 vs market 3.09: gap -0.59 [OVERVALUED] | +59% above the EPP floor $10.90 (10x FY13E $1.09) | Conservative 2-yr case: -3.9% total (-2.0%/yr) | At 15.9x FY13E the 15% hurdle price $22.95 sits above the BULL case; revenue +3.9% YoY in Q2 FY13, forward revenues +11.1% (Q2 FY13 revenue growth less currency (no Q3 FY13 revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "GL60",
+   "published": "2013-04-08",
+   "filed": "accepted 2013-04-05 17:06 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, Form 8-K of April 5, 2013, press release (accession 0000024741-13-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474113000016/pensionplan8k.htm",
+   "supports": "2010 to 2012 restated for the change in pension accounting"
+  },
+  {
+   "id": "GL59",
+   "published": "2013-02-14",
+   "filed": "accepted 2013-02-13 16:06 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2012 Form 10-K (accession 0001308179-13-000024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000130817913000024/lcorningincorporated_10k.htm",
+   "supports": "the 2012 history vintage"
+  },
+  {
+   "id": "GL42",
+   "published": "2011-02-11",
+   "filed": "accepted 2011-02-10 16:06 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2010 Form 10-K (accession 0001193125-11-030621)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000119312511030621/d10k.htm",
+   "supports": "the 2010 history vintage"
+  },
+  {
+   "id": "GL52",
+   "published": "2012-02-14",
+   "filed": "accepted 2012-02-13 16:08 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2011 Form 10-K (accession 0001193125-12-056163)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000119312512056163/d262610d10k.htm",
+   "supports": "the 2011 history vintage"
+  },
+  {
+   "id": "GL13",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-27 16:04 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2006 Form 10-K (accession 0001206774-07-000512)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000120677407000512/corning_10k.htm",
+   "supports": "the 2006 history vintage; rule T: 2005-2006; the losses of 2002-2004"
+  },
+  {
+   "id": "GL12",
+   "published": "2007-01-24",
+   "filed": "accepted 2007-01-24 06:45 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2006 results (8-K) (accession 0000024741-07-000082)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474107000082/ye068k.txt",
+   "supports": "Q4 2006 sales, the year-ago base of the Q4 2007 guides; the special items of 2005 and 2006"
+  },
+  {
+   "id": "GL9",
+   "published": "2006-05-10",
+   "filed": "accepted 2006-05-09 16:37 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, 2005 Form 10-K/A, restated (accession 0000024741-06-000223)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474106000223/ka0510k.txt",
+   "supports": "rule T: 2004 sales, costs and operating income, 2005 inventories; the loss of 2001"
+  },
+  {
+   "id": "GL25",
+   "published": "2009-01-27",
+   "filed": "accepted 2009-01-27 07:12 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2008 results (8-K) (accession 0000024741-09-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474109000003/q4088k.htm",
+   "supports": "the Q4 2008 print, the 2008 figures and their special items"
+  },
+  {
+   "id": "GL58",
+   "published": "2013-01-29",
+   "filed": "accepted 2013-01-29 07:16 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2012 results (8-K) (accession 0000024741-13-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474113000003/form8k.htm",
+   "supports": "the Q4 2012 print, the 2012 figures and their special items"
+  },
+  {
+   "id": "GL51",
+   "published": "2012-01-25",
+   "filed": "accepted 2012-01-25 07:02 ET, before the open",
+   "title": "Corning Incorporated, Q4 and full-year 2011 results (8-K) (accession 0000024741-12-000004)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474112000004/form8k.htm",
+   "supports": "the Q4 2011 print, the 2011 figures and their special items"
+  },
+  {
+   "id": "GL56",
+   "published": "2012-10-24",
+   "filed": "accepted 2012-10-24 07:17 ET, before the open",
+   "title": "Corning Incorporated, Q3 2012 results (8-K) (accession 0000024741-12-000054)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474112000054/form8k.htm",
+   "supports": "the Q3 2012 print"
+  },
+  {
+   "id": "GL61",
+   "published": "2013-04-24",
+   "filed": "accepted 2013-04-24 07:02 ET, before the open",
+   "title": "Corning Incorporated, Q1 2013 results (8-K) (accession 0000024741-13-000021)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474113000021/form8k.htm",
+   "supports": "the Q1 2013 print"
+  },
+  {
+   "id": "GL53",
+   "published": "2012-04-25",
+   "filed": "accepted 2012-04-25 07:11 ET, before the open",
+   "title": "Corning Incorporated, Q1 2012 results (8-K) (accession 0000024741-12-000019)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474112000019/form8k.htm",
+   "supports": "the Q1 2012 print"
+  },
+  {
+   "id": "GL63",
+   "published": "2013-07-30",
+   "filed": "accepted 2013-07-30 07:12 ET, before the open",
+   "title": "Corning Incorporated, Q2 2013 results (8-K) (accession 0000024741-13-000043)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474113000043/q22013form8k.htm",
+   "supports": "the Q2 2013 print"
+  },
+  {
+   "id": "GL55",
+   "published": "2012-07-25",
+   "filed": "accepted 2012-07-25 07:11 ET, before the open",
+   "title": "Corning Incorporated, Q2 2012 results (8-K) (accession 0000024741-12-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474112000040/form8k.htm",
+   "supports": "the Q2 2012 print"
+  },
+  {
+   "id": "GL64",
+   "published": "2013-07-31",
+   "filed": "accepted 2013-07-31 08:02 ET, before the open",
+   "title": "Corning Incorporated, Q2 2013 Form 10-Q (accession 0000024741-13-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474113000048/q22013form10q.htm",
+   "supports": "Q2 2013 sales growth without the yen's change"
+  },
+  {
+   "id": "GL62",
+   "published": "2013-04-29",
+   "filed": "accepted 2013-04-26 16:03 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, Q1 2013 Form 10-Q (accession 0000024741-13-000027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474113000027/form10qq12013.htm",
+   "supports": "Q1 2013 sales growth without the yen's change; the quarterly dividend of $0.10 declared and $2 billion of repurchases authorized"
+  },
+  {
+   "id": "GL65",
+   "published": "2013-10-23",
+   "filed": "accepted 2013-10-22 16:09 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, preliminary Q3 2013 results (8-K of October 22, 2013) (accession 0000024741-13-000050)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000002474113000050/form8koct22.htm",
+   "supports": "preliminary Q3 2013 sales and EPS (text)"
+  },
+  {
+   "id": "GL66",
+   "published": "2013-10-23",
+   "filed": "accepted 2013-10-22 16:10 ET, after the close: counted from the next trading day",
+   "title": "Corning Incorporated, Form 8-K of October 22, 2013, press release (accession 0001299933-13-001832)",
+   "url": "https://www.sec.gov/Archives/edgar/data/24741/000129993313001832/htm_48652.htm",
+   "supports": "the agreement to acquire the rest of Samsung Corning Precision Materials; a further $2 billion of repurchases authorized"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-10-25",
+   "title": "Yahoo Finance daily prices, GLW and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/GLW/history",
+   "supports": "close $17.35 as traded on AS_OF, 52-week range, realized vol, beta, the 7.8-yr ex-FY08 P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2014, 2015 after 2013 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}
