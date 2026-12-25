@@ -10825,7 +10825,9 @@ try:
                                     "quote": "PLANTED"})
             f["quarter_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"})
             f["guides"] += [{"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", **kw} for kw in (      # (FDX 2018-2021) a
-                {"rev_growth": [-99.0, -99.0], "op_margin": 99.0, "op_margin_base": 1.0, "margin_quote": "PLANTED"}, {"eps_status": "suspended"})]   # later guide, a suspension
+                {"rev_growth": [-99.0, -99.0], "op_margin": 99.0, "op_margin_base": 1.0, "margin_quote": "PLANTED"}, {"eps_status": "suspended"},   # later guide, a suspension
+                {"rev_growth": [-99.0, -99.0], "calendar": True}, {"rev_growth": [-99.0, -99.0]}, {"rev_growth": [-99.0, -99.0], "period": "PLANTED"}, {"rev_words": True})]   # (FDX 2022-2026)
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02], "quote": "PLANTED", "calendar": True})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]) + 1
         q4 = copy.deepcopy(last)
@@ -10837,6 +10839,9 @@ try:
         f["prints"].append(q4)
         f["listings"].append({"symbol": "PLANTED", "exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
                               "note": "PLANTED"})
+        f["distributions"].append({"published": later, "effective": later, "source": last["source"], "yahoo_factor": [9.0, 1.0], "of": "PLANTED", "business_line": "PLANTED",      # (FDX 2022-2026)
+                                   "text": "PLANTED", "note": "PLANTED"})          # a later distribution, and a later release that moves the guided year to the calendar
+        f["prints"].append(dict(copy.deepcopy(last), quarter="Q3 2099", calendar=True, guides_calendar=int(cutoff[:4]) + 1, next_label="PLANTED", us_lines="PLANTED"))
     # </FDX firewall block>
     # <TRV firewall block>
     if TICKER == "TRV":    # (the PGR block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print)

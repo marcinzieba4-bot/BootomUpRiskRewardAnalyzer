@@ -1,0 +1,327 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FDX",
+ "company": "FedEx Corporation",
+ "as_of": "2026-09-18",
+ "price_date": "2026-09-18",
+ "price": 303.65,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); package delivery signals with FedEx's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'FedEx provides customers and businesses worldwide with a broad portfolio of transportation, e-commerce, and business services, offering integrated business solutions utilizing its flexible, efficient, and intelligent global network.' 'The transportation industry is highly cyclical and especially susceptible to trends in economic activity.' (the FY2026 10-K's own words: its risk factors call the industry highly cyclical, so CYCLICAL, the CB rule) On e-commerce the same 10-K says 'FedEx Office has prioritized e-commerce and digital offerings as a growth opportunity for the enterprise/large, medium, and small business customers we serve.': a source of its volume, not the retail that ECOMMERCE's scope says it displaces; its risk factors add that 'some high-volume package shippers, such as Amazon.com, are developing and implementing in-house delivery capabilities and utilizing independent contractors and delivery service providers for deliveries, and may be considered competitors' (competition in delivery, outside that scope); EV's scope is out as well: the company buys such vehicles ('50% of all purchase orders issued for our owned PUD fleet were for electric vehicles'); the 10-K names no crypto asset; GENAI's scope is out: the 10-K names artificial intelligence as a tool or a matter of keeping up ('Our competitors may also adopt AI technologies more quickly or more effectively than we do'), not as a substitute for carrying parcels; the 10-K names no GLP-1 drug",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'FedEx provides customers and businesses worldwide with a broad portfolio of transportation, e-commerce, and business services, offering integrated business solutions utilizing its flexible, efficient, and intelligent global network.' 'The transportation industry is highly cyclical and especially susceptible to trends in economic activity.' (the FY2026 10-K's own words: its risk factors call the industry highly cyclical, so CYCLICAL, the CB rule) On e-commerce the same 10-K says 'FedEx Office has prioritized e-commerce and digital offerings as a growth opportunity for the enterprise/large, medium, and small business customers we serve.': a source of its volume, not the retail that ECOMMERCE's scope says it displaces; its risk factors add that 'some high-volume package shippers, such as Amazon.com, are developing and implementing in-house delivery capabilities and utilizing independent contractors and delivery service providers for deliveries, and may be considered competitors' (competition in delivery, outside that scope); EV's scope is out as well: the company buys such vehicles ('50% of all purchase orders issued for our owned PUD fleet were for electric vehicles'); the 10-K names no crypto asset; GENAI's scope is out: the 10-K names artificial intelligence as a tool or a matter of keeping up ('Our competitors may also adopt AI technologies more quickly or more effectively than we do'), not as a substitute for carrying parcels; the 10-K names no GLP-1 drug. cyclical (obsolescence risk 2/5); price rich; Ratio B 3.39x; +58% to EPP floor; model-vs-market gap -0.32; conservative 2yr +9%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.39,
+  "ratio_b_fmt": "3.39x",
+  "epp": 192.5,
+  "epp_gap_pct": 57.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.45,
+  "sca": 0.098,
+  "adj_composite": 2.448,
+  "market_composite": 2.77,
+  "adj_gap": -0.32,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 8.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.56,
+    "pe": 11.4,
+    "price": 75,
+    "desc": "EPS -38.8%/yr (worst year FY16-CY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 22.1,
+    "pe": 15.2,
+    "price": 336,
+    "desc": "EPS +12.4%/yr (calendar 2026 revenue guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 22.1,
+    "pe": 16.8,
+    "price": 371,
+    "desc": "EPS +12.4%/yr (FY16-CY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 37.97,
+    "pe": 20.6,
+    "price": 782,
+    "desc": "EPS +47.3%/yr (best 2-yr run FY16-CY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.39,
+   "epp_gap_pct": 57.7,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 57.7,
+   "adj_gap": 0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 8.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 7.28,
+   "epp_gap_pct": 57.7,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.86,
+   "epp_gap_pct": 57.7,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 4.09,
+   "epp_gap_pct": 57.7,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.39,
+   "epp_gap_pct": 57.7,
+   "adj_gap": -0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.39,
+   "epp_gap_pct": 23.9,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.39,
+   "epp_gap_pct": 57.7,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 8.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "FDX (retrospective, 2026-09-18) ✕ AVOID — Ratio B 3.39x (75.3% downside to Bear $75 / +22.2% upside to Bull $371) | Adj composite 2.45 vs market 2.77: gap -0.32 [MODESTLY OVERVALUED] | +58% above the EPP floor $192 (11x CY26E $17.50) | Conservative 2-yr case: +8.6% total (+4.3%/yr) | At 17.4x CY26E the 15% hurdle price $402 sits above the BULL case; U.S. domestic packages +2.9% and international export +5.0% in Q4 FY26, forward revenues +11% (calendar 2026 revenue growth guide (Q4 FY26 release)); no theme in the registry covers a package and freight carrier on this date (CLOUD and OFFSHORE are scoped to IT, ECOMMERCE to the retail it displaces, STREAMING to pay television, ENERGY_TRANSITION to oil, gas and coal, EV to combustion powertrains, auto parts and fuel retail, CRYPTO to payments, banks and exchanges, GENAI to software, services, search and content, GLP1 to food, drinks and devices); e-commerce is a source of its volume.",
+ "sources": [
+  {
+   "id": "FX119",
+   "published": "2026-07-22",
+   "filed": "accepted 2026-07-21 16:09 ET, after the close: counts from 2026-07-22",
+   "title": "FedEx 8-K: calendar 2024 and 2025 recast, FedEx Freight in discontinued operations (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000108/0001048911-26-000108.txt",
+   "supports": "calendar 2024 and 2025 revenues, operating income and EPS from continuing operations; the history vintage of the recast"
+  },
+  {
+   "id": "FX118",
+   "published": "2026-07-21",
+   "filed": "accepted 2026-07-20 16:14 ET, after the close: counts from 2026-07-21",
+   "title": "FedEx Corporation 10-K for fiscal 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000105/0001048911-26-000105.txt",
+   "supports": "history vintage FY2026; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX117",
+   "published": "2025-07-22",
+   "filed": "accepted 2025-07-21 16:13 ET, after the close: counts from 2025-07-22",
+   "title": "FedEx Corporation 10-K for fiscal 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891125000011/0001048911-25-000011.txt",
+   "supports": "history vintage FY2025; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX115",
+   "published": "2024-07-16",
+   "filed": "accepted 2024-07-15 16:16 ET, after the close: counts from 2024-07-16",
+   "title": "FedEx Corporation 10-K for fiscal 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017024083577/0000950170-24-083577.txt",
+   "supports": "history vintage FY2024; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX114",
+   "published": "2023-07-18",
+   "filed": "accepted 2023-07-17 16:16 ET, after the close: counts from 2023-07-18",
+   "title": "FedEx Corporation 10-K for fiscal 2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017023033201/0000950170-23-033201.txt",
+   "supports": "history vintage FY2023; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX113",
+   "published": "2022-07-19",
+   "filed": "accepted 2022-07-18 16:16 ET, after the close: counts from 2022-07-19",
+   "title": "FedEx Corporation 10-K for fiscal 2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017022012762/0000950170-22-012762.txt",
+   "supports": "history vintage FY2022; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX103",
+   "published": "2024-06-26",
+   "filed": "accepted 2024-06-25 16:15 ET, after the close: counts from 2024-06-26",
+   "title": "FedEx Q4 FY24 results (8-K exhibit 99.1, the press release of June 25, 2024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017024077290/0000950170-24-077290.txt",
+   "supports": "Q4 FY24: revenues, operating income, diluted EPS and shares, average daily package volumes and yields; the outlook"
+  },
+  {
+   "id": "FX99",
+   "published": "2023-06-21",
+   "filed": "accepted 2023-06-20 16:15 ET, after the close: counts from 2023-06-21",
+   "title": "FedEx Q4 FY23 results (8-K exhibit 99.1, the press release of June 20, 2023)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017023028931/0000950170-23-028931.txt",
+   "supports": "Q4 FY23: revenues, operating income, diluted EPS and shares, average daily package volumes and yields; the outlook"
+  },
+  {
+   "id": "FX95",
+   "published": "2022-06-24",
+   "filed": "accepted 2022-06-23 16:11 ET, after the close: counts from 2022-06-24",
+   "title": "FedEx Q4 FY22 results (8-K exhibit 99.1, the press release of June 23, 2022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000095017022012036/0000950170-22-012036.txt",
+   "supports": "Q4 FY22: revenues, operating income, diluted EPS and shares, average daily package volumes and yields; the outlook"
+  },
+  {
+   "id": "FX92",
+   "published": "2021-07-20",
+   "filed": "accepted 2021-07-19 16:18 ET, after the close: counts from 2021-07-20",
+   "title": "FedEx Corporation 10-K for fiscal 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000156459021037031/0001564590-21-037031.txt",
+   "supports": "history vintage FY2021; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX91",
+   "published": "2020-07-21",
+   "filed": "accepted 2020-07-20 16:16 ET, after the close: counts from 2020-07-21",
+   "title": "FedEx Corporation 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000156459020032775/0001564590-20-032775.txt",
+   "supports": "history vintage FY2020; cash flow, dividend; the 'why'"
+  },
+  {
+   "id": "FX86",
+   "published": "2021-06-25",
+   "filed": "accepted 2021-06-24 16:16 ET, after the close: counts from 2021-06-25",
+   "title": "FedEx Q4 FY21 results (8-K exhibit 99.1, the press release of June 24, 2021)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000156459021034278/0001564590-21-034278.txt",
+   "supports": "Q4 FY21: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX82",
+   "published": "2020-07-01",
+   "filed": "accepted 2020-06-30 16:16 ET, after the close: counts from 2020-07-01",
+   "title": "FedEx Q4 FY20 results (8-K exhibit 99.1, the press release of June 30, 2020)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000156459020031270/0001564590-20-031270.txt",
+   "supports": "Q4 FY20: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX78",
+   "published": "2019-06-26",
+   "filed": "accepted 2019-06-25 16:11 ET, after the close: counts from 2019-06-26",
+   "title": "FedEx Q4 FY19 results (8-K exhibit 99.1, the press release of June 25, 2019)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312519181200/0001193125-19-181200.txt",
+   "supports": "Q4 FY19: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX74",
+   "published": "2018-06-20",
+   "filed": "accepted 2018-06-19 16:16 ET, after the close: counts from 2018-06-20",
+   "title": "FedEx Q4 FY18 results (8-K exhibit 99.1, the press release of June 19, 2018)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312518196882/0001193125-18-196882.txt",
+   "supports": "Q4 FY18: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX65",
+   "published": "2017-06-21",
+   "filed": "accepted 2017-06-20 16:15 ET, after the close: counts from 2017-06-21",
+   "title": "FedEx Q4 FY17 results (8-K exhibit 99.1, the press release of June 20, 2017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000119312517208195/0001193125-17-208195.txt",
+   "supports": "Q4 FY17: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "FX123",
+   "published": "2026-06-01",
+   "filed": "accepted 2026-06-01 06:42 ET, before the open",
+   "title": "FedEx 8-K: the FedEx Freight spin-off completed (Item 2.01, June 1, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000110465926068519/0001104659-26-068519.txt",
+   "supports": "the completion"
+  },
+  {
+   "id": "FX111",
+   "published": "2026-06-24",
+   "filed": "accepted 2026-06-23 16:07 ET, after the close: counts from 2026-06-24",
+   "title": "FedEx Q4 FY26 results (8-K exhibit 99.1, the press release of June 23, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000050/0001048911-26-000050.txt",
+   "supports": "Q4 FY26: revenues, operating income, diluted EPS and shares, average daily package volumes and yields; the outlook"
+  },
+  {
+   "id": "FX110",
+   "published": "2026-03-20",
+   "filed": "accepted 2026-03-19 16:10 ET, after the close: counts from 2026-03-20",
+   "title": "FedEx Q3 FY26 results (8-K exhibit 99.1, the press release of March 19, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000104891126000010/0001048911-26-000010.txt",
+   "supports": "Q3 FY26: revenues, operating income, diluted EPS and shares, average daily package volumes and yields; the outlook"
+  },
+  {
+   "id": "FX14",
+   "published": "2007-06-20",
+   "filed": "accepted 2007-06-20 08:10 ET, before the open",
+   "title": "FedEx Q4 FY07 results (8-K exhibit 99.1, the press release of June 20, 2007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1048911/000136231007001087/0001362310-07-001087.txt",
+   "supports": "Q4 FY07: revenues, operating income, diluted EPS and shares, average daily package volumes at FedEx Express and FedEx Ground, the U.S. domestic package yield; the outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-09-18",
+   "title": "Yahoo Finance daily prices, FedEx Corporation (NYSE: FDX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FDX/history",
+   "supports": "close $303.65 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2016-09-19 (days before 2026-06-01 as traded, with FedEx Freight)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
