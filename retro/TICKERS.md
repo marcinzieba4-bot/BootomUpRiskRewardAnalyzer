@@ -6673,6 +6673,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   No filing states an EPS figure ahead, so the last full year's EPS stands. CSRA, bought on 2018-04-03, is in the sales growth BASE takes for the prints of Q2 2018 to Q1 2019 (19.7% to 25.4%): without it 36 classes move, all from 2018-10-25
   to 2019-07-19. Five segments from Q2 2018, four from Q4 2020. EV, CRYPTO and the earlier themes are out of scope. RICH 150, CHEAP 49, FAIR 10; AVOID 111, BUY 66, WATCHLIST and ACCUMULATE 16 each. RICH in 2018 and 2021 is Ratio B and
   the gap (17-23x on most dates against a median of 12-15x), from May 2020 to January 2021 the gap alone, with BUY tiers. A five-year P/E window moves 66 classes, a three-year one 74, the last full year's sales growth for BASE 71.
+  2022-2026 (2022-01-07 to 2026-12-18, 259 more dates, none refused; `gen_gd_2022.py`): the last full year's EPS stands until the Q1 2026 10-Q gives a range ($16.45-16.55); the Q3 2026 10-Q (2026-10-30, 8 dates) gives EPS ($17.20-17.30),
+  revenue ($56.5-56.8B) and an operating margin around 10.5%, so BASE takes the range and the guided margin step. From FY2021 the 10-Ks print three years, not five; no year needs an adjustment, and 2012 leaves in January 2023. GENAI's scope names
+  IT services (17-21% of sales): the 10-Ks name AI only as something the group sells or applies, so no evidence is filed (label only). RICH 253, CHEAP 3, FAIR 3 (all six early in 2025); AVOID 221, WATCHLIST 30, ACCUMULATE 6, BUY 2.
+  Ratio B and the gap make 221 dates RICH, the gap alone 32. Every signal at its best level moves 41 classes, a three-year P/E window 20, the last four quarters' EPS 8, the sales expected by segment 5. SERIES.md and FINDINGS.md are hindsight.
 <!-- GD notes end -->
 <!-- BAX notes start -->
   BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 522 weekly dates 2008-01-04 to 2017-12-29, none refused). Method and checks: `retro/README.md`, "BAX".

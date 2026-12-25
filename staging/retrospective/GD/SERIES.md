@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $202.20 | General Dynamics Corporation, Q3 2021 results | 2.00 | -1.84 | 9.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.9% | +25.1pp | +12.6% | ✗ |
 | 2021-12-23 | $204.69 | General Dynamics Corporation, Q3 2021 results | 2.00 | -1.84 | 11.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.1% | +25.7pp | +11.3% | ✗ |
 | 2021-12-31 | $208.47 | General Dynamics Corporation, Q3 2021 results | 2.00 | -1.84 | 19.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.4% | +26.6pp | +9.4% | ✗ |
+| 2022-01-07 | $212.09 | General Dynamics Corporation, Q3 2021 results | 2.00 | -1.84 | 59.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.5% | +21.3pp | +7.6% | ✗ |
+| 2022-01-14 | $213.10 | General Dynamics Corporation, Q3 2021 results | 2.00 | -1.84 | 127.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.8% | +18.4pp | +7.1% | ✗ |
+| 2022-01-21 | $206.54 | General Dynamics Corporation, Q3 2021 results | 2.00 | -1.84 | 14.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.7% | +12.6pp | +10.7% | ✗ |
+| 2022-01-27 | $208.80 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.22 | 5.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.9% | +15.9pp | +9.7% | ✗ |
+| 2022-02-04 | $212.29 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.28 | 7.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.8% | +16.8pp | +8.3% | ✗ |
+| 2022-02-11 | $213.76 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.28 | 8.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.2% | +14.5pp | +7.9% | ✗ |
+| 2022-02-18 | $215.82 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.28 | 9.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.6% | +11.6pp | +7.2% | ✗ |
+| 2022-02-25 | $227.98 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.28 | 6249.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.6% | +5.6pp | +1.7% | ✗ |
+| 2022-03-04 | $245.29 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.2% | -5.3pp | -5.0% | ✓ |
+| 2022-03-11 | $232.48 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.0% | -2.8pp | +0.6% | ✓ |
+| 2022-03-18 | $230.23 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.1% | +6.7pp | +2.1% | ✗ |
+| 2022-03-25 | $244.36 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.4% | +0.7pp | -3.3% | ✗ |
+| 2022-04-01 | $242.51 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.5% | +6.3pp | -2.2% | ✗ |
+| 2022-04-08 | $242.04 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | +6.0pp | -1.5% | ✗ |
+| 2022-04-14 | $243.74 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.4% | +2.7pp | -1.8% | ✗ |
+| 2022-04-22 | $238.79 | General Dynamics Corporation, Q4 and full-year 2021 results | 1.65 | -2.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.4% | +6.0pp | +0.8% | ✗ |
+| 2022-04-28 | $241.20 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.3% | +0.4pp | +0.3% | ✗ |
+| 2022-05-06 | $239.60 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.0% | -2.8pp | +1.7% | ✓ |
+| 2022-05-13 | $226.31 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.08 | 32.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.3% | +1.4pp | +8.4% | ✗ |
+| 2022-05-20 | $213.50 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.05 | 6.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.5% | +6.1pp | +15.7% | ✗ |
+| 2022-05-27 | $226.51 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.10 | 34.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.9% | +6.2pp | +9.7% | ✗ |
+| 2022-06-03 | $230.13 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.10 | 141.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.2% | +2.4pp | +8.7% | ✗ |
+| 2022-06-10 | $224.63 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.10 | 18.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.9% | -5.0pp | +12.2% | ✗ |
+| 2022-06-17 | $209.78 | General Dynamics Corporation, Q1 2022 results | 1.80 | -1.96 | 4.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.1% | -7.6pp | +20.8% | ✗ |
+| 2022-06-24 | $222.33 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.10 | 13.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.0% | -3.6pp | +14.6% | ✗ |
+| 2022-07-01 | $223.86 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.10 | 16.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.7% | -13.8pp | +14.5% | ✗ |
+| 2022-07-08 | $221.11 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.13 | 11.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.7% | -14.6pp | +16.5% | ✓ |
+| 2022-07-15 | $212.77 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.02 | 5.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.1% | -10.1pp | +21.6% | ✗ |
+| 2022-07-22 | $216.76 | General Dynamics Corporation, Q1 2022 results | 1.80 | -2.08 | 6.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.3% | -4.5pp | +20.1% | ✗ |
+| 2022-07-28 | $223.80 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.08 | 13.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.5% | -2.9pp | +16.9% | ✗ |
+| 2022-08-05 | $228.76 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.10 | 35.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.6% | +1.3pp | +15.0% | ✗ |
+| 2022-08-12 | $237.95 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | -1.1pp | +11.1% | ✓ |
+| 2022-08-19 | $241.67 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.08 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.7% | -9.0pp | +10.0% | ✓ |
+| 2022-08-26 | $232.59 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.08 | 82.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.7% | -12.0pp | +14.9% | ✓ |
+| 2022-09-02 | $224.88 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.08 | 11.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.9% | -9.3pp | +19.4% | ✗ |
+| 2022-09-09 | $231.61 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.08 | 47.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | -2.9pp | +16.5% | ✗ |
+| 2022-09-16 | $227.45 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.08 | 16.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.9% | -9.1pp | +19.3% | ✗ |
+| 2022-09-23 | $221.90 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.08 | 8.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.6% | -14.9pp | +23.1% | ✗ |
+| 2022-09-30 | $212.17 | General Dynamics Corporation, Q2 2022 results | 1.80 | -1.97 | 4.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.4% | -17.0pp | +29.5% | ✗ |
+| 2022-10-07 | $223.68 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.10 | 9.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.1% | -23.1pp | +23.5% | ✗ |
+| 2022-10-14 | $221.17 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.10 | 7.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.4% | -25.8pp | +25.5% | ✗ |
+| 2022-10-21 | $242.60 | General Dynamics Corporation, Q2 2022 results | 1.80 | -2.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.4% | -28.1pp | +14.9% | ✓ |
+| 2022-10-27 | $248.00 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | -29.6pp | +12.9% | ✓ |
+| 2022-11-04 | $249.36 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | -32.9pp | +12.8% | ✓ |
+| 2022-11-11 | $243.13 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.6% | -20.1pp | +16.2% | ✗ |
+| 2022-11-18 | $248.22 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.6% | -32.4pp | +14.2% | ✓ |
+| 2022-11-25 | $253.77 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.1% | -36.8pp | +11.9% | ✓ |
+| 2022-12-02 | $255.74 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.3% | -39.3pp | +11.4% | ✓ |
+| 2022-12-09 | $247.04 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.5% | -43.7pp | +15.5% | ✓ |
+| 2022-12-16 | $246.14 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.5% | -48.9pp | +16.0% | ✓ |
+| 2022-12-23 | $247.90 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.3% | -47.6pp | +15.2% | ✓ |
+| 2022-12-30 | $248.11 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.5% | -46.9pp | +15.2% | ✓ |
+| 2023-01-06 | $248.25 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.3% | -48.7pp | +15.2% | ✓ |
+| 2023-01-13 | $240.29 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.2% | -35.1pp | +19.1% | ✓ |
+| 2023-01-20 | $232.79 | General Dynamics Corporation, Q3 2022 results | 1.80 | -2.01 | 15.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.3% | -35.1pp | +23.0% | ✓ |
+| 2023-01-26 | $228.11 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.70 | 3.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.6% | -32.0pp | +25.7% | ✓ |
+| 2023-02-03 | $231.54 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.82 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.6% | -32.7pp | +23.7% | ✓ |
+| 2023-02-10 | $233.22 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.77 | 4.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | -37.0pp | +22.7% | ✓ |
+| 2023-02-17 | $235.26 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.77 | 5.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.5% | -45.6pp | +21.6% | ✓ |
+| 2023-02-24 | $231.95 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.77 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.9% | -43.2pp | +23.0% | ✓ |
+| 2023-03-03 | $231.04 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.77 | 4.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.7% | -33.1pp | +23.3% | ✓ |
+| 2023-03-10 | $220.93 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.40 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | -20.8pp | +28.9% | ✓ |
+| 2023-03-17 | $218.15 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.33 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.6% | -22.0pp | +30.4% | ✓ |
+| 2023-03-24 | $223.50 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.57 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.9% | -24.7pp | +27.2% | ✓ |
+| 2023-03-31 | $228.21 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.69 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.7% | -16.4pp | +24.5% | ✓ |
+| 2023-04-06 | $227.71 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.68 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | -12.3pp | +24.5% | ✓ |
+| 2023-04-14 | $227.69 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.68 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.3% | -6.7pp | +24.3% | ✓ |
+| 2023-04-21 | $225.02 | General Dynamics Corporation, Q4 and full-year 2022 results | 2.00 | -1.60 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.4% | -1.7pp | +25.7% | ✓ |
+| 2023-04-27 | $215.69 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.27 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.3% | -5.6pp | +31.0% | ✓ |
+| 2023-05-05 | $211.92 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.17 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.7% | -6.3pp | +33.2% | ✗ |
+| 2023-05-12 | $209.96 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.12 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.9% | -8.1pp | +34.2% | ✗ |
+| 2023-05-19 | $210.65 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.14 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.9% | -6.6pp | +33.6% | ✗ |
+| 2023-05-26 | $205.25 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.00 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +39.3% | -1.9pp | +36.9% | ✗ |
+| 2023-06-02 | $209.09 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.09 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.2% | -4.6pp | +34.3% | ✗ |
+| 2023-06-09 | $212.27 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.18 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.9% | -6.8pp | +32.0% | ✗ |
+| 2023-06-16 | $217.34 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.31 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.6% | -6.3pp | +28.8% | ✗ |
+| 2023-06-23 | $212.39 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.18 | 1.73x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.2% | -3.6pp | +31.7% | ✗ |
+| 2023-06-30 | $215.15 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.26 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.7% | -1.8pp | +29.9% | ✗ |
+| 2023-07-07 | $214.15 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.22 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.9% | -1.8pp | +30.6% | ✗ |
+| 2023-07-14 | $215.32 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.26 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.8% | +4.6pp | +30.1% | ✗ |
+| 2023-07-21 | $215.47 | General Dynamics Corporation, Q1 2023 results | 2.00 | -1.26 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.1% | +1.0pp | +30.1% | ✗ |
+| 2023-07-27 | $219.82 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.12 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +48.0% | +4.1pp | +27.6% | ✗ |
+| 2023-08-04 | $224.01 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.36 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.7% | +0.3pp | +25.5% | ✗ |
+| 2023-08-11 | $226.99 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.46 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.7% | -2.1pp | +24.1% | ✗ |
+| 2023-08-18 | $224.42 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.37 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.8% | -5.8pp | +25.7% | ✗ |
+| 2023-08-25 | $223.59 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.34 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.1% | -1.1pp | +26.4% | ✗ |
+| 2023-09-01 | $226.37 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.42 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.4% | +2.3pp | +25.0% | ✗ |
+| 2023-09-08 | $217.87 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.01 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +53.3% | +4.5pp | +30.1% | ✗ |
+| 2023-09-15 | $224.05 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.33 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.0% | -0.9pp | +26.8% | ✗ |
+| 2023-09-22 | $218.34 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.03 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +53.0% | -5.3pp | +30.3% | ✗ |
+| 2023-09-29 | $220.97 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.12 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +55.4% | -3.1pp | +28.9% | ✗ |
+| 2023-10-06 | $219.94 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.09 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +62.1% | +2.4pp | +29.9% | ✗ |
+| 2023-10-13 | $243.04 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.77 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.3% | -14.6pp | +17.9% | ✗ |
+| 2023-10-20 | $234.94 | General Dynamics Corporation, Q2 2023 results | 2.00 | -1.75 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.4% | -14.4pp | +22.2% | ✗ |
+| 2023-10-26 | $240.55 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.91 | 4.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.6% | -17.0pp | +19.6% | ✗ |
+| 2023-11-03 | $243.21 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.91 | 4.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.3% | -15.2pp | +18.8% | ✗ |
+| 2023-11-10 | $243.55 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.91 | 4.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.2% | -9.7pp | +18.9% | ✗ |
+| 2023-11-17 | $244.69 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.91 | 5.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.4% | -6.5pp | +18.7% | ✗ |
+| 2023-11-24 | $247.83 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.96 | 6.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.1% | -8.9pp | +17.7% | ✗ |
+| 2023-12-01 | $249.69 | General Dynamics Corporation, Q3 2023 results | 1.85 | -2.09 | 7.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.7% | -13.6pp | +17.2% | ✗ |
+| 2023-12-08 | $252.29 | General Dynamics Corporation, Q3 2023 results | 1.85 | -2.09 | 8.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.7% | -13.9pp | +16.5% | ✗ |
+| 2023-12-15 | $252.55 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.93 | 8.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.5% | -8.2pp | +16.9% | ✗ |
+| 2023-12-22 | $254.10 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.93 | 9.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.4% | -7.2pp | +16.8% | ✗ |
+| 2023-12-29 | $259.67 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.93 | 18.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | -12.2pp | +14.8% | ✗ |
+| 2024-01-05 | $253.90 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.93 | 9.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.6% | -5.5pp | +17.9% | ✗ |
+| 2024-01-12 | $254.81 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.93 | 10.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.2% | -2.7pp | +18.2% | ✗ |
+| 2024-01-19 | $249.34 | General Dynamics Corporation, Q3 2023 results | 1.85 | -1.93 | 6.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.0% | +5.7pp | +21.4% | ✗ |
+| 2024-01-25 | $265.86 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.96 | 30.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.0% | -3.1pp | +14.5% | ✗ |
+| 2024-02-02 | $265.27 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | 18.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.0% | -8.6pp | +15.5% | ✗ |
+| 2024-02-09 | $270.14 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | 69.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.6% | -3.7pp | +14.2% | ✗ |
+| 2024-02-16 | $269.44 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | 50.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.4% | -6.0pp | +15.1% | ✗ |
+| 2024-02-23 | $273.75 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.7% | -5.4pp | +14.0% | ✓ |
+| 2024-03-01 | $271.95 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | 2619.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.6% | -1.0pp | +15.4% | ✗ |
+| 2024-03-08 | $272.31 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | 190.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.8% | +3.6pp | +16.0% | ✗ |
+| 2024-03-15 | $275.21 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.0% | -0.4pp | +15.5% | ✓ |
+| 2024-03-22 | $281.16 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.1% | -0.1pp | +13.6% | ✓ |
+| 2024-03-28 | $282.49 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | +2.9pp | +13.7% | ✗ |
+| 2024-04-05 | $295.18 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.2% | -7.1pp | +9.3% | ✓ |
+| 2024-04-12 | $287.87 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.5% | -15.3pp | +12.6% | ✓ |
+| 2024-04-19 | $288.62 | General Dynamics Corporation, Q4 and full-year 2023 results | 1.80 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.6% | -25.7pp | +12.7% | ✓ |
+| 2024-04-25 | $284.90 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.1% | -30.6pp | +14.5% | ✓ |
+| 2024-05-03 | $288.14 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.1% | -19.7pp | +13.6% | ✓ |
+| 2024-05-10 | $296.44 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.9% | -23.5pp | +11.0% | ✓ |
+| 2024-05-17 | $299.02 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.8% | -26.5pp | +10.5% | ✓ |
+| 2024-05-24 | $299.62 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.4% | -25.2pp | +10.7% | ✓ |
+| 2024-05-31 | $299.77 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.6% | -26.6pp | +11.0% | ✓ |
+| 2024-06-07 | $299.14 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.8% | -21.1pp | +11.6% | ✓ |
+| 2024-06-14 | $291.78 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.5% | -11.8pp | +14.9% | ✓ |
+| 2024-06-21 | $298.25 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.3% | -18.5pp | +12.9% | ✓ |
+| 2024-06-28 | $290.14 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.6% | -13.1pp | +16.4% | ✓ |
+| 2024-07-05 | $281.68 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.75 | 105.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.9% | -0.1pp | +20.3% | ✗ |
+| 2024-07-12 | $283.89 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.3% | -1.1pp | +19.9% | ✗ |
+| 2024-07-19 | $288.22 | General Dynamics Corporation, Q1 2024 results | 2.00 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.1% | -6.0pp | +18.6% | ✓ |
+| 2024-07-25 | $290.98 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.27 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.0% | -2.9pp | +17.9% | ✗ |
+| 2024-08-02 | $292.39 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.27 | 3.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.2% | -7.7pp | +17.9% | ✗ |
+| 2024-08-09 | $292.99 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.25 | 3.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.9% | -9.9pp | +18.1% | ✗ |
+| 2024-08-16 | $296.59 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.25 | 4.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.5% | -5.2pp | +17.2% | ✗ |
+| 2024-08-23 | $291.45 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.25 | 3.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.0% | -2.9pp | +19.8% | ✗ |
+| 2024-08-30 | $299.36 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.25 | 4.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.7% | -8.4pp | +17.0% | ✓ |
+| 2024-09-06 | $292.78 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.25 | 3.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | -18.4pp | +19.9% | ✓ |
+| 2024-09-13 | $304.80 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.27 | 5.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.7% | -17.9pp | +15.3% | ✓ |
+| 2024-09-20 | $306.87 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.27 | 5.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.0% | -17.7pp | +14.8% | ✓ |
+| 2024-09-27 | $300.13 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.27 | 4.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.2% | -21.4pp | +17.5% | ✓ |
+| 2024-10-04 | $300.66 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.27 | 4.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.8% | -23.1pp | +17.2% | ✓ |
+| 2024-10-11 | $299.44 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.27 | 4.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.7% | -22.2pp | +17.6% | ✓ |
+| 2024-10-18 | $308.48 | General Dynamics Corporation, Q2 2024 results | 2.50 | -1.27 | 5.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.5% | -17.6pp | +14.2% | ✓ |
+| 2024-10-24 | $301.27 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.0% | -13.8pp | +16.9% | ✓ |
+| 2024-11-01 | $292.99 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.95 | 37.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.3% | -3.6pp | +20.4% | ✓ |
+| 2024-11-08 | $309.47 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.3% | -7.1pp | +14.1% | ✓ |
+| 2024-11-15 | $287.99 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.95 | 14.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | -0.9pp | +22.7% | ✓ |
+| 2024-11-22 | $281.81 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.95 | 8.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.5% | +7.2pp | +25.5% | ✗ |
+| 2024-11-29 | $284.01 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.97 | 10.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.2% | +8.9pp | +24.6% | ✗ |
+| 2024-12-06 | $271.80 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.97 | 4.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.2% | +21.0pp | +30.4% | ✗ |
+| 2024-12-13 | $263.11 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.97 | 3.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.1% | +26.9pp | +35.0% | ✗ |
+| 2024-12-20 | $263.64 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.97 | 3.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.0% | +18.4pp | +34.9% | ✗ |
+| 2024-12-27 | $266.14 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.97 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.9% | - |
+| 2025-01-03 | $263.37 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.95 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +35.4% | - |
+| 2025-01-10 | $259.38 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.95 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +37.5% | - |
+| 2025-01-17 | $266.67 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.97 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.7% | - |
+| 2025-01-24 | $266.43 | General Dynamics Corporation, Q3 2024 results | 1.80 | -1.97 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +33.8% | - |
+| 2025-01-30 | $256.93 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -0.39 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +38.7% | - |
+| 2025-02-07 | $254.83 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -0.31 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +39.9% | - |
+| 2025-02-14 | $241.94 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | +0.02 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +47.4% | - |
+| 2025-02-21 | $243.06 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -0.01 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +46.7% | - |
+| 2025-02-28 | $252.60 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -0.25 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +41.3% | - |
+| 2025-03-07 | $271.56 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -1.24 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +31.3% | - |
+| 2025-03-14 | $262.03 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -0.66 | 1.05x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +36.1% | - |
+| 2025-03-21 | $263.41 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -0.74 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +35.4% | - |
+| 2025-03-28 | $269.08 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -1.12 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +32.7% | - |
+| 2025-04-04 | $250.01 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -0.18 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +42.9% | - |
+| 2025-04-11 | $276.65 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -1.46 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +29.2% | - |
+| 2025-04-17 | $276.08 | General Dynamics Corporation, Q4 and full-year 2024 results | 2.15 | -1.43 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +29.7% | - |
+| 2025-04-24 | $271.71 | General Dynamics Corporation, Q1 2025 results | 2.60 | -0.85 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +32.2% | - |
+| 2025-05-02 | $273.03 | General Dynamics Corporation, Q1 2025 results | 2.60 | -0.91 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +31.9% | - |
+| 2025-05-09 | $271.56 | General Dynamics Corporation, Q1 2025 results | 2.60 | -0.83 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +32.7% | - |
+| 2025-05-16 | $280.71 | General Dynamics Corporation, Q1 2025 results | 2.60 | -1.20 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +28.6% | - |
+| 2025-05-23 | $274.75 | General Dynamics Corporation, Q1 2025 results | 2.60 | -1.00 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +31.6% | - |
+| 2025-05-30 | $278.49 | General Dynamics Corporation, Q1 2025 results | 2.60 | -1.20 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +30.0% | - |
+| 2025-06-06 | $276.48 | General Dynamics Corporation, Q1 2025 results | 2.60 | -1.08 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +31.3% | - |
+| 2025-06-13 | $283.00 | General Dynamics Corporation, Q1 2025 results | 2.60 | -1.20 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +28.4% | - |
+| 2025-06-20 | $278.78 | General Dynamics Corporation, Q1 2025 results | 2.60 | -1.20 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +30.4% | - |
+| 2025-06-27 | $290.74 | General Dynamics Corporation, Q1 2025 results | 2.60 | -1.20 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +25.3% | - |
+| 2025-07-03 | $294.76 | General Dynamics Corporation, Q1 2025 results | 2.60 | -1.20 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +23.6% | - |
+| 2025-07-11 | $302.20 | General Dynamics Corporation, Q1 2025 results | 2.60 | -1.20 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +20.4% | - |
+| 2025-07-18 | $298.98 | General Dynamics Corporation, Q1 2025 results | 2.60 | -1.20 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.6% | - |
+| 2025-07-24 | $314.24 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.45 | 9.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +15.6% | - |
+| 2025-08-01 | $310.74 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.45 | 7.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +16.5% | - |
+| 2025-08-08 | $314.13 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.47 | 9.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.8% | - |
+| 2025-08-15 | $313.69 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.47 | 8.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +14.4% | - |
+| 2025-08-22 | $319.61 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.47 | 13.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.8% | - |
+| 2025-08-29 | $324.57 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.47 | 25.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.6% | - |
+| 2025-09-05 | $322.86 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.47 | 15.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.0% | - |
+| 2025-09-12 | $326.15 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.47 | 24.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.9% | - |
+| 2025-09-19 | $324.08 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.47 | 18.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.5% | - |
+| 2025-09-26 | $330.34 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.47 | 63.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.8% | - |
+| 2025-10-03 | $343.62 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.2% | - |
+| 2025-10-10 | $332.94 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.45 | 2865.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.3% | - |
+| 2025-10-17 | $331.15 | General Dynamics Corporation, Q2 2025 results | 2.30 | -1.45 | 91.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.7% | - |
+| 2025-10-24 | $350.77 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.1% | - |
+| 2025-10-31 | $344.90 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.0% | - |
+| 2025-11-07 | $346.34 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +5.6% | - |
+| 2025-11-14 | $344.25 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.62 | 244.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.3% | - |
+| 2025-11-21 | $340.34 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.62 | 38.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.5% | - |
+| 2025-11-28 | $341.63 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.62 | 53.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.9% | - |
+| 2025-12-05 | $337.31 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.62 | 22.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.4% | - |
+| 2025-12-12 | $337.49 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.62 | 23.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.8% | - |
+| 2025-12-19 | $339.36 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.60 | 31.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.5% | - |
+| 2025-12-26 | $342.20 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.60 | 64.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $343.40 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.60 | 114.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $353.89 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $367.38 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $363.27 | General Dynamics Corporation, Q3 2025 results | 2.15 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-29 | $349.95 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 9.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $360.07 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 25.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $347.64 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 7.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $351.42 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.84 | 9.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $357.05 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 14.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $363.49 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 32.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $351.52 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 9.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $345.78 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 7.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $346.76 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 7.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $349.09 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 8.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $335.15 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 4.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $336.29 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.86 | 4.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $313.21 | General Dynamics Corporation, Q4 and full-year 2025 results | 2.00 | -1.74 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-30 | $344.30 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.51 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $346.53 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.61 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $334.50 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.48 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $342.89 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.51 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $346.82 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.61 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $346.44 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.51 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $360.22 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.61 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $350.01 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.61 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $346.71 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.61 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $373.54 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.61 | 4.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $375.06 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.61 | 4.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $368.58 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.51 | 3.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $386.75 | General Dynamics Corporation, Q1 2026 results | 2.20 | -1.61 | 6.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-30 | $382.20 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.70 | 10.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $392.05 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.70 | 24.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $395.78 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.70 | 47.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $384.29 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.70 | 12.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $379.32 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.70 | 8.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $359.39 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.60 | 4.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $355.90 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.60 | 3.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $353.05 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.60 | 3.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $336.72 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.60 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $330.09 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.39 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $331.27 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.42 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $344.23 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.60 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-23 | $349.36 | General Dynamics Corporation, Q2 2026 results | 2.15 | -1.60 | 2.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $372.59 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $354.06 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $363.46 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $341.50 | General Dynamics Corporation, Q3 2026 results | 2.70 | -0.67 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-11-27 | $363.36 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $377.11 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $372.24 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $367.42 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

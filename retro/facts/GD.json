@@ -890,6 +890,265 @@
    "title": "General Dynamics Corporation, Q3 2021 results (8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053321000047/0000040533-21-000047.txt",
    "supports": "the Q3 2021 print"
+  },
+  "GD128": {
+   "published": "2022-01-26",
+   "filed": "accepted 2022-01-26 07:54 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2021 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053322000004/0000040533-22-000004.txt",
+   "supports": "the Q4 2021 print and the 2021 figures"
+  },
+  "GD129": {
+   "published": "2022-02-09",
+   "filed": "accepted 2022-02-09 09:55 ET, during the session",
+   "title": "General Dynamics Corporation, FY2021 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053322000007/0000040533-22-000007.txt",
+   "supports": "the FY2021 history vintage: 2019-2021 from the statement of earnings, earlier years from the 10-Ks before; sales by segment expected for 2022 (display only); the business and demand sentences"
+  },
+  "GD130": {
+   "published": "2022-04-27",
+   "filed": "accepted 2022-04-27 07:52 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2022 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053322000011/0000040533-22-000011.txt",
+   "supports": "the Q1 2022 print"
+  },
+  "GD131": {
+   "published": "2022-04-27",
+   "filed": "accepted 2022-04-27 10:33 ET, during the session",
+   "title": "General Dynamics Corporation, Q1 2022 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053322000013/0000040533-22-000013.txt",
+   "supports": "the $1.26 quarterly dividend"
+  },
+  "GD132": {
+   "published": "2022-07-27",
+   "filed": "accepted 2022-07-27 07:42 ET, before the open",
+   "title": "General Dynamics Corporation, Q2 2022 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053322000037/0000040533-22-000037.txt",
+   "supports": "the Q2 2022 print"
+  },
+  "GD133": {
+   "published": "2022-07-27",
+   "filed": "accepted 2022-07-27 11:17 ET, during the session",
+   "title": "General Dynamics Corporation, Q2 2022 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053322000039/0000040533-22-000039.txt",
+   "supports": "sales by segment expected for 2022 (display only)"
+  },
+  "GD134": {
+   "published": "2022-10-26",
+   "filed": "accepted 2022-10-26 07:58 ET, before the open",
+   "title": "General Dynamics Corporation, Q3 2022 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053322000046/0000040533-22-000046.txt",
+   "supports": "the Q3 2022 print"
+  },
+  "GD135": {
+   "published": "2023-01-25",
+   "filed": "accepted 2023-01-25 08:06 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2022 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053323000003/0000040533-23-000003.txt",
+   "supports": "the Q4 2022 print and the 2022 figures"
+  },
+  "GD136": {
+   "published": "2023-02-07",
+   "filed": "accepted 2023-02-07 09:28 ET, before the open",
+   "title": "General Dynamics Corporation, FY2022 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053323000014/0000040533-23-000014.txt",
+   "supports": "the FY2022 history vintage: 2020-2022 from the statement of earnings, earlier years from the 10-Ks before; sales by segment expected for 2023 (display only); the business and demand sentences"
+  },
+  "GD137": {
+   "published": "2023-04-26",
+   "filed": "accepted 2023-04-26 07:59 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2023 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053323000025/0000040533-23-000025.txt",
+   "supports": "the Q1 2023 print"
+  },
+  "GD138": {
+   "published": "2023-04-26",
+   "filed": "accepted 2023-04-26 10:49 ET, during the session",
+   "title": "General Dynamics Corporation, Q1 2023 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053323000027/0000040533-23-000027.txt",
+   "supports": "the $1.32 quarterly dividend"
+  },
+  "GD139": {
+   "published": "2023-07-26",
+   "filed": "accepted 2023-07-26 08:00 ET, before the open",
+   "title": "General Dynamics Corporation, Q2 2023 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053323000058/0000040533-23-000058.txt",
+   "supports": "the Q2 2023 print"
+  },
+  "GD140": {
+   "published": "2023-07-26",
+   "filed": "accepted 2023-07-26 10:43 ET, during the session",
+   "title": "General Dynamics Corporation, Q2 2023 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053323000060/0000040533-23-000060.txt",
+   "supports": "sales by segment expected for 2023 (display only)"
+  },
+  "GD141": {
+   "published": "2023-10-25",
+   "filed": "accepted 2023-10-25 08:00 ET, before the open",
+   "title": "General Dynamics Corporation, Q3 2023 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053323000068/0000040533-23-000068.txt",
+   "supports": "the Q3 2023 print"
+  },
+  "GD142": {
+   "published": "2024-01-24",
+   "filed": "accepted 2024-01-24 07:59 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2023 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053324000004/0000040533-24-000004.txt",
+   "supports": "the Q4 2023 print and the 2023 figures"
+  },
+  "GD143": {
+   "published": "2024-02-08",
+   "filed": "accepted 2024-02-08 09:37 ET, during the session",
+   "title": "General Dynamics Corporation, FY2023 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053324000007/0000040533-24-000007.txt",
+   "supports": "the FY2023 history vintage: 2021-2023 from the statement of earnings, earlier years from the 10-Ks before; sales by segment expected for 2024 (display only); the business and demand sentences"
+  },
+  "GD144": {
+   "published": "2024-04-24",
+   "filed": "accepted 2024-04-24 08:05 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2024 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053324000013/0000040533-24-000013.txt",
+   "supports": "the Q1 2024 print"
+  },
+  "GD145": {
+   "published": "2024-04-24",
+   "filed": "accepted 2024-04-24 12:05 ET, during the session",
+   "title": "General Dynamics Corporation, Q1 2024 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053324000014/0000040533-24-000014.txt",
+   "supports": "the $1.42 quarterly dividend"
+  },
+  "GD146": {
+   "published": "2024-07-24",
+   "filed": "accepted 2024-07-24 08:11 ET, before the open",
+   "title": "General Dynamics Corporation, Q2 2024 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053324000033/0000040533-24-000033.txt",
+   "supports": "the Q2 2024 print"
+  },
+  "GD147": {
+   "published": "2024-07-24",
+   "filed": "accepted 2024-07-24 11:08 ET, during the session",
+   "title": "General Dynamics Corporation, Q2 2024 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053324000035/0000040533-24-000035.txt",
+   "supports": "sales by segment expected for 2024 (display only)"
+  },
+  "GD148": {
+   "published": "2024-10-23",
+   "filed": "accepted 2024-10-23 08:01 ET, before the open",
+   "title": "General Dynamics Corporation, Q3 2024 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053324000041/0000040533-24-000041.txt",
+   "supports": "the Q3 2024 print"
+  },
+  "GD149": {
+   "published": "2024-10-23",
+   "filed": "accepted 2024-10-23 10:33 ET, during the session",
+   "title": "General Dynamics Corporation, Q3 2024 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053324000043/0000040533-24-000043.txt",
+   "supports": "sales by segment expected for 2024 (display only)"
+  },
+  "GD150": {
+   "published": "2025-01-29",
+   "filed": "accepted 2025-01-29 07:56 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2024 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053325000003/0000040533-25-000003.txt",
+   "supports": "the Q4 2024 print and the 2024 figures"
+  },
+  "GD151": {
+   "published": "2025-02-07",
+   "filed": "accepted 2025-02-07 15:26 ET, during the session",
+   "title": "General Dynamics Corporation, FY2024 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053325000008/0000040533-25-000008.txt",
+   "supports": "the FY2024 history vintage: 2022-2024 from the statement of earnings, earlier years from the 10-Ks before; sales by segment expected for 2025 (display only); the business and demand sentences"
+  },
+  "GD152": {
+   "published": "2025-04-23",
+   "filed": "accepted 2025-04-23 07:50 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2025 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053325000012/0000040533-25-000012.txt",
+   "supports": "the Q1 2025 print and the $1.50 quarterly dividend"
+  },
+  "GD153": {
+   "published": "2025-07-23",
+   "filed": "accepted 2025-07-23 07:53 ET, before the open",
+   "title": "General Dynamics Corporation, Q2 2025 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053325000033/0000040533-25-000033.txt",
+   "supports": "the Q2 2025 print"
+  },
+  "GD154": {
+   "published": "2025-07-23",
+   "filed": "accepted 2025-07-23 10:59 ET, during the session",
+   "title": "General Dynamics Corporation, Q2 2025 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053325000035/0000040533-25-000035.txt",
+   "supports": "sales by segment expected for 2025 (display only)"
+  },
+  "GD155": {
+   "published": "2025-10-24",
+   "filed": "accepted 2025-10-24 07:50 ET, before the open",
+   "title": "General Dynamics Corporation, Q3 2025 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053325000043/0000040533-25-000043.txt",
+   "supports": "the Q3 2025 print"
+  },
+  "GD156": {
+   "published": "2025-10-24",
+   "filed": "accepted 2025-10-24 10:35 ET, during the session",
+   "title": "General Dynamics Corporation, Q3 2025 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053325000045/0000040533-25-000045.txt",
+   "supports": "sales by segment expected for 2025 (display only)"
+  },
+  "GD157": {
+   "published": "2026-01-28",
+   "filed": "accepted 2026-01-28 07:59 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2025 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000003/0000040533-26-000003.txt",
+   "supports": "the Q4 2025 print and the 2025 figures"
+  },
+  "GD158": {
+   "published": "2026-01-30",
+   "filed": "accepted 2026-01-30 13:14 ET, during the session",
+   "title": "General Dynamics Corporation, FY2025 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/0000040533-26-000006.txt",
+   "supports": "the FY2025 history vintage: 2023-2025 from the statement of earnings, earlier years from the 10-Ks before; sales by segment expected for 2026 (display only); the business and demand sentences"
+  },
+  "GD159": {
+   "published": "2026-04-29",
+   "filed": "accepted 2026-04-29 07:58 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2026 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000010/0000040533-26-000010.txt",
+   "supports": "the Q1 2026 print"
+  },
+  "GD160": {
+   "published": "2026-04-29",
+   "filed": "accepted 2026-04-29 11:24 ET, during the session",
+   "title": "General Dynamics Corporation, Q1 2026 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000012/0000040533-26-000012.txt",
+   "supports": "the 2026 EPS range and the $1.59 quarterly dividend"
+  },
+  "GD161": {
+   "published": "2026-07-29",
+   "filed": "accepted 2026-07-29 08:01 ET, before the open",
+   "title": "General Dynamics Corporation, Q2 2026 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000029/0000040533-26-000029.txt",
+   "supports": "the Q2 2026 print"
+  },
+  "GD162": {
+   "published": "2026-07-29",
+   "filed": "accepted 2026-07-29 11:09 ET, during the session",
+   "title": "General Dynamics Corporation, Q2 2026 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000032/0000040533-26-000032.txt",
+   "supports": "sales by segment expected for 2026 (display only)"
+  },
+  "GD163": {
+   "published": "2026-10-30",
+   "filed": "accepted 2026-10-30 08:09 ET, before the open",
+   "title": "General Dynamics Corporation, Q3 2026 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000036/0000040533-26-000036.txt",
+   "supports": "the Q3 2026 print"
+  },
+  "GD164": {
+   "published": "2026-10-30",
+   "filed": "accepted 2026-10-30 10:25 ET, during the session",
+   "title": "General Dynamics Corporation, Q3 2026 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000038/0000040533-26-000038.txt",
+   "supports": "the 2026 revenue, operating margin and EPS outlook for the company"
   }
  },
  "history_vintages": [
@@ -4497,6 +4756,1228 @@
     "EV": "not named in the FY2020 10-K",
     "CRYPTO": "not named in the FY2020 10-K"
    }
+  },
+  {
+   "published": "2022-02-09",
+   "doc": "FY2021 10-K",
+   "sources": [
+    "GD129",
+    "GD60",
+    "GD93",
+    "GD100",
+    "GD101",
+    "GD109",
+    "GD115",
+    "GD122"
+   ],
+   "company": "General Dynamics Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY21",
+   "kind": "DURABLE",
+   "why": "'Levels of U.S. defense spending are driven by threats to national security' (FY2021 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); 'In 2021, 70% of our consolidated revenue was from the U.S. government' (Item 1A)",
+   "eps_normalized": {
+    "2012": 6.48,
+    "2013": 7.03,
+    "2014": 7.83,
+    "2015": 9.29,
+    "2016": 8.64,
+    "2017": 9.95,
+    "2018": 11.22,
+    "2019": 11.98,
+    "2020": 11.0,
+    "2021": 11.55
+   },
+   "revenue_usd_b": {
+    "2012": 30.992,
+    "2013": 30.93,
+    "2014": 30.852,
+    "2015": 31.781,
+    "2016": 30.561,
+    "2017": 30.973,
+    "2018": 36.193,
+    "2019": 39.35,
+    "2020": 37.925,
+    "2021": 38.469
+   },
+   "diluted_shares_m": {
+    "2012": 355.7,
+    "2013": 353.5,
+    "2014": 341.3,
+    "2015": 326.7,
+    "2016": 310.4,
+    "2017": 304.6,
+    "2018": 299.2,
+    "2019": 290.8,
+    "2020": 287.9,
+    "2021": 282.0
+   },
+   "eps_detail": {
+    "2012": {
+     "figure": 6.48,
+     "printed": 6.48,
+     "source": "GD60",
+     "divided_by": 1,
+     "basis": "the company's, before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges",
+     "reported": -1.08,
+     "reported_source": "GD93"
+    },
+    "2013": {
+     "figure": 7.03,
+     "printed": 7.03,
+     "source": "GD101",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2014": {
+     "figure": 7.83,
+     "printed": 7.83,
+     "source": "GD109",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2015": {
+     "figure": 9.29,
+     "printed": 9.29,
+     "source": "GD115",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2016": {
+     "figure": 8.64,
+     "printed": 8.64,
+     "source": "GD122",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2017": {
+     "figure": 9.95,
+     "printed": 9.95,
+     "source": "GD100",
+     "divided_by": 1,
+     "basis": "the company's, before the one-time charge from tax reform",
+     "reported": 9.77,
+     "reported_source": "GD122"
+    },
+    "2018": {
+     "figure": 11.22,
+     "printed": 11.22,
+     "source": "GD122",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2019": {
+     "figure": 11.98,
+     "printed": 11.98,
+     "source": "GD129",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2020": {
+     "figure": 11.0,
+     "printed": 11.0,
+     "source": "GD129",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2021": {
+     "figure": 11.55,
+     "printed": 11.55,
+     "source": "GD129",
+     "divided_by": 1,
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2012": {
+     "printed_m": 355.7,
+     "source": "GD60",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 353.5,
+     "source": "GD101",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 341.3,
+     "source": "GD109",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 326.7,
+     "source": "GD115",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 310.4,
+     "source": "GD122",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 304.6,
+     "source": "GD122",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 299.2,
+     "source": "GD122",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 290.8,
+     "source": "GD129",
+     "times": 1
+    },
+    "2020": {
+     "printed_m": 287.9,
+     "source": "GD129",
+     "times": 1
+    },
+    "2021": {
+     "printed_m": 282.0,
+     "source": "GD129",
+     "times": 1
+    }
+   },
+   "revenue_sources": {
+    "2012": "GD93",
+    "2013": "GD101",
+    "2014": "GD109",
+    "2015": "GD115",
+    "2016": "GD122",
+    "2017": "GD122",
+    "2018": "GD122",
+    "2019": "GD129",
+    "2020": "GD129",
+    "2021": "GD129"
+   },
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; 2012 to 2013 without the axle business, sold in January 2015; 2012 $6.48 before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges (a loss of $1.08 as reported; Q4 2012 release); 2015 and 2016 on the revenue standard adopted on January 1, 2017 ($9.08 and $9.87 as first reported); 2017 $9.95 before the one-time charge from tax reform ($9.77 as reported in the FY2020 10-K, after a change in pension accounting; Q4 2017 release)",
+   "pe_window_start": null,
+   "prev_fy_op_margin": 10.82,
+   "prev_fy_op_margin_note": "operating earnings $4,163M / net sales $38,469M (FY2021 10-K)",
+   "prev_fy_pretax_margin": 10.07,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $3,873M / net sales $38,469M (FY2021 10-K)",
+   "prev_fy_sales_growth": 1.4,
+   "prev_fy_backlog_pct": -2.1,
+   "prev_fy_op_growth": 0.7,
+   "tax_rate": 0.159,
+   "tax_note": "provision for income taxes $616M / earnings before income taxes $3,873M (FY2021 10-K)",
+   "cash_b": 1.603,
+   "cash_label": "FY21",
+   "cash_words": "cash and equivalents",
+   "ocf_b": 4.271,
+   "cash_return_text": "common stock purchased $1,828M in 2021 (FY2021 10-K)",
+   "key_head": "The 10-K ties defense spending\n  to threats to national security; ",
+   "litigation": "its statement of earnings has no\n  discontinued operations in 2019-2021 (FY2021 10-K).",
+   "business_line": "business aviation, shipbuilding, combat vehicles and munitions, technology products and services",
+   "groups": [
+    [
+     "Aerospace",
+     8.135,
+     0.7
+    ],
+    [
+     "Marine Systems",
+     10.526,
+     5.5
+    ],
+    [
+     "Combat Systems",
+     7.351,
+     1.8
+    ],
+    [
+     "Technologies",
+     12.457,
+     -1.5
+    ]
+   ],
+   "groups_basis": "FY21 net sales by segment (FY2021 10-K)",
+   "theme_reads": {
+    "CLOUD": "the Technologies segment’s services go mostly to government agencies, and the FY2021 10-K names the cloud nine times, as a service General Dynamics itself sells and as a reason its customers buy more",
+    "ECOMMERCE": "not named in the FY2021 10-K",
+    "STREAMING": "not named in the FY2021 10-K",
+    "ENERGY_TRANSITION": "the FY2021 10-K names climate rules among its risks, as a source of cost (‘Increased regulation related to global climate change could negatively affect our business’), and its jet services sell sustainable aviation fuel and carbon offsets; the group holds no oil, gas or coal reserves",
+    "EV": "not named in the FY2021 10-K",
+    "CRYPTO": "not named in the FY2021 10-K",
+    "GENAI": "IT services, which the scope names, are 21% of 2021 net sales; the FY2021 10-K names artificial intelligence seven times, always as something the group applies or sells or as a reason its customers buy more (‘We apply AI/ML to expand the human capacity to make better decisions and implement smarter actions as we automate, secure and enhance our customers’ operations’), never as a substitute for its services"
+   }
+  },
+  {
+   "published": "2023-02-07",
+   "doc": "FY2022 10-K",
+   "sources": [
+    "GD136",
+    "GD100",
+    "GD101",
+    "GD109",
+    "GD115",
+    "GD122",
+    "GD129"
+   ],
+   "company": "General Dynamics Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY22",
+   "kind": "DURABLE",
+   "why": "'Levels of U.S. defense spending may be impacted by numerous factors, such as the domestic political environment, changes in national and international priorities, and threats to national security' (FY2022 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); 'In 2022, 70% of our consolidated revenue was from the U.S. government' (Item 1A)",
+   "eps_normalized": {
+    "2013": 7.03,
+    "2014": 7.83,
+    "2015": 9.29,
+    "2016": 8.64,
+    "2017": 9.95,
+    "2018": 11.22,
+    "2019": 11.98,
+    "2020": 11.0,
+    "2021": 11.55,
+    "2022": 12.19
+   },
+   "revenue_usd_b": {
+    "2013": 30.93,
+    "2014": 30.852,
+    "2015": 31.781,
+    "2016": 30.561,
+    "2017": 30.973,
+    "2018": 36.193,
+    "2019": 39.35,
+    "2020": 37.925,
+    "2021": 38.469,
+    "2022": 39.407
+   },
+   "diluted_shares_m": {
+    "2013": 353.5,
+    "2014": 341.3,
+    "2015": 326.7,
+    "2016": 310.4,
+    "2017": 304.6,
+    "2018": 299.2,
+    "2019": 290.8,
+    "2020": 287.9,
+    "2021": 282.0,
+    "2022": 278.2
+   },
+   "eps_detail": {
+    "2013": {
+     "figure": 7.03,
+     "printed": 7.03,
+     "source": "GD101",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2014": {
+     "figure": 7.83,
+     "printed": 7.83,
+     "source": "GD109",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2015": {
+     "figure": 9.29,
+     "printed": 9.29,
+     "source": "GD115",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2016": {
+     "figure": 8.64,
+     "printed": 8.64,
+     "source": "GD122",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2017": {
+     "figure": 9.95,
+     "printed": 9.95,
+     "source": "GD100",
+     "divided_by": 1,
+     "basis": "the company's, before the one-time charge from tax reform",
+     "reported": 9.77,
+     "reported_source": "GD122"
+    },
+    "2018": {
+     "figure": 11.22,
+     "printed": 11.22,
+     "source": "GD122",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2019": {
+     "figure": 11.98,
+     "printed": 11.98,
+     "source": "GD129",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2020": {
+     "figure": 11.0,
+     "printed": 11.0,
+     "source": "GD136",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2021": {
+     "figure": 11.55,
+     "printed": 11.55,
+     "source": "GD136",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2022": {
+     "figure": 12.19,
+     "printed": 12.19,
+     "source": "GD136",
+     "divided_by": 1,
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2013": {
+     "printed_m": 353.5,
+     "source": "GD101",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 341.3,
+     "source": "GD109",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 326.7,
+     "source": "GD115",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 310.4,
+     "source": "GD122",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 304.6,
+     "source": "GD122",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 299.2,
+     "source": "GD122",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 290.8,
+     "source": "GD129",
+     "times": 1
+    },
+    "2020": {
+     "printed_m": 287.9,
+     "source": "GD136",
+     "times": 1
+    },
+    "2021": {
+     "printed_m": 282.0,
+     "source": "GD136",
+     "times": 1
+    },
+    "2022": {
+     "printed_m": 278.2,
+     "source": "GD136",
+     "times": 1
+    }
+   },
+   "revenue_sources": {
+    "2013": "GD101",
+    "2014": "GD109",
+    "2015": "GD115",
+    "2016": "GD122",
+    "2017": "GD122",
+    "2018": "GD122",
+    "2019": "GD129",
+    "2020": "GD136",
+    "2021": "GD136",
+    "2022": "GD136"
+   },
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; 2013 without the axle business, sold in January 2015; 2015 and 2016 on the revenue standard adopted on January 1, 2017 ($9.08 and $9.87 as first reported); 2017 $9.95 before the one-time charge from tax reform ($9.77 as reported in the FY2020 10-K, after a change in pension accounting; Q4 2017 release)",
+   "pe_window_start": null,
+   "prev_fy_op_margin": 10.69,
+   "prev_fy_op_margin_note": "operating earnings $4,211M / net sales $39,407M (FY2022 10-K)",
+   "prev_fy_pretax_margin": 10.24,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $4,036M / net sales $39,407M (FY2022 10-K)",
+   "prev_fy_sales_growth": 2.4,
+   "prev_fy_backlog_pct": 4.0,
+   "prev_fy_op_growth": 1.2,
+   "tax_rate": 0.1601,
+   "tax_note": "provision for income taxes $646M / earnings before income taxes $4,036M (FY2022 10-K)",
+   "cash_b": 1.242,
+   "cash_label": "FY22",
+   "cash_words": "cash and equivalents",
+   "ocf_b": 4.579,
+   "cash_return_text": "common stock purchased $1,229M in 2022 (FY2022 10-K)",
+   "key_head": "The 10-K names politics, changed\n  priorities and threats to national security as what\n  moves defense spending; ",
+   "litigation": "its statement of earnings has no\n  discontinued operations in 2020-2022 (FY2022 10-K).",
+   "business_line": "business aviation, shipbuilding, combat vehicles and munitions, technology products and services",
+   "groups": [
+    [
+     "Aerospace",
+     8.567,
+     5.3
+    ],
+    [
+     "Marine Systems",
+     11.04,
+     4.9
+    ],
+    [
+     "Combat Systems",
+     7.308,
+     -0.6
+    ],
+    [
+     "Technologies",
+     12.492,
+     0.3
+    ]
+   ],
+   "groups_basis": "FY22 net sales by segment (FY2022 10-K)",
+   "theme_reads": {
+    "CLOUD": "the Technologies segment’s services go mostly to government agencies, and the FY2022 10-K names the cloud eight times, as a service General Dynamics itself sells",
+    "ECOMMERCE": "not named in the FY2022 10-K",
+    "STREAMING": "not named in the FY2022 10-K",
+    "ENERGY_TRANSITION": "the FY2022 10-K names climate rules among its risks, as a source of cost (‘Global climate change could negatively affect our business’), and its jet services sell sustainable aviation fuel and carbon offsets; the group holds no oil, gas or coal reserves",
+    "EV": "the FY2022 10-K names electrification once, as an Army strategy its hybrid-electric combat vehicles support",
+    "CRYPTO": "not named in the FY2022 10-K",
+    "GENAI": "IT services, which the scope names, are 21% of 2022 net sales; the FY2022 10-K names artificial intelligence six times, always as something the group applies or sells (‘We apply AI/ML to expand the human capacity to make better decisions and implement smarter actions as we automate, secure and enhance our customers’ operations’), never as a substitute for its services",
+    "GLP1": "not named in the FY2022 10-K"
+   }
+  },
+  {
+   "published": "2024-02-08",
+   "doc": "FY2023 10-K",
+   "sources": [
+    "GD143",
+    "GD100",
+    "GD109",
+    "GD115",
+    "GD122",
+    "GD129",
+    "GD136"
+   ],
+   "company": "General Dynamics Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY23",
+   "kind": "DURABLE",
+   "why": "'Levels of U.S. defense spending may be impacted by numerous factors, such as the domestic political environment, changes in national and international priorities, and threats to national security' (FY2023 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); 'In 2023, approximately 70% of our consolidated revenue was from the U.S. government' (Item 1A)",
+   "eps_normalized": {
+    "2014": 7.83,
+    "2015": 9.29,
+    "2016": 8.64,
+    "2017": 9.95,
+    "2018": 11.22,
+    "2019": 11.98,
+    "2020": 11.0,
+    "2021": 11.55,
+    "2022": 12.19,
+    "2023": 12.02
+   },
+   "revenue_usd_b": {
+    "2014": 30.852,
+    "2015": 31.781,
+    "2016": 30.561,
+    "2017": 30.973,
+    "2018": 36.193,
+    "2019": 39.35,
+    "2020": 37.925,
+    "2021": 38.469,
+    "2022": 39.407,
+    "2023": 42.272
+   },
+   "diluted_shares_m": {
+    "2014": 341.3,
+    "2015": 326.7,
+    "2016": 310.4,
+    "2017": 304.6,
+    "2018": 299.2,
+    "2019": 290.8,
+    "2020": 287.9,
+    "2021": 282.0,
+    "2022": 278.2,
+    "2023": 275.7
+   },
+   "eps_detail": {
+    "2014": {
+     "figure": 7.83,
+     "printed": 7.83,
+     "source": "GD109",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2015": {
+     "figure": 9.29,
+     "printed": 9.29,
+     "source": "GD115",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2016": {
+     "figure": 8.64,
+     "printed": 8.64,
+     "source": "GD122",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2017": {
+     "figure": 9.95,
+     "printed": 9.95,
+     "source": "GD100",
+     "divided_by": 1,
+     "basis": "the company's, before the one-time charge from tax reform",
+     "reported": 9.77,
+     "reported_source": "GD122"
+    },
+    "2018": {
+     "figure": 11.22,
+     "printed": 11.22,
+     "source": "GD122",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2019": {
+     "figure": 11.98,
+     "printed": 11.98,
+     "source": "GD129",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2020": {
+     "figure": 11.0,
+     "printed": 11.0,
+     "source": "GD136",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2021": {
+     "figure": 11.55,
+     "printed": 11.55,
+     "source": "GD143",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2022": {
+     "figure": 12.19,
+     "printed": 12.19,
+     "source": "GD143",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2023": {
+     "figure": 12.02,
+     "printed": 12.02,
+     "source": "GD143",
+     "divided_by": 1,
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2014": {
+     "printed_m": 341.3,
+     "source": "GD109",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 326.7,
+     "source": "GD115",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 310.4,
+     "source": "GD122",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 304.6,
+     "source": "GD122",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 299.2,
+     "source": "GD122",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 290.8,
+     "source": "GD129",
+     "times": 1
+    },
+    "2020": {
+     "printed_m": 287.9,
+     "source": "GD136",
+     "times": 1
+    },
+    "2021": {
+     "printed_m": 282.0,
+     "source": "GD143",
+     "times": 1
+    },
+    "2022": {
+     "printed_m": 278.2,
+     "source": "GD143",
+     "times": 1
+    },
+    "2023": {
+     "printed_m": 275.7,
+     "source": "GD143",
+     "times": 1
+    }
+   },
+   "revenue_sources": {
+    "2014": "GD109",
+    "2015": "GD115",
+    "2016": "GD122",
+    "2017": "GD122",
+    "2018": "GD122",
+    "2019": "GD129",
+    "2020": "GD136",
+    "2021": "GD143",
+    "2022": "GD143",
+    "2023": "GD143"
+   },
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; 2015 and 2016 on the revenue standard adopted on January 1, 2017 ($9.08 and $9.87 as first reported); 2017 $9.95 before the one-time charge from tax reform ($9.77 as reported in the FY2020 10-K, after a change in pension accounting; Q4 2017 release)",
+   "pe_window_start": null,
+   "prev_fy_op_margin": 10.04,
+   "prev_fy_op_margin_note": "operating earnings $4,245M / net sales $42,272M (FY2023 10-K)",
+   "prev_fy_pretax_margin": 9.42,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $3,984M / net sales $42,272M (FY2023 10-K)",
+   "prev_fy_sales_growth": 7.3,
+   "prev_fy_backlog_pct": 2.7,
+   "prev_fy_op_growth": 0.8,
+   "tax_rate": 0.1679,
+   "tax_note": "provision for income taxes $669M / earnings before income taxes $3,984M (FY2023 10-K)",
+   "cash_b": 1.913,
+   "cash_label": "FY23",
+   "cash_words": "cash and equivalents",
+   "ocf_b": 4.71,
+   "cash_return_text": "common stock purchased $434M in 2023 (FY2023 10-K)",
+   "key_head": "The 10-K names politics, changed\n  priorities and threats to national security as what\n  moves defense spending; ",
+   "litigation": "a class action of October\n  2023 on the pay of naval architects has no amount the\n  company can estimate (FY2023 10-K).",
+   "business_line": "business aviation, shipbuilding, combat vehicles and munitions, technology products and services",
+   "groups": [
+    [
+     "Aerospace",
+     8.621,
+     0.6
+    ],
+    [
+     "Marine Systems",
+     12.461,
+     12.9
+    ],
+    [
+     "Combat Systems",
+     8.268,
+     13.1
+    ],
+    [
+     "Technologies",
+     12.922,
+     3.4
+    ]
+   ],
+   "groups_basis": "FY23 net sales by segment (FY2023 10-K)",
+   "theme_reads": {
+    "CLOUD": "the Technologies segment’s services go mostly to government agencies, and the FY2023 10-K names the cloud six times, as a service General Dynamics itself sells",
+    "ECOMMERCE": "not named in the FY2023 10-K",
+    "STREAMING": "not named in the FY2023 10-K",
+    "ENERGY_TRANSITION": "the FY2023 10-K names climate rules among its risks, as a source of cost (‘Global climate change could negatively affect our business’), and its jet services sell sustainable aviation fuel and carbon offsets; the group holds no oil, gas or coal reserves",
+    "EV": "not named in the FY2023 10-K",
+    "CRYPTO": "not named in the FY2023 10-K",
+    "GENAI": "IT services, which the scope names, are 20% of 2023 net sales; the FY2023 10-K names artificial intelligence seven times, always as something the group applies or sells (‘We apply AI to expand the human capacity to make better decisions and implement smarter actions as we automate, secure and enhance our customers’ operations’), never as a substitute for its services",
+    "GLP1": "not named in the FY2023 10-K"
+   }
+  },
+  {
+   "published": "2025-02-07",
+   "doc": "FY2024 10-K",
+   "sources": [
+    "GD151",
+    "GD100",
+    "GD115",
+    "GD122",
+    "GD129",
+    "GD136",
+    "GD143"
+   ],
+   "company": "General Dynamics Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY24",
+   "kind": "DURABLE",
+   "why": "'Levels of U.S. defense spending may be impacted by numerous factors, such as the domestic political environment, changes in national and international priorities, and threats to national security' (FY2024 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); 'Approximately 70% of our consolidated revenue was from the U.S. government' (Item 1A)",
+   "eps_normalized": {
+    "2015": 9.29,
+    "2016": 8.64,
+    "2017": 9.95,
+    "2018": 11.22,
+    "2019": 11.98,
+    "2020": 11.0,
+    "2021": 11.55,
+    "2022": 12.19,
+    "2023": 12.02,
+    "2024": 13.63
+   },
+   "revenue_usd_b": {
+    "2015": 31.781,
+    "2016": 30.561,
+    "2017": 30.973,
+    "2018": 36.193,
+    "2019": 39.35,
+    "2020": 37.925,
+    "2021": 38.469,
+    "2022": 39.407,
+    "2023": 42.272,
+    "2024": 47.716
+   },
+   "diluted_shares_m": {
+    "2015": 326.7,
+    "2016": 310.4,
+    "2017": 304.6,
+    "2018": 299.2,
+    "2019": 290.8,
+    "2020": 287.9,
+    "2021": 282.0,
+    "2022": 278.2,
+    "2023": 275.7,
+    "2024": 277.5
+   },
+   "eps_detail": {
+    "2015": {
+     "figure": 9.29,
+     "printed": 9.29,
+     "source": "GD115",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2016": {
+     "figure": 8.64,
+     "printed": 8.64,
+     "source": "GD122",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2017": {
+     "figure": 9.95,
+     "printed": 9.95,
+     "source": "GD100",
+     "divided_by": 1,
+     "basis": "the company's, before the one-time charge from tax reform",
+     "reported": 9.77,
+     "reported_source": "GD122"
+    },
+    "2018": {
+     "figure": 11.22,
+     "printed": 11.22,
+     "source": "GD122",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2019": {
+     "figure": 11.98,
+     "printed": 11.98,
+     "source": "GD129",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2020": {
+     "figure": 11.0,
+     "printed": 11.0,
+     "source": "GD136",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2021": {
+     "figure": 11.55,
+     "printed": 11.55,
+     "source": "GD143",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2022": {
+     "figure": 12.19,
+     "printed": 12.19,
+     "source": "GD151",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2023": {
+     "figure": 12.02,
+     "printed": 12.02,
+     "source": "GD151",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2024": {
+     "figure": 13.63,
+     "printed": 13.63,
+     "source": "GD151",
+     "divided_by": 1,
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2015": {
+     "printed_m": 326.7,
+     "source": "GD115",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 310.4,
+     "source": "GD122",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 304.6,
+     "source": "GD122",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 299.2,
+     "source": "GD122",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 290.8,
+     "source": "GD129",
+     "times": 1
+    },
+    "2020": {
+     "printed_m": 287.9,
+     "source": "GD136",
+     "times": 1
+    },
+    "2021": {
+     "printed_m": 282.0,
+     "source": "GD143",
+     "times": 1
+    },
+    "2022": {
+     "printed_m": 278.2,
+     "source": "GD151",
+     "times": 1
+    },
+    "2023": {
+     "printed_m": 275.7,
+     "source": "GD151",
+     "times": 1
+    },
+    "2024": {
+     "printed_m": 277.5,
+     "source": "GD151",
+     "times": 1
+    }
+   },
+   "revenue_sources": {
+    "2015": "GD115",
+    "2016": "GD122",
+    "2017": "GD122",
+    "2018": "GD122",
+    "2019": "GD129",
+    "2020": "GD136",
+    "2021": "GD143",
+    "2022": "GD151",
+    "2023": "GD151",
+    "2024": "GD151"
+   },
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; 2015 and 2016 on the revenue standard adopted on January 1, 2017 ($9.08 and $9.87 as first reported); 2017 $9.95 before the one-time charge from tax reform ($9.77 as reported in the FY2020 10-K, after a change in pension accounting; Q4 2017 release)",
+   "pe_window_start": null,
+   "prev_fy_op_margin": 10.05,
+   "prev_fy_op_margin_note": "operating earnings $4,796M / net sales $47,716M (FY2024 10-K)",
+   "prev_fy_pretax_margin": 9.51,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $4,540M / net sales $47,716M (FY2024 10-K)",
+   "prev_fy_sales_growth": 12.9,
+   "prev_fy_backlog_pct": -3.2,
+   "prev_fy_op_growth": 13.0,
+   "tax_rate": 0.167,
+   "tax_note": "provision for income taxes $758M / earnings before income taxes $4,540M (FY2024 10-K)",
+   "cash_b": 1.697,
+   "cash_label": "FY24",
+   "cash_words": "cash and equivalents",
+   "ocf_b": 4.112,
+   "cash_return_text": "common stock purchased $1,501M in 2024 (FY2024 10-K)",
+   "key_head": "The 10-K names politics, changed\n  priorities and threats to national security as what\n  moves defense spending; ",
+   "litigation": "a class action of October\n  2023 on the pay of naval architects, dismissed in April\n  2024, is on appeal (FY2024 10-K).",
+   "business_line": "business aviation, shipbuilding, combat vehicles and munitions, technology products and services",
+   "groups": [
+    [
+     "Aerospace",
+     11.249,
+     30.5
+    ],
+    [
+     "Marine Systems",
+     14.343,
+     15.1
+    ],
+    [
+     "Combat Systems",
+     8.997,
+     8.8
+    ],
+    [
+     "Technologies",
+     13.127,
+     1.6
+    ]
+   ],
+   "groups_basis": "FY24 net sales by segment (FY2024 10-K)",
+   "theme_reads": {
+    "CLOUD": "the Technologies segment’s services go mostly to government agencies, and the FY2024 10-K names the cloud six times, as a service General Dynamics itself sells",
+    "ECOMMERCE": "not named in the FY2024 10-K",
+    "STREAMING": "not named in the FY2024 10-K",
+    "ENERGY_TRANSITION": "the FY2024 10-K names climate rules among its risks, as a source of cost (‘Global climate change could negatively affect our business’), and its jet services sell sustainable aviation fuel and carbon offsets; the group holds no oil, gas or coal reserves",
+    "EV": "not named in the FY2024 10-K",
+    "CRYPTO": "not named in the FY2024 10-K",
+    "GENAI": "IT services, which the scope names, are 18% of 2024 net sales; the FY2024 10-K names artificial intelligence five times, always as something the group applies or sells (‘We are utilizing AI/ML technologies to improve decision making’), never as a substitute for its services",
+    "GLP1": "not named in the FY2024 10-K"
+   }
+  },
+  {
+   "published": "2026-01-30",
+   "doc": "FY2025 10-K",
+   "sources": [
+    "GD158",
+    "GD100",
+    "GD122",
+    "GD129",
+    "GD136",
+    "GD143",
+    "GD151"
+   ],
+   "company": "General Dynamics Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY25",
+   "kind": "DURABLE",
+   "why": "'Levels of U.S. defense spending may be impacted by numerous factors, such as the domestic political environment, changes in national and international priorities, and threats to national security' (FY2025 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); 'Approximately 70% of our consolidated revenue was from the U.S. government' (Item 1A)",
+   "eps_normalized": {
+    "2016": 8.64,
+    "2017": 9.95,
+    "2018": 11.22,
+    "2019": 11.98,
+    "2020": 11.0,
+    "2021": 11.55,
+    "2022": 12.19,
+    "2023": 12.02,
+    "2024": 13.63,
+    "2025": 15.45
+   },
+   "revenue_usd_b": {
+    "2016": 30.561,
+    "2017": 30.973,
+    "2018": 36.193,
+    "2019": 39.35,
+    "2020": 37.925,
+    "2021": 38.469,
+    "2022": 39.407,
+    "2023": 42.272,
+    "2024": 47.716,
+    "2025": 52.55
+   },
+   "diluted_shares_m": {
+    "2016": 310.4,
+    "2017": 304.6,
+    "2018": 299.2,
+    "2019": 290.8,
+    "2020": 287.9,
+    "2021": 282.0,
+    "2022": 278.2,
+    "2023": 275.7,
+    "2024": 277.5,
+    "2025": 272.4
+   },
+   "eps_detail": {
+    "2016": {
+     "figure": 8.64,
+     "printed": 8.64,
+     "source": "GD122",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2017": {
+     "figure": 9.95,
+     "printed": 9.95,
+     "source": "GD100",
+     "divided_by": 1,
+     "basis": "the company's, before the one-time charge from tax reform",
+     "reported": 9.77,
+     "reported_source": "GD122"
+    },
+    "2018": {
+     "figure": 11.22,
+     "printed": 11.22,
+     "source": "GD122",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2019": {
+     "figure": 11.98,
+     "printed": 11.98,
+     "source": "GD129",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2020": {
+     "figure": 11.0,
+     "printed": 11.0,
+     "source": "GD136",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2021": {
+     "figure": 11.55,
+     "printed": 11.55,
+     "source": "GD143",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2022": {
+     "figure": 12.19,
+     "printed": 12.19,
+     "source": "GD151",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2023": {
+     "figure": 12.02,
+     "printed": 12.02,
+     "source": "GD158",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2024": {
+     "figure": 13.63,
+     "printed": 13.63,
+     "source": "GD158",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2025": {
+     "figure": 15.45,
+     "printed": 15.45,
+     "source": "GD158",
+     "divided_by": 1,
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2016": {
+     "printed_m": 310.4,
+     "source": "GD122",
+     "times": 1
+    },
+    "2017": {
+     "printed_m": 304.6,
+     "source": "GD122",
+     "times": 1
+    },
+    "2018": {
+     "printed_m": 299.2,
+     "source": "GD122",
+     "times": 1
+    },
+    "2019": {
+     "printed_m": 290.8,
+     "source": "GD129",
+     "times": 1
+    },
+    "2020": {
+     "printed_m": 287.9,
+     "source": "GD136",
+     "times": 1
+    },
+    "2021": {
+     "printed_m": 282.0,
+     "source": "GD143",
+     "times": 1
+    },
+    "2022": {
+     "printed_m": 278.2,
+     "source": "GD151",
+     "times": 1
+    },
+    "2023": {
+     "printed_m": 275.7,
+     "source": "GD158",
+     "times": 1
+    },
+    "2024": {
+     "printed_m": 277.5,
+     "source": "GD158",
+     "times": 1
+    },
+    "2025": {
+     "printed_m": 272.4,
+     "source": "GD158",
+     "times": 1
+    }
+   },
+   "revenue_sources": {
+    "2016": "GD122",
+    "2017": "GD122",
+    "2018": "GD122",
+    "2019": "GD129",
+    "2020": "GD136",
+    "2021": "GD143",
+    "2022": "GD151",
+    "2023": "GD158",
+    "2024": "GD158",
+    "2025": "GD158"
+   },
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; 2016 on the revenue standard adopted on January 1, 2017 ($9.87 as first reported); 2017 $9.95 before the one-time charge from tax reform ($9.77 as reported in the FY2020 10-K, after a change in pension accounting; Q4 2017 release)",
+   "pe_window_start": null,
+   "prev_fy_op_margin": 10.19,
+   "prev_fy_op_margin_note": "operating earnings $5,356M / net sales $52,550M (FY2025 10-K)",
+   "prev_fy_pretax_margin": 9.71,
+   "prev_fy_pretax_margin_note": "earnings before income taxes $5,103M / net sales $52,550M (FY2025 10-K)",
+   "prev_fy_sales_growth": 10.1,
+   "prev_fy_backlog_pct": 30.3,
+   "prev_fy_op_growth": 11.7,
+   "tax_rate": 0.175,
+   "tax_note": "provision for income taxes $893M / earnings before income taxes $5,103M (FY2025 10-K)",
+   "cash_b": 2.333,
+   "cash_label": "FY25",
+   "cash_words": "cash and equivalents",
+   "ocf_b": 5.12,
+   "cash_return_text": "common stock purchased $637M in 2025 (FY2025 10-K)",
+   "key_head": "The 10-K names politics, changed\n  priorities and threats to national security as what\n  moves defense spending; ",
+   "litigation": "a class action of October\n  2023 on the pay of naval architects, first dismissed, was\n  revived on appeal in May 2025 (FY2025 10-K).",
+   "business_line": "business aviation, shipbuilding, combat vehicles and munitions, technology products and services",
+   "groups": [
+    [
+     "Aerospace",
+     13.11,
+     16.5
+    ],
+    [
+     "Marine Systems",
+     16.723,
+     16.6
+    ],
+    [
+     "Combat Systems",
+     9.246,
+     2.8
+    ],
+    [
+     "Technologies",
+     13.471,
+     2.6
+    ]
+   ],
+   "groups_basis": "FY25 net sales by segment (FY2025 10-K)",
+   "theme_reads": {
+    "CLOUD": "the Technologies segment’s services go mostly to government agencies, and the FY2025 10-K names the cloud four times, as a service General Dynamics itself sells",
+    "ECOMMERCE": "not named in the FY2025 10-K",
+    "STREAMING": "not named in the FY2025 10-K",
+    "ENERGY_TRANSITION": "the FY2025 10-K names climate rules among its risks, as a source of cost (‘Global climate change could negatively affect our business’), and its jet services sell sustainable aviation fuel and carbon offsets; the group holds no oil, gas or coal reserves",
+    "EV": "not named in the FY2025 10-K",
+    "CRYPTO": "not named in the FY2025 10-K",
+    "GENAI": "IT services, which the scope names, are 17% of 2025 net sales; the FY2025 10-K names artificial intelligence five times, always as something the group applies or sells (‘We are utilizing AI/ML technologies to improve decision making’), never as a substitute for its services",
+    "GLP1": "not named in the FY2025 10-K"
+   }
   }
  ],
  "prints": [
@@ -7097,6 +8578,911 @@
    "next_print": "Q4 2021 print (late January)",
    "cash_return_text": "common stock purchased $1,491M and dividends $983M in the first nine months (Q3 2021 release)",
    "note": "year-ago operating earnings as this release prints them, after the change in pension accounting of the fourth quarter of 2020"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-01-26",
+   "source": "GD128",
+   "release": "Jan 26",
+   "release_time": "before the open on Jan 26: 8-K accepted 07:54 ET",
+   "raw": {
+    "rev_m": 10292.0,
+    "rev_prior_m": 10481.0,
+    "op_m": 1186.0,
+    "op_prior_m": 1293.0,
+    "backlog_m": 87594.0,
+    "backlog_prior_m": 89489.0,
+    "diluted_shares_m": 280.6,
+    "deliveries": 39,
+    "deliveries_prior": 40,
+    "aero_backlog_m": 16293.0,
+    "aero_backlog_prior_m": 11626.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 10.292,
+   "sales_pct": -1.8,
+   "backlog_pct": -2.1,
+   "op_pct": -8.3,
+   "op_margin": 11.52,
+   "op_margin_bp": -81.3,
+   "eps_q": 3.39,
+   "eps_q_prior": 3.49,
+   "eps_pct": -2.9,
+   "diluted_shares_m": 280.6,
+   "next_print": "Q1 2022 print (late April)",
+   "cash_return_text": "common stock purchased $1,828M and dividends $1,315M in the year (Q4 2021 release)",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 11.55,
+    "eps_reported": 11.55,
+    "revenue_usd_b": 38.469,
+    "diluted_shares_m": 282.0,
+    "normalization_note": "2021 $11.55 (Q4 2021 release)",
+    "op_margin": 10.82,
+    "pretax_margin": 10.07,
+    "pretax_margin_note": "earnings before income taxes $3,873M / net sales $38,469M (Q4 2021 release)",
+    "sales_growth": 1.4,
+    "backlog_pct": -2.1,
+    "op_growth": 0.7,
+    "tax_rate": 0.159,
+    "tax_note": "provision for income taxes $616M / earnings before income taxes $3,873M",
+    "groups": [
+     [
+      "Aerospace",
+      8.135,
+      0.7
+     ],
+     [
+      "Marine Systems",
+      10.526,
+      5.5
+     ],
+     [
+      "Combat Systems",
+      7.351,
+      1.8
+     ],
+     [
+      "Technologies",
+      12.457,
+      -1.5
+     ]
+    ],
+    "groups_basis": "FY21 net sales by segment (Q4 2021 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-27",
+   "source": "GD130",
+   "release": "Apr 27",
+   "release_time": "before the open on Apr 27: 8-K accepted 07:52 ET",
+   "raw": {
+    "rev_m": 9392.0,
+    "rev_prior_m": 9389.0,
+    "op_m": 908.0,
+    "op_prior_m": 938.0,
+    "backlog_m": 87234.0,
+    "backlog_prior_m": 89581.0,
+    "diluted_shares_m": 279.9,
+    "deliveries": 25,
+    "deliveries_prior": 28,
+    "aero_backlog_m": 17615.0,
+    "aero_backlog_prior_m": 11929.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 9.392,
+   "sales_pct": 0.0,
+   "backlog_pct": -2.6,
+   "op_pct": -3.2,
+   "op_margin": 9.67,
+   "op_margin_bp": -32.3,
+   "eps_q": 2.61,
+   "eps_q_prior": 2.48,
+   "eps_pct": 5.2,
+   "diluted_shares_m": 279.9,
+   "next_print": "Q2 2022 print (late July)",
+   "cash_return_text": "common stock purchased $294M and dividends $330M in the first quarter (Q1 2022 release)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-07-27",
+   "source": "GD132",
+   "release": "Jul 27",
+   "release_time": "before the open on Jul 27: 8-K accepted 07:42 ET",
+   "raw": {
+    "rev_m": 9189.0,
+    "rev_prior_m": 9220.0,
+    "op_m": 978.0,
+    "op_prior_m": 959.0,
+    "backlog_m": 87630.0,
+    "backlog_prior_m": 89247.0,
+    "diluted_shares_m": 278.9,
+    "deliveries": 22,
+    "deliveries_prior": 21,
+    "aero_backlog_m": 18786.0,
+    "aero_backlog_prior_m": 13521.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 9.189,
+   "sales_pct": -0.3,
+   "backlog_pct": -1.8,
+   "op_pct": 2.0,
+   "op_margin": 10.64,
+   "op_margin_bp": 24.2,
+   "eps_q": 2.75,
+   "eps_q_prior": 2.61,
+   "eps_pct": 5.4,
+   "diluted_shares_m": 278.9,
+   "next_print": "Q3 2022 print (late October)",
+   "cash_return_text": "common stock purchased $1,094M and dividends $679M in the first half (Q2 2022 release)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-10-26",
+   "source": "GD134",
+   "release": "Oct 26",
+   "release_time": "before the open on Oct 26: 8-K accepted 07:58 ET",
+   "raw": {
+    "rev_m": 9975.0,
+    "rev_prior_m": 9568.0,
+    "op_m": 1098.0,
+    "op_prior_m": 1080.0,
+    "backlog_m": 88833.0,
+    "backlog_prior_m": 88098.0,
+    "diluted_shares_m": 276.4,
+    "deliveries": 35,
+    "deliveries_prior": 31,
+    "aero_backlog_m": 19052.0,
+    "aero_backlog_prior_m": 14690.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 9.975,
+   "sales_pct": 4.3,
+   "backlog_pct": 0.8,
+   "op_pct": 1.7,
+   "op_margin": 11.01,
+   "op_margin_bp": -28.0,
+   "eps_q": 3.26,
+   "eps_q_prior": 3.07,
+   "eps_pct": 6.2,
+   "diluted_shares_m": 276.4,
+   "next_print": "Q4 2022 print (late January)",
+   "cash_return_text": "common stock purchased $1,119M and dividends $1,024M in the first nine months (Q3 2022 release)",
+   "note": "the release: 'Our businesses delivered solid operating performance and cash flow even as they managed through the challenges of inflation and supply chain constraints'"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-01-25",
+   "source": "GD135",
+   "release": "Jan 25",
+   "release_time": "before the open on Jan 25: 8-K accepted 08:06 ET",
+   "raw": {
+    "rev_m": 10851.0,
+    "rev_prior_m": 10292.0,
+    "op_m": 1227.0,
+    "op_prior_m": 1186.0,
+    "backlog_m": 91137.0,
+    "backlog_prior_m": 87594.0,
+    "diluted_shares_m": 277.2,
+    "deliveries": 38,
+    "deliveries_prior": 39,
+    "aero_backlog_m": 19516.0,
+    "aero_backlog_prior_m": 16293.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 10.851,
+   "sales_pct": 5.4,
+   "backlog_pct": 4.0,
+   "op_pct": 3.5,
+   "op_margin": 11.31,
+   "op_margin_bp": -21.6,
+   "eps_q": 3.58,
+   "eps_q_prior": 3.39,
+   "eps_pct": 5.6,
+   "diluted_shares_m": 277.2,
+   "next_print": "Q1 2023 print (late April)",
+   "cash_return_text": "common stock purchased $1,229M and dividends $1,369M in the year (Q4 2022 release)",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 12.19,
+    "eps_reported": 12.19,
+    "revenue_usd_b": 39.407,
+    "diluted_shares_m": 278.2,
+    "normalization_note": "2022 $12.19 (Q4 2022 release)",
+    "op_margin": 10.69,
+    "pretax_margin": 10.24,
+    "pretax_margin_note": "earnings before income taxes $4,036M / net sales $39,407M (Q4 2022 release)",
+    "sales_growth": 2.4,
+    "backlog_pct": 4.0,
+    "op_growth": 1.2,
+    "tax_rate": 0.1601,
+    "tax_note": "provision for income taxes $646M / earnings before income taxes $4,036M",
+    "groups": [
+     [
+      "Aerospace",
+      8.567,
+      5.3
+     ],
+     [
+      "Marine Systems",
+      11.04,
+      4.9
+     ],
+     [
+      "Combat Systems",
+      7.308,
+      -0.6
+     ],
+     [
+      "Technologies",
+      12.492,
+      0.3
+     ]
+    ],
+    "groups_basis": "FY22 net sales by segment (Q4 2022 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-26",
+   "source": "GD137",
+   "release": "Apr 26",
+   "release_time": "before the open on Apr 26: 8-K accepted 07:59 ET",
+   "raw": {
+    "rev_m": 9881.0,
+    "rev_prior_m": 9392.0,
+    "op_m": 938.0,
+    "op_prior_m": 908.0,
+    "backlog_m": 89825.0,
+    "backlog_prior_m": 87234.0,
+    "diluted_shares_m": 276.6,
+    "deliveries": 21,
+    "deliveries_prior": 25,
+    "aero_backlog_m": 19337.0,
+    "aero_backlog_prior_m": 17615.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 9.881,
+   "sales_pct": 5.2,
+   "backlog_pct": 3.0,
+   "op_pct": 3.3,
+   "op_margin": 9.49,
+   "op_margin_bp": -17.5,
+   "eps_q": 2.64,
+   "eps_q_prior": 2.61,
+   "eps_pct": 1.1,
+   "diluted_shares_m": 276.6,
+   "next_print": "Q2 2023 print (late July)",
+   "cash_return_text": "common stock purchased $90M and dividends $345M in the first quarter (Q1 2023 release)",
+   "note": "the release: 'Our businesses delivered solid operating results despite persistent supply chain headwinds'"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-07-26",
+   "source": "GD139",
+   "release": "Jul 26",
+   "release_time": "before the open on Jul 26: 8-K accepted 08:00 ET",
+   "raw": {
+    "rev_m": 10152.0,
+    "rev_prior_m": 9189.0,
+    "op_m": 962.0,
+    "op_prior_m": 978.0,
+    "backlog_m": 91357.0,
+    "backlog_prior_m": 87630.0,
+    "diluted_shares_m": 275.1,
+    "deliveries": 24,
+    "deliveries_prior": 22,
+    "aero_backlog_m": 19497.0,
+    "aero_backlog_prior_m": 18786.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 10.152,
+   "sales_pct": 10.5,
+   "backlog_pct": 4.3,
+   "op_pct": -1.6,
+   "op_margin": 9.48,
+   "op_margin_bp": -116.7,
+   "eps_q": 2.7,
+   "eps_q_prior": 2.75,
+   "eps_pct": -1.8,
+   "diluted_shares_m": 275.1,
+   "next_print": "Q3 2023 print (late October)",
+   "cash_return_text": "common stock purchased $378M and dividends $705M in the first half (Q2 2023 release)",
+   "note": "the release: 'Our businesses demonstrated solid momentum despite continued supply chain headwinds in several units'"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-25",
+   "source": "GD141",
+   "release": "Oct 25",
+   "release_time": "before the open on Oct 25: 8-K accepted 08:00 ET",
+   "raw": {
+    "rev_m": 10571.0,
+    "rev_prior_m": 9975.0,
+    "op_m": 1057.0,
+    "op_prior_m": 1098.0,
+    "backlog_m": 95560.0,
+    "backlog_prior_m": 88833.0,
+    "diluted_shares_m": 274.7,
+    "deliveries": 27,
+    "deliveries_prior": 35,
+    "aero_backlog_m": 20059.0,
+    "aero_backlog_prior_m": 19052.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 10.571,
+   "sales_pct": 6.0,
+   "backlog_pct": 7.6,
+   "op_pct": -3.7,
+   "op_margin": 10.0,
+   "op_margin_bp": -100.8,
+   "eps_q": 3.04,
+   "eps_q_prior": 3.26,
+   "eps_pct": -6.7,
+   "diluted_shares_m": 274.7,
+   "next_print": "Q4 2023 print (late January)",
+   "cash_return_text": "common stock purchased $434M and dividends $1,068M in the first nine months (Q3 2023 release)"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-01-24",
+   "source": "GD142",
+   "release": "Jan 24",
+   "release_time": "before the open on Jan 24: 8-K accepted 07:59 ET",
+   "raw": {
+    "rev_m": 11668.0,
+    "rev_prior_m": 10851.0,
+    "op_m": 1288.0,
+    "op_prior_m": 1227.0,
+    "backlog_m": 93627.0,
+    "backlog_prior_m": 91137.0,
+    "diluted_shares_m": 275.9,
+    "deliveries": 39,
+    "deliveries_prior": 38,
+    "aero_backlog_m": 20454.0,
+    "aero_backlog_prior_m": 19516.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 11.668,
+   "sales_pct": 7.5,
+   "backlog_pct": 2.7,
+   "op_pct": 5.0,
+   "op_margin": 11.04,
+   "op_margin_bp": -26.9,
+   "eps_q": 3.64,
+   "eps_q_prior": 3.58,
+   "eps_pct": 1.7,
+   "diluted_shares_m": 275.9,
+   "next_print": "Q1 2024 print (late April)",
+   "cash_return_text": "common stock purchased $434M and dividends $1,428M in the year (Q4 2023 release)",
+   "note": "the release calls Aerospace 'well positioned for a surge in deliveries upon FAA certification' of a new jet",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 12.02,
+    "eps_reported": 12.02,
+    "revenue_usd_b": 42.272,
+    "diluted_shares_m": 275.7,
+    "normalization_note": "2023 $12.02 (Q4 2023 release)",
+    "op_margin": 10.04,
+    "pretax_margin": 9.42,
+    "pretax_margin_note": "earnings before income taxes $3,984M / net sales $42,272M (Q4 2023 release)",
+    "sales_growth": 7.3,
+    "backlog_pct": 2.7,
+    "op_growth": 0.8,
+    "tax_rate": 0.1679,
+    "tax_note": "provision for income taxes $669M / earnings before income taxes $3,984M",
+    "groups": [
+     [
+      "Aerospace",
+      8.621,
+      0.6
+     ],
+     [
+      "Marine Systems",
+      12.461,
+      12.9
+     ],
+     [
+      "Combat Systems",
+      8.268,
+      13.1
+     ],
+     [
+      "Technologies",
+      12.922,
+      3.4
+     ]
+    ],
+    "groups_basis": "FY23 net sales by segment (Q4 2023 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-04-24",
+   "source": "GD144",
+   "release": "Apr 24",
+   "release_time": "before the open on Apr 24: 8-K accepted 08:05 ET",
+   "raw": {
+    "rev_m": 10731.0,
+    "rev_prior_m": 9881.0,
+    "op_m": 1036.0,
+    "op_prior_m": 938.0,
+    "backlog_m": 93734.0,
+    "backlog_prior_m": 89825.0,
+    "diluted_shares_m": 277.0,
+    "deliveries": 24,
+    "deliveries_prior": 21,
+    "aero_backlog_m": 20545.0,
+    "aero_backlog_prior_m": 19337.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 10.731,
+   "sales_pct": 8.6,
+   "backlog_pct": 4.4,
+   "op_pct": 10.4,
+   "op_margin": 9.65,
+   "op_margin_bp": 16.1,
+   "eps_q": 2.88,
+   "eps_q_prior": 2.64,
+   "eps_pct": 9.1,
+   "diluted_shares_m": 277.0,
+   "next_print": "Q2 2024 print (late July)",
+   "cash_return_text": "common stock purchased $105M and dividends $361M in the first quarter (Q1 2024 release)",
+   "note": "the release says that the recent certification of a new jet 'has enabled us to begin customer deliveries'"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-24",
+   "source": "GD146",
+   "release": "Jul 24",
+   "release_time": "before the open on Jul 24: 8-K accepted 08:11 ET",
+   "raw": {
+    "rev_m": 11976.0,
+    "rev_prior_m": 10152.0,
+    "op_m": 1156.0,
+    "op_prior_m": 962.0,
+    "backlog_m": 91301.0,
+    "backlog_prior_m": 91357.0,
+    "diluted_shares_m": 277.7,
+    "deliveries": 37,
+    "deliveries_prior": 24,
+    "aero_backlog_m": 20037.0,
+    "aero_backlog_prior_m": 19497.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 11.976,
+   "sales_pct": 18.0,
+   "backlog_pct": -0.1,
+   "op_pct": 20.2,
+   "op_margin": 9.65,
+   "op_margin_bp": 17.7,
+   "eps_q": 3.26,
+   "eps_q_prior": 2.7,
+   "eps_pct": 20.7,
+   "diluted_shares_m": 277.7,
+   "next_print": "Q3 2024 print (late October)",
+   "cash_return_text": "common stock purchased $139M and dividends $750M in the first half (Q2 2024 release)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-23",
+   "source": "GD148",
+   "release": "Oct 23",
+   "release_time": "before the open on Oct 23: 8-K accepted 08:01 ET",
+   "raw": {
+    "rev_m": 11671.0,
+    "rev_prior_m": 10571.0,
+    "op_m": 1181.0,
+    "op_prior_m": 1057.0,
+    "backlog_m": 92634.0,
+    "backlog_prior_m": 95560.0,
+    "diluted_shares_m": 277.9,
+    "deliveries": 28,
+    "deliveries_prior": 27,
+    "aero_backlog_m": 19796.0,
+    "aero_backlog_prior_m": 20059.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 11.671,
+   "sales_pct": 10.4,
+   "backlog_pct": -3.1,
+   "op_pct": 11.7,
+   "op_margin": 10.12,
+   "op_margin_bp": 12.0,
+   "eps_q": 3.35,
+   "eps_q_prior": 3.04,
+   "eps_pct": 10.2,
+   "diluted_shares_m": 277.9,
+   "next_print": "Q4 2024 print (late January)",
+   "cash_return_text": "common stock purchased $183M and dividends $1,140M in the first nine months (Q3 2024 release)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-01-29",
+   "source": "GD150",
+   "release": "Jan 29",
+   "release_time": "before the open on Jan 29: 8-K accepted 07:56 ET",
+   "raw": {
+    "rev_m": 13338.0,
+    "rev_prior_m": 11668.0,
+    "op_m": 1423.0,
+    "op_prior_m": 1288.0,
+    "backlog_m": 90597.0,
+    "backlog_prior_m": 93627.0,
+    "diluted_shares_m": 276.9,
+    "deliveries": 47,
+    "deliveries_prior": 39,
+    "aero_backlog_m": 19693.0,
+    "aero_backlog_prior_m": 20454.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 13.338,
+   "sales_pct": 14.3,
+   "backlog_pct": -3.2,
+   "op_pct": 10.5,
+   "op_margin": 10.67,
+   "op_margin_bp": -37.0,
+   "eps_q": 4.15,
+   "eps_q_prior": 3.64,
+   "eps_pct": 14.0,
+   "diluted_shares_m": 276.9,
+   "next_print": "Q1 2025 print (late April)",
+   "cash_return_text": "common stock purchased $1,501M and dividends $1,529M in the year (Q4 2024 release)",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 13.63,
+    "eps_reported": 13.63,
+    "revenue_usd_b": 47.716,
+    "diluted_shares_m": 277.5,
+    "normalization_note": "2024 $13.63 (Q4 2024 release)",
+    "op_margin": 10.05,
+    "pretax_margin": 9.51,
+    "pretax_margin_note": "earnings before income taxes $4,540M / net sales $47,716M (Q4 2024 release)",
+    "sales_growth": 12.9,
+    "backlog_pct": -3.2,
+    "op_growth": 13.0,
+    "tax_rate": 0.167,
+    "tax_note": "provision for income taxes $758M / earnings before income taxes $4,540M",
+    "groups": [
+     [
+      "Aerospace",
+      11.249,
+      30.5
+     ],
+     [
+      "Marine Systems",
+      14.343,
+      15.1
+     ],
+     [
+      "Combat Systems",
+      8.997,
+      8.8
+     ],
+     [
+      "Technologies",
+      13.127,
+      1.6
+     ]
+    ],
+    "groups_basis": "FY24 net sales by segment (Q4 2024 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-04-23",
+   "source": "GD152",
+   "release": "Apr 23",
+   "release_time": "before the open on Apr 23: 8-K accepted 07:50 ET",
+   "raw": {
+    "rev_m": 12223.0,
+    "rev_prior_m": 10731.0,
+    "op_m": 1268.0,
+    "op_prior_m": 1036.0,
+    "backlog_m": 88657.0,
+    "backlog_prior_m": 93734.0,
+    "diluted_shares_m": 271.7,
+    "deliveries": 36,
+    "deliveries_prior": 24,
+    "aero_backlog_m": 18999.0,
+    "aero_backlog_prior_m": 20545.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 12.223,
+   "sales_pct": 13.9,
+   "backlog_pct": -5.4,
+   "op_pct": 22.4,
+   "op_margin": 10.37,
+   "op_margin_bp": 72.0,
+   "eps_q": 3.66,
+   "eps_q_prior": 2.88,
+   "eps_pct": 27.1,
+   "diluted_shares_m": 271.7,
+   "next_print": "Q2 2025 print (late July)",
+   "cash_return_text": "common stock purchased $600M and dividends $383M in the first quarter (Q1 2025 release)"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-07-23",
+   "source": "GD153",
+   "release": "Jul 23",
+   "release_time": "before the open on Jul 23: 8-K accepted 07:53 ET",
+   "raw": {
+    "rev_m": 13041.0,
+    "rev_prior_m": 11976.0,
+    "op_m": 1305.0,
+    "op_prior_m": 1156.0,
+    "backlog_m": 103682.0,
+    "backlog_prior_m": 91301.0,
+    "diluted_shares_m": 270.9,
+    "deliveries": 38,
+    "deliveries_prior": 37,
+    "aero_backlog_m": 19903.0,
+    "aero_backlog_prior_m": 20037.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 13.041,
+   "sales_pct": 8.9,
+   "backlog_pct": 13.6,
+   "op_pct": 12.9,
+   "op_margin": 10.01,
+   "op_margin_bp": 35.4,
+   "eps_q": 3.74,
+   "eps_q_prior": 3.26,
+   "eps_pct": 14.7,
+   "diluted_shares_m": 270.9,
+   "next_print": "Q3 2025 print (late October)",
+   "cash_return_text": "common stock purchased $600M and dividends $785M in the first half (Q2 2025 release)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-10-24",
+   "source": "GD155",
+   "release": "Oct 24",
+   "release_time": "before the open on Oct 24: 8-K accepted 07:50 ET",
+   "raw": {
+    "rev_m": 12907.0,
+    "rev_prior_m": 11671.0,
+    "op_m": 1331.0,
+    "op_prior_m": 1181.0,
+    "backlog_m": 109857.0,
+    "backlog_prior_m": 92634.0,
+    "diluted_shares_m": 272.6,
+    "deliveries": 39,
+    "deliveries_prior": 28,
+    "aero_backlog_m": 20607.0,
+    "aero_backlog_prior_m": 19796.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 12.907,
+   "sales_pct": 10.6,
+   "backlog_pct": 18.6,
+   "op_pct": 12.7,
+   "op_margin": 10.31,
+   "op_margin_bp": 19.3,
+   "eps_q": 3.88,
+   "eps_q_prior": 3.35,
+   "eps_pct": 15.8,
+   "diluted_shares_m": 272.6,
+   "next_print": "Q4 2025 print (late January)",
+   "cash_return_text": "common stock purchased $600M and dividends $1,188M in the first nine months (Q3 2025 release)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-01-28",
+   "source": "GD157",
+   "release": "Jan 28",
+   "release_time": "before the open on Jan 28: 8-K accepted 07:59 ET",
+   "raw": {
+    "rev_m": 14379.0,
+    "rev_prior_m": 13338.0,
+    "op_m": 1452.0,
+    "op_prior_m": 1423.0,
+    "backlog_m": 118046.0,
+    "backlog_prior_m": 90597.0,
+    "diluted_shares_m": 273.9,
+    "deliveries": 45,
+    "deliveries_prior": 47,
+    "aero_backlog_m": 21828.0,
+    "aero_backlog_prior_m": 19693.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 14.379,
+   "sales_pct": 7.8,
+   "backlog_pct": 30.3,
+   "op_pct": 2.0,
+   "op_margin": 10.1,
+   "op_margin_bp": -57.1,
+   "eps_q": 4.17,
+   "eps_q_prior": 4.15,
+   "eps_pct": 0.5,
+   "diluted_shares_m": 273.9,
+   "next_print": "Q1 2026 print (late April)",
+   "cash_return_text": "common stock purchased $637M and dividends $1,593M in the year (Q4 2025 release)",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 15.45,
+    "eps_reported": 15.45,
+    "revenue_usd_b": 52.55,
+    "diluted_shares_m": 272.4,
+    "normalization_note": "2025 $15.45 (Q4 2025 release)",
+    "op_margin": 10.19,
+    "pretax_margin": 9.71,
+    "pretax_margin_note": "earnings before income taxes $5,103M / net sales $52,550M (Q4 2025 release)",
+    "sales_growth": 10.1,
+    "backlog_pct": 30.3,
+    "op_growth": 11.7,
+    "tax_rate": 0.175,
+    "tax_note": "provision for income taxes $893M / earnings before income taxes $5,103M",
+    "groups": [
+     [
+      "Aerospace",
+      13.11,
+      16.5
+     ],
+     [
+      "Marine Systems",
+      16.723,
+      16.6
+     ],
+     [
+      "Combat Systems",
+      9.246,
+      2.8
+     ],
+     [
+      "Technologies",
+      13.471,
+      2.6
+     ]
+    ],
+    "groups_basis": "FY25 net sales by segment (Q4 2025 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-04-29",
+   "source": "GD159",
+   "release": "Apr 29",
+   "release_time": "before the open on Apr 29: 8-K accepted 07:58 ET",
+   "raw": {
+    "rev_m": 13481.0,
+    "rev_prior_m": 12223.0,
+    "op_m": 1420.0,
+    "op_prior_m": 1268.0,
+    "backlog_m": 130840.0,
+    "backlog_prior_m": 88657.0,
+    "diluted_shares_m": 274.1,
+    "deliveries": 38,
+    "deliveries_prior": 36,
+    "aero_backlog_m": 22267.0,
+    "aero_backlog_prior_m": 18999.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 13.481,
+   "sales_pct": 10.3,
+   "backlog_pct": 47.6,
+   "op_pct": 12.0,
+   "op_margin": 10.53,
+   "op_margin_bp": 15.9,
+   "eps_q": 4.1,
+   "eps_q_prior": 3.66,
+   "eps_pct": 12.0,
+   "diluted_shares_m": 274.1,
+   "next_print": "Q2 2026 print (late July)",
+   "cash_return_text": "common stock purchased $217M and dividends $405M in the first quarter (Q1 2026 release)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-29",
+   "source": "GD161",
+   "release": "Jul 29",
+   "release_time": "before the open on Jul 29: 8-K accepted 08:01 ET",
+   "raw": {
+    "rev_m": 14094.0,
+    "rev_prior_m": 13041.0,
+    "op_m": 1460.0,
+    "op_prior_m": 1305.0,
+    "backlog_m": 136498.0,
+    "backlog_prior_m": 103682.0,
+    "diluted_shares_m": 273.5,
+    "deliveries": 41,
+    "deliveries_prior": 38,
+    "aero_backlog_m": 23977.0,
+    "aero_backlog_prior_m": 19903.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 14.094,
+   "sales_pct": 8.1,
+   "backlog_pct": 31.7,
+   "op_pct": 11.9,
+   "op_margin": 10.36,
+   "op_margin_bp": 35.2,
+   "eps_q": 4.24,
+   "eps_q_prior": 3.74,
+   "eps_pct": 13.4,
+   "diluted_shares_m": 273.5,
+   "next_print": "Q3 2026 print (late October)",
+   "cash_return_text": "common stock purchased $319M and dividends $834M in the first half (Q2 2026 release)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-10-30",
+   "source": "GD163",
+   "release": "Oct 30",
+   "release_time": "before the open on Oct 30: 8-K accepted 08:09 ET",
+   "raw": {
+    "rev_m": 14566.0,
+    "rev_prior_m": 12907.0,
+    "op_m": 1527.0,
+    "op_prior_m": 1331.0,
+    "backlog_m": 220339.0,
+    "backlog_prior_m": 109857.0,
+    "diluted_shares_m": 273.8,
+    "deliveries": 40,
+    "deliveries_prior": 39,
+    "aero_backlog_m": 25385.0,
+    "aero_backlog_prior_m": 20607.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 14.566,
+   "sales_pct": 12.9,
+   "backlog_pct": 100.6,
+   "op_pct": 14.7,
+   "op_margin": 10.48,
+   "op_margin_bp": 17.1,
+   "eps_q": 4.49,
+   "eps_q_prior": 3.88,
+   "eps_pct": 15.7,
+   "diluted_shares_m": 273.8,
+   "next_print": "Q4 2026 print (late January)",
+   "cash_return_text": "common stock purchased $604M and dividends $1,263M in the first nine months (Q3 2026 release)"
   }
  ],
  "guides": [
@@ -7330,6 +9716,38 @@
     9.75
    ],
    "eps_words": "The company is increasing its full-year EPS guidance from $9.50 - $9.55 to $9.70 - $9.75."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-04-29",
+   "source": "GD160",
+   "doc": "Q1 2026 10-Q",
+   "eps_guide": [
+    16.45,
+    16.55
+   ],
+   "eps_words": "We expect our full-year diluted earnings per share (EPS) to be between $16.45 and $16.55."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-10-30",
+   "source": "GD164",
+   "doc": "Q3 2026 10-Q",
+   "eps_guide": [
+    17.2,
+    17.3
+   ],
+   "eps_words": "Diluted earnings per share (EPS) of $17.20 to $17.30",
+   "rev_guide_usd_b": [
+    56.5,
+    56.8
+   ],
+   "rev_words": "Revenue between $56.5 billion and $56.8 billion and operating margin around 10.5%",
+   "op_margin_guide": [
+    10.5,
+    10.5
+   ],
+   "op_margin_words": "operating margin around 10.5%"
   }
  ],
  "group_guides": [
@@ -8280,6 +10698,222 @@
     "Combat Systems": "We expect the Combat Systems segment’s 2021 revenue to be about $7.4 billion",
     "Technologies": "We expect the Technologies segment’s 2021 revenue to be approximately $13 billion"
    }
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-09",
+   "source": "GD129",
+   "doc": "FY2021 10-K",
+   "words": {
+    "Aerospace": "about $8.4B",
+    "Marine Systems": "about $10.8B",
+    "Combat Systems": "$7.15-7.25B",
+    "Technologies": "$12.8-13B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2022 revenue to increase to approximately $8.4 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2022 revenue to be approximately $10.8 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2022 revenue to be between $7.15 and $7.25 billion",
+    "Technologies": "We expect the Technologies segment’s 2022 revenue to be between $12.8 and $13 billion"
+   }
+  },
+  {
+   "fy": 2022,
+   "published": "2022-07-27",
+   "source": "GD133",
+   "doc": "Q2 2022 10-Q",
+   "words": {
+    "Aerospace": "about $8.6B",
+    "Marine Systems": "about $10.8B",
+    "Combat Systems": "about $7.1B",
+    "Technologies": "about $12.9B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2022 revenue to increase to approximately $8.6 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2022 revenue to be approximately $10.8 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2022 revenue to be approximately $7.1 billion",
+    "Technologies": "We expect the Technologies segment’s 2022 revenue to be approximately $12.9 billion"
+   }
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-07",
+   "source": "GD136",
+   "doc": "FY2022 10-K",
+   "words": {
+    "Aerospace": "about $10.4B",
+    "Marine Systems": "about $10.9B",
+    "Combat Systems": "about $7.3B",
+    "Technologies": "$12.5-12.6B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2023 revenue to increase to approximately $10.4 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2023 revenue to remain steady at approximately $10.9 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2023 revenue to be approximately $7.3 billion",
+    "Technologies": "We expect the Technologies segment’s 2023 revenue to be between $12.5 and $12.6 billion"
+   }
+  },
+  {
+   "fy": 2023,
+   "published": "2023-07-26",
+   "source": "GD140",
+   "doc": "Q2 2023 10-Q",
+   "words": {
+    "Aerospace": "about $10.2B",
+    "Marine Systems": "about $11.8B",
+    "Combat Systems": "about $7.8B",
+    "Technologies": "about $12.7B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2023 revenue to be approximately $10.2 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2023 revenue to be approximately $11.8 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2023 revenue to be approximately $7.8 billion",
+    "Technologies": "We expect the Technologies segment’s 2023 revenue to be approximately $12.7 billion"
+   }
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-08",
+   "source": "GD143",
+   "doc": "FY2023 10-K",
+   "words": {
+    "Aerospace": "about $12B",
+    "Marine Systems": "$12.8-12.9B",
+    "Combat Systems": "about $8.5B",
+    "Technologies": "$13B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2024 revenue to increase to approximately $12 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2024 revenue to increase to approximately $12.8-12.9 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2024 revenue to increase to approximately $8.5 billion",
+    "Technologies": "We expect the Technologies segment’s 2024 revenue to increase to $13 billion"
+   }
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-24",
+   "source": "GD147",
+   "doc": "Q2 2024 10-Q",
+   "words": {
+    "Aerospace": "about $12.7B",
+    "Marine Systems": "$13.4-13.8B",
+    "Combat Systems": "about $8.7B",
+    "Technologies": "about $13B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2024 revenue to be approximately $12.7 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2024 revenue to be approximately $13.4-13.8 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2024 revenue to be approximately $8.7 billion",
+    "Technologies": "We expect the Technologies segment’s 2024 revenue to be approximately $13 billion"
+   }
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-23",
+   "source": "GD149",
+   "doc": "Q3 2024 10-Q",
+   "words": {
+    "Aerospace": "about $12.3B",
+    "Marine Systems": "about $13.9B",
+    "Combat Systems": "about $8.7B",
+    "Technologies": "about $13B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2024 revenue to be approximately $12.3 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2024 revenue to be approximately $13.9 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2024 revenue to be approximately $8.7 billion",
+    "Technologies": "We expect the Technologies segment’s 2024 revenue to be approximately $13 billion"
+   }
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-07",
+   "source": "GD151",
+   "doc": "FY2024 10-K",
+   "words": {
+    "Aerospace": "about $12.7B",
+    "Marine Systems": "about $15B",
+    "Combat Systems": "about $9.1B",
+    "Technologies": "about $13.5B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2025 revenue to increase to approximately $12.7 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2025 revenue to increase to approximately $15 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2025 revenue to increase to approximately $9.1 billion",
+    "Technologies": "We expect the Technologies segment’s 2025 revenue to increase to approximately $13.5 billion"
+   }
+  },
+  {
+   "fy": 2025,
+   "published": "2025-07-23",
+   "source": "GD154",
+   "doc": "Q2 2025 10-Q",
+   "words": {
+    "Aerospace": "about $12.9B",
+    "Marine Systems": "about $15.6B",
+    "Combat Systems": "about $9.2B",
+    "Technologies": "about $13.5B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2025 revenue to be approximately $12.9 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2025 revenue to be approximately $15.6 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2025 revenue to be approximately $9.2 billion",
+    "Technologies": "We expect the Technologies segment’s 2025 revenue to be approximately $13.5 billion"
+   }
+  },
+  {
+   "fy": 2025,
+   "published": "2025-10-24",
+   "source": "GD156",
+   "doc": "Q3 2025 10-Q",
+   "words": {
+    "Aerospace": "about $13.2B",
+    "Marine Systems": "about $16B",
+    "Combat Systems": "about $9.2B",
+    "Technologies": "about $13.5B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2025 revenue to be approximately $13.2 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2025 revenue to be approximately $16 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2025 revenue to be approximately $9.2 billion",
+    "Technologies": "We expect the Technologies segment’s 2025 revenue to be approximately $13.5 billion"
+   }
+  },
+  {
+   "fy": 2026,
+   "published": "2026-01-30",
+   "source": "GD158",
+   "doc": "FY2025 10-K",
+   "words": {
+    "Aerospace": "about $13.6B",
+    "Marine Systems": "$17.3-17.7B",
+    "Combat Systems": "$9.6-9.7B",
+    "Technologies": "about $13.8B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2026 revenue to increase to approximately $13.6 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2026 revenue to increase to $17.3-$17.7 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2026 revenue to increase to approximately $9.6-$9.7 billion",
+    "Technologies": "We expect the Technologies segment’s 2026 revenue to increase to approximately $13.8 billion"
+   }
+  },
+  {
+   "fy": 2026,
+   "published": "2026-07-29",
+   "source": "GD162",
+   "doc": "Q2 2026 10-Q",
+   "words": {
+    "Aerospace": "about $13.8B",
+    "Marine Systems": "about $18B",
+    "Combat Systems": "about $9.8B",
+    "Technologies": "about $14.1B"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace segment’s 2026 revenue to be approximately $13.8 billion",
+    "Marine Systems": "We expect the Marine Systems segment’s 2026 revenue to be approximately $18 billion",
+    "Combat Systems": "We expect the Combat Systems segment’s 2026 revenue to be approximately $9.8 billion",
+    "Technologies": "We expect the Technologies segment’s 2026 revenue to be approximately $14.1 billion"
+   }
   }
  ],
  "dividends": [
@@ -8394,6 +11028,41 @@
    "quarterly": 1.19,
    "note": "$1.19 quarterly, raised in March 2021 (Q1 2021 10-Q)",
    "quote": "On March 3, 2021, our board of directors declared an increased quarterly dividend of $1.19 per share, the 24th consecutive annual increase."
+  },
+  {
+   "published": "2022-04-27",
+   "source": "GD131",
+   "quarterly": 1.26,
+   "note": "$1.26 quarterly, raised in March 2022 (Q1 2022 10-Q)",
+   "quote": "On March 2, 2022, our board of directors declared an increased quarterly dividend of $1.26 per share, the 25th consecutive annual increase."
+  },
+  {
+   "published": "2023-04-26",
+   "source": "GD138",
+   "quarterly": 1.32,
+   "note": "$1.32 quarterly, raised in March 2023 (Q1 2023 10-Q)",
+   "quote": "On March 8, 2023, our board of directors (Board) declared an increased quarterly dividend of $1.32 per share, the 26th consecutive annual increase."
+  },
+  {
+   "published": "2024-04-24",
+   "source": "GD145",
+   "quarterly": 1.42,
+   "note": "$1.42 quarterly, raised in March 2024 (Q1 2024 10-Q)",
+   "quote": "On March 6, 2024, our board of directors (Board) declared an increased quarterly dividend of $1.42 per share, the 27th consecutive annual increase."
+  },
+  {
+   "published": "2025-04-23",
+   "source": "GD152",
+   "quarterly": 1.5,
+   "note": "$1.50 quarterly, raised in March 2025 (Q1 2025 release)",
+   "quote": "On March 5, the General Dynamics board declared a regular quarterly dividend of $1.50 per share, a 5.6% increase over last year’s dividend and the 28th consecutive annual increase."
+  },
+  {
+   "published": "2026-04-29",
+   "source": "GD160",
+   "quarterly": 1.59,
+   "note": "$1.59 quarterly, raised in March 2026 (Q1 2026 10-Q)",
+   "quote": "On March 9, 2026, our board of directors (Board) declared a quarterly dividend of $1.59 per share, the 29th consecutive annual increase."
   }
  ],
  "events": [],
@@ -8906,5 +11575,6 @@
  "price_basis": "Yahoo's GD series is on the share basis after the 2-for-1 split of 2006-03-27, its last by 2009-12-31, so on every date built the close is the price as traded; the per-share figures printed before it are halved. The quarterly high and low prices of the 10-Ks for 1996-2008 (160 comparisons) agree with it within 1.0%",
  "price_check_2010": "The quarterly high and low prices of the 10-Ks for 2009-2012 (56 comparisons) agree with Yahoo's within 0.1%",
  "price_check_2014": "The quarterly high and low prices of the 10-Ks for 2013-2016 (56 comparisons) agree with Yahoo's within 0.1%",
- "price_check_2018": "The quarterly high and low prices of the FY2017 10-K for 2016-2017 (16 comparisons) agree with Yahoo's within 0.1%; the 10-Ks print none after it. The 8 average prices the company paid for its shares in the fourth quarters of 2017, 2018 and 2020 lie inside Yahoo's range of the same days"
+ "price_check_2018": "The quarterly high and low prices of the FY2017 10-K for 2016-2017 (16 comparisons) agree with Yahoo's within 0.1%; the 10-Ks print none after it. The 8 average prices the company paid for its shares in the fourth quarters of 2017, 2018 and 2020 lie inside Yahoo's range of the same days",
+ "price_check_2022": "The 10-Ks print no quarterly high and low prices. The 8 average prices the company paid for its shares in the periods of the fourth quarters of 2021 to 2025 lie inside Yahoo's range of the same days"
 }

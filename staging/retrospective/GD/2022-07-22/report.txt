@@ -1,0 +1,154 @@
+
+════════════════════════════════════════════════════════════════════════
+  GD  ·  General Dynamics Corporation  ·  $216.76  ·  RETROSPECTIVE as of 2022-07-22
+  Signal: ✕ AVOID   Ratio B: 6.87x   Adj gap: -2.08  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2022-07-22; latest print Q1 2022 (Apr 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E net sales, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Business group               FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace                 $     8.1  $   8.1  $   8.5      +0.0      +0.4
+    +0.7% net sales in FY21
+  Marine Systems            $    10.5  $  10.5  $  11.0      +0.0      +0.5
+    +5.5% net sales in FY21
+  Combat Systems            $     7.4  $   7.4  $   7.7      +0.0      +0.3
+    +1.8% net sales in FY21
+  Technologies              $    12.5  $  12.5  $  13.1      +0.0      +0.6
+    -1.5% net sales in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    38.5  $  38.5  $  40.3      +0.0      +1.8
+  FY2022E = FY21 $38.47B × (1 + 0.0%: no FY22 revenue guide in numbers, Q1 2022 growth, applied to the year); split pro rata to FY21 net sales by segment (FY2021 10-K)
+  Q1 2022 (Apr 27): net sales $9.39B +0.0%; backlog -2.6%; operating earnings -3.2%;
+  operating margin 9.67% (-32.3bp); diluted EPS $2.61 vs $2.48 (+5.2%)
+  Total backlog $87.2B at the quarter's end against $89.6B a year earlier (-2.6%), aerospace $17.6B against $11.9B; 25 finished aircraft delivered against 28; operating earnings $908M against $938M
+  FY22: no EPS guide in numbers yet; no company-wide revenue guide; sales growth expected by group (FY2021 10-K, display only): Aerospace about $8.4B, Marine Systems about $10.8B, Combat Systems $7.15-7.25B, Technologies $12.8-13B
+
+  FY2022E EPS check:  $38.5B × 10.1% pre-tax × (1−15.9%) ÷ 0.280B  =  $11.65  (FY2022E: no EPS guide in numbers, FY21's $11.55 stands)
+  FY2024E BEAR check: $38.5B × 10.1% ÷ 0.265B  =  $12.28  (scenario $9.74)
+  FY2024E BULL check: $40.3B × 10.5% ÷ 0.265B  =  $13.37  (scenario $13.13)
+  Every 1pp of pre-tax margin ≈ $1.16 EPS ≈ $18/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Total backlog growth               -18.0%   ≥-7.0%    ≥3.0%   ≥44.0%     -2.6%  ◦ BASE  ██░░
+  Net sales growth                    +5.0%   ≥11.0%   ≥17.0%   ≥28.0%     +0.0%  ⚠ BEAR  █░░░
+  Operating earnings growth          -30.0%   ≥-7.0%   ≥17.0%   ≥67.0%     -3.2%  ◦ BASE  ██░░
+  Diluted EPS growth                 -19.0%   ≥-3.0%   ≥14.0%   ≥23.0%     +5.2%  ◦ BASE  ██░░
+  Operating margin change           -540.0bp  ≥-260.0bp  ≥30.0bp  ≥260.0bp   -32.3bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $217 + 15% hurdle)
+  SCA adjustment:    -0.03  ·  EPP-distance adj -0.10  →  Adj composite 1.67  →  Gap -2.08  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net sales +1.4%, total backlog -2.1%, operating earnings +0.7%; Q1 operating margin 9.67% (-32.3bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.8x FY22E vs a 15.5x 10-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY22 revenue guide in numbers, Q1 2022 growth +0% vs a 1.3% 9-yr median  (-0.13 × 20%  =  -0.026)
+    +  FY21 year-end cash and equivalents $1.603B, FY21 operating cash flow $4.271B, dividend $5.04 a year, common stock purchased $1,828M in 2021 (FY2021 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Total backlog growth                 -2.6%    -18.0%  -15.4%  Orders stop replacing sales
+  Net sales growth                     +0.0%     +5.0%   +5.0%  Program volume and deliveries slow
+  Operating earnings growth            -3.2%    -30.0%  -26.8%  Business-jet profits fall
+  Diluted EPS growth                   +5.2%    -19.0%  -24.2%  Interest and tax lines take the gains
+  Operating margin change            -32.3bp  -540.0bp  -507.7bp  Program margins slip, mix turns
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers defense or aircraft
+
+  Bear composite:  1.00  →  Bear scenario price: ~$137  (model)  /  $112 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: Backlog growth went from -2.1% (Q4 2021) to -2.6% (Q1 2022);
+  the bear case needs orders to stop replacing sales (net sales +0.0% now) while
+  program margins slip. The 10-K ties defense spending
+  to threats to national security; its statement of earnings has no
+  discontinued operations in 2019-2021 (FY2021 10-K).
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $11.55  (FY2022E: no EPS guide in numbers, FY21's $11.55 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2012 9.6x, 2013 9.2x, 2014 12.1x, 2015 14.1x, 2016 14.4x, 2017 17.6x, 2018 13.2x, 2019 12.8x, 2020 9.7x, 2021 12.6x, 2022 17.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $139/share
+  Current $217 vs Updated EPP $139:  +56%  ⚠ far above floor — large drawdown room
+  Bear $112 vs Updated EPP $139:  -19%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Total backlog growth                        -7.0       -4.4   BASE floor (vs -3 now)
+  Net sales growth                            11.0      +11.0   BASE floor (vs +0 now)
+  Operating earnings growth                   -7.0       -3.8   BASE floor (vs -3 now)
+  Diluted EPS growth                          -3.0       -8.2   BASE floor (vs +5 now)
+  Operating margin change                   -260.0     -227.7   BASE floor (vs -32 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $11.55 × (1+0.6%)² = $11.69
+  At 15x P/E (conservative):  $175/share
+  + Cumul. dividends (2yr):  +$10.38/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $175  (▼41 from $217)
+  Conservative total return:  -14% over 2yr  = -7%/yr
+
+  0.6% EPS growth is what is left once the premium multiple (18.8x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2024E EPS of $13.76,
+  i.e. 9.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $188.64  –  $254.99  (at 42th pct of range)
+  Annual dividend:      $5.04/share  (yield 2.3%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.56
+  1-sigma range (1yr):  $171  –  $262  ($217 ± 21%)
+  2-sigma range (1yr):  $125  –  $308
+  ────────────────────────────────────────────────────────────
+  Bear $112 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A defense and business-jet maker with a 0.6 beta: the stock is +15% off its November
+  low while Backlog growth went from -2.1% (Q4 2021) to -2.6% (Q1 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        9.74  11.5x  $    112    29.4%      1.2%   +28.2pp  EPS -8.2%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE       12.16  15.5x  $    188    52.7%      4.3%   +48.4pp  EPS +2.6%/yr (Q1 net sales + margin + buyback); P/E at its 10-yr median
+  BULL       13.13  17.7x  $    232    15.1%     15.0%    +0.1pp  EPS +6.6%/yr (FY12-FY21 CAGR); P/E holds its 75th pct
+  XBULL      15.26  19.8x  $    302     2.9%     79.5%   -76.6pp  EPS +15.0%/yr (best 2-yr run FY12-FY21); P/E at its 90th pct
+
+  Proxy EV (2yr): $176  /  Market EV: $284  /  Current: $217
+  Conservative EV (2yr, ④): $175 + $10.38 divs = $186 total value
+  Downside (→ Bear $112): 48.3%   Upside (→ Bull $232): 7.0%   Ratio B 6.87x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $217 the market needs $287 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 1.67: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       6.87x     +56%    -2.08  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.91x     +56%    -1.69  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +56%    -2.26  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.58x     +56%    -1.97  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         13.08x     +56%    -2.10  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             6.87x     +56%    -1.78  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 6.87x     +25%    -1.98  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    6.87x     +56%    -1.72  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2022 print (late July) — the next read on backlog (-2.6% now) and the outlook
+  (2) Operating margin — -32.3bp in Q1 2022: program execution and the business-jet mix, what must hold if volume does not
+  (3) A FY22 EPS guide in numbers — none yet
+  (4) Gulfstream orders and deliveries — aerospace backlog $17.6B at the end of Q1 2022
+  (5) Capital return at 19x — common stock purchased $294M and dividends $330M in the first quarter (Q1 2022 release): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $139  |  ADD below ~$160  |  TRIM above $232
+════════════════════════════════════════════════════════════════════════
+
