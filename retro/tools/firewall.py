@@ -10309,7 +10309,8 @@ try:
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "source", "fy_label")})
         v.update(fy_label="FY99", prev_fy_gross_margin=1.0, prev_fy_pretax_margin=-50.0, tax_rate=0.99, prev_fy_sales_growth=-60.0, prev_fy_cc_growth=-60.0,
                  cloud_note="PLANTED",     # (MDT 2010-2013) the 10-K's CLOUD reading
-                 theme_notes={k_: "PLANTED" for k_ in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}, key_tail="PLANTED",   # (MDT 2014-2021)
+                 theme_notes={k_: "PLANTED" for k_ in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI")}, key_tail="PLANTED",   # (MDT 2014-2026)
+                 glp1_note="PLANTED", glp1_acknowledged={"doc": "PLANTED", "quote": "PLANTED"},   # (MDT 2022-2026) the 10-K's GLP1 reading
                  dividend_annual=9.99, ocf_b=99.0, capex_b=99.0, fcf_b=99.0, groups=[["PLANTED", 1, -99]], pe_window_start="2099-01-01",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in [*v["diluted_shares_m"], "2099"]})
@@ -10318,6 +10319,10 @@ try:
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED", "fy": 2099})
         f["events"].append({"published": later, "source": last["source"], "kind": "PLANTED", "text": "PLANTED"})
         f["listings"].append({"published": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED", "quote": "PLANTED"})
+        last["line"] = "PLANTED"     # (MDT 2022-2026) a new name for the largest line, and a later state of every business sold or separated
+        for name in sorted({d["deal"] for d in f.get("deals", [])}):
+            f["deals"].append({"published": later, "source": last["source"], "deal": name, "kind": "completed", "quote": "PLANTED", "business_line_after": "PLANTED",
+                               "groups_note": "PLANTED"})
         f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED", "shares": "PLANTED", "quote": "PLANTED", "note": "PLANTED"})
     # </MDT firewall block>
     # <CVS firewall block>

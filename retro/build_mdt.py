@@ -22,8 +22,9 @@ Fiscal year n ends on the last Friday of April of year n (on 30 April to fiscal 
   - guided margin step: none (no margin guide), so the margin signal is the latest quarter's gross margin change;
   - dividend: the latest quarterly rate a filing states as declared, times four.
 A Q4 print's full-year actuals extend the history from the release until the 10-K. The kind is DURABLE: no Medtronic 10-K read calls the
-business cyclical (the MU, CAT and SYK rule). The builder refuses events and any live theme without a reading in the vintage until an
-encoding is decided. A release that recasts the last full year is a history vintage of its own day.
+business cyclical (the MU, CAT and SYK rule). GLP1 is in scope from 2023-08-08 (diabetes and cardiovascular devices) and on
+the watch list from the first 10-K that names such drugs as a risk (the PEP GLP1 rule); it and the states of businesses sold, bought or
+separated (deals) are words only. The builder refuses events and any live theme without a reading in the vintage until an encoding is decided. A release that recasts the last full year is a history vintage of its own day.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Output goes to staging/retrospective/MDT.
@@ -33,6 +34,7 @@ Usage
   python3 retro/build_mdt.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_mdt.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_mdt.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_mdt.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MDT/20*/ --no-index
 """
 import argparse
@@ -59,11 +61,16 @@ ENGINE_THRESHOLDS = {"cc": (-1, 7, 15, 24), "eps": (2, 9, 16, 23), "sales": (3, 
 RULE_T_KEYS = {"cc": (1, False), "eps": (1, False), "sales": (1, False), "gross_margin": (10, False), "crdm": (1, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "release", "raw", "sales_b", "sales_pct", "cc_pct",
               "crdm_pct", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows",
-              "next_print", "note", "fy_actual"}
+              "next_print", "note", "fy_actual", "line"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "eps_guide_note", "eps_quote", "eps_basis_quote", "rev_guide_cc", "rev_quote",
               "rev_period", "eps_guide_amort", "rev_words", "rev_base_b", "rev_base_note", "no_guide", "update_words"}
 NAME_KEYS = {"published", "source", "name", "shares", "quote", "note"}
 DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note", "fy"}
+DEAL_KEYS = {"published", "source", "deal", "kind", "quote", "business_line_after", "groups_note"}      # (MDT 2022-2026) words only
+DEAL_WORDS = {"agreed": "agreed, not completed", "planned": "planned, not completed", "listed": "a part sold to the public, the rest still in the figures",
+              "offered": "offered to shareholders in exchange for their shares, not completed", "completed": "completed; figures for the time before it include the business", "ended": "ended"}
+# (MDT 2022-2026) the engine's three words for the cardiac rhythm line, once a print gives it a new name
+ENGINE_LINE = [('("Cardiac rhythm sales growth"', '("{} sales growth"'), ('f"cardiac rhythm {_now(', 'f"{} {_now('), ('and cardiac rhythm ({_now(', 'and {} ({_now(')]
 LATER_FACTORS = {}                          # Yahoo's MDT series records no factor after 1999-09-27 (asserted on every date)
 
 
@@ -152,6 +159,9 @@ def build(as_of, facts, raw, spx, engine, out):
     assert all(set(n) <= NAME_KEYS for n in named), "a company name field with no encoding yet; decide one first"
     for d in [d for d in facts["dividends"] if d["published"] <= as_of]:
         assert set(d) <= DIVIDEND_KEYS, (d["source"], "a dividend field with no encoding yet; decide one first")
+    deals = [d for d in facts.get("deals", []) if d["published"] <= as_of]
+    for d in deals:
+        assert set(d) <= DEAL_KEYS and d["kind"] in DEAL_WORDS, (d["source"], "a deal field with no encoding yet; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
     facts, split_ids = on_basis(facts, as_of)
@@ -293,14 +303,14 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     notes = h.get("theme_notes", {})                   # (MDT 2014-2017) the 10-K's reading for each theme that went live after CLOUD
     assert [k for _, k, _ in live[:2]] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for MDT first", live)
-    assert all(k in notes for _, k, _ in live[2:]), (as_of, "a live theme needs its scope reading for MDT first", live)
+    assert all(k in notes for _, k, _ in live[2:] if k != "GLP1"), (as_of, "a live theme needs its scope reading for MDT first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers medical devices"
     theme_summary = "no theme in the registry is live for a medical device company on this date; none has dated evidence"
     key_tail = h.get("key_tail") or ("Cardiac rhythm devices are the largest business;\n"
                                      "  the bear needs them and the spinal, cardiovascular and neurological lines to slow at once.")
     why = h["why"]
-    if len(live) > 1:    # (MDT 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the SYK and MMM wording)
+    if len(live) > 1 and live[-1][1] != "GLP1":    # (MDT 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the SYK and MMM wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why = why.rstrip(".") + (f"; no disruption theme in the registry is live for a medical device company on this date (of the live themes, "
                                  f"{scopes}: none names medical devices), so the watch list is empty; "
@@ -308,6 +318,30 @@ def build(as_of, facts, raw, spx, engine, out):
         theme_summary = "no theme in the registry is live for a medical device company on this date (CLOUD and OFFSHORE are scoped to IT)"
         if len(live) > 2:
             theme_summary = "no theme in the registry is live for a medical device company on this date (each live one is scoped to another industry)"
+    if live[-1][1] == "GLP1":   # (MDT 2022-2026) from 2023-08-08: in scope for a maker of diabetes and cardiovascular devices, on the watch list once a 10-K names it
+        assert [k for _, k, _ in live].index("GLP1") == len(live) - 1
+        lf, _, sc = live[-1]
+        apart = any((d["deal"], d["kind"]) == ("diabetes business", "completed") for d in deals)
+        sells = "cardiovascular (and before October 2026 diabetes)" if apart else "diabetes and cardiovascular"
+        rest = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{x}'" for i, (_, k, x) in enumerate(live[:-1]))
+        why = (h["why"].rstrip(".") + f"; of the live themes, {rest}: none names medical devices; " + ", ".join([h["cloud_note"]] + [notes[k] for _, k, _ in live[2:-1]])
+               + f"; GLP1 (live from {lf}) is scoped to '{sc}': read as in scope, as Medtronic sells {sells} devices; ")
+        ack = h.get("glp1_acknowledged")
+        if ack:
+            word = "a premium to" if pe_now_pctl >= 70 else "a discount to" if pe_now_pctl <= 30 else "near the middle of"
+            watch = [{"theme": "GLP1", "status": "live, company-acknowledged; no market read",
+                      "reason": f"The {ack['doc']}: '{ack['quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s}, {word} its own history. Re-file as DISRUPTION_EXPOSED (GLP1) only "
+                                "if dated evidence shows the market pricing fewer Medtronic devices because of these drugs."}]
+            stage = "glp1"
+            why += (f"the {ack['doc']} names the makers of these drugs as competitors ('{ack['quote'].rstrip('.')}'), so GLP1 is on the watch list, company-acknowledged with no market read "
+                    "(the PEP GLP1 rule; text only).")
+            sig_name, trigger = "GLP-1: rivals named in the 10-K", f"Weight-loss drugs cut demand for {'' if apart else 'diabetes, '}cardiovascular or surgical devices"
+            theme_summary = "GLP1 is on the watch list (the 10-K names makers of GLP-1 drugs as competitors, without a figure); every other live theme is scoped to another industry"
+        else:
+            assert "glp1_note" in h, (as_of, "GLP1 needs the vintage's reading")
+            why += f"{h['glp1_note']}, so GLP1 stays off the watch list, which is empty (the PEP GLP1 rule)."
+            sig_name, trigger = "GLP-1: in scope, off the list", "A company filing names lower demand or competition from weight-loss drugs"
+            theme_summary = "GLP1 is in scope, but the 10-K names no such drug, so the watch list is empty; every other live theme is scoped to another industry"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
             f"(3) A {fy_now} EPS guide with amortization in — none yet" if gx else
@@ -332,8 +366,14 @@ def build(as_of, facts, raw, spx, engine, out):
     assert listing, (as_of, "no listing in scope")
     exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
     groups = [tuple(g) for g in h["groups"]]
+    # (MDT 2022-2026) businesses sold, bought or separated: the latest state of each since the vintage, in words only (an older state is the 10-K's to tell)
+    states = {d["deal"]: d for d in deals if d["published"] >= h["published"]}
+    deal_text = "".join(f"; {k}: '{d['quote']}' ({d['source']}, {d['published']}; {DEAL_WORDS[d['kind']]})" for k, d in states.items())
+    done = next((d for d in states.values() if "business_line_after" in d), {})
+    business_line = done.get("business_line_after", h["business_line"])
+    groups_basis = h["groups_basis"] + (f" ({done['groups_note']})" if done else "")
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + split_ids
-           + [listing[-1]["source"]] + [n["source"] for n in named[-1:]] + div_ids)
+           + [listing[-1]["source"]] + [n["source"] for n in named[-1:]] + div_ids + [d["source"] for d in states.values()])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} {shares_word} ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
@@ -348,7 +388,11 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     split_txt = ("; every figure was published after the two-for-one split effective " +
                  ", ".join(f"{s['effective']} ({s['source']})" for s in window_splits)) if window_splits else ""
-    activity = (f"Activity: {latest['quarter']} constant-currency net sales {latest['cc_pct']:+.1f}%, cardiac rhythm {latest['crdm_pct']:+.1f}%, "
+    line = latest.get("line", "cardiac rhythm")
+    for old, new in ENGINE_LINE if "line" in latest else []:
+        assert engine.count(old) == 1, old
+        engine = engine.replace(old, new.replace("{}", line.capitalize() if old[1] == '"' else line, 1))
+    activity = (f"Activity: {latest['quarter']} constant-currency net sales {latest['cc_pct']:+.1f}%, {line} {latest['crdm_pct']:+.1f}%, "
                 f"net sales {latest['sales_pct']:+.1f}% as reported")
     franchise_q = (f"{latest['quarter']} constant currency {latest['cc_pct']:+.1f}%, gross margin {latest['gross_margin']:.2f}% "
                    f"({latest['gross_margin_bp']:+.0f}bp)")
@@ -358,7 +402,7 @@ def build(as_of, facts, raw, spx, engine, out):
 """
 {listed} Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
 ──────────────────────────────────────────────────────────────────────
-{company} ({exchange}: {listed})  ·  {h["business_line"]}
+{company} ({exchange}: {listed})  ·  {business_line}
 Generated by retro/build_mdt.py from retro/facts/MDT.json: the constants below are the facts public on
 AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
 
@@ -431,10 +475,10 @@ FY_REVENUE_B    = {fy_rev_b:.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
 SHARES_DIL_B    = {round(latest["diluted_shares_m"] / 1000, 4)!r}   # diluted shares, bn
 GROUPS          = {R(groups)}
-GROUPS_BASIS    = {R(h["groups_basis"])}
+GROUPS_BASIS    = {R(groups_basis)}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, constant currency {h['prev_fy_cc_growth']:+.1f}%; {franchise_q}")}
-BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B (operating cash flow ${h['ocf_b']:.3f}B less capital spending ${h['capex_b']:.3f}B), dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
+BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B (operating cash flow ${h['ocf_b']:.3f}B less capital spending ${h['capex_b']:.3f}B), dividend ${dividend:.2f} a year, {h['cash_return_text']}{deal_text}")}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
 THEME_FACTORS   = {R(factors)}

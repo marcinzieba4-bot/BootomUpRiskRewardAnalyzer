@@ -6303,7 +6303,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   with the Q1 FY22 release (February 2022), source ids from HQ144.
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
-  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 731 weekly dates 2008-01-04 to 2021-12-31, none refused). Method and checks: `retro/README.md`, "MDT".
+  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 990 weekly dates 2008-01-04 to 2026-12-18, none refused). Method and checks: `retro/README.md`, "MDT".
   Fact sheet by `retro/generators/mdt/gen_mdt.py` (28 sources), builder and engine after SYK's. The fiscal year ends on the last Friday of April.
   EPS is the company's figure without special, restructuring, litigation and in-process research charges, fiscal 1998 to 2009; reported EPS moves no class.
   Only the release of 2009-11-24 gives an EPS range in numbers ($3.17-3.22, fiscal 2010); before it the last full year stands.
@@ -6318,7 +6318,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021 (209 dates, `gen_mdt_2018.py`, 22 more sources, CIK 1613103 only): EPS as reported (2.27, 3.41, 3.54, 2.66); fiscal 2018 passes the one-off test
   with its tax charge. No GAAP EPS range is filed. Fiscal 2021 has no guide, so BASE is the latest quarter (-24.8% to -1.0%). Growth on a year-ago loss is over its absolute value.
   RICH and AVOID on all 209; a three-year window moves 2 classes. The ten-year median jumps from 16x to 24x in the week of 2019-05-03 (the seam of fiscal 2015).
-  Next: GENAI and GLP1 need readings (GLP1's scope names diabetes and cardio devices).
+  2022-2026 (259 dates, `gen_mdt_2022.py`, 30 more sources): EPS as reported (3.73, 2.82, 2.76, 3.61, 3.73), organic outlooks as BASE, no GAAP EPS range. 168 RICH, 66 CHEAP, 25 FAIR;
+  the last date is CHEAP and ACCUMULATE. At $81 it is RICH on fiscal 2023's EPS and CHEAP on fiscal 2025's. A three-year window moves 95 classes, the company's own EPS basis 71.
+  The seam of fiscal 2015 leaves with the FY2024 10-K (BEAR -36.9% to -24.9%). The MiniMed split-off (2026-10-15) was a share exchange: no `distributions` record, words only.
+  GENAI is out of scope; GLP1 is in scope and on the watch list from the FY2024 10-K, which names the makers of these drugs as competitors (text only).
   SERIES.md and FINDINGS.md are hindsight only.
 <!-- MDT notes end -->
 <!-- CVS notes start -->
