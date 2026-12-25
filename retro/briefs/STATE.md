@@ -31,3 +31,4 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 ## Decisions given to sessions
 
 - Queue after these eight (from retro/HISTORICAL_UNIVERSE.md, next in line): PRU, GD, BAX, GLW, AMAT, STT, SPG, EOG, TJX, ALL, CME, GM, MSI, AMT; last and doubtful: Marathon Oil (delisted 2024), Freddie Mac (FNMA's limits).
+- 2026-12-25, APA FY2012 (open, for the owner): $1,790M of listed one-offs against $1,925M of income leaves 52% of the year, the line is 50%; all 47 dates from 2013-02-15 are RICH on it and CHEAP without it. With BIIB FY2005 (49.8%, out) the second near call at the one-off test's threshold in this batch.
