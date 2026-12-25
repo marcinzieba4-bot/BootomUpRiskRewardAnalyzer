@@ -10065,6 +10065,24 @@
     "note": "The agreement to sell International Lease Finance Corporation to AerCap (AIG 2010-2013); the 8-K of 2013-12-16"
    },
    {
+    "term": "AerCap Global Aviation Trust",
+    "first_seen": "2015-06-04",
+    "approx": true,
+    "note": "The AerCap company that issued notes to AIG for AerCap shares (AIG 2014-2017); the earliest filing under CIK 5272 read for AIG that names it, the 8-K of 2015-06-04; other companies' filings were not searched, so approx"
+   },
+   {
+    "term": "adverse development reinsurance agreement",
+    "first_seen": "2017-01-20",
+    "approx": true,
+    "note": "AIG's agreement with National Indemnity Company (AIG 2014-2017); the earliest filing under CIK 5272 read for AIG that uses the words, the 8-K of 2017-01-20; approx"
+   },
+   {
+    "term": "Attune Holdings",
+    "first_seen": "2017-05-15",
+    "approx": true,
+    "note": "The insurance platform of AIG, Hamilton and Two Sigma (AIG 2014-2017); the earliest filing under CIK 5272 read for AIG that names it, the 8-K of 2017-05-15; approx"
+   },
+   {
     "term": "Geoservices",
     "first_seen": "2010-04-23",
     "note": "A Schlumberger name (SLB 2008-2009); the earliest hit of EDGAR full-text search under CIK 87347 (searched 2026-12-23), accession 0001193125-10-090649, accepted 2010-04-23 06:55 ET"

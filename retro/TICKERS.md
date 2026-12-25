@@ -6263,6 +6263,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2010 (the AIA gain) and 2011 (the tax allowance release) are out by the mirror test, so FY07's EPS ($47.80 down to $22.75 through three recasts) anchors every date to 2013-02-15 and FY12's
   $4.44 the rest: CHEAP 163, then RICH 46, a change of anchor, not of price. AIG's own normalized or operating figures would move 41 to 52 classes (not used, the CB rule). Q2 2013 counts from
   its 10-Q. The January 2011 warrants are text; Yahoo books them as an $8.70 dividend, a scoring matter. CLOUD read on the 10-Ks. Next range: the anchor is FY12's $4.44; FY2013's 10-K is unread.
+  2014-2017 adds 208 dates (2014-01-10 to 2017-12-29, none refused; `gen_aig_2014.py`, `sens_aig_2014.py`). The anchor is FY12's $4.44, FY13's $6.08, FY14's $5.24, then FY15's $1.65 from 2016-02-23, because FY2016
+  ($(0.70)) is a loss; FY2012 becomes $2.04 with the aircraft lessor back in continuing operations and stays narrowly. The releases print no consolidated revenues: a quarter counts from its 10-Q or 10-K (8 dates wait).
+  From Q4 2014 the combined ratio is Commercial Insurance's. ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the 10-Ks (`theme_notes`), none live. RICH 180, CHEAP 28 (all 2014-02-21 to 2015-02-20); no call tested
+  moves a class after 2015-10-30. The 2011 share exchange in BASE's trend is the largest call (43 to 67 classes). Next range: FY2017 (Tax Act) and the new General Insurance segment are unread.
 <!-- AIG notes end -->
 <!-- HPQ notes start -->
   HPQ (Hewlett-Packard Company, NYSE: HPQ, CIK 47217), the hundred-and-eighty-third ticker, sits in `staging/retrospective/HPQ` (2008-01-04 to 2009-12-31, 105 dates, none refused), a

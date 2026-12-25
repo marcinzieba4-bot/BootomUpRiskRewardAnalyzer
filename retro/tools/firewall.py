@@ -10226,6 +10226,8 @@ try:
         # AIG 2010-2013: a later name of the property and casualty line and a later reading of CLOUD
         v.update(gi_name="PLANTED", cloud_note="PLANTED")
         last["gi_name"] = q4["gi_name"] = "PLANTED"
+        # AIG 2014-2017: a later reading of every other theme
+        v["theme_notes"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
     # </AIG firewall block>
     # <HPQ firewall block>
     if TICKER == "HPQ":    # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF; a later guide in each
