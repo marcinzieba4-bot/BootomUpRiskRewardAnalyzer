@@ -11107,9 +11107,9 @@ try:
             f["prints"].append(q4)
         lp = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
         nxt_ = f"Q{lp['q'] % 4 + 1} FY{(lp['fy'] + (lp['q'] == 4)) % 100:02d}"
-        for q in sorted({g["quarter"] for g in f["guides"] if g["published"] < cutoff} | {nxt_}):
+        for q in sorted({g["quarter"] for g in f["guides"] if g["published"] < cutoff} | {nxt_, f"FY{y0 % 100:02d}"}):      # a later full-year guide too (GLW 2018-2021)
             f["guides"].append({"fy": y0, "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "level_stated": True, "level_m": [10, 20], "prior_label": "PLANTED",
-                                "prior_sales_m": 1000, "prior_source": last["source"], "yoy_pct": [-99.0, -98.0], "quote": "PLANTED", "display": "PLANTED"})
+                                "prior_sales_m": 1000, "prior_source": last["source"], "yoy_pct": [-99.0, -98.0], "quote": "PLANTED", "display": "PLANTED", "basis": "PLANTED"})
         for q in [p["quarter"] for p in f["prints"] if p["published"] < cutoff]:
             f["fx_effects"].append({"published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "fx_m": 999, "sales_pct_ex_fx": -99.0, "quote": "PLANTED"})
         for t_ in ("history", "buyback", "dividend", "action", "outlook"):
