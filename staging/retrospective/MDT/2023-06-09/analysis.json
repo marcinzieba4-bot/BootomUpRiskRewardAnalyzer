@@ -1,0 +1,304 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MDT",
+ "company": "Medtronic plc",
+ "as_of": "2023-06-09",
+ "price_date": "2023-06-09",
+ "price": 83.73,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); medical device signals with Medtronic's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Medtronic plc, headquartered in Dublin, Ireland, is the leading global healthcare technology company.' (MD96); the 10-K names a pending sale: 'On May 25, 2022, the Company and DaVita Inc. (“DaVita”) entered into a definitive agreement with the intent to form a new, independent kidney care-focused medical device company (“NewCo”) with equal equity ownership'; the risk factors name pricing: 'We have experienced, and may continue to experience, decreasing prices for certain of our goods and services due to pricing pressure from managed care organizations and other third-party payers'; the word cyclical does not occur in the FY2022 10-K; no disruption theme in the registry is live for a medical device company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names medical devices), so the watch list is empty; the FY2022 10-K does not name cloud computing, nor electronic commerce, nor streaming, and has climate change only in risk factors on natural disasters, water, rules and costs: 'Concerns over climate change could have an impact on customer demand for our products and result in new legal or regulatory requirements designed to mitigate the effects of climate change on the environment', nor does it name electric vehicles, nor cryptocurrency, and has artificial intelligence in its own products and work ('We are confident in our ability to maximize new technology, artificial intelligence (AI), and data and analytics to tailor therapies in real-time').",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Medtronic plc, headquartered in Dublin, Ireland, is the leading global healthcare technology company.' (MD96); the 10-K names a pending sale: 'On May 25, 2022, the Company and DaVita Inc. (“DaVita”) entered into a definitive agreement with the intent to form a new, independent kidney care-focused medical device company (“NewCo”) with equal equity ownership'; the risk factors name pricing: 'We have experienced, and may continue to experience, decreasing prices for certain of our goods and services due to pricing pressure from managed care organizations and other third-party payers'; the word cyclical does not occur in the FY2022 10-K; no disruption theme in the registry is live for a medical device company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names medical devices), so the watch list is empty; the FY2022 10-K does not name cloud computing, nor electronic commerce, nor streaming, and has climate change only in risk factors on natural disasters, water, rules and costs: 'Concerns over climate change could have an impact on customer demand for our products and result in new legal or regulatory requirements designed to mitigate the effects of climate change on the environment', nor does it name electric vehicles, nor cryptocurrency, and has artificial intelligence in its own products and work ('We are confident in our ability to maximize new technology, artificial intelligence (AI), and data and analytics to tailor therapies in real-time').. durable franchise (obsolescence risk 2/5); price rich; Ratio B 3.91x; +24% to EPP floor; model-vs-market gap -1.72; conservative 2yr +8%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 3.91,
+  "ratio_b_fmt": "3.91x",
+  "epp": 67.68,
+  "epp_gap_pct": 23.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.15,
+  "sca": 0.168,
+  "adj_composite": 1.317,
+  "market_composite": 3.04,
+  "adj_gap": -1.72,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 7.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.12,
+    "pe": 24.6,
+    "price": 28,
+    "desc": "EPS -36.9%/yr (worst year FY13-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.92,
+    "pe": 30.0,
+    "price": 88,
+    "desc": "EPS +1.7%/yr (FY24 cc outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.92,
+    "pe": 33.6,
+    "price": 98,
+    "desc": "EPS +1.7%/yr (FY13-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.4,
+    "pe": 37.3,
+    "price": 164,
+    "desc": "EPS +24.9%/yr (best 2-yr run FY13-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 3.91,
+   "epp_gap_pct": 23.7,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.13,
+   "epp_gap_pct": 23.7,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 15.63,
+   "epp_gap_pct": 23.7,
+   "adj_gap": -1.95,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.23,
+   "epp_gap_pct": 23.7,
+   "adj_gap": -1.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 5.03,
+   "epp_gap_pct": 23.7,
+   "adj_gap": -1.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 3.91,
+   "epp_gap_pct": 23.7,
+   "adj_gap": -1.42,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 3.91,
+   "epp_gap_pct": 10.0,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 3.91,
+   "epp_gap_pct": 23.7,
+   "adj_gap": -1.46,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MDT (retrospective, 2023-06-09) ✕ AVOID — Ratio B 3.91x (66.6% downside to Bear $28 / +17.0% upside to Bull $98) | Adj composite 1.32 vs market 3.04: gap -1.72 [OVERVALUED] | +24% above the EPP floor $68 (24x FY24E $2.82) | Conservative 2-yr case: +7.8% total (+3.9%/yr) | At 29.7x FY24E the 15% hurdle price $111 sits above the BULL case; constant-currency sales +5.6% and EPS -20.0% (as reported) in Q4 FY23, forward revenues +4-4.5% (full year FY24 constant-currency outlook); no theme in the registry is live for a medical device company on this date (each live one is scoped to another industry).",
+ "sources": [
+  {
+   "id": "MD51",
+   "published": "2014-05-20",
+   "filed": "accepted 2014-05-20 07:20 ET, before the open",
+   "title": "Medtronic, Inc. 8-K (Item 2.02): Q4 FY14 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000006467014000008/0000064670-14-000008.txt",
+   "supports": "Q4 FY14 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported and without the listed charges; the outlook"
+  },
+  {
+   "id": "MD58",
+   "published": "2015-06-24",
+   "filed": "accepted 2015-06-23 16:23 ET (after the close), so dated the next trading day",
+   "title": "Medtronic plc FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310315000028/0001613103-15-000028.txt",
+   "supports": "history vintage fiscal 2015"
+  },
+  {
+   "id": "MD64",
+   "published": "2016-06-28",
+   "filed": "accepted 2016-06-28 06:46 ET, before the open",
+   "title": "Medtronic plc FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310316000093/0001613103-16-000093.txt",
+   "supports": "history vintage fiscal 2016"
+  },
+  {
+   "id": "MD69",
+   "published": "2017-06-28",
+   "filed": "accepted 2017-06-27 16:19 ET (after the close), so dated the next trading day",
+   "title": "Medtronic plc FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310317000018/0001613103-17-000018.txt",
+   "supports": "history vintage fiscal 2017"
+  },
+  {
+   "id": "MD74",
+   "published": "2018-06-22",
+   "filed": "accepted 2018-06-22 07:04 ET, before the open",
+   "title": "Medtronic plc FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310318000024/0001613103-18-000024.txt",
+   "supports": "history vintage fiscal 2018"
+  },
+  {
+   "id": "MD79",
+   "published": "2019-06-21",
+   "filed": "accepted 2019-06-21 06:53 ET, before the open",
+   "title": "Medtronic plc FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310319000028/0001613103-19-000028.txt",
+   "supports": "history vintage fiscal 2019"
+  },
+  {
+   "id": "MD86",
+   "published": "2020-06-22",
+   "filed": "accepted 2020-06-19 16:28 ET (after the close), so dated the next trading day",
+   "title": "Medtronic plc FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310320000021/0001613103-20-000021.txt",
+   "supports": "history vintage fiscal 2020"
+  },
+  {
+   "id": "MD91",
+   "published": "2021-06-28",
+   "filed": "accepted 2021-06-25 16:51 ET (after the close), so dated the next trading day",
+   "title": "Medtronic plc FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310321000027/0001613103-21-000027.txt",
+   "supports": "history vintage fiscal 2021"
+  },
+  {
+   "id": "MD95",
+   "published": "2022-05-26",
+   "filed": "accepted 2022-05-26 06:49 ET, before the open",
+   "title": "Medtronic plc 8-K (Item 2.02): Q4 FY22 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310322000016/0001613103-22-000016.txt",
+   "supports": "Q4 FY22 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported only (the company's own figure also leaves out amortization); the outlook; the dividend"
+  },
+  {
+   "id": "MD96",
+   "published": "2022-06-24",
+   "filed": "accepted 2022-06-23 16:13 ET (after the close), so dated the next trading day",
+   "title": "Medtronic plc FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310322000023/0001613103-22-000023.txt",
+   "supports": "history vintage fiscal 2022"
+  },
+  {
+   "id": "MD97",
+   "published": "2022-08-23",
+   "filed": "accepted 2022-08-23 06:47 ET, before the open",
+   "title": "Medtronic plc 8-K (Item 2.02): Q1 FY23 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310322000034/0001613103-22-000034.txt",
+   "supports": "Q1 FY23 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported only (the company's own figure also leaves out amortization); the outlook"
+  },
+  {
+   "id": "MD98",
+   "published": "2022-11-22",
+   "filed": "accepted 2022-11-22 06:47 ET, before the open",
+   "title": "Medtronic plc 8-K (Item 2.02): Q2 FY23 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310322000058/0001613103-22-000058.txt",
+   "supports": "Q2 FY23 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported only (the company's own figure also leaves out amortization); the outlook"
+  },
+  {
+   "id": "MD100",
+   "published": "2023-02-21",
+   "filed": "accepted 2023-02-21 06:48 ET, before the open",
+   "title": "Medtronic plc 8-K (Item 2.02): Q3 FY23 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310323000003/0001613103-23-000003.txt",
+   "supports": "Q3 FY23 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported only (the company's own figure also leaves out amortization); the outlook"
+  },
+  {
+   "id": "MD101",
+   "published": "2023-05-25",
+   "filed": "accepted 2023-05-25 06:48 ET, before the open",
+   "title": "Medtronic plc 8-K (Item 2.02): Q4 FY23 earnings release, exhibit 99.1",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310323000032/0001613103-23-000032.txt",
+   "supports": "Q4 FY23 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported only (the company's own figure also leaves out amortization); the outlook; the dividend"
+  },
+  {
+   "id": "MD3",
+   "published": "2000-07-21",
+   "filed": "filed 2000-07-21 (EDGAR gives the filing date only)",
+   "title": "Medtronic, Inc. FY2000 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710100000720/0000897101-00-000720.txt",
+   "supports": "fiscal 1998 diluted shares; rule T: the currency effect of fiscal 1998, cardiac rhythm net sales of fiscal 1998-1999; the 1999 split"
+  },
+  {
+   "id": "MD55",
+   "published": "2015-01-27",
+   "filed": "accepted 2015-01-26 20:11 ET (after the close), so dated the next trading day",
+   "title": "Medtronic plc 8-K (Items 2.01, 3.01): completion of the acquisition of Covidien",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000119312515020681/0001193125-15-020681.txt",
+   "supports": "the new parent, Medtronic plc, and its listing"
+  },
+  {
+   "id": "MD99",
+   "published": "2022-12-02",
+   "filed": "accepted 2022-12-01 16:17 ET (after the close), so dated the next trading day",
+   "title": "Medtronic plc 10-Q for Q2 FY23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1613103/000161310322000063/0001613103-22-000063.txt",
+   "supports": "the planned separation of patient monitoring and respiratory interventions, in words (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-06-09",
+   "title": "Yahoo Finance daily prices, Medtronic plc ordinary shares (NYSE: MDT) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MDT/history",
+   "supports": "close $83.73 as traded on AS_OF (Yahoo's adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2013-06-10"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2024 after 2023 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

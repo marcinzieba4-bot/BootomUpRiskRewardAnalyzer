@@ -1,0 +1,163 @@
+
+════════════════════════════════════════════════════════════════════════
+  MDT  ·  Medtronic plc  ·  $83.76  ·  RETROSPECTIVE as of 2023-06-02
+  Signal: ✕ AVOID   Ratio B: 3.99x   Adj gap: -1.73  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2023-06-02; latest print Q4 FY23 (released May 25, 2023 before the open (webcast 8:00 a.m. ET))
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Cardiac Rhythm            $     6.1  $   6.1  $   6.9      +0.0      +0.8
+    +5.8% revenues in FY2022
+  Structural Heart & Aorti  $     3.1  $   3.1  $   3.6      +0.0      +0.5
+    +7.8% revenues in FY2022
+  Coronary & Peripheral Va  $     2.5  $   2.5  $   2.9      +0.0      +0.4
+    +4.5% revenues in FY2022
+  Surgical Innovations      $     6.2  $   6.2  $   7.1      +0.0      +0.9
+    +11.4% revenues in FY2022
+  Respiratory, Gastrointes  $     3.2  $   3.2  $   3.6      +0.0      +0.4
+    -6.6% revenues in FY2022
+  Cranial & Spinal Technol  $     4.6  $   4.6  $   5.2      +0.0      +0.6
+    +3.9% revenues in FY2022
+  Specialty Therapies       $     2.7  $   2.7  $   3.0      +0.0      +0.3
+    +12.4% revenues in FY2022
+  Neuromodulation           $     1.8  $   1.8  $   2.0      +0.0      +0.2
+    +8.4% revenues in FY2022
+  Diabetes                  $     2.4  $   2.4  $   2.7      +0.0      +0.3
+    -3.1% revenues in FY2022
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    32.6  $  32.6  $  37.0      +0.0      +4.4
+  FY2024E = FY23 $31.23B × (1 + 4.2%: constant-currency outlook midpoint, applied to FY23 net sales); split pro rata to FY2022 net sales by division
+  Q4 FY23 (released May 25, 2023 before the open (webcast 8:00 a.m. ET)): net sales $8.54B +5.6%; constant currency +5.6%, cardiac rhythm +1.8% as reported;
+  gross margin 65.12% (-285.0bp); EPS $0.88 vs $1.10 (-20.0%), diluted EPS as reported, charges in (the company's $1.57 also leaves out the amortization of intangible assets, which recurs); from this release on the revenue table gives organic growth only, without exited, sold and newly bought businesses, used here as the constant-currency growth; reported sales hold '$265 million of revenue from a one-time intellectual property (IP) agreement'
+  Activity: Q4 FY23 constant-currency net sales +5.6%, cardiac rhythm +1.8%, net sales +5.6% as reported
+  FY24 guide (Q4 FY23 release): EPS $5.00 to $5.10 on a basis that also leaves out amortization (not used); constant-currency revenue growth +4-4.5% for the full year FY24; no margin guide
+
+  FY2024E EPS check:  $32.6B × 17.2% pre-tax × (1−29.5%) ÷ 1.333B  =  $2.96  (FY2024E: no EPS guide on the basis of the history (the Q4 FY23 release's $5.00 to $5.10 also leaves out amortization), so FY23's $2.82 stands)
+  FY2026E BEAR check: $32.6B × 17.2% ÷ 1.402B  =  $2.82  (scenario $1.12)
+  FY2026E BULL check: $37.0B × 17.6% ÷ 1.402B  =  $3.27  (scenario $2.92)
+  Every 1pp of pre-tax margin ≈ $0.17 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Constant-currency sales growth      -1.0%    ≥7.0%   ≥15.0%   ≥24.0%     +5.6%  ⚠ BEAR  █░░░
+  EPS growth (without charges)        +2.0%    ≥9.0%   ≥16.0%   ≥23.0%    -20.0%  ⚠ BEAR  █░░░
+  Sales growth                        +3.0%    ≥9.0%   ≥15.0%   ≥24.0%     +5.6%  ⚠ BEAR  █░░░
+  Gross margin chg                  -150.0bp  ≥-80.0bp  ≥-20.0bp  ≥110.0bp  -285.0bp  ⚠ BEAR  █░░░
+  Cardiac rhythm sales growth         -8.0%    ≥2.0%   ≥12.0%   ≥23.0%     +1.8%  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   3.04 / 4.00  (back-solved from $84 + 15% hurdle)
+  SCA adjustment:    +0.16  ·  EPP-distance adj +0.00  →  Adj composite 1.31  →  Gap -1.73  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 net sales -1.4%, constant currency +2.1%; Q4 FY23 constant currency +5.6%, gross margin 65.12% (-285bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 29.7x FY24E vs a 30.0x 10-yr median (48th percentile of its own range)  (+0.03 × 25%  =  +0.007)
+    +  Growth vs own history: full year FY24 constant-currency outlook +4-4.5% vs a 2.8% 10-yr median  (+0.15 × 20%  =  +0.030)
+    +  FY22 free cash flow $5.98B (operating cash flow $7.346B less capital spending $1.368B), dividend $2.76 a year, 22 million shares repurchased in fiscal 2022; patient monitoring and respiratory business: 'The Company announced its intention to pursue a separation in October 2022 and expects to complete the separation 12 to 18 months from the announcement date' (MD99, 2022-12-02; planned, not completed); kidney care business: 'Completed divestiture of Renal Care Solutions business to Mozarc Medical, a joint venture with DaVita' (MD101, 2023-05-25; completed; figures for the time before it include the business); purchase of EOFlow: 'Announced today definitive agreement to acquire EOFlow Co. Ltd., manufacturer of the EOPatch® device, a tubeless, wearable and fully disposable insulin delivery device' (MD101, 2023-05-25; agreed, not completed)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Constant-currency sales growth       +5.6%     -1.0%   -6.6%  Implant volumes and new products slow
+  EPS growth (without charges)        -20.0%     +2.0%  +22.0%  Sales slow faster than costs are cut
+  Sales growth                         +5.6%     +3.0%   -2.6%  Slower volumes and a stronger dollar
+  Gross margin chg                  -285.0bp  -150.0bp  +135.0bp  Pricing pressure and mix erode margins
+  Cardiac rhythm sales growth          +1.8%     -8.0%   -9.8%  Defibrillator demand and share slip
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers medic…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$45  (model)  /  $27 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: Constant-currency sales growth went from +4.4% (Q3 FY23) to +5.6% (Q4 FY23);
+  the bear case needs EPS (-20.0% now) and sales
+  (+5.6% now) to give way as well. Cardiac rhythm devices are the second-largest line of the four portfolios;
+  the bear needs them and the surgical, spinal and vascular lines to slow at once.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.82  (FY2024E: no EPS guide on the basis of the history (the Q4 FY23 release's $5.00 to $5.10 also leaves out amortization), so FY23's $2.82 stands)
+  Min viable P/E at panic:          24x  [median of calendar-year P/E lows: 2013 13.3x, 2014 14.0x, 2015 26.0x, 2016 24.6x, 2017 24.4x, 2018 23.3x, 2019 24.2x, 2020 20.6x, 2021 26.7x, 2022 27.0x, 2023 27.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $68/share
+  Current $84 vs Updated EPP $68:  +24%  moderate distance to floor
+  Bear $27 vs Updated EPP $68:  -60%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Constant-currency sales growth               7.0       +1.4   BASE floor (vs +6 now)
+  EPS growth (without charges)                 9.0      +29.0   BASE floor (vs -20 now)
+  Sales growth                                 9.0       +3.4   BASE floor (vs +6 now)
+  Gross margin chg                           -80.0     +205.0   BASE floor (vs -285 now)
+  Cardiac rhythm sales growth                  2.0       +0.2   BASE floor (vs +2 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.82 × (1+0.0%)² = $2.82
+  At 30x P/E (conservative):  $85/share
+  + Cumul. dividends (2yr):  +$5.69/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $85  (▲1 from $84)
+  Conservative total return:  +8% over 2yr  = +4%/yr
+
+  At 29.7x the multiple is already near its 30x median, so the conservative
+  case is a growth question: breakeven at 30x needs FY2026E EPS of $2.60,
+  i.e. -3.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $75.77  –  $98.77  (at 35th pct of range)
+  Annual dividend:      $2.76/share  (yield 3.3%)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 0.68
+  1-sigma range (1yr):  $63  –  $105  ($84 ± 25%)
+  2-sigma range (1yr):  $42  –  $126
+  ────────────────────────────────────────────────────────────
+  Bear $27 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A medical device company with a 0.7 beta: the stock is +10% off its November
+  low while Constant-currency sales growth went from +4.4% (Q3 FY23) to +5.6% (Q4 FY23).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.12  24.5x  $     27    72.2%      4.4%   +67.8pp  EPS -36.9%/yr (worst year FY13-FY23, capped at 0%); P/E to its 10th pct
+  BASE        2.92  30.0x  $     88    20.7%     15.4%    +5.3pp  EPS +1.7%/yr (FY24 cc outlook + margin + buyback); P/E at its 10-yr median
+  BULL        2.92  33.6x  $     98     5.9%     53.6%   -47.7pp  EPS +1.7%/yr (FY13-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.40  37.3x  $    164     1.1%     26.6%   -25.5pp  EPS +24.9%/yr (best 2-yr run FY13-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $45  /  Market EV: $111  /  Current: $84
+  Conservative EV (2yr, ④): $85 + $5.69 divs = $90 total value
+  Downside (→ Bear $27): 67.8%   Upside (→ Bull $98): 17.0%   Ratio B 3.99x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $84 the market needs $111 in two years —
+  above the BULL case. That is a market composite of 3.04 against a model
+  read of 1.31: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.99x     +24%    -1.73  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.13x     +24%    -1.27  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    15.75x     +24%    -1.96  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          3.23x     +24%    -1.65  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          5.05x     +24%    -1.80  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.99x     +24%    -1.43  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.99x     +10%    -1.73  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.99x     +24%    -1.47  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY24 print — the next read on constant-currency sales (+5.6% now) and cardiac rhythm (+1.8% now)
+  (2) Margins — gross -285.0bp in Q4 FY23: pricing, mix and currency
+  (3) A FY24 EPS guide with amortization in — none yet
+  (4) Constant-currency revenue outlook +4-4.5%, full year FY24 (Q4 FY23 release)
+  (5) Capital return at 30x — 22 million shares repurchased in fiscal 2022: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $68  |  ADD below ~$75  |  TRIM above $98
+════════════════════════════════════════════════════════════════════════
+

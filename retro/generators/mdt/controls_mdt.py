@@ -2,7 +2,8 @@
 """Controls for the MDT series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date, and require
 that no model dated before the fact's publication changes; say whether the first weekly date on or after it does ('inert' if none does).
 
-    python3 retro/generators/mdt/controls_mdt.py [START END]     # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31; 2014-01-06 2017-12-31; 2018-01-01 2021-12-31
+    python3 retro/generators/mdt/controls_mdt.py [START END]     # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31; 2014-01-06 2017-12-31; 2018-01-01 2021-12-31;
+                                                                 # 2022-01-03 2026-12-18
 """
 import contextlib
 import copy
@@ -56,6 +57,15 @@ for i, d in enumerate(facts0["dividends"]):
     CS.append((f"dividend of {d['published']} at $0.99", d["published"], ("div", i)))
 for i, n in enumerate(facts0["company_names"]):
     CS.append((f"company name of {n['published']}", n["published"], ("name", i)))
+for i, d in enumerate(facts0.get("deals", [])):
+    CS.append((f"{d['deal']} of {d['published']} ({d['kind']}), its words", d["published"], ("deal", i)))
+for i, v in enumerate(facts0["history_vintages"]):
+    for k in ("glp1_note", "glp1_acknowledged"):
+        if k in v:
+            CS.append((f"{v['fy_label']} vintage, {k}", v["published"], (k, i)))
+for i, p in enumerate(facts0["prints"]):
+    if "line" in p:
+        CS.append((f"{p['quarter']} print, the line's new name", p["published"], ("line", i)))
 
 
 # facts of the range, and those of the 220 days before it that are still in force on its first dates
@@ -80,6 +90,14 @@ def alter(f, kind, i):
         f["guides"][i]["rev_guide_cc"] = [x + 5 for x in f["guides"][i]["rev_guide_cc"]]
     elif kind == "amort":
         f["guides"][i]["eps_guide_amort"] = "$9.99"
+    elif kind == "deal":
+        f["deals"][i]["quote"] = "ALTERED"
+    elif kind == "glp1_note":
+        f["history_vintages"][i][kind] = "ALTERED"
+    elif kind == "glp1_acknowledged":
+        f["history_vintages"][i][kind]["quote"] = "ALTERED"
+    elif kind == "line":
+        f["prints"][i]["line"] = "altered"
     elif kind == "name":
         f["company_names"][i]["name"] = "ALTERED"
     else:
