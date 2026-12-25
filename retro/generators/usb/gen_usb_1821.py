@@ -384,7 +384,7 @@ def der(r):
 
 COV = "loans and nonperforming assets are the release's totals, covered assets included"
 SOLD = "the year-ago loans and nonperforming assets include covered assets, most of which were sold in Q4 2018"
-SECT = "; items' per-share effect only, never an EPS without them, so EPS stays GAAP"
+SECT = "; the release gives the items' effect a share and no EPS without them, so EPS stays GAAP"
 CECL = "the provision is on the expected-loss standard from this quarter, the year-ago quarter on the incurred-loss one, as published"
 NEWB = "the provision is on the expected-loss standard, the year-ago quarter on the incurred-loss one, as published"
 ALLOW = "a provision for credit losses of $993 million resulting in a $600 million increase in the allowance for credit losses in the first quarter of 2020"

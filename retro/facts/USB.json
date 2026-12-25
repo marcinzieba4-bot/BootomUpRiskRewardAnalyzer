@@ -6484,7 +6484,7 @@
    "eps_note": "diluted EPS $1.10 vs $0.97, GAAP",
    "shares_note": "diluted shares 1,618M; Tier 1 capital ratio 10.7%; noninterest expense $3,280M vs $3,899M",
    "next_print": "Q1 2019 print (the quarter ends in March)",
-   "note": "the year-ago loans and nonperforming assets include covered assets, most of which were sold in Q4 2018; items' per-share effect only, never an EPS without them, so EPS stays GAAP; the year-ago quarter holds the notable items of 2017 ($825 million of expense) ('The fourth quarter of 2018 included $0.03 per diluted common share of notable items')",
+   "note": "the year-ago loans and nonperforming assets include covered assets, most of which were sold in Q4 2018; the release gives the items' effect a share and no EPS without them, so EPS stays GAAP; the year-ago quarter holds the notable items of 2017 ($825 million of expense) ('The fourth quarter of 2018 included $0.03 per diluted common share of notable items')",
    "fy_actual": {
     "fy": 2018,
     "fy_label": "FY18",
@@ -6766,7 +6766,7 @@
    "eps_note": "diluted EPS $0.90 vs $1.10, GAAP",
    "shares_note": "diluted shares 1,558M; Tier 1 capital ratio 10.7%; noninterest expense $3,401M vs $3,280M",
    "next_print": "Q1 2020 print (the quarter ends in March)",
-   "note": "loans and nonperforming assets are the release's totals; items' per-share effect only, never an EPS without them, so EPS stays GAAP ('The fourth quarter of 2019 included $(0.18) per diluted common share of notable items related to restructuring charges')",
+   "note": "loans and nonperforming assets are the release's totals; the release gives the items' effect a share and no EPS without them, so EPS stays GAAP ('The fourth quarter of 2019 included $(0.18) per diluted common share of notable items related to restructuring charges')",
    "fy_actual": {
     "fy": 2019,
     "fy_label": "FY19",
