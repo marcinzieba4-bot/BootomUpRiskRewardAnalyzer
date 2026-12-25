@@ -1,11 +1,12 @@
 # GLW retrospective findings (hindsight)
 
-Patterns seen in `outcome.json` for the 522 GLW weekly dates from 2008-01-04 to 2017-12-29 (Corning Incorporated, NYSE: GLW). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
+Patterns seen in `outcome.json` for the 731 GLW weekly dates from 2008-01-04 to 2021-12-31 (Corning Incorporated, NYSE: GLW). They are **labels and hypotheses**: never feed them back into the method or the fact sheet.
 The dates were scored only after the point-in-time build (b629e65b0d), its README section and sensitivities (58066a0793) and the firewall result (afadf33d5d) were committed and pushed; the outcomes were computed on 2026-12-25. Every date has a two-year and a three-year result.
 Total returns include dividends. The 15%/yr hurdle is 32.2% over two years. "Call held" means: a CHEAP call cleared the hurdle or beat the benchmark (SPY); a RICH call did neither. Medians of an even count take the upper middle value.
 For 2010-2013 the same order held: build (47ff22a7b), sensitivities and firewall plant (2a9efe87d), README section and firewall result (2d76552c6), then the outcomes, on 2026-12-25.
 For 2014-2017 likewise: build (e73704691e), sensitivities (9f38c52ab3), README section, checks and firewall result (a2d52840d0), then the outcomes, on 2026-12-25.
-The tables come from `python3 retro/generators/glw/findings_tables.py 2008,2009` and `... 2010,2011,2012,2013`, `... 2014,2015,2016,2017`; the ranks from `findings_ranks_2010.py`, with the years as its argument from 2014.
+For 2018-2021 likewise: build (ae5433b45d), sensitivities and firewall plant (8671fec36d), README section, checks and firewall result (02cb6e8a34), then the outcomes, on 2026-12-25.
+The tables come from `python3 retro/generators/glw/findings_tables.py 2008,2009` and `... 2010,2011,2012,2013`, `... 2014,2015,2016,2017`, `... 2018,2019,2020,2021`; the ranks from `findings_ranks_2010.py`, with the years as its argument from 2014.
 
 ## 2008 (52 dates)
 
@@ -238,3 +239,87 @@ The tables come from `python3 retro/generators/glw/findings_tables.py 2008,2009`
 - One stock through one re-rating: weekly entries overlap, so 208 dates hold far fewer independent observations.
 - Hypotheses to test on other tickers and periods, not to adopt: (1) a P/E that jumps because a year of hedge losses or charges becomes the anchor is no more a warning than a P/E that halves on a record year is a discount; (2) a window whose multiples come from years of falling prices keeps a stock RICH through
   its whole re-rating; (3) one quarter's growth, taken for a year, is worst when it is negative at a low price; (4) sales bought in a purchase should be looked at apart before a CHEAP call is used.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-28) | 52 | -1.0% | -30.5% to +30.8% | 0 | 0 | -7.3% | 52 |
+| FY17E $1 (2018-01-05 to 2018-01-26) | 4 | -8.7% | -10.2% to -7.5% | 0 | 0 | -10.0% | 4 |
+| FY18E $1 (2018-01-31 to 2018-12-28) | 48 | +0.3% | -30.5% to +30.8% | 0 | 0 | -5.1% | 48 |
+| latest print Q3 FY17 (2018-01-05 to 2018-01-26) | 4 | -8.7% | -10.2% to -7.5% | 0 | 0 | -10.0% | 4 |
+| latest print Q4 FY17 (2018-01-31 to 2018-04-20) | 12 | -18.5% | -30.5% to +2.2% | 0 | 0 | +5.0% | 12 |
+| latest print Q1 FY18 (2018-04-25 to 2018-07-20) | 13 | -1.7% | -18.9% to +5.2% | 0 | 0 | -2.1% | 13 |
+| latest print Q2 FY18 (2018-07-26 to 2018-10-19) | 13 | +1.3% | -8.1% to +17.7% | 0 | 0 | -19.7% | 13 |
+| latest print Q3 FY18 (2018-10-24 to 2018-12-28) | 10 | +22.8% | +3.6% to +30.8% | 0 | 0 | -9.9% | 10 |
+
+- **RICH held on all 52 dates.** None cleared the hurdle or beat SPY (-31% to +31%). The entries of March 2018 at $27-30 fell due in the crash of March 2020: -30% on a price that had looked like the year's low.
+- The guide of $11 billion, and its raise to $11.3 billion, moved no class, and the company met it. The stock went nowhere for two years all the same.
+- Over three years 14 of 52 cleared the hurdle and 11 beat SPY, most of them bought from late March to May.
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-12-27) | 52 | +35.1% | +11.7% to +57.4% | 33 | 4 | +17.8% | 19 |
+| FY18E $1 (2019-01-04 to 2019-01-25) | 4 | +30.5% | +25.3% to +32.2% | 1 | 0 | -3.5% | 3 |
+| FY19E $1.13 (2019-01-30 to 2019-12-27) | 48 | +36.2% | +11.7% to +57.4% | 32 | 4 | +19.2% | 16 |
+| latest print Q3 FY18 (2019-01-04 to 2019-01-25) | 4 | +30.5% | +25.3% to +32.2% | 1 | 0 | -3.5% | 3 |
+| latest print Q4 FY18 (2019-01-30 to 2019-04-26) | 13 | +25.5% | +11.7% to +42.0% | 5 | 0 | -9.8% | 8 |
+| latest print Q1 FY19 (2019-05-01 to 2019-07-26) | 13 | +39.8% | +23.8% to +57.4% | 7 | 4 | +13.5% | 6 |
+| latest print Q2 FY19 (2019-07-31 to 2019-10-25) | 13 | +41.9% | +32.4% to +53.6% | 13 | 0 | +37.5% | 0 |
+| latest print Q3 FY19 (2019-10-30 to 2019-12-27) | 9 | +36.2% | +23.0% to +41.6% | 7 | 0 | +37.1% | 2 |
+
+- **RICH held on 19 of 52 dates.** 33 cleared the hurdle, 29 of them without beating SPY; 4 dates beat it. The label turns on which test one reads: the stock returned +35% at the middle and SPY more.
+- **All 13 dates after the Q2 release cleared the hurdle** (+32% to +54%, at $27-31), after sales had begun to slow; falling growth was no warning.
+- Every date first went through a fall of 42% to 49% within its two years.
+- Over three years none cleared the hurdle or beat SPY (+2% to +45%).
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-31) | 53 | +26.7% | -8.5% to +113.6% | 20 | 23 | +32.7% | 30 |
+| FY19E $1.13 (2020-01-03 to 2020-01-24) | 4 | +31.0% | +26.6% to +31.9% | 0 | 0 | +34.6% | 4 |
+| FY20E $1.07 (2020-01-30 to 2020-12-31) | 49 | +24.0% | -8.5% to +113.6% | 20 | 23 | +28.7% | 26 |
+| latest print Q3 FY19 (2020-01-03 to 2020-01-24) | 4 | +31.0% | +26.6% to +31.9% | 0 | 0 | +34.6% | 4 |
+| latest print Q4 FY19 (2020-01-30 to 2020-04-24) | 13 | +69.9% | +50.9% to +113.6% | 13 | 13 | +76.4% | 0 |
+| latest print Q1 FY20 (2020-04-29 to 2020-07-24) | 13 | +36.6% | +21.0% to +90.5% | 7 | 10 | +44.9% | 3 |
+| latest print Q2 FY20 (2020-07-29 to 2020-10-23) | 13 | +9.6% | -8.5% to +22.4% | 0 | 0 | +13.6% | 13 |
+| latest print Q3 FY20 (2020-10-28 to 2020-12-31) | 10 | -1.6% | -6.8% to +8.7% | 0 | 0 | -2.4% | 10 |
+
+- **RICH held on 30 of 53 dates.** None of the 13 from 2020-01-30 to 2020-04-24 held: they returned +51% to +114% and all beat SPY. From 2020-07-17 on every date held.
+- **The entry price ranks the year at -0.95.** The best entries, $18-19 on 2020-03-20 and 2020-04-03, stood at 17 times $1.07 and still read RICH, because the median of the window was 12 times.
+- The latest quarter's growth was worst (-15%) in the weeks when the stock was cheapest, as in 2009 and 2015.
+- Over three years 13 of 53 cleared the hurdle and 21 beat SPY.
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-31) | 52 | -14.3% | -27.0% to +6.6% | 0 | 0 | -14.5% | 52 |
+| FY20E $1.07 (2021-01-08 to 2021-01-22) | 3 | +0.8% | +0.7% to +1.3% | 0 | 0 | -7.4% | 3 |
+| FY21E $1.07 (2021-01-28 to 2021-12-31) | 49 | -14.6% | -27.0% to +6.6% | 0 | 0 | -15.9% | 49 |
+| latest print Q3 FY20 (2021-01-08 to 2021-01-22) | 3 | +0.8% | +0.7% to +1.3% | 0 | 0 | -7.4% | 3 |
+| latest print Q4 FY20 (2021-01-28 to 2021-04-23) | 13 | -13.3% | -22.9% to +6.6% | 0 | 0 | -16.3% | 13 |
+| latest print Q1 FY21 (2021-04-28 to 2021-07-23) | 13 | -19.1% | -27.0% to -1.9% | 0 | 0 | -22.7% | 13 |
+| latest print Q2 FY21 (2021-07-28 to 2021-10-22) | 13 | -13.9% | -23.3% to -11.3% | 0 | 0 | -14.5% | 13 |
+| latest print Q3 FY21 (2021-10-27 to 2021-12-31) | 10 | -16.8% | -24.3% to -11.0% | 0 | 0 | -13.3% | 10 |
+
+- **RICH held on all 52 dates.** The median two-year return is -14% (-27% to +7%). Guides of +17% to +35% growth did not help: BASE growth was +28% to +40% at the peak of $46.
+- Over three years none cleared the hurdle; 8 beat SPY, all of them bought from 2021-10-27 on.
+
+## Across 2018-2021
+
+- **The calls held on 153 of 209 dates,** all of them RICH. The 56 misses all lie between 2019-01-25 and 2020-07-10; the 77 dates after that all held.
+- **One class cannot be told from its base rate.** 153 of 209 is how often this stock, bought in any week, missed the hurdle and trailed SPY. The label shows nothing about skill, here or in the RICH run since January 2016.
+- **The price did the ranking, not the class:** P/E ranks the two-year return at -0.77, the entry price at -0.64, the gap to the EPP floor at -0.46, the adjusted gap at -0.04.
+- **BASE growth has the wrong sign again** (-0.38 on 209 dates, after -0.61 in 2014-2017).
+- **The scenarios landed nearest BULL on 91 dates, XBULL on 74 and BASE on 44.** None landed nearest BEAR.
+- **The other readings find the crash and then fail in 2021.** On the last four quarters' core EPS 35 dates would be CHEAP. The 6 of the 2020 crash (2020-03-20 to 04-24) all cleared the hurdle; none of the 29 from 2021-06-18 on did, as core earnings
+  neared their peak. The 23 it calls FAIR did well (+45%, 19 cleared).
+  With a five-year window 10 dates are CHEAP (median -10%, 2 cleared); with a three-year one 26 (+45%, 13 cleared).
+- **2016 kept at $3.23** would call 24 dates of 2018 CHEAP; 1 cleared the hurdle and none beat SPY.
+- One stock through one cycle: weekly entries overlap, so 209 dates hold far fewer independent observations.
+- Hypotheses to test on other tickers and periods, not to adopt: (1) where a stock has had one class for years, its P/E percentile within that stretch may say more than the class; (2) a crash that takes a RICH stock to the 60th percentile of its own range may matter more than the label; (3) peak-year core earnings make
+  a stock look cheap at the wrong time; (4) a strong sales guide at a high multiple is no reason to expect a return.
