@@ -13,7 +13,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 |---|---|---|---|---|
 | MET | 2008-2009 | session_01XUZFMj2rXDAVMwSQ7FyQgj | 12-25 17:53 | running |
 | BNY | 2008-2009 | session_01XUZFMiaT2kY8Uk8hizJDHJ | 12-25 17:53 | merged: 105 dates, CHEAP 55, RICH 49, FAIR 1 (FY2008 EPS $2.38 in the Q4 release, $1.47 from the 10-K of 2009-03-02: keeping $2.38 moves 14 classes; 199 of 200 printed prices match Yahoo across the 0.9434 exchange ratio) |
-| PNC | 2008-2009 | session_01XUZFMmugFf4zX9F2Y3t78Y | 12-25 17:53 | running |
+| PNC | 2008-2009 | session_01XUZFMmugFf4zX9F2Y3t78Y | 12-25 17:53 | merged: 105 dates, CHEAP 67, RICH 29, FAIR 9 (the company's adjusted EPS for 1999 and 2006-2008: GAAP throughout 47 classes; National City left in 2009 revenue growth as published, BASE +94 to +143%: 31 at 0% growth; 2001 excluded 21; revenue words kept as text 14) |
 | EBAY | 2008-2009 | session_01XUZFMnBsbMdmabRPoStVcq | 12-25 17:53 | merged: 105 dates, CHEAP 102, RICH 3 (1997-2001 stay in at cents a share, so the ten-year median multiple is 63-84x: a three-year window moves 21 classes to FAIR; FY2007 excluded for the Skype impairment; no yearly EPS range in 2009, FY2008's $1.36 stands) |
 | BIIB | 2008-2009 | session_01XUZFMjNu2QhRnxUY2Mu6rr | 12-25 17:53 | running |
 | APA | 2008-2009 | session_01XUZFMkrU1Kovpoq6ggWhDS | 12-25 17:53 | merged: 105 dates, RICH 50, CHEAP 37, FAIR 18 (FY2008 excluded as distorted by its write-down, FY07's $8.39 stands through 2009: 44 classes on the company's $11.22, 46 without the write-down; BASE on revenue growth, 54 on production growth; history from FY1999 13) |
