@@ -31,7 +31,13 @@ any DIS model was built; retro/README.md, "DIS"):
     reported (the CMCSA rule); fiscal 2020, a loss as reported with no figure excluding one-offs alone, leaves the EPS history and its days the
     P/E window (the XOM FY2020 and BMY 2020 encoding); its revenue and shares stay,
   - the two segment signals follow the line that holds the original one ('lines' of a print): Media Networks to fiscal 2020 and Linear Networks after;
-    Parks and Resorts to fiscal 2018 and the parks, experiences and products segment after. Thresholds unchanged. EV and CRYPTO are out of scope.
+    Parks and Resorts to fiscal 2018 and the parks, experiences and products segment after. Thresholds unchanged. EV and CRYPTO are out of scope,
+  - from the Q4 fiscal 2023 release the former Linear Networks is split between two lines, Linear Networks and Sports: the signal reads their sum (the HON
+    2016 rule), and Sports alone from the Q1 fiscal 2026 release, where Linear Networks has no figure. The parks line is Experiences,
+  - fiscal 2023 fails the one-off test (reported EPS under half the EPS without the items) and no published figure excludes one-offs alone, so it is
+    excluded like fiscal 2020 (the SYK FY2014 rule),
+  - the company's guides ('adjusted_guide', from the Q1 fiscal 2024 release) are for an EPS that also leaves out the recurring amortization: display only,
+  - GENAI and GLP1 are out of scope: their scopes name none of the company's products. A release that names no fall in subscribers says so.
 Any event, guide, change of name, split or later theme is refused until its encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, but the trading day after a print in a print's week. Every
@@ -42,6 +48,7 @@ Usage
   python3 retro/build_dis.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_dis.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_dis.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
+  python3 retro/build_dis.py --weekly 2022-01-03 2026-12-18      # 259 dates, 2022-01-07 .. 2026-12-18
   python3 retro/build_dis.py 2008-02-07
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/DIS/20*/ --no-index
 """
@@ -72,8 +79,8 @@ RAW_KEYS = {k + s for k in ("rev", "media", "parks", "seg", "corp") for s in ("_
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "media_pct", "parks_pct",
               "seg_margin", "seg_margin_bp", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_gaap", "eps_gaap_prior", "items_note",
               "segments_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "net_debt_basis", "capex_note", "outlook", "buyback_quote", "buyback_note", "next_print",
-              "fy_actual", "restates", "restates_note", "subscribers_quote", "lines"}
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]      # in the order they go live
+              "fy_actual", "restates", "restates_note", "subscribers_quote", "lines", "adjusted_guide"}
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]      # in the order they go live
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_reported", "revenue_usd_b", "diluted_shares_m", "sales_growth", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
 FYA_OPTIONAL = {"excluded_note", "basis_note"}      # why a year is out of the EPS history; why it is as reported
@@ -216,7 +223,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── no guide in numbers: the last full year's EPS stands, and BASE takes the latest quarter's revenue growth ──
     eps_now = eps_hist[last_fy]
-    eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+    adj = latest.get("adjusted_guide", "").rstrip(".")      # a guide of the company's adjusted EPS, which also leaves out recurring amortization: display only
+    eps_label = f"{fy_e}: no EPS guide {'on the reported basis' if adj else 'in numbers'}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     if str(last_fy) in company:
         eps_label += f", excluding certain items ({usd(company[str(last_fy)])} reported)"
     elif last_fy > 2018:
@@ -226,7 +234,8 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label += f"; the check's margin is FY{(cur_fy - 1) % 100:02d}'s as reported, items included"
     fwd = [latest["sales_pct"]] * 2
     fwd_label, fwd_short = f"no {next_q} revenue guide, {latest['quarter']} revenue as reported", f"{latest['quarter'][:2]} revenue"
-    guide_text = (f"{fy_now}: no EPS, revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); the {latest['quarter']} "
+    no_field = f"; for its adjusted EPS, which also leaves out recurring amortization, the release says, display only: '{adj}'" if adj else ""
+    guide_text = (f"{fy_now}: no {'reported EPS' if adj else 'EPS'}, revenue or margin guide in numbers{no_field} (BASE takes {latest['quarter']} revenue growth); the {latest['quarter']} "
                   f"release, in words, display only: '{latest['outlook'].strip('“”').rstrip(',.')}'")
 
     d_ = [d for d in facts["dividends"] if d["published"] <= as_of][-1]
@@ -284,7 +293,8 @@ def build(as_of, facts, raw, spx, engine, out):
         discounted, weak = pe_now_pctl <= 30, latest["media_pct"] < floor
         pe_txt = f"{close / eps_now:.1f}x {fy_e_s} ({pe_now_pctl}{'th' if 10 <= pe_now_pctl % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(pe_now_pctl % 10, 'th')} percentile of its {window_label} range)"
         bits = [f"the stock trades at {pe_txt}"] * discounted + [f"{line['media']} revenue growth is {latest['media_pct']:+.1f}% in {latest['quarter']}"] * weak
-        own = (f"The {ten_k} says '{rd['trend'].rstrip('.')}', and the {latest['quarter']} release says '{latest['subscribers_quote'].rstrip('.')}'. "
+        said = f"says '{latest['subscribers_quote'].rstrip('.')}'" if latest["subscribers_quote"] else "names no fall in subscribers"
+        own = (f"The {ten_k} says '{rd['trend'].rstrip('.')}', {'and' if latest['subscribers_quote'] else 'but'} the {latest['quarter']} release {said}. "
                f"The theme registry dates the market's pricing of streaming to {ev['date']} ({ev['event']}).")
         others = f"The other live themes are outside the business {scopes}"
         sig_name, sig_trigger = "Streaming: net effect on networks", "Pay-TV loses subscribers faster than rates rise"
@@ -292,7 +302,8 @@ def build(as_of, facts, raw, spx, engine, out):
                    "By the 10-K, new distribution\\n  channels for cable and broadcast programming reach the networks first."
         subs = "a decline in subscribers" if "a decline in subscribers" in latest["subscribers_quote"] else (re.search(r"(?:a )?(?:decline|decrease) in subscribers|fewer subscribers", latest["subscribers_quote"]) or ["fewer subscribers"])[0]
         factors = [(f"Own streaming, by the {ten_k}: '{rd['own'].rstrip('.')}'", 0.2, 0.10),
-                   (f"Streaming against pay-TV: the {latest['quarter']} release names '{subs}'", -0.2, 0.10)]
+                   (f"Streaming against pay-TV: the {latest['quarter']} release names '{subs}'" if latest["subscribers_quote"] else
+                    f"Streaming against pay-TV: the {ten_k} names 'declines in subscriber levels', the {latest['quarter']} release none", -0.2, 0.10)]
         if bits:
             stage, kind, risk, evidence = "streaming, re-filed", "DISRUPTION_EXPOSED", 3, [h["sources"][0], latest["source"]]
             theme_line = '    "theme": "STREAMING",\n'
@@ -420,7 +431,7 @@ THEME_SIGNAL_NAME    = "{sig_name}"
 THEME_SIGNAL_TRIGGER = "{sig_trigger}"
 THEME_SUMMARY        = {json.dumps(theme_summary, ensure_ascii=False)}
 KEY_TRIGGER_TAIL     = "{key_tail}"
-CATALYST_3      = {R(f"(3) A {fy_now} guide — none in numbers; the {latest['quarter']} release: '{latest['outlook'].strip('“”').rstrip(',.')}'")}
+CATALYST_3      = {R(f"(3) A {fy_now} guide — none {'on the reported basis' if adj else 'in numbers'}; the {latest['quarter']} release: '{latest['outlook'].strip('“”').rstrip(',.')}'")}
 CATALYST_4      = {R(f"(4) Investments in parks, resorts and other property — {latest['capex_note']}")}
 '''
     for k, name in LINES.items():                  # the engine's words for the two lines, where the company reports a successor
@@ -431,6 +442,10 @@ CATALYST_4      = {R(f"(4) Investments in parks, resorts and other property — 
         old_ = "revenue of the two largest segments"
         assert engine.count(old_) == 1
         engine = engine.replace(old_, f"{line['media']} and {line['parks']} revenue")
+    if adj:
+        old_ = "no revenue or EPS guide to read it against"
+        assert engine.count(old_) == 1
+        engine = engine.replace(old_, "no revenue guide, and no EPS guide on the reported basis, to read it against")
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
