@@ -21,9 +21,14 @@ scored):
   - forward revenue growth: no filing guides revenue in numbers, so the latest quarter's revenue growth as reported (the UNP and UPS rule);
   - guided margin step: none (no margin guide); the margin signal uses the latest quarter's change in the operating margin as reported;
   - dividend: the latest declared quarterly rate, the vintage's or a later 8-K's.
+From fiscal 2013's releases (retro/README.md, "FDX 2010-2013"):
+  - International Priority: the release of 2012-09-18 splits the line into International Priority and International Economy; the signal keeps its scope and
+    reads their printed total, the export line ('ip_line'), and the text takes that name;
+  - operating margin: where a release prints operating income without the listed charges, that figure ('oi_own', the ACN rule);
+  - an EPS range guided as growth on the last full year's EPS ('eps_growth', the NKE and WMT rule): that year's EPS times the midpoint rate.
 The kind is CYCLICAL: each 10-K's risk factors say "The transportation industry is highly cyclical and especially susceptible to trends in
 economic activity" (the CB rule). No disruption theme in taxonomy_eras.json covers package delivery on these dates (OFFSHORE is scoped to IT
-services), so the builder refuses events, and any other live theme, until an encoding is decided.
+services, CLOUD to hardware, storage, databases and data-center outsourcing), so the builder refuses events, and any other live theme, until an encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings print, where it is the first
 trading day after it. Output goes to staging/retrospective/FDX until the series is added to the archive (--out archive/retrospective/FDX).
@@ -58,13 +63,14 @@ ENGINE_THRESHOLDS = {"dom": (-1, 1, 4, 15), "ip": (-12, -2, 8, 15), "revenue": (
 RULE_T_UNIT = {"dom": 1, "ip": 1, "revenue": 1, "yield": 1, "op_margin": 10}      # every signal is higher-is-better
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct", "dom_pct", "ip_pct", "yield_pct",
               "opm", "opm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "dom_note", "ip_note", "yield_note", "margin_note", "eps_note",
-              "next_print", "source_title", "fy_actual"}
+              "next_print", "source_title", "fy_actual", "ip_line", "oi_own"}
 RAW_KEYS = {"rev_m", "rev_prior_m", "express_k", "express_prior_k", "ground_k", "ground_prior_k", "ip_k", "ip_prior_k", "yield_usd", "yield_prior_usd", "oi_m",
             "oi_prior_m", "eps_q", "eps_q_prior", "dil_sh_m"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "revenue_usd_b", "diluted_shares_m", "sales_growth", "margin", "margin_note", "pretax_margin", "pretax_note",
                   "tax_rate", "tax_note", "note"}
 PRIOR_EPS_KEYS = {"fy", "eps", "was", "note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide"}
+GROWTH_KEYS = {"eps_growth", "eps_growth_base"}      # a range guided as growth (percent) on the last full year's EPS
 
 
 def fiscal_year_end(n):
@@ -160,7 +166,7 @@ def build(as_of, facts, raw, spx, engine, out):
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS and 0 < g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide field with no encoding yet; decide one first")
+        assert set(g) in (GUIDE_KEYS, GUIDE_KEYS | GROWTH_KEYS) and 0 < g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide field with no encoding yet; decide one first")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     facts = copy.deepcopy(facts)
@@ -230,6 +236,11 @@ def build(as_of, facts, raw, spx, engine, out):
         lo, hi = eg["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
         how = f"the {eg['doc']}'s ${money(lo)}-{money(hi)} a diluted share, midpoint"
+        if "eps_growth" in eg:                         # guided as growth on the last full year's EPS, the basis of the history (the NKE and WMT rule)
+            (g0, g1), base = eg["eps_growth"], eg["eps_growth_base"]
+            assert base == eps_hist[last_fy] and [round(base * (1 + x / 100), 3) for x in (g0, g1)] == [lo, hi], (as_of, "a growth guide on another base needs its encoding first")
+            eps_now = round(base * (1 + (g0 + g1) / 200), 3)
+            how = f"the {eg['doc']}'s EPS growth of {g0:g}-{g1:g}% on FY{last_fy % 100:02d}'s ${money(base)}, midpoint"
         eps_label = f"{fy_e}: {how} = ${money(eps_now)}" + ("; the year's last range stands" if qgs else "")
         eps_txt = f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote'].rstrip(',')}'" + (q_txt + ", so the year's last range stands" if qgs else "")
     else:
@@ -280,10 +291,12 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text: no disruption theme in the registry covers package delivery on these dates (OFFSHORE is scoped to IT services) ──
     live = [k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of]
-    assert live in ([], ["OFFSHORE"]), (as_of, "a live theme needs its scope reading for FDX first", live)
+    assert sorted(live) in ([], ["OFFSHORE"], ["CLOUD", "OFFSHORE"]), (as_of, "a live theme needs its scope reading for FDX first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers package delivery"
     theme_summary = "no theme in the registry covers a package and freight carrier on this date (OFFSHORE is scoped to IT services)"
+    if "CLOUD" in live:    # from 2012-10-30: read as out of scope (the UPS wording); the 10-Ks name the cloud only as a way to send documents to print
+        theme_summary = "no theme in the registry covers a package and freight carrier on this date (CLOUD and OFFSHORE are scoped to IT)"
     key_tail = ("By the 10-K, missed volume projections\n  can leave too much capacity: the bear needs lower volume and lower yields together.")
     cat3 = (f"(3) The {fy_now} outlook — EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no fiscal-year EPS range so far, FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
@@ -315,6 +328,19 @@ def build(as_of, facts, raw, spx, engine, out):
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     LATEST = {k: latest[k] for k in latest_keys}
     R = repr
+    # the engine's words for a renamed line and for the margin's basis follow the filings public on AS_OF (the numbers and rules do not change)
+    if "ip_line" in latest:
+        for a, b in (("International Priority volume, revenue, the", "international export volume, revenue, the"), ('"International Priority growth"', f'"{latest["ip_line"]} growth"'),
+                     ("International Priority packages a day and the\n", "international export packages a day (International Priority and\n# International Economy, one line in the releases before fiscal 2013) and the\n")):
+            assert engine.count(a) == 1, a
+            engine = engine.replace(a, b)
+        engine = engine.replace("International Priority packages {", "international export packages {").replace("International Priority ({", "international export ({")
+        engine = engine.replace("International Priority {", "international export {")
+        assert engine.count("International Priority") == 1, "an International Priority label the export line needs its own words for"
+    if any(p.get("oi_own") for p in public):
+        a = "# reported, one-off charges in (no release prints operating income without them)"
+        assert engine.count(a) == 1
+        engine = engine.replace(a, "# reported, or without the listed one-off charges in a quarter whose release prints it that way")
     head = f'''#!/usr/bin/env python3
 """
 {listed} Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)

@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  FDX  ·  FedEx Corporation  ·  $115.87  ·  RETROSPECTIVE as of 2013-10-11
+  Signal: ✕ AVOID   Ratio B: 2.32x   Adj gap: -0.59  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2013-10-11; latest print Q1 FY14 (September 18, 2013)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  FedEx Express             $    27.7  $  27.7  $  31.6      +0.0      +3.9
+    +2.5% revenues in FY13
+  FedEx Ground              $    10.8  $  10.8  $  12.3      +0.0      +1.5
+    +10.5% revenues in FY13
+  FedEx Freight             $     5.5  $   5.5  $   6.3      +0.0      +0.8
+    +2.3% revenues in FY13
+  FedEx Services            $     1.6  $   1.6  $   1.8      +0.0      +0.2
+    -5.4% revenues in FY13
+  Other and eliminations    $    -0.5  $  -0.5  $  -0.5      +0.0      +0.0
+    between the segments
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    45.1  $  45.1  $  51.5      +0.0      +6.4
+  FY2014E = FY13 $44.29B × (1 + 2.1%: no FY14 revenue guide in numbers, Q1 FY14 revenues as reported, applied to the year); split pro rata to FY13 segment revenues, eliminations as their own line (the Q4 FY13 release's table, 2013-06-19)
+  Q1 FY14 (September 18, 2013): revenue $11.02B +2.1%; U.S. domestic packages +7.1%, international export packages +3.6%;
+  U.S. domestic yield -0.1%; operating margin 7.21% (+33.0bp); EPS $1.53 vs $1.45
+  Activity: revenues $11,024M vs $10,792M a year earlier; U.S. domestic packages a day 6,778K vs 6,327K (FedEx Express 2,465K vs 2,429K, FedEx Ground 4,313K vs 3,898K); International export packages (International Priority and Economy) a day 571K vs 551K; FedEx Express U.S. domestic revenue per package $17.32 vs $17.33; operating income $795M vs $742M; EPS diluted $1.53 vs $1.45
+  FY14: no revenue or margin guide in numbers (BASE takes Q1 FY14 revenue growth as reported); EPS $6.853 from the Q1 FY14 release: 'FedEx reaffirmed its forecast of full-year earnings per share growth of 7% to 13% from last year’s adjusted results.'
+
+  FY2014E EPS check:  $45.1B × 7.0% pre-tax × (1−36.5%) ÷ 0.319B  =  $6.31  (FY2014E: the Q1 FY14 release's EPS growth of 7-13% on FY13's $6.23, midpoint = $6.853)
+  FY2016E BEAR check: $45.1B × 7.0% ÷ 0.322B  =  $6.25  (scenario $2.85)
+  FY2016E BULL check: $51.5B × 7.4% ÷ 0.322B  =  $7.54  (scenario $7.78)
+  Every 1pp of pre-tax margin ≈ $0.90 EPS ≈ $15/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic package growth        -1.0%    ≥1.0%    ≥4.0%   ≥15.0%     +7.1%  ▲ BULL  ███░
+  International export growth        -12.0%   ≥-2.0%    ≥8.0%   ≥15.0%     +3.6%  ◦ BASE  ██░░
+  Revenue growth                      +1.0%    ≥5.0%    ≥9.0%   ≥19.0%     +2.1%  ⚠ BEAR  █░░░
+  U.S. domestic yield growth          -4.0%   ≥-1.0%    ≥2.0%    ≥7.0%     -0.1%  ◦ BASE  ██░░
+  Operating margin change           -280.0bp  ≥-120.0bp  ≥30.0bp  ≥280.0bp   +33.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   2.81 / 4.00  (back-solved from $116 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj +0.00  →  Adj composite 2.22  →  Gap -0.59  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenues +3.8%; Q1 U.S. domestic packages +7.1%, operating margin 7.21% (+33bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.9x FY14E vs a 16.9x 10-yr median (51st percentile of its own range)  (-0.02 × 25%  =  -0.005)
+    -  Growth vs own history: no FY14 revenue guide in numbers, Q1 FY14 revenues as reported +2.1% vs a 8.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY13 free cash flow $1.31B, dividend $0.60 a year, dividends paid $177M in FY13 (FY2013 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic package growth         +7.1%     -1.0%   -8.1%  U.S. shipments fall with the economy
+  International export growth          +3.6%    -12.0%  -15.6%  Premium air volume falls with trade
+  Revenue growth                       +2.1%     +1.0%   -1.1%  Volume, fuel surcharges and pricing fall
+  U.S. domestic yield growth           -0.1%     -4.0%   -3.9%  Surcharges, weights and rates fall
+  Operating margin change            +33.0bp  -280.0bp  -313.0bp  Network costs outrun lower revenue
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$65  (model)  /  $39 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: U.S. domestic package growth went from +6.7% (Q4 FY13) to +7.1% (Q1 FY14);
+  the bear case needs international export (+3.6% now) and the yield
+  (-0.1% now) to give way as well. By the 10-K, missed volume projections
+  can leave too much capacity: the bear needs lower volume and lower yields together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.85  (FY2014E: the Q1 FY14 release's EPS growth of 7-13% on FY13's $6.23, midpoint = $6.853)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2003 19.2x, 2004 15.4x, 2005 12.9x, 2006 14.7x, 2007 15.3x, 2008 14.2x, 2009 9.1x, 2010 14.3x, 2011 9.9x, 2012 12.8x, 2013 14.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $96/share
+  Current $116 vs Updated EPP $96:  +21%  moderate distance to floor
+  Bear $39 vs Updated EPP $96:  -59%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic package growth                 1.0       -6.1   BASE floor (vs +7 now)
+  International export growth                 -2.0       -5.6   BASE floor (vs +4 now)
+  Revenue growth                               5.0       +2.9   BASE floor (vs +2 now)
+  U.S. domestic yield growth                  -1.0       -0.9   BASE floor (vs -0 now)
+  Operating margin change                   -120.0     -153.0   BASE floor (vs +33 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.85 × (1+0.0%)² = $6.85
+  At 16x P/E (conservative):  $110/share
+  + Cumul. dividends (2yr):  +$1.24/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $110  (▼6 from $116)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  At 16.9x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2016E EPS of $7.16,
+  i.e. 2.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $85.15  –  $118.31  (at 93rd pct of range)
+  Annual dividend:      $0.60/share  (yield 0.5%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 1.06
+  1-sigma range (1yr):  $91  –  $141  ($116 ± 22%)
+  2-sigma range (1yr):  $66  –  $166
+  ────────────────────────────────────────────────────────────
+  Bear $39 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A package and freight network whose volumes follow the economy with a 1.1 beta: the stock is +35% off its November
+  low while U.S. domestic package growth went from +6.7% (Q4 FY13) to +7.1% (Q1 FY14).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.85  13.7x  $     39    14.7%      5.1%    +9.6pp  EPS -35.5%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        7.08  16.9x  $    120    51.3%     17.9%   +33.4pp  EPS +1.6%/yr (Q1 revenues + margin + buyback); P/E at its 10-yr median
+  BULL        7.78  19.1x  $    149    28.6%     62.5%   -33.9pp  EPS +6.5%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.01  21.0x  $    252     5.4%     14.4%    -9.0pp  EPS +32.4%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $124  /  Market EV: $153  /  Current: $116
+  Conservative EV (2yr, ④): $110 + $1.24 divs = $111 total value
+  Downside (→ Bear $39): 66.3%   Upside (→ Bull $149): 28.6%   Ratio B 2.32x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $116 the market needs $153 in two years —
+  above the BULL case. That is a market composite of 2.81 against a model
+  read of 2.22: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.32x     +21%    -0.59  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.57x     +21%    -0.23  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     5.28x     +21%    -0.88  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.04x     +21%    -0.50  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.77x     +21%    -0.69  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.32x     +21%    -0.29  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.32x      -1%    -0.39  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.32x     +21%    -0.30  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (December) — the next read on U.S. packages (+7.1% now) and international export (+3.6% now)
+  (2) Yield and margin — U.S. domestic yield -0.1%, operating margin +33.0bp in Q1 FY14: fuel surcharges against network costs
+  (3) The FY14 outlook — EPS $6.853 (the Q1 FY14 release's EPS growth of 7-13% on FY13's $6.23, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY13 cash provided by operating activities $4,688M less capital expenditures $3,375M (FY2013 10-K)
+  (5) Capital return at 17x — dividends paid $177M in FY13 (FY2013 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $96  |  ADD below ~$102  |  TRIM above $149
+════════════════════════════════════════════════════════════════════════
+

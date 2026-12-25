@@ -6499,13 +6499,16 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   year. Acquisitions, share issues and sales are `deals`, text only. CLOUD is out of scope; DURABLE stays. Q2 2010's release counts from 2010-07-21.
 <!-- APA notes end -->
 <!-- FDX notes start -->
-  FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on the UPS
+  FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2013-12-31, 314 dates, none refused), a full-data batch on the UPS
   machinery (`build_fdx.py`, `fdx_engine.py.tmpl`, `retro/generators/fdx/`). The fiscal year ends on May 31. Prices are as traded by the existing split rule; 60 quarterly high and low pairs of the
   10-Ks match. EPS is the company's own figure without one-off items where a filing prints it (1998-99, 2004, 2006-09): 2007 is $6.48, then $6.67 from the Q4 FY08 release; 2008 $5.83 (GAAP $3.60); 2009
   $3.76 (GAAP $0.31). Current EPS is the midpoint of the latest fiscal-year range; a third-quarter release guides one quarter only, so the year's range stands; fiscal 2010 has none before 2009-12-17.
   BASE takes the latest quarter's revenue growth. Signals: U.S. domestic packages (Express plus Ground), International Priority packages, revenue, U.S. domestic yield, operating margin as reported; rule T
   over fiscal 1998-2007. CYCLICAL; no theme in scope; eight later names join the anachronism list. CHEAP 61, FAIR 4, RICH 40 (every date from 2009-04-03): fiscal 2008-09 at GAAP moves 22 classes, a
   three-year window 14. Outcomes, SERIES.md and FINDINGS.md are hindsight. Any FDX profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "FDX").
+  2010-2013 (209 dates to 2013-12-31, none refused; `gen_fdx_2010.py`): fiscal 2011-13 stand at the company's $4.90, $6.59 and $6.23 (GAAP $4.57, $6.41, $4.91), and ranges leave announced items out. Fiscal 2014 is
+  guided as growth on $6.23. From the Q1 FY13 release the International Priority signal reads the printed export total, the old line's scope. The Q4 FY12 and FY13 margins use the releases' figures without charges. CLOUD is
+  out of scope. CHEAP 97, FAIR 46, RICH 66: every year at GAAP moves 53 classes, the ranges with the announced items 29, a five-year window 41.
 <!-- FDX notes end -->
 <!-- TRV notes start -->
   TRV (The Travelers Companies, Inc., NYSE: TRV, CIK 86312), the hundred-and-ninety-fifth ticker, sits in `staging/retrospective/TRV` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
