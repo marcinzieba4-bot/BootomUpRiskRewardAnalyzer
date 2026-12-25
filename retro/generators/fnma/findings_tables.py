@@ -4,6 +4,7 @@
     python3 retro/generators/fnma/findings_tables.py 2008,2009
     python3 retro/generators/fnma/findings_tables.py 2010,2011,2012,2013
     python3 retro/generators/fnma/findings_tables.py 2014,2015,2016,2017
+    python3 retro/generators/fnma/findings_tables.py 2018,2019,2020,2021
 
 Run it only after the models, README section and firewall result are committed. Nothing it prints may feed a fact sheet, a builder or a rule.
 """
@@ -31,10 +32,15 @@ if "2014" in sys.argv[1]:
     GROUPS = [("FY2012's $0.24, to the FY2013 loss", "2014-01-06", "2014-02-20"), ("FY2013 loss known", "2014-02-21", "2015-02-19"),
               ("FY2014 loss known", "2015-02-20", "2016-02-18"), ("FY2015 loss known", "2016-02-19", "2017-02-16"),
               ("FY2016's $0.01", "2017-02-17", "2017-12-31"), ("all", "2014-01-06", "2017-12-31")]
+if "2018" in sys.argv[1]:
+    GROUPS = [("FY2016's $0.01, FY2017 not yet known", "2018-01-01", "2018-02-13"), ("FY2016's $0.01, FY2017 loss known", "2018-02-14", "2019-02-13"),
+              ("FY2018's $0.57", "2019-02-14", "2020-02-12"), ("FY2019's $0.03, to the FY2020 10-K", "2020-02-13", "2021-02-11"),
+              ("FY2019's $0.03, after it", "2021-02-12", "2021-12-31"), ("all RICH", "2018-01-01", "2021-12-31"), ("all FAIR", "2018-01-01", "2021-12-31"),
+              ("all CHEAP", "2018-01-01", "2021-12-31"), ("all", "2018-01-01", "2021-12-31")]
 for h in ("1y", "2y", "3y"):
     print(f"\n{h}\n| Dates | Number | Median return | Range | Cleared 15%/yr | Beat SPY |\n|---|---|---|---|---|---|")
     for n, a, b in GROUPS:
-        x = [r[4][h] for r in R if a <= r[0] <= b and r[4].get(h) and (r[2] == n[-5:] or n[-5:] != "CHEAP") and (r[2] == n[-4:] or n[-4:] != "RICH")]
+        x = [r[4][h] for r in R if a <= r[0] <= b and r[4].get(h) and (r[2] == n[-5:] or n[-5:] != "CHEAP") and (r[2] == n[-4:] or n[-4:] not in ("RICH", "FAIR"))]
         v = [y["total_return_pct"] for y in x]
         if v:
             print(f"| {n} ({a} to {b}) | {len(v)} | {st.median(v):+.1f}% | {min(v):+.1f}% to {max(v):+.1f}% | "

@@ -23,7 +23,9 @@ was built or scored):
   - notices (the conservatorship, the listing, Treasury's commitment): text from their own dates; no scored input reads them.
   - listing (2010-2013): the NYSE (FNM), over the counter from the effective date of the Form 25, the new symbol from the first filing that
     states it ('listings', display only); CLOUD, live from 2012-10-30, is read on the 10-K in force ('cloud_note');
-  - ECOMMERCE, STREAMING and ENERGY_TRANSITION (2014-2017) are read on the 10-K in force from each theme's first day ('theme_notes').
+  - ECOMMERCE, STREAMING and ENERGY_TRANSITION (2014-2017) are read on the 10-K in force from each theme's first day ('theme_notes'); EV and
+    CRYPTO (2018-2021) likewise;
+  - a year that prints $0.00 a share (FY2020) has no P/E and leaves the history like a loss year (the F rule); the words say which it is.
 The builder refuses guides, events, company names, distributions and any later live theme until an encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
@@ -35,6 +37,7 @@ Usage
   python3 retro/build_fnma.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_fnma.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_fnma.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_fnma.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FNMA/<AS_OF>
 """
 import argparse
@@ -189,7 +192,7 @@ def build(as_of, facts, raw, spx, engine, out):
     prints = [p for p in public if guide_fy(p) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
-    # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage (not needed in 2008-2017:
+    # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage (not needed in 2008-2021:
     # each 10-K is public on its Q4 release's day); a year at or before the vintage's latest never comes back
     h = {**h, "extended": ""}
     for p in prints:
@@ -236,8 +239,10 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
     guide_text = (f"{next_q}: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in "
                   "(the UNP rule); the " + ("releases' outlooks are on home prices and the credit loss ratio" if as_of < "2014-01-01" else
-                                            "company's outlooks are on home prices, credit losses and staying profitable") + ", which method r2 has no input for")
-    cat3 = (f"(3) A {next_q} revenue guide — none: Fannie Mae gives no company-wide revenue, EPS or margin outlook in any filing; "
+                                            "company's outlooks are on home prices, credit losses and staying profitable" if latest["published"] < "2019-10-31" else
+                                            "company's outlooks are on home prices and the housing and mortgage markets" +
+                                            (", and it expects lower net income in 2020 than in 2019" if "2020-05-01" <= latest["published"] < "2021-01-01" else "")) + ", which method r2 has no input for")
+    cat3 = (f"(3) A {next_q} revenue guide — none: Fannie Mae gives no company-wide revenue, EPS or margin outlook {'in numbers ' if as_of >= '2018-01-01' else ''}in any filing; "
             "credit-related expenses and fair value losses are in each release")
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
@@ -259,13 +264,17 @@ def build(as_of, facts, raw, spx, engine, out):
     age = cur_fy - last_fy
     anchor = (f"The EPS in use is FY{last_fy}'s, earned on {h['anchor_shares_m']:,.0f}M diluted shares; the latest quarter's count is "
               f"{latest['diluted_shares_m']:,.0f}M and its EPS {'a loss' if latest['eps_q'] < 0 else 'positive' if latest['eps_q'] > 0 else '$0.00'}")
-    if age > 1:
+    zero = [y for y in range(last_fy + 1, cur_fy) if excluded[y].startswith("$0.00")]     # FY2020: $0.00 a share, so no P/E, and no loss
+    assert not zero or zero == [cur_fy - 1] == [last_fy + 1], (as_of, zero, "the words for a year of $0.00 need a second reading")
+    if zero:
+        anchor += f"; FY{zero[0]} printed $0.00 a share, which has no P/E, and is left out, so every multiple here is on past profit"
+    elif age > 1:
         anchor += f"; FY{last_fy + 1}" + (f" to FY{cur_fy - 1} are loss years" if age > 2 else " is a loss year") + " and left out, so every multiple here is on past profit"
-    caution = (f"EPS is FY{last_fy}'s, " + ("the last profitable year" if age > 1 else "the last full year")
+    caution = (f"EPS is FY{last_fy}'s, " + ("the last year above $0.00 a share" if zero else "the last profitable year" if age > 1 else "the last full year")
                + ("; in conservatorship" if any(x["topic"] == "conservatorship" for x in notes) else "")
                + ("; the company calls it not available to common stockholders" if any(x["topic"] == "earnings" for x in notes) else ""))
     if as_of >= "2014-01-01":                      # the display-only EPS check starts from pre-tax income: say what lies between it and the EPS in use
-        anchor += (". The EPS checks below come before the dividends on Treasury's senior preferred stock, so they are far above the EPS in use"
+        anchor += (". The EPS checks below come before the " + ("dividends on" if as_of < "2019-10-02" else "amounts attributable to") + " Treasury's senior preferred stock, so they are far above the EPS in use"
                    + (f"; {h['fy_label']}'s tax rate in them is negative, a tax benefit" if h["tax_rate"] < 0 else ""))
     notice_text = [anchor + "."] + [f"Notice of {x['published']}: {x['text']}" for x in notes]
 
@@ -400,7 +409,7 @@ REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
 PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
-WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({len(window)} trading days; loss years out by their own days)
+WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({len(window)} trading days; loss years {"and FY2020 " if 2020 in gone else ""}out by their own days)
 YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = {vol:.3f}   # 1-yr realized, daily log returns
 VOL_BETA        = {beta:.2f}    # 1-yr beta vs S&P 500

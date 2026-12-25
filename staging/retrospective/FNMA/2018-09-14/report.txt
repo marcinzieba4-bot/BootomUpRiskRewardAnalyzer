@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  FNMA  ·  Fannie Mae (Federal National Mortgage Association)  ·  $1.52  ·  RETROSPECTIVE as of 2018-09-14
+  Signal: ✕ AVOID   Ratio B: 6.29x   Adj gap: -1.18  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2018-09-14; latest print Q2 2018 (Aug 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 21.75  $21.75  $23.12    +0.00    +1.37
+    -2.6% revenue in FY17
+  Fee and other income          $  2.34  $ 2.34  $ 2.48    +0.00    +0.14
+    +130.5% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 24.09  $24.09  $25.60    +0.00    +1.51
+  FY2018E = FY17 $22.960B × (1 + 4.9%: the Q2 2018 revenue growth (no Q3 2018 guide), YoY, applied to the year (no FY18 revenue guide)); split pro rata to FY17 net revenues by component (FY17 growth)
+  Q2 2018 (Aug 2): revenue $5.616B +4.9% YoY (+1.2% QoQ); serious delinquency rate 0.97% (-4.0% on the year-ago rate); administrative expenses +10.1%;
+  credit-related income 20.60% of revenue (+242.3bp); pre-tax margin 99.59% (+1019.7bp); EPS $0.00 vs $0.01
+  In detail: net revenues $5,616M vs $5,355M a year earlier, $5,552M the quarter before; credit-related expenses (provision for credit losses plus foreclosed property expense) an income of $1,157M vs an income of $1,233M; conventional single-family serious delinquency rate 0.97% vs 1.01% a year earlier; diluted EPS $0.00 vs $0.01, as the release prints it, after the dividends on Treasury's senior preferred stock; diluted shares 5,762M (with the shares under Treasury's warrant); administrative expenses $755M vs $686M; in the release's words: 'expects to remain profitable on an annual basis for the foreseeable future'
+  Q3 2018: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the company's outlooks are on home prices, credit losses and staying profitable, which method r2 has no input for
+  ! The EPS in use is FY2016's, earned on 5,893M diluted shares; the latest quarter's count is 5,762M and its EPS $0.00; FY2017 is a loss year and left out, so every multiple here is on past profit. The EPS checks below come before the dividends on Treasury's senior preferred stock, so they are far above the EPS in use.
+  ! Notice of 2008-09-12: 'The rights of holders of our common and preferred stock have been materially limited by the entry of Fannie Mae (formally, the Federal National Mortgage Association) into conservatorship on September 6, 2008.' 'The Senior Preferred Stock ranks prior to Fannie Mae common stock' 'The Warrant provides Treasury with the ability to purchase shares of Fannie Mae common stock equal to 79.9% of the total number of shares of Fannie Mae common stock outstanding on a fully diluted basis on the date of exercise' (8-K of 2008-09-11)
+  ! Notice of 2010-08-06: 'The last trading day for our listed securities on these exchanges was July 7, 2010, and since July 8, 2010, these securities have been quoted on the over-the-counter market.' (Q2 2010 10-Q)
+  ! Notice of 2017-12-22: a letter agreement with Treasury: 'The capital reserve amount would have decreased to zero on January 1, 2018. For dividend periods beginning January 1, 2018, the letter agreement increases the applicable capital reserve amount back up to $3 billion.' 'the liquidation preference on the senior preferred stock, which is currently $117.1 billion, will increase by $3 billion on December 31, 2017.' (8-K of 2017-12-21)
+  ! Notice of 2018-02-14: on the terms of Treasury's senior preferred stock the company says 'our net income is not available to common shareholders or preferred shareholders other than Treasury as holder of the senior preferred stock.' (FY2017 10-K); a loss of $1.12 for 2017 is what its statement of operations attributes to them
+  ! Notice of 2018-05-03: the tax law of December 2017 cost $9.9 billion in the fourth quarter of 2017; the first quarter of 2018 reflects 'its receipt of $3.7 billion from Treasury during the quarter pursuant to its senior preferred stock purchase agreement with Treasury to eliminate the company’s net worth deficit as of December 31, 2017.' (Q1 2018 release)
+
+  FY2018E EPS check:  $24.090B × 80.3% pre-tax × (1−86.7%) ÷ 5.762B  =  $0.45  (FY2018E: no EPS guide in numbers, FY16's $0.01 stands (FY17 excluded))
+  FY2020E BEAR check: $24.090B × 80.3% ÷ 6.835B  =  $0.38  (scenario $0.01)
+  FY2020E BULL check: $25.600B × 80.7% ÷ 6.835B  =  $0.40  (scenario $0.01)
+  Every 1pp of pre-tax margin ≈ $0.006 EPS ≈ $0.81/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -71.0%   ≥-30.0%    ≥10.0%    ≥39.0%     +4.9%  ◦ BASE  ██░░
+  Credit cost (credit exp./revenue)   +820.0bp  ≤410.0bp    ≤0.0bp  ≤-270.0bp  +242.3bp  ◦ BASE  ██░░
+  Admin expense growth less revenue   +142.0pp   ≤76.0pp   ≤10.0pp  ≤-27.0pp    +5.2pp  ▲ BULL  ███░
+  Serious delinquency rate change       +46.0%    ≤25.0%     ≤5.0%   ≤-18.0%     -4.0%  ▲ BULL  ███░
+  Pre-tax margin change               -6120.0bp  ≥-3190.0bp  ≥-270.0bp  ≥2190.0bp  +1019.7bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $1.52 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj +0.00  →  Adj composite 2.59  →  Gap -1.18  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenue +3.1%, credit-related income 6.6% of revenue; Q2 credit-related income 20.6% of revenue (+242bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 152.0x FY18E vs a 146.0x 6.7-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY13 ex-FY14 ex-FY15 ex-FY17 median (56th percentile of its own range)  (-0.10 × 25%  =  -0.025)
+    +  Growth vs own history: Q2 2018 revenue growth (no Q3 2018 guide) +4.9% vs a 3.1% 9-yr median  (+0.18 × 20%  =  +0.036)
+    +  Balance sheet: a net worth of $7.5B at the end of Q2 2018, of which $4.5B is due to Treasury as a dividend, serious delinquency rate 0.97%, dividend $0.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     +4.9%    -71.0%  -75.9%  Net interest and guaranty fees shrink
+  Credit cost (credit exp./revenue)   +242.3bp  +820.0bp  +577.7bp  Provisions and foreclosures take revenue
+  Admin expense growth less revenue     +5.2pp  +142.0pp  +136.8pp  Expenses do not fall with revenue
+  Serious delinquency rate change        -4.0%    +46.0%  +50.0%  Seriously delinquent loans rise again
+  Pre-tax margin change               +1019.7bp  -6120.0bp  -7139.7bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$0.44  (model)  /  $0.01 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: revenue went from -0.8% (Q1 2018) to +4.9% YoY (Q2 2018), +1.2% on the quarter before;
+  the bear case needs credit costs (+242.3bp of revenue now, still an income) rising further
+  and the serious delinquency rate (-4.0% on a year ago) climbing again. A credit downturn shows up in the serious delinquency rate and the provisions first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.01  (FY2018E: no EPS guide in numbers, FY16's $0.01 stands (FY17 excluded))
+  Min viable P/E at panic:          110x  [median of calendar-year P/E lows: 2012 0.8x, 2016 110.0x, 2018 125.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $1.10/share
+  Current $1.52 vs Updated EPP $1.10:  +38%  moderate distance to floor
+  Bear $0.01 vs Updated EPP $1.10:  -99%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -30.0      -34.9   BASE floor (vs +5 now)
+  Credit cost (credit exp./revenue)            410.0     +167.7   BASE floor (vs +242 now)
+  Admin expense growth less revenue             76.0      +70.8   BASE floor (vs +5 now)
+  Serious delinquency rate change               25.0      +29.0   BASE floor (vs -4 now)
+  Pre-tax margin change                      -3190.0    -4209.7   BASE floor (vs +1020 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.01 × (1+0.0%)² = $0.01
+  At 146x P/E (conservative):  $1.46/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $1.46  (▼0.06 from $1.52)
+  Conservative total return:  -4% over 2yr  = -2%/yr
+
+  At 152.0x the multiple is already near its 146x median, so the conservative
+  case is a growth question: breakeven at 146x needs FY2020E EPS of $0.01,
+  i.e. 2.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $1.21  –  $3.31  (at 15th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         51% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.25
+  1-sigma range (1yr):  $0.75  –  $2.29  ($1.52 ± 51%)
+  2-sigma range (1yr):  $-0.02  –  $3.06
+  ────────────────────────────────────────────────────────────
+  Bear $0.01 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A mortgage guarantor whose earnings follow credit and markets: the stock is +22% off its May
+  low (52 weeks) while revenue went from -0.8% (Q1 2018) to +4.9% YoY (Q2 2018), +1.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.01    1.1x  $   0.01    10.2%      1.2%    +9.0pp  Flat EPS (no EPS change in FY12-FY16 ex-FY13 ex-FY14 ex-FY15 to measure: the 0% cap); P/E to its 10th pct
+  BASE        0.01  146.0x  $   1.46    35.5%      4.3%   +31.2pp  EPS -4.0%/yr (Q2 revenue YoY + margin + buyback); P/E at its 6.7-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 ex-FY13 ex-FY14 ex-FY15 ex-FY17 median
+  BULL        0.01  176.0x  $   1.76    45.6%     15.0%   +30.6pp  EPS -4.0%/yr (FY12-FY16 ex-FY13 ex-FY14 ex-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.01  210.0x  $   2.10     8.6%     79.5%   -70.8pp  EPS -4.0%/yr (no 2-yr run in FY12-FY16 ex-FY13 ex-FY14 ex-FY15: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $1.50  /  Market EV: $2.00  /  Current: $1.52
+  Conservative EV (2yr, ④): $1.46 + $0.00 divs = $1.46 total value
+  Downside (→ Bear $0.01): 99.3%   Upside (→ Bull $1.76): 15.8%   Ratio B 6.29x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $1.52 the market needs $2.01 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.59: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       6.29x     +38%    -1.18  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.60x     +38%    +0.10  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +38%    -1.21  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.21x     +38%    -1.03  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          7.95x     +38%    -1.18  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             6.29x     +38%    -0.88  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 6.29x     +35%    -1.18  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    6.29x     +38%    -0.74  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2018 print (the quarter ends in September) — revenue against the Q2 2018 revenue growth (no Q3 2018 guide): +4.9% YoY
+  (2) Credit costs — a credit-related income of 20.6% of revenue in Q2 2018 (+242.3bp YoY): earnings lean on it
+  (3) A Q3 2018 revenue guide — none: Fannie Mae gives no company-wide revenue, EPS or margin outlook in numbers in any filing; credit-related expenses and fair value losses are in each release
+  (4) Serious delinquency rate — 0.97% of conventional single-family loans in Q2 2018 (-4.0% on the year-ago rate): credit losses follow it
+  (5) Capital at 152x — dividend none: 'FHFA announced on September 7, 2008 that Fannie Mae would not pay any dividends on the common stock or on any series of preferred stock.' (8-K of 2008-09-11); a net worth of $7.5B at the end of Q2 2018, of which $4.5B is due to Treasury as a dividend
+  ✕ AVOID  |  EPP floor $1.10  |  ADD below ~$1.24  |  TRIM above $1.76
+════════════════════════════════════════════════════════════════════════
+

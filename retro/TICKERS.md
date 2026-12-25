@@ -6344,8 +6344,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   expectations (revenue 5-7%) and the MUFG Union Bank agreement (2021-09-21) are quoted, no input. CRYPTO on the watch list from 2020-10-21, EV out of scope. Details: "USB 2018-2021".
 <!-- USB notes end -->
 <!-- FNMA notes start -->
-  FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2017-12-29,
-  522 dates, none refused; first 2008-2009, 105 dates), on the C machinery (`build_fnma.py`, `fnma_engine.py.tmpl`, `retro/generators/fnma/`). All 105 dates are CHEAP and say little: FY2007 and FY2008 are losses, so FY2006's $3.64
+  FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2021-12-31,
+  731 dates, none refused; first 2008-2009, 105 dates), on the C machinery (`build_fnma.py`, `fnma_engine.py.tmpl`, `retro/generators/fnma/`). All 105 dates are CHEAP and say little: FY2007 and FY2008 are losses, so FY2006's $3.64
   stays the anchor while the stock trades under $2 in conservatorship (69 dates; filter on "in conservatorship"). No rule limits an anchor's age. EPS is GAAP diluted before extraordinary items; the
   history starts with 1998, the first year in a filing on EDGAR; 2001 stands as filed with the non-reliance notice of 2004. Revenue is the releases' net revenues. No guide in numbers: BASE takes the
   latest quarter's revenue growth. Signals: the bank set, with the single-family serious delinquency rate for problem loans. Prices match the 10-Ks' tables for 2002-2008; Yahoo's one split (1996) precedes
@@ -6358,4 +6358,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (208 dates, none refused; `gen_fnma_1417.py`, `sens_fnma_1417.py`): 206 RICH, 1 CHEAP, 1 FAIR; they say little. Treasury's dividends leave the common stock a loss in FY2013 to FY2015, so FY2012's $0.24
   anchors to 2017-02-10, then FY2016's $0.01 (P/E 226x to 415x, uncapped). FY2012 out moves 141 classes, EPS before Treasury's dividends 116. FY2013's tax benefit changes nothing: its EPS is a loss. The tax law's charge
   is a notice from 2017-12-22. CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read (`theme_notes`), watch list empty. The next range starts on 2018-01-01 and tests FY2017's sign; EV and later themes are refused until read.
+  2018-2021 (209 dates, none refused; `gen_fnma_1821.py`, `sens_fnma_1821.py`): 73 RICH, 63 FAIR, 73 CHEAP; the class follows the anchor. FY2017 is a loss ($(1.12), a one-time tax charge), so FY2016's $0.01 stands to
+  2019-02-08, then FY2018's $0.57 (mostly the $3B capital reserve kept once; leaving it out moves 72 classes) to 2020-02-07, then FY2019's $0.03. FY2020 prints $0.00: no P/E, excluded (the F rule; at $0.0025 45 classes move).
+  From 2019 Treasury's liquidation preference rises with net worth and takes the common stock's income without a dividend. XBULL and BEAR are artefacts of the small EPS. EV and CRYPTO read, watch list empty. The next range
+  starts on 2022-01-03 and tests FY2021's EPS; GENAI and GLP1 are refused until read.
 <!-- FNMA notes end -->
