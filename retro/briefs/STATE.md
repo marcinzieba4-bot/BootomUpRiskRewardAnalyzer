@@ -27,6 +27,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | CVS | 2010-2013 | session_01XUZFMjB7s3FvMay9NnJUfy | 12-25 13:21 | running |
 | GE | 2010-2013 | session_01XUZFMhiddTLqgnifEnM8QC | 12-25 13:21 | running |
 | AIG | 2010-2013 | session_01XUZFMj7ZnXmkQhjQ1uLXoP | 12-25 13:31 | running |
+| USB | 2014-2017 | session_01XUZFMi8YoGTcK7LCjNEzjx | 12-25 13:37 | running |
 
 ## Decisions given to sessions
 
