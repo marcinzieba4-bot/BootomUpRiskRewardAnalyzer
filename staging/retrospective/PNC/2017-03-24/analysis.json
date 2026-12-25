@@ -1,0 +1,286 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PNC",
+ "company": "The PNC Financial Services Group, Inc.",
+ "as_of": "2017-03-24",
+ "price_date": "2017-03-24",
+ "price": 119.4,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with PNC's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Headquartered in Pittsburgh, Pennsylvania, we are one of the largest diversified financial services companies in the United States.' 'We operate in a highly competitive environment'; 'Our businesses, financial results and balance sheet values are affected by business and economic conditions' (FY2016 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word stands in it only inside 'countercyclical capital buffer' (the JPM, WFC, USB and SCHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2016 10-K uses the word once, of technology banks adopt ('Examples at the present time include expanded use of cloud computing, biometric authentication, data protection enhancements'); ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': its words on technology are of competition among financial firms ('The ability to access and use technology is an increasingly important competitive factor in the financial services industry', FY2016 10-K) and it does not name e-commerce, so it is out of scope; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2016 10-K does not contain the word, so it is out of scope; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': its words are of loans to energy borrowers ('Our portfolio of loans outstanding in the oil and gas industry totaled $2.4 billion as of December 31, 2016, or 1% of our total loan portfolio', FY2016 10-K), not of reserves or refining of its own, and it does not name climate, so it is out of scope), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Headquartered in Pittsburgh, Pennsylvania, we are one of the largest diversified financial services companies in the United States.' 'We operate in a highly competitive environment'; 'Our businesses, financial results and balance sheet values are affected by business and economic conditions' (FY2016 10-K, business description and risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word stands in it only inside 'countercyclical capital buffer' (the JPM, WFC, USB and SCHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2016 10-K uses the word once, of technology banks adopt ('Examples at the present time include expanded use of cloud computing, biometric authentication, data protection enhancements'); ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': its words on technology are of competition among financial firms ('The ability to access and use technology is an increasingly important competitive factor in the financial services industry', FY2016 10-K) and it does not name e-commerce, so it is out of scope; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2016 10-K does not contain the word, so it is out of scope; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': its words are of loans to energy borrowers ('Our portfolio of loans outstanding in the oil and gas industry totaled $2.4 billion as of December 31, 2016, or 1% of our total loan portfolio', FY2016 10-K), not of reserves or refining of its own, and it does not name climate, so it is out of scope), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; +64% to EPP floor; model-vs-market gap -1.11; conservative 2yr -29%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 73.0,
+  "epp_gap_pct": 63.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.45,
+  "sca": 0.018,
+  "adj_composite": 2.368,
+  "market_composite": 3.48,
+  "adj_gap": -1.11,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -29.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.52,
+    "pe": 9.1,
+    "price": 41.13,
+    "desc": "EPS -21.3%/yr (worst year FY07-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.74,
+    "pe": 11.7,
+    "price": 78.86,
+    "desc": "EPS -3.9%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.07,
+    "pe": 13.2,
+    "price": 106.52,
+    "desc": "EPS +5.1%/yr (FY07-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 12.11,
+    "pe": 16.2,
+    "price": 196.18,
+    "desc": "EPS +28.8%/yr (best 2-yr run FY07-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 63.6,
+   "adj_gap": -1.11,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 6.43,
+   "epp_gap_pct": 63.6,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 63.6,
+   "adj_gap": -1.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 63.6,
+   "adj_gap": -1.06,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 63.6,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 63.6,
+   "adj_gap": -0.81,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 25.8,
+   "adj_gap": -1.01,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 63.6,
+   "adj_gap": -0.95,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "PNC (retrospective, 2017-03-24) ✕ AVOID — Ratio B infx (65.6% downside to Bear $41.13 / -10.8% upside to Bull $106.52) | Adj composite 2.37 vs market 3.48: gap -1.11 [OVERVALUED] | +64% above the EPP floor $73.00 (10x FY17E $7.30) | Conservative 2-yr case: -29.0% total (-14.5%/yr) | At 16.4x FY17E the 15% hurdle price $157.91 sits above the BULL case; revenue +0.5% YoY in Q4 2016, forward revenues +0.5% (Q4 2016 revenue growth (no Q1 2017 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PNC128",
+   "published": "2017-03-01",
+   "filed": "accepted 2017-02-28 16:56 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312517062524/d300732d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2012-2016): the FY16 history vintage; business, competition and risk factors; outlook words for 2017"
+  },
+  {
+   "id": "PNC32",
+   "published": "2009-02-03",
+   "filed": "accepted 2009-02-03 08:35 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2008 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312509017001/dex991.htm",
+   "supports": "Q4 2008 diluted EPS, Tier 1 ratio, the company's comments; the company's adjusted EPS for 2008 and the year before"
+  },
+  {
+   "id": "PNC44",
+   "published": "2010-01-21",
+   "filed": "accepted 2010-01-21 07:43 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2009 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312510009306/dex991.htm",
+   "supports": "Q4 2009 diluted EPS, Tier 1 ratio, the company's comments; the company's adjusted EPS for 2009 and the year before"
+  },
+  {
+   "id": "PNC46",
+   "published": "2010-03-11",
+   "filed": "accepted 2010-03-10 17:38 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312510052794/d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2005-2009): the FY09 history vintage; business, competition and risk factors; outlook words for 2010"
+  },
+  {
+   "id": "PNC55",
+   "published": "2011-01-20",
+   "filed": "accepted 2011-01-20 07:57 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2010 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312511010619/dex991.htm",
+   "supports": "Q4 2010 diluted EPS, Tier 1 ratio, the company's comments; the company's adjusted EPS for 2010 and the year before"
+  },
+  {
+   "id": "PNC57",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-03-01 14:09 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312511051725/d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2006-2010): the FY10 history vintage; business, competition and risk factors; outlook words for 2011"
+  },
+  {
+   "id": "PNC69",
+   "published": "2012-02-29",
+   "filed": "accepted 2012-02-29 09:11 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312512087345/d260760d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2007-2011): the FY11 history vintage; business, competition and risk factors; outlook words for 2012"
+  },
+  {
+   "id": "PNC83",
+   "published": "2013-03-01",
+   "filed": "accepted 2013-02-28 18:10 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312513085012/d446794d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2008-2012): the FY12 history vintage; business, competition and risk factors; outlook words for 2013"
+  },
+  {
+   "id": "PNC94",
+   "published": "2014-03-03",
+   "filed": "accepted 2014-02-28 17:45 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312514077944/d634352d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2009-2013): the FY13 history vintage; business, competition and risk factors; outlook words for 2014"
+  },
+  {
+   "id": "PNC105",
+   "published": "2015-03-02",
+   "filed": "accepted 2015-02-27 17:51 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312515070443/d836469d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2010-2014): the FY14 history vintage; business, competition and risk factors; outlook words for 2015"
+  },
+  {
+   "id": "PNC116",
+   "published": "2016-02-29",
+   "filed": "accepted 2016-02-26 18:10 ET (after the close), so dated the next trading day",
+   "title": "The PNC Financial Services Group, Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312516482577/d100758d10k.htm",
+   "supports": "the selected financial data and nonperforming assets (2011-2015): the FY15 history vintage; business, competition and risk factors; outlook words for 2016"
+  },
+  {
+   "id": "PNC125",
+   "published": "2017-01-13",
+   "filed": "accepted 2017-01-13 06:39 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2016 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312517009255/d301855dex991.htm",
+   "supports": "Q4 2016 diluted EPS, Tier 1 ratio, the company's comments"
+  },
+  {
+   "id": "PNC126",
+   "published": "2017-01-13",
+   "filed": "accepted 2017-01-13 13:08 ET (during market hours)",
+   "title": "The PNC Financial Services Group, Inc. Q4 2016 financial supplement (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312517009658/d315037dex991.htm",
+   "supports": "Q4 2016 income statement, loans and nonperforming assets, five quarters; full-year actuals"
+  },
+  {
+   "id": "PNC123",
+   "published": "2016-10-14",
+   "filed": "accepted 2016-10-14 06:59 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q3 2016 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312516738130/d238818dex991.htm",
+   "supports": "Q3 2016 diluted EPS, Tier 1 ratio, the company's comments"
+  },
+  {
+   "id": "PNC120",
+   "published": "2016-07-15",
+   "filed": "accepted 2016-07-15 06:52 ET (before the open)",
+   "title": "The PNC Financial Services Group, Inc. Q2 2016 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/713676/000119312516648803/d216838dex991.htm",
+   "supports": "Q2 2016 diluted EPS, Tier 1 ratio, the company's comments; the quarterly dividend raised to 55 cents"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-03-24",
+   "title": "Yahoo Finance daily prices, PNC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PNC/history",
+   "supports": "close $119.40 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2007-03-26"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
