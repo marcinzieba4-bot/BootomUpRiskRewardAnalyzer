@@ -125386,7 +125386,8 @@ quarters adding to the year; each special-items table against reported EPS; segm
 (a sentence of the Q2 2007 print and the first Q4 2007 guide, both superseded). `leak_scan`: 1 hit in 13,786 pairs, read and false (that day's close of $22.44 equals a later margin of 22.44%); positive control 105 of 105. `forward_refs`: 0. `selftext`: 6 misses in 555 tokens, all read: the
 source labels, the words "Reported EPS", and a sum of debt. Models of each vintage were read by eye for sentences about later filings: none found.
 
-**Firewall.** <!-- GLW firewall result -->
+**Firewall** (after the build was committed, before any outcome; one cutoff at a time). At the 15 cutoffs above 0 files changed and 0 models hold planted text: 4 models at the first to 105 at the last. The cutoffs are each source date of the range and the day after its end.
+Positive controls, in memory: a print and a vintage planted on 2008-06-03 reach 2008-06-06 and not 2008-05-30, a currency effect planted on 2009-06-03 reaches 2009-06-05 and not 2009-05-29, and a print whose source is dated after AS_OF is refused.
 
 **Regression.** The shared files gain only GLW's entries; no shared code changes.
 
