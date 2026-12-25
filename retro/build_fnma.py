@@ -24,8 +24,8 @@ was built or scored):
   - listing (2010-2013): the NYSE (FNM), over the counter from the effective date of the Form 25, the new symbol from the first filing that
     states it ('listings', display only); CLOUD, live from 2012-10-30, is read on the 10-K in force ('cloud_note');
   - ECOMMERCE, STREAMING and ENERGY_TRANSITION (2014-2017) are read on the 10-K in force from each theme's first day ('theme_notes'); EV and
-    CRYPTO (2018-2021) likewise;
-  - a year that prints $0.00 a share (FY2020) has no P/E and leaves the history like a loss year (the F rule); the words say which it is.
+    CRYPTO (2018-2021), GENAI and GLP1 (2022-2026) likewise;
+  - a year that prints $0.00 a share (FY2020) has no P/E and leaves the history like a loss year (the F rule); the words say which it is. FY2022 to FY2025 print $0.00 as well: FY2021's $0.01 stands.
 The builder refuses guides, events, company names, distributions and any later live theme until an encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
@@ -38,6 +38,7 @@ Usage
   python3 retro/build_fnma.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_fnma.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_fnma.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_fnma.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FNMA/<AS_OF>
 """
 import argparse
@@ -192,7 +193,7 @@ def build(as_of, facts, raw, spx, engine, out):
     prints = [p for p in public if guide_fy(p) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
-    # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage (not needed in 2008-2021:
+    # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage (not needed in 2008-2026:
     # each 10-K is public on its Q4 release's day); a year at or before the vintage's latest never comes back
     h = {**h, "extended": ""}
     for p in prints:
@@ -264,9 +265,12 @@ def build(as_of, facts, raw, spx, engine, out):
     age = cur_fy - last_fy
     anchor = (f"The EPS in use is FY{last_fy}'s, earned on {h['anchor_shares_m']:,.0f}M diluted shares; the latest quarter's count is "
               f"{latest['diluted_shares_m']:,.0f}M and its EPS {'a loss' if latest['eps_q'] < 0 else 'positive' if latest['eps_q'] > 0 else '$0.00'}")
-    zero = [y for y in range(last_fy + 1, cur_fy) if excluded[y].startswith("$0.00")]     # FY2020: $0.00 a share, so no P/E, and no loss
-    assert not zero or zero == [cur_fy - 1] == [last_fy + 1], (as_of, zero, "the words for a year of $0.00 need a second reading")
-    if zero:
+    # FY2020, and FY2022 to FY2025: $0.00 a share, so no P/E, and no loss
+    zero = [y for y in range(last_fy + 1, cur_fy) if excluded[y].startswith("$0.00")]
+    assert not zero or zero == list(range(last_fy + 1, cur_fy)), (as_of, zero, "the words for loss years and years of $0.00 together need a reading")
+    if len(zero) > 1:
+        anchor += (f"; FY{zero[0]} {'and' if len(zero) == 2 else 'to'} FY{zero[-1]} each printed $0.00 a share, which has no P/E, and are left out, so every multiple here is on past profit")
+    elif zero:
         anchor += f"; FY{zero[0]} printed $0.00 a share, which has no P/E, and is left out, so every multiple here is on past profit"
     elif age > 1:
         anchor += f"; FY{last_fy + 1}" + (f" to FY{cur_fy - 1} are loss years" if age > 2 else " is a loss year") + " and left out, so every multiple here is on past profit"
@@ -329,7 +333,7 @@ def build(as_of, facts, raw, spx, engine, out):
         why = why.replace(a, f"(OFFSHORE is scoped to IT services; CLOUD, live from {cl['live_from']}, is scoped to '{cl['scope']}', and {h['cloud_note']})")
     # ECOMMERCE, STREAMING and ENERGY_TRANSITION (2014-2017): each read on the 10-K in force, from the theme's own first day
     notes_t = h.get("theme_notes", {})
-    for k in (k for k in live if k not in ("OFFSHORE", "CLOUD") and k in notes_t):
+    for k in sorted((k for k in live if k not in ("OFFSHORE", "CLOUD") and k in notes_t), key=("GENAI", "GLP1").__contains__):   # these two last
         a, t = f"and {h['cloud_note']}" if k == "ECOMMERCE" else tail_, themes[k]
         assert why.count(a) == 1, (as_of, k, "the why's theme scope moved")
         tail_ = f"; {k}, live from {t['live_from']}, is scoped to '{t['scope']}', and {notes_t[k]}"
@@ -409,7 +413,7 @@ REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
 PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
-WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({len(window)} trading days; loss years {"and FY2020 " if 2020 in gone else ""}out by their own days)
+WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF ({len(window)} trading days; loss years {"".join(f"and FY{y} " for y in gone if excluded[y].startswith("$0.00"))}out by their own days)
 YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = {vol:.3f}   # 1-yr realized, daily log returns
 VOL_BETA        = {beta:.2f}    # 1-yr beta vs S&P 500

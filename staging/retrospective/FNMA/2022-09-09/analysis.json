@@ -1,0 +1,329 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FNMA",
+ "company": "Fannie Mae (Federal National Mortgage Association)",
+ "as_of": "2022-09-09",
+ "price_date": "2022-09-09",
+ "price": 0.58,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, serious delinquency and pre-tax margin signals with Fannie Mae's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Fannie Mae is a leading source of financing for mortgages in the United States, with $4.2 trillion in assets as of December 31, 2021.' 'our financial condition and results of operations depend almost entirely on conditions in a single sector of the U.S. economy, specifically, the U.S. housing market.' (FY2021 10-K); DURABLE, risk 2: the 10-K ties results to the housing market and the economy and does not call the business cyclical (it uses the word of home prices and homebuilding, 'Home price growth is cyclical', 'Homebuilding has typically been a cyclical leader'), a cycle in the \"why\", not the 10-K's own label (the JPM, WFC, C and SCHW reading); no theme in taxonomy_eras.json is live for a mortgage guarantor on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2021 10-K uses the word of its own systems and its vendors' ('we use third-party service providers for cloud infrastructure services'), not of a rival to its business; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2021 10-K has the word only in an executive's biography; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2021 10-K never uses the word; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2021 10-K names no electric vehicle and no car maker; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2021 10-K has the words only in two directors' biographies; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2021 10-K names no oil, natural gas or coal; it names climate change as a risk to its business ('legal or regulatory responses to concerns about global climate change may impact the housing markets and, as a result, our business')), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Fannie Mae is a leading source of financing for mortgages in the United States, with $4.2 trillion in assets as of December 31, 2021.' 'our financial condition and results of operations depend almost entirely on conditions in a single sector of the U.S. economy, specifically, the U.S. housing market.' (FY2021 10-K); DURABLE, risk 2: the 10-K ties results to the housing market and the economy and does not call the business cyclical (it uses the word of home prices and homebuilding, 'Home price growth is cyclical', 'Homebuilding has typically been a cyclical leader'), a cycle in the \"why\", not the 10-K's own label (the JPM, WFC, C and SCHW reading); no theme in taxonomy_eras.json is live for a mortgage guarantor on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2021 10-K uses the word of its own systems and its vendors' ('we use third-party service providers for cloud infrastructure services'), not of a rival to its business; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2021 10-K has the word only in an executive's biography; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2021 10-K never uses the word; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2021 10-K names no electric vehicle and no car maker; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2021 10-K has the words only in two directors' biographies; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2021 10-K names no oil, natural gas or coal; it names climate change as a risk to its business ('legal or regulatory responses to concerns about global climate change may impact the housing markets and, as a result, our business')), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.56x; +49% to EPP floor; model-vs-market gap +0.74; conservative 2yr +55%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.56,
+  "ratio_b_fmt": "0.56x",
+  "epp": 0.39,
+  "epp_gap_pct": 48.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.95,
+  "sca": 0.113,
+  "adj_composite": 1.962,
+  "market_composite": 1.22,
+  "adj_gap": 0.74,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 55.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.0,
+    "pe": 2.4,
+    "price": 0.0,
+    "desc": "EPS -94.7%/yr (worst year FY12-FY21 ex-FY13 ex-FY14 ex-FY15 ex-FY17 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.01,
+    "pe": 90.0,
+    "price": 0.9,
+    "desc": "EPS -6.0%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY13 ex-FY14 ex-FY15 ex-FY17 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 0.01,
+    "pe": 162.0,
+    "price": 1.62,
+    "desc": "EPS -6.0%/yr (FY12-FY21 ex-FY13 ex-FY14 ex-FY15 ex-FY17 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.57,
+    "pe": 202.0,
+    "price": 115.14,
+    "desc": "EPS +655.0%/yr (best 2-yr run FY12-FY21 ex-FY13 ex-FY14 ex-FY15 ex-FY17 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 48.7,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.4,
+   "epp_gap_pct": 48.7,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.81,
+   "epp_gap_pct": 48.7,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 55.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.53,
+   "epp_gap_pct": 48.7,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.59,
+   "epp_gap_pct": 48.7,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 48.7,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 38.1,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 48.7,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 55.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR"
+ ],
+ "summary": "FNMA (retrospective, 2022-09-09) ◉ BUY — Ratio B 0.56x (100.0% downside to Bear $0.00 / +179.3% upside to Bull $1.62) | Adj composite 1.96 vs market 1.22: gap +0.74 [UNDERVALUED] | +49% above the EPP floor $0.39 (39x FY22E $0.01) | Conservative 2-yr case: +55.2% total (+27.6%/yr) | At 58.0x FY22E the 15% hurdle price $0.77 sits at or below the BASE case; revenue -6.0% YoY in Q2 2022, forward revenues -6% (Q2 2022 revenue growth (no Q3 2022 guide)); EPS is FY2021's, the last full year; in conservatorship; the company calls it not available to common stockholders; no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "FN135",
+   "published": "2022-02-15",
+   "filed": "accepted 2022-02-15 07:26 ET (before the open)",
+   "title": "Fannie Mae FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052222000174/fnm-20211231.htm",
+   "supports": "the 2019-2021 statement of operations and EPS: the FY21 history vintage; the Q4 2021 serious delinquency rate, EPS and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN75",
+   "published": "2015-02-20",
+   "filed": "accepted 2015-02-20 07:22 ET (before the open)",
+   "title": "Fannie Mae FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052215000081/fanniemae201410k.htm",
+   "supports": "the 2012-2014 statement of operations and EPS: the FY14 history vintage; the Q4 2014 serious delinquency rate, EPS and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN83",
+   "published": "2016-02-19",
+   "filed": "accepted 2016-02-19 07:23 ET (before the open)",
+   "title": "Fannie Mae FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052216000453/fanniemae201510k.htm",
+   "supports": "the 2013-2015 statement of operations and EPS: the FY15 history vintage; the Q4 2015 serious delinquency rate, EPS and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN91",
+   "published": "2017-02-17",
+   "filed": "accepted 2017-02-17 07:28 ET (before the open)",
+   "title": "Fannie Mae FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052217000096/fanniemae201610k.htm",
+   "supports": "the 2014-2016 statement of operations and EPS: the FY16 history vintage; the Q4 2016 serious delinquency rate, EPS and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN100",
+   "published": "2018-02-14",
+   "filed": "accepted 2018-02-14 07:30 ET (before the open)",
+   "title": "Fannie Mae FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052218000107/fanniemae201710k.htm",
+   "supports": "the 2015-2017 statement of operations and EPS: the FY17 history vintage; the Q4 2017 serious delinquency rate, EPS and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN108",
+   "published": "2019-02-14",
+   "filed": "accepted 2019-02-14 07:29 ET (before the open)",
+   "title": "Fannie Mae FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052219000116/fanniemae201810k.htm",
+   "supports": "the 2016-2018 statement of operations and EPS: the FY18 history vintage; the Q4 2018 serious delinquency rate, EPS and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN117",
+   "published": "2020-02-13",
+   "filed": "accepted 2020-02-13 07:29 ET (before the open)",
+   "title": "Fannie Mae FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052220000121/fnma201910kv1.htm",
+   "supports": "the 2017-2019 statement of operations and EPS: the FY19 history vintage; the Q4 2019 serious delinquency rate, EPS and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN126",
+   "published": "2021-02-12",
+   "filed": "accepted 2021-02-12 07:17 ET (before the open)",
+   "title": "Fannie Mae FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052221000156/fnm-20201231.htm",
+   "supports": "the 2018-2020 statement of operations and EPS: the FY20 history vintage; the Q4 2020 serious delinquency rate, EPS and share count; the business and risk factor sentences"
+  },
+  {
+   "id": "FN136",
+   "published": "2022-02-15",
+   "filed": "accepted 2022-02-15 07:29 ET (before the open)",
+   "title": "Fannie Mae Q4 2021 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052222000175/fnma2021q4pressrelease.htm",
+   "supports": "Q4 2021 and FY2021 results"
+  },
+  {
+   "id": "FN129",
+   "published": "2021-04-30",
+   "filed": "accepted 2021-04-30 07:22 ET (before the open)",
+   "title": "Fannie Mae Q1 2021 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052221000193/fnma2021q1pressrelease.htm",
+   "supports": "Q1 2021 results against the quarter before and a year earlier"
+  },
+  {
+   "id": "FN133",
+   "published": "2021-10-29",
+   "filed": "accepted 2021-10-29 07:22 ET (before the open)",
+   "title": "Fannie Mae Q3 2021 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052221000557/fnm-20210930.htm",
+   "supports": "Q3 2021: the serious delinquency rates"
+  },
+  {
+   "id": "FN138",
+   "published": "2022-05-03",
+   "filed": "accepted 2022-05-03 07:26 ET (before the open)",
+   "title": "Fannie Mae Q1 2022 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052222000202/fnma2022q1pressrelease.htm",
+   "supports": "Q1 2022 results against the quarter before and a year earlier"
+  },
+  {
+   "id": "FN137",
+   "published": "2022-05-03",
+   "filed": "accepted 2022-05-03 07:24 ET (before the open)",
+   "title": "Fannie Mae Q1 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052222000201/fnm-20220331.htm",
+   "supports": "Q1 2022: the serious delinquency rates"
+  },
+  {
+   "id": "FN140",
+   "published": "2022-07-29",
+   "filed": "accepted 2022-07-29 07:24 ET (before the open)",
+   "title": "Fannie Mae Q2 2022 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052222000395/fnma2022q2pressrelease.htm",
+   "supports": "Q2 2022 results against the quarter before and a year earlier"
+  },
+  {
+   "id": "FN139",
+   "published": "2022-07-29",
+   "filed": "accepted 2022-07-29 07:21 ET (before the open)",
+   "title": "Fannie Mae Q2 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052222000394/fnm-20220630.htm",
+   "supports": "Q2 2022: the serious delinquency rates"
+  },
+  {
+   "id": "FN18",
+   "published": "2008-09-12",
+   "filed": "accepted 2008-09-11 17:07 ET (after the close), so dated the next trading day",
+   "title": "Fannie Mae 8-K of 2008-09-11: conservatorship, the senior preferred stock and the warrant",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000095013308003096/w67133e8vk.htm",
+   "supports": "the conservatorship; no common dividend; Treasury's senior preferred stock and warrant for 79.9% of the common stock"
+  },
+  {
+   "id": "FN38",
+   "published": "2010-08-06",
+   "filed": "accepted 2010-08-05 16:41 ET (after the close), so dated the next trading day",
+   "title": "Fannie Mae Q2 2010 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000095012310073427/w79360e10vq.htm",
+   "supports": "Q2 2010: the serious delinquency rates"
+  },
+  {
+   "id": "FN103",
+   "published": "2018-05-03",
+   "filed": "accepted 2018-05-03 07:39 ET (before the open)",
+   "title": "Fannie Mae Q1 2018 news release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052218000118/a20181qpressrelease.htm",
+   "supports": "Q1 2018 results against the quarter before and a year earlier"
+  },
+  {
+   "id": "FN125",
+   "published": "2021-01-21",
+   "filed": "accepted 2021-01-20 16:15 ET (after the close), so dated the next trading day",
+   "title": "Fannie Mae 8-K of 2021-01-20: letter agreement with Treasury",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052221000004/fnm-20210114.htm",
+   "supports": "the capital reserve amount at the capital rule's requirements, the dividend after it, the liquidation preference"
+  },
+  {
+   "id": "FN132",
+   "published": "2021-09-20",
+   "filed": "accepted 2021-09-20 14:05 ET (during market hours)",
+   "title": "Fannie Mae 8-K of 2021-09-20: letter agreement with Treasury",
+   "url": "https://www.sec.gov/Archives/edgar/data/310522/000031052221000543/fnm-20210914.htm",
+   "supports": "the suspension of four business restrictions"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-09-09",
+   "title": "Yahoo Finance daily prices, FNMA (the common stock) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FNMA/history",
+   "supports": "close $0.58 on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY13 ex-FY14 ex-FY15 ex-FY17 ex-FY20 P/E distribution from 2012-09-10"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2066 after 2022 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

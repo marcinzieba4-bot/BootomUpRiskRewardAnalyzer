@@ -1,0 +1,159 @@
+
+════════════════════════════════════════════════════════════════════════
+  FNMA  ·  Fannie Mae (Federal National Mortgage Association)  ·  $7.20  ·  RETROSPECTIVE as of 2026-02-27
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.07  [FAIRLY VALUED]
+  Point-in-time: 18 sources, latest published 2026-02-27; latest print Q4 2025 (Feb 11)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 28.75  $28.75  $30.48    +0.00    +1.73
+    -0.5% revenue in FY25
+  Fee and other income          $  0.36  $ 0.36  $ 0.38    +0.00    +0.02
+    +10.9% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 29.11  $29.11  $30.86    +0.00    +1.75
+  FY2026E = FY25 $28.964B × (1 + 0.5%: the Q4 2025 revenue growth (no Q1 2026 guide), YoY, applied to the year (no FY26 revenue guide)); split pro rata to FY25 net revenues by component (FY25 growth)
+  Q4 2025 (Feb 11): revenue $7.331B +0.5% YoY (+0.3% QoQ); serious delinquency rate 0.58% (+3.6% on the year-ago rate); administrative expenses -2.7%;
+  credit-related expenses 4.06% of revenue (-33.4bp); pre-tax margin 60.16% (-1081.9bp); EPS $0.00 vs $0.00
+  In detail: net revenues $7,331M vs $7,297M a year earlier, $7,307M the quarter before; credit-related expenses (provision for credit losses) $298M vs $321M; conventional single-family serious delinquency rate 0.58% vs 0.56% a year earlier; diluted EPS $0.00 vs $0.00, the year's income for the common stock less its first nine months ($0M) over the year's shares, after the amounts attributable to Treasury's senior preferred stock; diluted shares 5,893M (with the shares under Treasury's warrant); administrative expenses $921M vs $947M; in the release's words: '$141 million reduction in non-interest expenses from 2024, including a $40 million reduction in administrative expenses'
+  Q1 2026: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the company's outlooks are on home prices and the housing and mortgage markets, which method r2 has no input for
+  ! The EPS in use is FY2021's, earned on 5,893M diluted shares; the latest quarter's count is 5,893M and its EPS $0.00; FY2022 to FY2025 each printed $0.00 a share, which has no P/E, and are left out, so every multiple here is on past profit. The EPS checks below come before the amounts attributable to Treasury's senior preferred stock, so they are far above the EPS in use.
+  ! Notice of 2008-09-12: 'The rights of holders of our common and preferred stock have been materially limited by the entry of Fannie Mae (formally, the Federal National Mortgage Association) into conservatorship on September 6, 2008.' 'The Senior Preferred Stock ranks prior to Fannie Mae common stock' 'The Warrant provides Treasury with the ability to purchase shares of Fannie Mae common stock equal to 79.9% of the total number of shares of Fannie Mae common stock outstanding on a fully diluted basis on the date of exercise' (8-K of 2008-09-11)
+  ! Notice of 2010-08-06: 'The last trading day for our listed securities on these exchanges was July 7, 2010, and since July 8, 2010, these securities have been quoted on the over-the-counter market.' (Q2 2010 10-Q)
+  ! Notice of 2018-05-03: the tax law of December 2017 cost $9.9 billion in the fourth quarter of 2017; the first quarter of 2018 reflects 'its receipt of $3.7 billion from Treasury during the quarter pursuant to its senior preferred stock purchase agreement with Treasury to eliminate the company’s net worth deficit as of December 31, 2017.' (Q1 2018 release)
+  ! Notice of 2023-10-31: the third quarter of 2023 holds '$491 million of expense attributable to a jury verdict and an award of prejudgment interest for Fannie Mae preferred shareholders in two cases consolidated for trial in the U.S. District Court for the District of Columbia.' (Q3 2023 10-Q)
+  ! Notice of 2025-01-08: a letter agreement with Treasury of 2025-01-02: 'As modified, Article 5.3 now requires Treasury’s prior written consent for the termination of our conservatorship in all cases other than a mandatory receivership.' In a side letter 'FHFA and Treasury agreed to complete certain actions prior to the termination of the conservatorship of Fannie Mae or Freddie Mac'. The rise of the liquidation preference with net worth, agreed in January 2021, is not among the changes it lists (8-K of 2025-01-07)
+  ! Notice of 2026-02-11: on the terms of Treasury's senior preferred stock the company says 'no amounts would be available to distribute as dividends to common or preferred stockholders (other than to Treasury as the holder of the senior preferred stock).' (FY2025 10-K); its statement of operations attributes $0.00 a share for 2025 to them. 'The aggregate liquidation preference of the senior preferred stock was $227.0 billion as of December 31, 2025'
+  ! Notice of 2026-02-11: against the regulator's capital framework, which does not bind it in conservatorship, at the end of 2025 'our available capital for purposes of our risk-based adjusted total capital requirement was a deficit of $22 billion, resulting in a $215 billion shortfall to our risk-based adjusted total capital requirement, including buffers, of $193 billion.' (FY2025 10-K)
+  ! Notice of 2026-02-11: on what the company may hold: 'In January 2026, FHFA increased the prior limitation on our agency MBS investments to allow us to further support the secondary mortgage market, while generating viable economic returns.' (FY2025 10-K)
+  ! Notice of 2026-02-11: 'Actions taken by the conservator or by a receiver could substantially dilute or eliminate any value associated with our existing common stock and preferred stock.' 'In recent months, the Administration has made public comments suggesting it is considering various options for the future of Fannie Mae and Freddie Mac.' (FY2025 10-K)
+
+  FY2026E EPS check:  $29.110B × 62.1% pre-tax × (1−20.1%) ÷ 5.893B  =  $2.45  (FY2026E: no EPS guide in numbers, FY21's $0.01 stands (FY22, FY23, FY24, FY25 excluded))
+  FY2028E BEAR check: $29.110B × 62.1% ÷ 5.893B  =  $2.45  (scenario $0.00)
+  FY2028E BULL check: $30.860B × 62.5% ÷ 5.893B  =  $2.61  (scenario $0.01)
+  Every 1pp of pre-tax margin ≈ $0.039 EPS ≈ $3.95/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -71.0%   ≥-30.0%    ≥10.0%    ≥39.0%     +0.5%  ◦ BASE  ██░░
+  Credit cost (credit exp./revenue)   +820.0bp  ≤410.0bp    ≤0.0bp  ≤-270.0bp   -33.4bp  ▲ BULL  ███░
+  Admin expense growth less revenue   +142.0pp   ≤76.0pp   ≤10.0pp  ≤-27.0pp    -3.2pp  ▲ BULL  ███░
+  Serious delinquency rate change       +46.0%    ≤25.0%     ≤5.0%   ≤-18.0%     +3.6%  ▲ BULL  ███░
+  Pre-tax margin change               -6120.0bp  ≥-3190.0bp  ≥-270.0bp  ≥2190.0bp  -1081.9bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   2.28 / 4.00  (back-solved from $7.20 + 15% hurdle)
+  SCA adjustment:    +0.01  ·  EPP-distance adj -0.30  →  Adj composite 2.21  →  Gap -0.07  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue -0.4%, credit-related expenses 5.5% of revenue; Q4 credit-related expenses 4.1% of revenue (-33bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 720.0x FY26E vs a 100.0x 10-yr ex-FY17 ex-FY20 ex-FY22 ex-FY23 ex-FY24 ex-FY25 median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q4 2025 revenue growth (no Q1 2026 guide) +0.5% vs a 0.1% 9-yr median  (+0.04 × 20%  =  +0.008)
+    +  Balance sheet: a net worth of $109.0B at the end of Q4 2025, retained until it meets the capital rule's requirements, serious delinquency rate 0.58%, dividend $0.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                     +0.5%    -71.0%  -71.5%  Net interest and guaranty fees shrink
+  Credit cost (credit exp./revenue)    -33.4bp  +820.0bp  +853.4bp  Provisions and foreclosures take revenue
+  Admin expense growth less revenue     -3.2pp  +142.0pp  +145.2pp  Expenses do not fall with revenue
+  Serious delinquency rate change        +3.6%    +46.0%  +42.4%  Seriously delinquent loans keep rising
+  Pre-tax margin change               -1081.9bp  -6120.0bp  -5038.1bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$1.80  (model)  /  $0.00 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: revenue went from -0.5% (Q3 2025) to +0.5% YoY (Q4 2025), +0.3% on the quarter before;
+  the bear case needs credit costs (-33.4bp of revenue now) turning up
+  and the serious delinquency rate (+3.6% on a year ago) still climbing. A credit downturn shows up in the serious delinquency rate and the provisions first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.01  (FY2026E: no EPS guide in numbers, FY21's $0.01 stands (FY22, FY23, FY24, FY25 excluded))
+  Min viable P/E at panic:          71x  [median of calendar-year P/E lows: 2016 133.0x, 2018 1.9x, 2019 36.7x, 2021 71.0x, 2026 720.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $0.71/share
+  Current $7.20 vs Updated EPP $0.71:  +914%  ⚠ far above floor — large drawdown room
+  Bear $0.00 vs Updated EPP $0.71:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -30.0      -30.5   BASE floor (vs +0 now)
+  Credit cost (credit exp./revenue)            410.0     +443.4   BASE floor (vs -33 now)
+  Admin expense growth less revenue             76.0      +79.2   BASE floor (vs -3 now)
+  Serious delinquency rate change               25.0      +21.4   BASE floor (vs +4 now)
+  Pre-tax margin change                      -3190.0    -2108.1   BASE floor (vs -1082 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.01 × (1+0.0%)² = $0.01
+  At 100x P/E (conservative):  $1.00/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $1.00  (▼6.20 from $7.20)
+  Conservative total return:  -86% over 2yr  = -43%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (720.0x)
+  mean-reverts to 100x. Breakeven at 100x needs FY2028E EPS of $0.07,
+  i.e. 168.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $4.83  –  $15.99  (at 21th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         89% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.55
+  1-sigma range (1yr):  $0.80  –  $13.60  ($7.20 ± 89%)
+  2-sigma range (1yr):  $-5.60  –  $20.00
+  ────────────────────────────────────────────────────────────
+  Bear $0.00 requires:  ~1.1σ price move  (within normal vol range)
+  A mortgage guarantor whose earnings follow credit and markets: the stock is +47% off its March
+  low (52 weeks) while revenue went from -0.5% (Q3 2025) to +0.5% YoY (Q4 2025), +0.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.00    2.5x  $   0.00     9.3%     13.3%    -4.0pp  EPS -94.7%/yr (worst year FY16-FY21 ex-FY17 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        0.01  100.0x  $   1.00    32.4%     46.5%   -14.1pp  EPS +0.5%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY17 ex-FY20 ex-FY22 ex-FY23 ex-FY24 ex-FY25 median
+  BULL        0.01  186.0x  $   1.86    49.1%     33.8%   +15.2pp  EPS +0.5%/yr (FY16-FY21 ex-FY17 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.57  232.0x  $ 132.24     9.3%      6.4%    +2.9pp  EPS +655.0%/yr (best 2-yr run FY16-FY21 ex-FY17 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $13.50  /  Market EV: $9.55  /  Current: $7.20
+  Conservative EV (2yr, ④): $1.00 + $0.00 divs = $1.00 total value
+  Downside (→ Bear $0.00): 100.0%   Upside (→ Bull $1.86): -74.2%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $7.20 the market needs $9.52 in two years —
+  above the BULL case. That is a market composite of 2.28 against a model
+  read of 2.21: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +914%    -0.07  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +914%    +0.87  UNDERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +914%    -0.23  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +914%    -0.05  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +914%    -0.09  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +914%    +0.23  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +873%    -0.07  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +914%    -0.02  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2026 print (the quarter ends in March) — revenue against the Q4 2025 revenue growth (no Q1 2026 guide): +0.5% YoY
+  (2) Credit costs — credit-related expenses took 4.1% of revenue in Q4 2025 (-33.4bp YoY): the pre-tax profit carries them
+  (3) A Q1 2026 revenue guide — none: Fannie Mae gives no company-wide revenue, EPS or margin outlook in numbers in any filing; credit-related expenses and fair value losses are in each release
+  (4) Serious delinquency rate — 0.58% of conventional single-family loans in Q4 2025 (+3.6% on the year-ago rate): credit losses follow it
+  (5) Capital at 720x — dividend none: 'FHFA announced on September 7, 2008 that Fannie Mae would not pay any dividends on the common stock or on any series of preferred stock.' (8-K of 2008-09-11); a net worth of $109.0B at the end of Q4 2025, retained until it meets the capital rule's requirements
+  ✕ AVOID  |  EPP floor $0.71  |  ADD below ~$0.85  |  TRIM above $1.86
+════════════════════════════════════════════════════════════════════════
+
