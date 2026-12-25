@@ -34,6 +34,12 @@ range only in July 2015, 2016 and 2017 (the call gives the first one): until the
 2017-01-01 restates the year-ago quarters in the 2017 releases; the history keeps the figures of the FY2016 10-K's statements. ECOMMERCE, STREAMING and
 ENERGY_TRANSITION go live and are out of scope: each vintage in force has its reading from the 10-K.
 
+2018-2021 (retro/README.md, "GD 2018-2021"): the Q4 2017 release publishes $9.95 for the year and $2.50 for the quarter without the one-time charge from tax
+reform ($9.56 and $2.10 as reported), so the history, that print and the year-ago quarter of Q4 2018 use them. The FY2017 10-K restates 2015 and 2016 on the
+revenue standard of 2017. CSRA, bought on 2018-04-03, is in net sales from the Q2 2018 print: the growth rule still takes them as reported. No filing of these
+years states an EPS or revenue figure for the year ahead, so the last full year's EPS stands on every date. The four groups become five segments with the
+Q2 2018 release and four with the Q4 2020 one. EV and CRYPTO go live and are out of scope.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first
 trading day after it. Every release was filed on a Wednesday, before the open or during the session; that of Q4 2016 on
 Friday 2017-01-27, before the open, so its week keeps that day.
@@ -42,6 +48,7 @@ Usage
   python3 retro/build_gd.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_gd.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
   python3 retro/build_gd.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
+  python3 retro/build_gd.py --weekly 2018-01-01 2021-12-31      # 209 dates, 2018-01-05 .. 2021-12-31
   python3 retro/build_gd.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GD/20*/ --no-index
 """
@@ -76,7 +83,9 @@ GROUP_KEYS = {"fy", "published", "source", "doc", "words", "quotes"}
 OFFSHORE_SCOPE = "offshore delivery taking share in Western consulting, systems integration and outsourcing"
 CLOUD_SCOPE = "public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing"
 LATER_SCOPES = {"ECOMMERCE": "e-commerce displacing physical retail, malls, grocery and distribution", "STREAMING": "streaming displacing linear television and pay-TV bundles",
-                "ENERGY_TRANSITION": "decarbonisation stranding oil, gas and coal reserves and refining"}      # live from 2015 on; the taxonomy's scopes
+                "ENERGY_TRANSITION": "decarbonisation stranding oil, gas and coal reserves and refining",
+                "EV": "battery-electric vehicles displacing combustion engines, their parts suppliers and fuel retail",
+                "CRYPTO": "crypto assets displacing payment networks, banks and exchanges"}      # live from 2015 on; the taxonomy's scopes
 
 
 def eps_rng(lo, hi):
