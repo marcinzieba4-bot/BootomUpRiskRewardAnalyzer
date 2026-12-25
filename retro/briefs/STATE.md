@@ -14,7 +14,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | GE | 2008-2009 | session_01XUZFMmSwvATaVehvLg8xMR | 12-25 12:52 | running |
 | DIS | 2008-2009 | session_01XUZFMj1URrdBXKuzt27qjb | 12-25 12:52 | running |
 | AIG | 2008-2009 | session_01XUZFMmEHfecEvckzoJVsnk | 12-25 12:52 | running |
-| HPQ | 2008-2009 | session_01XUZFMmUCL8FCgM3omdtsW7 | 12-25 12:52 | running |
+| HPQ | 2008-2009 | session_01XUZFMmUCL8FCgM3omdtsW7 | 12-25 12:52 | merged: 105 dates, CHEAP 105, all BUY (GAAP EPS, history from FY2003 after the FY2002 loss; signals at BEAR 20 classes, three-year window 10, FY2005 out 2) |
 | MDT | 2008-2009 | session_01XUZFMks1z8ZvHWRZ1EWs72 | 12-25 12:52 | merged: 105 dates, CHEAP 105, all BUY (EPS without special charges; reported EPS moves no class) |
 | CVS | 2008-2009 | session_01XUZFMiLVQ7WwmB575rz3NB | 12-25 12:52 | running |
 | USB | 2008-2009 | session_01XUZFMhe72aKRpJD2ZJREoA | 12-25 12:52 | merged: 105 dates, CHEAP 48, FAIR 33, RICH 24 (company EPS for 1999-2002 instead of GAAP would move 43 classes); Yahoo's series is the Firstar line |
