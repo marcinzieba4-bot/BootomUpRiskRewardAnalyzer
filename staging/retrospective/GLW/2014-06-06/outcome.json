@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "GLW",
+ "as_of": "2014-06-06",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (GLW, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2014-12-05",
+   "price": 21.34,
+   "dividends": 0.2,
+   "total_return_pct": -0.1,
+   "benchmark_total_return_pct": 7.4,
+   "excess_pct": -7.6,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2015-06-05",
+   "price": 20.71,
+   "dividends": 0.44,
+   "total_return_pct": -1.9,
+   "benchmark_total_return_pct": 9.4,
+   "excess_pct": -11.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2016-06-06",
+   "price": 21.06,
+   "dividends": 0.95,
+   "total_return_pct": 2.0,
+   "benchmark_total_return_pct": 12.4,
+   "excess_pct": -10.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2017-06-06",
+   "price": 29.57,
+   "dividends": 1.53,
+   "total_return_pct": 44.2,
+   "benchmark_total_return_pct": 31.0,
+   "excess_pct": 13.2,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2015-02-13",
+   "price": 25.0
+  },
+  "low": {
+   "date": "2015-08-25",
+   "price": 15.97
+  },
+  "max_drawdown_pct": -36.1,
+  "return_to_avg_price_m12_m24_pct": -13.3
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": true
+ }
+}

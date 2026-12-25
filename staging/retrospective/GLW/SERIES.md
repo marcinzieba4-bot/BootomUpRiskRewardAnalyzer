@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $17.43 | Corning Incorporated, Q3 2013 results | 2.00 | -1.20 | 3.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.3% | -6.3pp | +17.2% | ✓ |
 | 2013-12-27 | $17.77 | Corning Incorporated, Q3 2013 results | 2.00 | -1.26 | 3.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.4% | -6.9pp | +14.5% | ✓ |
 | 2013-12-31 | $17.82 | Corning Incorporated, Q3 2013 results | 2.00 | -1.27 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.7% | -7.2pp | +13.9% | ✓ |
+| 2014-01-10 | $18.29 | Corning Incorporated, Q3 2013 results | 2.00 | -1.34 | 4.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.4% | -10.0pp | +10.2% | ✓ |
+| 2014-01-17 | $18.77 | Corning Incorporated, Q3 2013 results | 2.00 | -1.43 | 4.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.4% | -12.1pp | +6.8% | ✓ |
+| 2014-01-24 | $18.21 | Corning Incorporated, Q3 2013 results | 2.00 | -1.32 | 3.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.3% | -12.3pp | +9.5% | ✓ |
+| 2014-01-29 | $17.16 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -0.62 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.6% | -0.2pp | +15.5% | ✓ |
+| 2014-02-07 | $18.36 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -0.82 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.7% | -4.4pp | +7.3% | ✓ |
+| 2014-02-14 | $19.11 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -0.90 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.8% | -5.0pp | +2.4% | ✓ |
+| 2014-02-21 | $19.07 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -0.90 | 4.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.9% | -6.9pp | +2.1% | ✓ |
+| 2014-02-28 | $19.27 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -0.93 | 4.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.2% | -9.3pp | +0.4% | ✓ |
+| 2014-03-07 | $19.64 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -0.98 | 5.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.3% | -6.5pp | -2.1% | ✓ |
+| 2014-03-14 | $18.87 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -0.89 | 4.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.7% | -6.3pp | +1.5% | ✓ |
+| 2014-03-21 | $19.52 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -0.97 | 5.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.0% | -6.3pp | -2.3% | ✓ |
+| 2014-03-28 | $20.61 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -1.08 | 8.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.3% | -10.7pp | -7.7% | ✓ |
+| 2014-04-04 | $21.35 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -1.17 | 14.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -13.5pp | -11.0% | ✓ |
+| 2014-04-11 | $20.38 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -1.06 | 8.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.7% | -11.3pp | -6.9% | ✓ |
+| 2014-04-17 | $21.04 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -1.13 | 12.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.8% | -12.1pp | -10.0% | ✓ |
+| 2014-04-25 | $20.74 | Corning Incorporated, Q4 and full-year 2013 results | 2.35 | -1.10 | 10.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.5% | -10.9pp | -8.9% | ✓ |
+| 2014-04-29 | $20.86 | Corning Incorporated, Q1 2014 results | 2.35 | +0.24 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -6.1% | -20.4pp | -9.5% | ✗ |
+| 2014-05-09 | $20.74 | Corning Incorporated, Q1 2014 results | 2.35 | +0.25 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -7.2% | -21.1pp | -9.4% | ✗ |
+| 2014-05-16 | $20.95 | Corning Incorporated, Q1 2014 results | 2.35 | +0.24 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -3.9% | -18.3pp | -10.5% | ✗ |
+| 2014-05-23 | $21.33 | Corning Incorporated, Q1 2014 results | 2.35 | +0.19 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -3.3% | -15.4pp | -12.3% | ✗ |
+| 2014-05-30 | $21.30 | Corning Incorporated, Q1 2014 results | 2.35 | +0.19 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +0.8% | -12.7pp | -12.2% | ✓ |
+| 2014-06-06 | $21.57 | Corning Incorporated, Q1 2014 results | 2.35 | +0.16 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.0% | -10.4pp | -13.3% | ✓ |
+| 2014-06-13 | $21.20 | Corning Incorporated, Q1 2014 results | 2.35 | +0.21 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -0.0% | -11.7pp | -11.8% | ✓ |
+| 2014-06-20 | $21.85 | Corning Incorporated, Q1 2014 results | 2.35 | +0.14 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -2.2% | -12.5pp | -14.5% | ✓ |
+| 2014-06-27 | $22.00 | Corning Incorporated, Q1 2014 results | 2.35 | +0.11 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -9.0% | -15.3pp | -15.1% | ✗ |
+| 2014-07-03 | $22.33 | Corning Incorporated, Q1 2014 results | 2.35 | +0.08 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -4.9% | -15.0pp | -16.4% | ✓ |
+| 2014-07-11 | $21.69 | Corning Incorporated, Q1 2014 results | 2.35 | +0.16 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +1.2% | -11.7pp | -13.8% | ✓ |
+| 2014-07-18 | $21.83 | Corning Incorporated, Q1 2014 results | 2.35 | +0.14 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.3% | -11.4pp | -14.2% | ✓ |
+| 2014-07-25 | $22.02 | Corning Incorporated, Q1 2014 results | 2.35 | +0.11 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.6% | -11.2pp | -14.6% | ✓ |
+| 2014-07-30 | $19.87 | Corning Incorporated, Q2 2014 results | 2.50 | +0.30 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +16.6% | +2.1pp | -5.1% | ✓ |
+| 2014-08-08 | $19.94 | Corning Incorporated, Q2 2014 results | 2.50 | +0.38 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +19.1% | +1.9pp | -5.0% | ✓ |
+| 2014-08-15 | $20.16 | Corning Incorporated, Q2 2014 results | 2.50 | +0.36 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +19.1% | +2.9pp | -5.5% | ✓ |
+| 2014-08-22 | $20.54 | Corning Incorporated, Q2 2014 results | 2.50 | +0.31 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +15.3% | +1.4pp | -6.8% | ✓ |
+| 2014-08-29 | $20.86 | Corning Incorporated, Q2 2014 results | 2.50 | +0.27 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.5% | +0.5pp | -7.6% | ✓ |
+| 2014-09-05 | $21.29 | Corning Incorporated, Q2 2014 results | 2.50 | +0.21 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +11.6% | -1.2pp | -9.0% | ✓ |
+| 2014-09-12 | $20.73 | Corning Incorporated, Q2 2014 results | 2.50 | +0.29 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +13.2% | +0.3pp | -6.1% | ✓ |
+| 2014-09-19 | $20.40 | Corning Incorporated, Q2 2014 results | 2.50 | +0.33 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +16.1% | +5.5pp | -4.2% | ✓ |
+| 2014-09-26 | $19.87 | Corning Incorporated, Q2 2014 results | 2.50 | +0.40 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +20.7% | +8.1pp | -1.0% | ✓ |
+| 2014-10-03 | $18.93 | Corning Incorporated, Q2 2014 results | 2.50 | +0.54 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +30.2% | +16.0pp | +4.6% | ✓ |
+| 2014-10-10 | $18.17 | Corning Incorporated, Q2 2014 results | 2.50 | +0.63 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.5% | +18.5pp | +9.7% | ✓ |
+| 2014-10-17 | $17.75 | Corning Incorporated, Q2 2014 results | 2.50 | +0.68 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +37.5% | +20.3pp | +13.0% | ✓ |
+| 2014-10-24 | $18.80 | Corning Incorporated, Q2 2014 results | 2.50 | +0.57 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +32.3% | +18.6pp | +7.4% | ✓ |
+| 2014-10-29 | $19.89 | Corning Incorporated, Q3 2014 results | 2.95 | +0.79 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.0% | +7.4pp | +1.8% | ✓ |
+| 2014-11-07 | $20.55 | Corning Incorporated, Q3 2014 results | 2.95 | +0.70 | 1.18x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +16.6% | +7.6pp | -1.0% | ✓ |
+| 2014-11-14 | $20.41 | Corning Incorporated, Q3 2014 results | 2.95 | +0.72 | 1.16x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +19.4% | +9.2pp | +0.2% | ✓ |
+| 2014-11-21 | $20.92 | Corning Incorporated, Q3 2014 results | 2.95 | +0.65 | 1.24x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +19.0% | +8.3pp | -1.8% | ✓ |
+| 2014-11-28 | $21.02 | Corning Incorporated, Q3 2014 results | 2.95 | +0.63 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +20.0% | +9.4pp | -1.9% | ✓ |
+| 2014-12-05 | $21.34 | Corning Incorporated, Q3 2014 results | 2.95 | +0.58 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.5% | +5.1pp | -2.9% | ✓ |
+| 2014-12-12 | $20.63 | Corning Incorporated, Q3 2014 results | 2.95 | +0.69 | 1.21x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +22.8% | +6.0pp | +1.1% | ✓ |
+| 2014-12-19 | $22.66 | Corning Incorporated, Q3 2014 results | 2.95 | +0.43 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +12.0% | -1.4pp | -7.4% | ✓ |
+| 2014-12-26 | $23.32 | Corning Incorporated, Q3 2014 results | 2.95 | +0.34 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +10.6% | -1.9pp | -9.6% | ✓ |
+| 2015-01-02 | $23.01 | Corning Incorporated, Q3 2014 results | 2.95 | +0.38 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.9% | -3.2pp | -7.9% | ✓ |
+| 2015-01-09 | $23.31 | Corning Incorporated, Q3 2014 results | 2.95 | +0.35 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +9.4% | -5.8pp | -8.5% | ✓ |
+| 2015-01-16 | $23.17 | Corning Incorporated, Q3 2014 results | 2.95 | +0.38 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +11.6% | -5.3pp | -7.4% | ✓ |
+| 2015-01-23 | $23.85 | Corning Incorporated, Q3 2014 results | 2.95 | +0.29 | 1.82x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.1% | -6.5pp | -9.5% | ✓ |
+| 2015-01-28 | $24.22 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.18 | 1.02x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.4% | -4.4pp | -10.3% | ✗ |
+| 2015-02-06 | $24.21 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.18 | 1.02x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.5% | -1.1pp | -9.4% | ✗ |
+| 2015-02-13 | $25.00 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.08 | 1.11x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +11.0% | -4.1pp | -11.6% | ✗ |
+| 2015-02-20 | $24.96 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.08 | 1.10x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.9% | -0.6pp | -10.9% | ✗ |
+| 2015-02-27 | $24.40 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.17 | 1.04x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.6% | +0.9pp | -8.1% | ✓ |
+| 2015-03-06 | $24.03 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.20 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.7% | +1.0pp | -6.0% | ✓ |
+| 2015-03-13 | $23.00 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.28 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.1% | +5.3pp | -1.0% | ✓ |
+| 2015-03-20 | $23.39 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.25 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.2% | +4.5pp | -2.0% | ✓ |
+| 2015-03-27 | $22.74 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.30 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.2% | +7.3pp | +1.3% | ✓ |
+| 2015-04-02 | $22.32 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.34 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.7% | +7.2pp | +3.8% | ✓ |
+| 2015-04-10 | $22.42 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.32 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.2% | +7.9pp | +3.9% | ✓ |
+| 2015-04-17 | $22.46 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.32 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.9% | +5.8pp | +4.2% | ✓ |
+| 2015-04-24 | $22.52 | Corning Incorporated, Q4 and full-year 2014 results | 3.15 | +1.32 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.9% | +10.6pp | +4.4% | ✓ |
+| 2015-04-29 | $21.36 | Corning Incorporated, Q1 2015 results | 2.30 | -0.51 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.0% | +22.7pp | +10.9% | ✗ |
+| 2015-05-08 | $21.15 | Corning Incorporated, Q1 2015 results | 2.30 | -0.34 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.7% | +25.2pp | +13.0% | ✗ |
+| 2015-05-15 | $21.29 | Corning Incorporated, Q1 2015 results | 2.30 | -0.38 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.7% | +25.4pp | +13.3% | ✗ |
+| 2015-05-22 | $21.50 | Corning Incorporated, Q1 2015 results | 2.30 | -0.42 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.2% | +24.6pp | +13.1% | ✗ |
+| 2015-05-29 | $20.92 | Corning Incorporated, Q1 2015 results | 2.30 | -0.29 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.3% | +26.6pp | +17.0% | ✗ |
+| 2015-06-05 | $20.71 | Corning Incorporated, Q1 2015 results | 2.30 | -0.24 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.9% | +27.4pp | +18.9% | ✗ |
+| 2015-06-12 | $20.75 | Corning Incorporated, Q1 2015 results | 2.30 | -0.26 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.3% | +25.2pp | +19.5% | ✗ |
+| 2015-06-19 | $20.94 | Corning Incorporated, Q1 2015 results | 2.30 | -0.31 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.9% | +27.6pp | +19.3% | ✗ |
+| 2015-06-26 | $20.33 | Corning Incorporated, Q1 2015 results | 2.30 | -0.18 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +54.1% | +33.8pp | +23.8% | ✗ |
+| 2015-07-02 | $19.70 | Corning Incorporated, Q1 2015 results | 2.30 | -0.07 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +58.1% | +37.1pp | +28.7% | ✗ |
+| 2015-07-10 | $19.28 | Corning Incorporated, Q1 2015 results | 2.30 | +0.00 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +64.1% | +42.9pp | +32.4% | ✗ |
+| 2015-07-17 | $19.08 | Corning Incorporated, Q1 2015 results | 2.30 | +0.04 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +69.9% | +50.1pp | +34.8% | ✗ |
+| 2015-07-24 | $18.58 | Corning Incorporated, Q1 2015 results | 2.30 | +0.11 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +77.3% | +54.3pp | +39.5% | ✗ |
+| 2015-07-29 | $18.54 | Corning Incorporated, Q2 2015 results | 2.00 | -0.39 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +63.6% | +42.2pp | +40.6% | ✗ |
+| 2015-08-07 | $18.13 | Corning Incorporated, Q2 2015 results | 2.00 | -0.26 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +67.3% | +43.8pp | +44.7% | ✗ |
+| 2015-08-14 | $17.96 | Corning Incorporated, Q2 2015 results | 2.00 | -0.23 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +69.8% | +47.8pp | +46.7% | ✗ |
+| 2015-08-21 | $16.79 | Corning Incorporated, Q2 2015 results | 2.00 | -0.07 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +74.4% | +47.1pp | +57.6% | ✗ |
+| 2015-08-28 | $17.18 | Corning Incorporated, Q2 2015 results | 2.00 | -0.13 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +73.1% | +45.8pp | +54.7% | ✗ |
+| 2015-09-04 | $17.24 | Corning Incorporated, Q2 2015 results | 2.00 | -0.14 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +74.2% | +40.9pp | +54.8% | ✗ |
+| 2015-09-11 | $17.67 | Corning Incorporated, Q2 2015 results | 2.00 | -0.20 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.0% | +38.8pp | +51.6% | ✗ |
+| 2015-09-18 | $17.62 | Corning Incorporated, Q2 2015 results | 2.00 | -0.20 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +74.0% | +41.6pp | +52.8% | ✗ |
+| 2015-09-25 | $16.57 | Corning Incorporated, Q2 2015 results | 2.00 | -0.05 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +87.9% | +54.0pp | +63.3% | ✗ |
+| 2015-10-02 | $17.05 | Corning Incorporated, Q2 2015 results | 2.00 | -0.11 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +83.5% | +49.4pp | +59.5% | ✗ |
+| 2015-10-09 | $17.52 | Corning Incorporated, Q2 2015 results | 2.00 | -0.19 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +78.3% | +47.6pp | +56.0% | ✗ |
+| 2015-10-16 | $16.89 | Corning Incorporated, Q2 2015 results | 2.00 | -0.10 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +83.6% | +53.5pp | +62.5% | ✗ |
+| 2015-10-23 | $17.60 | Corning Incorporated, Q2 2015 results | 2.00 | -0.20 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +76.9% | +49.0pp | +56.7% | ✗ |
+| 2015-10-28 | $18.82 | Corning Incorporated, Q3 2015 results | 2.00 | -0.46 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +73.4% | +45.7pp | +47.3% | ✗ |
+| 2015-11-06 | $18.92 | Corning Incorporated, Q3 2015 results | 2.00 | -0.49 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +74.2% | +46.6pp | +47.6% | ✗ |
+| 2015-11-13 | $17.93 | Corning Incorporated, Q3 2015 results | 2.00 | -0.35 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +82.2% | +50.1pp | +56.7% | ✗ |
+| 2015-11-20 | $18.98 | Corning Incorporated, Q3 2015 results | 2.00 | -0.50 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +73.3% | +45.5pp | +48.9% | ✗ |
+| 2015-11-27 | $18.76 | Corning Incorporated, Q3 2015 results | 2.00 | -0.47 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +77.0% | +48.5pp | +51.3% | ✗ |
+| 2015-12-04 | $18.03 | Corning Incorporated, Q3 2015 results | 2.00 | -0.36 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +85.1% | +54.7pp | +58.3% | ✗ |
+| 2015-12-11 | $18.68 | Corning Incorporated, Q3 2015 results | 2.00 | -0.46 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +80.6% | +44.1pp | +53.6% | ✗ |
+| 2015-12-18 | $18.00 | Corning Incorporated, Q3 2015 results | 2.00 | -0.36 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +86.0% | +47.2pp | +60.3% | ✗ |
+| 2015-12-24 | $18.56 | Corning Incorporated, Q3 2015 results | 2.00 | -0.45 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +80.7% | +46.1pp | +56.2% | ✗ |
+| 2015-12-31 | $18.28 | Corning Incorporated, Q3 2015 results | 2.00 | -0.41 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +81.3% | +45.9pp | +59.3% | ✗ |
+| 2016-01-08 | $17.15 | Corning Incorporated, Q3 2015 results | 2.00 | -0.25 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +103.7% | +56.1pp | +70.7% | ✗ |
+| 2016-01-15 | $16.87 | Corning Incorporated, Q3 2015 results | 2.00 | -0.22 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +112.3% | +59.4pp | +74.5% | ✗ |
+| 2016-01-22 | $17.10 | Corning Incorporated, Q3 2015 results | 2.00 | -0.25 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +109.8% | +56.5pp | +73.3% | ✗ |
+| 2016-01-27 | $17.91 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -1.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +98.4% | +41.1pp | +66.2% | ✗ |
+| 2016-02-05 | $18.34 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.7% | +23.3pp | +62.9% | ✗ |
+| 2016-02-12 | $18.39 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -1.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.4% | +19.3pp | +62.8% | ✗ |
+| 2016-02-19 | $18.55 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -1.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.1% | +18.0pp | +61.6% | ✗ |
+| 2016-02-26 | $18.31 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -1.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.5% | +21.3pp | +63.9% | ✗ |
+| 2016-03-04 | $18.96 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -1.93 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.3% | +19.3pp | +58.4% | ✗ |
+| 2016-03-11 | $19.45 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -1.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.1% | +17.9pp | +54.6% | ✗ |
+| 2016-03-18 | $20.02 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -2.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.4% | +14.6pp | +50.4% | ✗ |
+| 2016-03-24 | $20.25 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -2.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.1% | +11.5pp | +48.8% | ✗ |
+| 2016-04-01 | $20.83 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -2.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.6% | +7.9pp | +44.8% | ✗ |
+| 2016-04-08 | $20.53 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -2.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.2% | +3.6pp | +46.9% | ✗ |
+| 2016-04-15 | $20.92 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -2.18 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.8% | +4.7pp | +44.2% | ✗ |
+| 2016-04-22 | $20.99 | Corning Incorporated, Q4 and full-year 2015 results | 1.85 | -2.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.0% | +4.9pp | +43.8% | ✗ |
+| 2016-04-27 | $19.30 | Corning Incorporated, Q1 2016 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.3% | +15.5pp | +56.2% | ✗ |
+| 2016-05-06 | $18.44 | Corning Incorporated, Q1 2016 results | 2.00 | -1.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.4% | +19.5pp | +63.3% | ✗ |
+| 2016-05-13 | $18.69 | Corning Incorporated, Q1 2016 results | 2.00 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.3% | +18.4pp | +60.9% | ✗ |
+| 2016-05-20 | $19.51 | Corning Incorporated, Q1 2016 results | 2.00 | -1.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.1% | +11.5pp | +54.0% | ✗ |
+| 2016-05-27 | $20.51 | Corning Incorporated, Q1 2016 results | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.2% | +3.2pp | +46.4% | ✗ |
+| 2016-06-03 | $21.08 | Corning Incorporated, Q1 2016 results | 2.00 | -2.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.5% | +3.9pp | +42.2% | ✗ |
+| 2016-06-10 | $20.52 | Corning Incorporated, Q1 2016 results | 2.00 | -1.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.2% | +9.3pp | +46.0% | ✗ |
+| 2016-06-17 | $20.29 | Corning Incorporated, Q1 2016 results | 2.00 | -1.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.5% | +10.7pp | +47.6% | ✗ |
+| 2016-06-24 | $19.69 | Corning Incorporated, Q1 2016 results | 2.00 | -1.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.0% | +11.2pp | +52.0% | ✗ |
+| 2016-07-01 | $20.29 | Corning Incorporated, Q1 2016 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.7% | +8.0pp | +47.2% | ✗ |
+| 2016-07-08 | $20.91 | Corning Incorporated, Q1 2016 results | 2.00 | -2.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.5% | +6.5pp | +42.7% | ✗ |
+| 2016-07-15 | $21.35 | Corning Incorporated, Q1 2016 results | 2.00 | -2.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.7% | +6.8pp | +39.6% | ✗ |
+| 2016-07-22 | $21.65 | Corning Incorporated, Q1 2016 results | 2.00 | -2.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.3% | +7.1pp | +37.4% | ✗ |
+| 2016-07-28 | $22.29 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.1% | +21.8pp | +33.6% | ✗ |
+| 2016-08-05 | $22.64 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.6% | +16.2pp | +31.8% | ✗ |
+| 2016-08-12 | $22.87 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.6% | +14.6pp | +30.8% | ✗ |
+| 2016-08-19 | $22.77 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.5% | +15.7pp | +31.8% | ✗ |
+| 2016-08-26 | $22.67 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.1% | +14.4pp | +32.7% | ✗ |
+| 2016-09-02 | $22.77 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.9% | +15.5pp | +32.6% | ✗ |
+| 2016-09-09 | $22.38 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.8% | +16.5pp | +35.2% | ✗ |
+| 2016-09-16 | $22.62 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.6% | +21.4pp | +34.3% | ✗ |
+| 2016-09-23 | $23.14 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.8% | +21.1pp | +31.7% | ✗ |
+| 2016-09-30 | $23.65 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.7% | +15.8pp | +29.4% | ✗ |
+| 2016-10-07 | $23.78 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.5% | +13.1pp | +29.1% | ✗ |
+| 2016-10-14 | $23.39 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.9% | +8.8pp | +31.5% | ✗ |
+| 2016-10-21 | $23.82 | Corning Incorporated, Q2 2016 results | 1.85 | -2.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.7% | +1.0pp | +29.3% | ✗ |
+| 2016-10-26 | $23.02 | Corning Incorporated, Q3 2016 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.9% | +10.2pp | +33.7% | ✗ |
+| 2016-11-04 | $22.40 | Corning Incorporated, Q3 2016 results | 2.50 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.7% | +17.6pp | +37.5% | ✗ |
+| 2016-11-11 | $23.40 | Corning Incorporated, Q3 2016 results | 2.50 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.0% | +16.1pp | +31.7% | ✗ |
+| 2016-11-18 | $23.83 | Corning Incorporated, Q3 2016 results | 2.50 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.0% | +10.3pp | +29.4% | ✗ |
+| 2016-11-25 | $24.29 | Corning Incorporated, Q3 2016 results | 2.50 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.8% | +10.6pp | +26.9% | ✗ |
+| 2016-12-02 | $23.55 | Corning Incorporated, Q3 2016 results | 2.50 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.5% | +12.6pp | +30.8% | ✗ |
+| 2016-12-09 | $24.56 | Corning Incorporated, Q3 2016 results | 2.50 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.4% | +12.7pp | +25.4% | ✗ |
+| 2016-12-16 | $24.30 | Corning Incorporated, Q3 2016 results | 2.50 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.9% | +15.3pp | +26.7% | ✗ |
+| 2016-12-23 | $24.77 | Corning Incorporated, Q3 2016 results | 2.50 | -1.58 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.6% | +10.6pp | +24.2% | ✗ |
+| 2016-12-30 | $24.27 | Corning Incorporated, Q3 2016 results | 2.50 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.1% | +12.8pp | +26.5% | ✗ |
+| 2017-01-06 | $24.52 | Corning Incorporated, Q3 2016 results | 2.50 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.6% | +9.2pp | +25.0% | ✗ |
+| 2017-01-13 | $24.84 | Corning Incorporated, Q3 2016 results | 2.50 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.4% | +7.9pp | +23.0% | ✗ |
+| 2017-01-20 | $24.79 | Corning Incorporated, Q3 2016 results | 2.50 | -1.42 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.0% | +7.1pp | +23.0% | ✗ |
+| 2017-01-25 | $26.68 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.8% | -1.3pp | +14.0% | ✓ |
+| 2017-02-03 | $26.73 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.8% | +6.7pp | +13.8% | ✗ |
+| 2017-02-10 | $26.70 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.1% | +9.0pp | +14.2% | ✗ |
+| 2017-02-17 | $27.65 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.7% | +7.5pp | +10.6% | ✗ |
+| 2017-02-24 | $27.73 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.9% | +7.9pp | +10.6% | ✗ |
+| 2017-03-03 | $27.88 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.3% | +8.5pp | +10.4% | ✗ |
+| 2017-03-10 | $27.56 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.7% | +8.0pp | +12.0% | ✗ |
+| 2017-03-17 | $27.24 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.8% | +8.9pp | +13.7% | ✗ |
+| 2017-03-24 | $27.41 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.5% | +4.7pp | +13.4% | ✗ |
+| 2017-03-31 | $27.00 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.7% | +3.6pp | +15.5% | ✗ |
+| 2017-04-07 | $26.81 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.6% | +7.6pp | +16.8% | ✗ |
+| 2017-04-13 | $26.32 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.3% | +9.1pp | +19.6% | ✗ |
+| 2017-04-21 | $27.02 | Corning Incorporated, Q4 and full-year 2016 results | 2.45 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | +6.2pp | +17.0% | ✗ |
+| 2017-04-26 | $28.39 | Corning Incorporated, Q1 2017 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | -3.9pp | +11.7% | ✓ |
+| 2017-05-05 | $28.91 | Corning Incorporated, Q1 2017 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.4% | -11.4pp | +10.2% | ✓ |
+| 2017-05-12 | $29.06 | Corning Incorporated, Q1 2017 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.7% | -14.1pp | +9.9% | ✓ |
+| 2017-05-19 | $29.05 | Corning Incorporated, Q1 2017 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.7% | -16.5pp | +10.1% | ✓ |
+| 2017-05-26 | $29.30 | Corning Incorporated, Q1 2017 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.6% | -15.6pp | +9.3% | ✓ |
+| 2017-06-02 | $29.69 | Corning Incorporated, Q1 2017 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.0% | -14.9pp | +8.0% | ✓ |
+| 2017-06-09 | $28.95 | Corning Incorporated, Q1 2017 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.6% | -11.8pp | +10.8% | ✓ |
+| 2017-06-16 | $29.41 | Corning Incorporated, Q1 2017 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.0% | -12.9pp | +9.2% | ✓ |
+| 2017-06-23 | $29.99 | Corning Incorporated, Q1 2017 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.6% | -9.5pp | +7.4% | ✓ |
+| 2017-06-30 | $30.05 | Corning Incorporated, Q1 2017 results | 2.85 | -1.15 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.3% | -10.1pp | +7.6% | ✓ |
+| 2017-07-07 | $30.28 | Corning Incorporated, Q1 2017 results | 2.85 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.7% | -11.8pp | +7.1% | ✓ |
+| 2017-07-14 | $31.07 | Corning Incorporated, Q1 2017 results | 2.85 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.8% | -15.8pp | +4.6% | ✓ |
+| 2017-07-21 | $31.85 | Corning Incorporated, Q1 2017 results | 2.85 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.4% | -16.1pp | +2.3% | ✓ |
+| 2017-07-27 | $29.49 | Corning Incorporated, Q2 2017 results | 2.45 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.4% | -6.9pp | +10.6% | ✓ |
+| 2017-08-04 | $29.25 | Corning Incorporated, Q2 2017 results | 2.45 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.0% | -17.4pp | +11.4% | ✓ |
+| 2017-08-11 | $28.98 | Corning Incorporated, Q2 2017 results | 2.45 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.5% | -21.2pp | +12.1% | ✓ |
+| 2017-08-18 | $27.88 | Corning Incorporated, Q2 2017 results | 2.45 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.2% | -19.0pp | +16.2% | ✓ |
+| 2017-08-25 | $28.66 | Corning Incorporated, Q2 2017 results | 2.45 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.8% | -19.9pp | +12.6% | ✓ |
+| 2017-09-01 | $28.91 | Corning Incorporated, Q2 2017 results | 2.45 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.4% | -20.7pp | +11.2% | ✓ |
+| 2017-09-08 | $28.54 | Corning Incorporated, Q2 2017 results | 2.45 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.4% | -20.6pp | +12.4% | ✓ |
+| 2017-09-15 | $29.35 | Corning Incorporated, Q2 2017 results | 2.45 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.8% | -16.7pp | +8.9% | ✓ |
+| 2017-09-22 | $30.05 | Corning Incorporated, Q2 2017 results | 2.45 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.7% | -26.5pp | +5.9% | ✓ |
+| 2017-09-29 | $29.92 | Corning Incorporated, Q2 2017 results | 2.45 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.2% | -22.0pp | +5.9% | ✓ |
+| 2017-10-06 | $30.09 | Corning Incorporated, Q2 2017 results | 2.45 | -1.56 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.0% | -21.8pp | +4.8% | ✓ |
+| 2017-10-13 | $29.74 | Corning Incorporated, Q2 2017 results | 2.45 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.7% | -17.7pp | +5.7% | ✓ |
+| 2017-10-20 | $30.06 | Corning Incorporated, Q2 2017 results | 2.45 | -1.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.5% | -17.5pp | +4.4% | ✓ |
+| 2017-10-25 | $31.54 | Corning Incorporated, Q3 2017 results | 2.00 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.4% | -20.8pp | -0.6% | ✓ |
+| 2017-11-03 | $31.67 | Corning Incorporated, Q3 2017 results | 2.00 | -2.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.9% | -24.5pp | -1.1% | ✓ |
+| 2017-11-10 | $31.73 | Corning Incorporated, Q3 2017 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.4% | -23.4pp | -1.5% | ✓ |
+| 2017-11-17 | $31.63 | Corning Incorporated, Q3 2017 results | 2.00 | -1.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.4% | -27.4pp | -1.3% | ✓ |
+| 2017-11-24 | $31.85 | Corning Incorporated, Q3 2017 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.1% | -27.6pp | -2.1% | ✓ |
+| 2017-12-01 | $31.85 | Corning Incorporated, Q3 2017 results | 2.00 | -1.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.1% | -26.9pp | -2.3% | ✓ |
+| 2017-12-08 | $32.35 | Corning Incorporated, Q3 2017 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.1% | -31.6pp | -4.0% | ✓ |
+| 2017-12-15 | $32.05 | Corning Incorporated, Q3 2017 results | 2.00 | -1.96 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.6% | -28.1pp | -3.4% | ✓ |
+| 2017-12-22 | $32.38 | Corning Incorporated, Q3 2017 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.7% | -29.6pp | -4.4% | ✓ |
+| 2017-12-29 | $31.99 | Corning Incorporated, Q3 2017 results | 2.00 | -1.98 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.3% | -30.3pp | -3.3% | ✓ |
