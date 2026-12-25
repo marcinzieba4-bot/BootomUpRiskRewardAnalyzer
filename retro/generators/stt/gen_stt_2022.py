@@ -346,7 +346,7 @@ COMP = "components of revenue, no goal for the total, so no guide is derived"
 LT = "goals for later years, no goal for the current one"
 guide("Q4 2021", 2022, f"fee revenue 'Up 3-4%; includes currency translation headwind of ~1%' and net interest income 'Up 10-12%, with 3 U.S. rate hikes in 2022': {COMP} (slides of the Q4 2021 release)",
       ["Up 3-4%; includes currency translation headwind of ~1%", "Up 10-12%, with 3 U.S. rate hikes in 2022"], FDECK["Q4 2021"], components=True)
-T22 = "State Street medium-term financial targetsA Revenue growth 4-5%, Pre-tax margin 31%, EPS growth 10-15%, ROE 12-15%"
+T22 = "Revenue growth 4-5%, Pre-tax margin 31%, EPS growth 10-15%, ROE 12-15%"
 guide("targets22", 2022, f"medium-term targets of revenue growth of 4-5% and EPS growth of 10-15% a year ('{T22}'): {LT} (conference slides)", [T22], FO["targets22"])
 guide("Q4 2022", 2023, f"fee revenue 'Flat to up 1% YoY' and net interest income up '~20% YoY': {COMP} (slides of the Q4 2022 release)", ["Flat to up 1% YoY", "~20% YoY"], FDECK["Q4 2022"], components=True)
 guide("Q4 2023", 2024, f"fee revenue up '~3-4% YoY' and net interest income '~(10)% YoY': {COMP} (slides of the Q4 2023 release)", ["~3-4% YoY; positive fee operating leverage", "~(10)% YoY"], FDECK["Q4 2023"], components=True)
@@ -399,7 +399,7 @@ SOLD = "issued and sold {} depositary shares"
 CQ = {"Q4 2021": ["In 4Q21, State Street returned a total of $209 million of capital to shareholders in the form of common stock dividends paid"],
       "Q2 2022": ["its intention to resume its common share repurchase program in 4Q22"], "Q3 2022": ["INTEND TO REPURCHASE APPROXIMATELY $1 BILLION OF COMMON STOCK IN FOURTH QUARTER 2022"],
       "Q4 2022": ["New authorization to repurchase up to $4.5 billion of common stock during 2023"], "Q4 2023": ["Announced new common share repurchase authorization of up to $5 billion, with no set expiration date"],
-      "prefi": [SOLD.format("1,500,000")], "redeemdf": ["all 7,500 of its outstanding shares of non-cumulative perpetual preferred stock, Series D", "all 2,500 of its remaining outstanding shares of non-cumulative perpetual "
+      "prefi": [SOLD.format("1,500,000")], "redeemdf": ["it will redeem (i) all 7,500 of its outstanding shares of non-cumulative perpetual preferred stock, Series D", "all 2,500 of its remaining outstanding shares of non-cumulative perpetual "
                                                         "preferred stock, Series F"],
       "Q2 2024": ["In 2Q24, State Street returned a total of $407 million of capital to shareholders, consisting of $200 million of common share repurchases"], "prefj": [SOLD.format("850,000")],
       "redeemh": ["it will redeem all 5,000 of its outstanding shares of non-cumulative perpetual preferred stock, Series H"], "Q3 2024": ["consisting of $450 million of share repurchases"],
