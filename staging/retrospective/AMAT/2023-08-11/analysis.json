@@ -1,0 +1,318 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMAT",
+ "company": "Applied Materials, Inc.",
+ "as_of": "2023-08-11",
+ "price_date": "2023-08-11",
+ "price": 138.83,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Applied's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "Applied 'provides manufacturing equipment, services and software to the semiconductor, display and related industries'. CYCLICAL on its own words: 'Applied’s industries historically have been cyclical, and are subject to volatility and sudden changes in customer requirements for new manufacturing capacity and advanced technology'; 'Each of Applied’s segments is subject to variable industry conditions'. 'The industries in which Applied operates are highly competitive and characterized by rapid technological change'. On export rules for China and the inquiries about them: 'New export rules and regulations issued in December 2022 are expected to reduce backlog that was not reasonably expected to be filled within 12 months by approximately $989 million'; 'in August 2022, Applied received a subpoena from the U.S. Attorney’s Office for the District of Massachusetts requesting information relating to certain China customer shipments' (FY2022 10-K). No disruption theme in the registry covers equipment to make chips, displays and solar cells on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is not read as Applied's: the FY2022 10-K does not contain the word; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is not read as Applied's: the FY2022 10-K does not contain the word; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is not read as Applied's: the FY2022 10-K does not contain the word; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is not read as Applied's: the FY2022 10-K names climate change only as a risk to its own operations and among the rules on them ('impacts of climate change on the operations of Applied, its customers and suppliers'); EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is not read as Applied's: the FY2022 10-K does not mention electric vehicles, and names the car industry only among the uses of the chips that its customers make ('smartphones and other mobile devices, servers, personal computers, automotive electronics, storage, and other products'); CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', is not read as Applied's: the FY2022 10-K does not mention crypto-currencies or blockchains; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is not read as Applied's: the FY2022 10-K names artificial intelligence as a source of demand for chips ('The growth of data and emerging end-market drivers such as artificial intelligence, the Internet of Things, 5G networks, smart vehicles and augmented and virtual reality are also creating the next wave of growth for the industry') and nowhere as a substitute for equipment to make them; it also names it among its own training tools; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', is not read as Applied's: the FY2022 10-K names no obesity drug, and Applied sells no food, drink or medical product)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Applied 'provides manufacturing equipment, services and software to the semiconductor, display and related industries'. CYCLICAL on its own words: 'Applied’s industries historically have been cyclical, and are subject to volatility and sudden changes in customer requirements for new manufacturing capacity and advanced technology'; 'Each of Applied’s segments is subject to variable industry conditions'. 'The industries in which Applied operates are highly competitive and characterized by rapid technological change'. On export rules for China and the inquiries about them: 'New export rules and regulations issued in December 2022 are expected to reduce backlog that was not reasonably expected to be filled within 12 months by approximately $989 million'; 'in August 2022, Applied received a subpoena from the U.S. Attorney’s Office for the District of Massachusetts requesting information relating to certain China customer shipments' (FY2022 10-K). No disruption theme in the registry covers equipment to make chips, displays and solar cells on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', is not read as Applied's: the FY2022 10-K does not contain the word; ECOMMERCE, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', is not read as Applied's: the FY2022 10-K does not contain the word; STREAMING, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', is not read as Applied's: the FY2022 10-K does not contain the word; ENERGY_TRANSITION, scoped to 'decarbonisation strands oil, gas and coal reserves and refining', is not read as Applied's: the FY2022 10-K names climate change only as a risk to its own operations and among the rules on them ('impacts of climate change on the operations of Applied, its customers and suppliers'); EV, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', is not read as Applied's: the FY2022 10-K does not mention electric vehicles, and names the car industry only among the uses of the chips that its customers make ('smartphones and other mobile devices, servers, personal computers, automotive electronics, storage, and other products'); CRYPTO, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', is not read as Applied's: the FY2022 10-K does not mention crypto-currencies or blockchains; GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is not read as Applied's: the FY2022 10-K names artificial intelligence as a source of demand for chips ('The growth of data and emerging end-market drivers such as artificial intelligence, the Internet of Things, 5G networks, smart vehicles and augmented and virtual reality are also creating the next wave of growth for the industry') and nowhere as a substitute for equipment to make them; it also names it among its own training tools; GLP1, scoped to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', is not read as Applied's: the FY2022 10-K names no obesity drug, and Applied sells no food, drink or medical product). cyclical (obsolescence risk 2/5); price rich; Ratio B 0.61x; +87% to EPP floor; model-vs-market gap -0.09; conservative 2yr -18%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.61,
+  "ratio_b_fmt": "0.61x",
+  "epp": 74.4,
+  "epp_gap_pct": 86.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.4,
+  "sca": -0.057,
+  "adj_composite": 2.243,
+  "market_composite": 2.33,
+  "adj_gap": -0.09,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -17.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.17,
+    "pe": 11.8,
+    "price": 72.81,
+    "desc": "EPS -8.9%/yr (worst year FY14-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.16,
+    "pe": 15.9,
+    "price": 113.84,
+    "desc": "EPS -1.9%/yr (Q3 FY23 guide YoY + margin + buyback); P/E at its 9.8-yr ex-FY13 median"
+   },
+   "BULL": {
+    "eps": 12.72,
+    "pe": 19.4,
+    "price": 246.77,
+    "desc": "EPS +30.8%/yr (FY14-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 21.59,
+    "pe": 21.6,
+    "price": 466.34,
+    "desc": "EPS +70.3%/yr (best 2-yr run FY14-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 86.6,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -17.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.4,
+   "epp_gap_pct": 86.6,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -17.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.13,
+   "epp_gap_pct": 86.6,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -17.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.55,
+   "epp_gap_pct": 86.6,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -17.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.68,
+   "epp_gap_pct": 86.6,
+   "adj_gap": -0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -17.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 86.6,
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -17.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 43.5,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -17.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 86.6,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -17.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AMAT (retrospective, 2023-08-11) ◉ BUY — Ratio B 0.61x (47.6% downside to Bear $72.81 / +77.7% upside to Bull $246.77) | Adj composite 2.24 vs market 2.33: gap -0.09 [FAIRLY VALUED] | +87% above the EPP floor $74.40 (10x FY23E $7.44) | Conservative 2-yr case: -17.7% total (-8.9%/yr) | At 18.7x FY23E the 15% hurdle price $183.60 sits between the BASE and BULL cases; revenue +6.2% YoY in Q2 FY23, forward revenues -11.8% to +0.5% (Q3 FY23 net sales guide (Q2 FY23 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AT140",
+   "published": "2022-12-19",
+   "filed": "accepted 2022-12-16 16:50 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., FY2022 Form 10-K (accession 0000006951-22-000043)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695122000043/amat-20221030.htm",
+   "supports": "the FY2022 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AT69",
+   "published": "2013-11-15",
+   "filed": "accepted 2013-11-14 16:13 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q4 and full-year FY13 results (8-K) (accession 0000006951-13-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695113000040/q4138-kearningsrelease.htm",
+   "supports": "the Q4 FY13 print, the FY2013 figures and the Q1 FY14 outlook"
+  },
+  {
+   "id": "AT89",
+   "published": "2015-12-10",
+   "filed": "accepted 2015-12-09 17:29 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., FY2015 Form 10-K (accession 0000006951-15-000034)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695115000034/amat10252015-10xkdoc.htm",
+   "supports": "the FY2015 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AT95",
+   "published": "2016-12-16",
+   "filed": "accepted 2016-12-15 16:46 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., FY2016 Form 10-K (accession 0000006951-16-000068)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695116000068/amat10302016-10k.htm",
+   "supports": "the FY2016 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AT101",
+   "published": "2017-12-18",
+   "filed": "accepted 2017-12-15 16:36 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., FY2017 Form 10-K (accession 0000006951-17-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695117000038/amat1029201710-kq42017.htm",
+   "supports": "the FY2017 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AT106",
+   "published": "2018-12-14",
+   "filed": "accepted 2018-12-13 16:16 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., FY2018 Form 10-K (accession 0000006951-18-000041)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695118000041/amat1028201810-kq42018.htm",
+   "supports": "the FY2018 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AT112",
+   "published": "2019-12-16",
+   "filed": "accepted 2019-12-13 16:07 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., FY2019 Form 10-K (accession 0000006951-19-000046)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695119000046/amat-20191027.htm",
+   "supports": "the FY2019 history vintage, fiscal 2017 and 2018 restated; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AT123",
+   "published": "2020-12-11",
+   "filed": "accepted 2020-12-11 15:52 ET, before the close",
+   "title": "Applied Materials, Inc., FY2020 Form 10-K (accession 0000006951-20-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695120000048/amat-20201025.htm",
+   "supports": "the FY2020 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AT132",
+   "published": "2021-12-20",
+   "filed": "accepted 2021-12-17 16:14 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., FY2021 Form 10-K (accession 0000006951-21-000043)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695121000043/amat-20211031.htm",
+   "supports": "the FY2021 history vintage; the business, industry and dividend sentences"
+  },
+  {
+   "id": "AT139",
+   "published": "2022-11-18",
+   "filed": "accepted 2022-11-17 16:03 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q4 and full-year FY22 results (8-K) (accession 0000006951-22-000037)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695122000037/amat-20221117.htm",
+   "supports": "the Q4 FY22 print, the FY2022 figures and the Q1 FY23 outlook"
+  },
+  {
+   "id": "AT131",
+   "published": "2021-11-19",
+   "filed": "accepted 2021-11-18 16:03 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q4 and full-year FY21 results (8-K) (accession 0000006951-21-000038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695121000038/amat-20211118.htm",
+   "supports": "the Q4 FY21 print, the FY2021 figures and the Q1 FY22 outlook"
+  },
+  {
+   "id": "AT136",
+   "published": "2022-08-19",
+   "filed": "accepted 2022-08-18 16:04 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q3 FY22 results (8-K) (accession 0000006951-22-000027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695122000027/amat-20220818.htm",
+   "supports": "the Q3 FY22 print and the Q4 FY22 outlook"
+  },
+  {
+   "id": "AT141",
+   "published": "2023-02-17",
+   "filed": "accepted 2023-02-16 16:05 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q1 FY23 results (8-K) (accession 0000006951-23-000007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695123000007/amat-20230216.htm",
+   "supports": "the Q1 FY23 print and the Q2 FY23 outlook"
+  },
+  {
+   "id": "AT133",
+   "published": "2022-02-17",
+   "filed": "accepted 2022-02-16 16:03 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q1 FY22 results (8-K) (accession 0000006951-22-000005)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695122000005/amat-20220216.htm",
+   "supports": "the Q1 FY22 print and the Q2 FY22 outlook"
+  },
+  {
+   "id": "AT142",
+   "published": "2023-05-19",
+   "filed": "accepted 2023-05-18 16:05 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q2 FY23 results (8-K) (accession 0000006951-23-000017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695123000017/amat-20230518.htm",
+   "supports": "the Q2 FY23 print and the Q3 FY23 outlook"
+  },
+  {
+   "id": "AT134",
+   "published": "2022-05-20",
+   "filed": "accepted 2022-05-19 16:04 ET, after the close: counted from the next trading day",
+   "title": "Applied Materials, Inc., Q2 FY22 results (8-K) (accession 0000006951-22-000016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695122000016/amat-20220519.htm",
+   "supports": "the Q2 FY22 print and the Q3 FY22 outlook"
+  },
+  {
+   "id": "AT143",
+   "published": "2023-05-26",
+   "filed": "accepted 2023-05-26 08:38 ET, before the open",
+   "title": "Applied Materials, Inc., Q2 FY23 Form 10-Q (accession 0000006951-23-000022)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695123000022/amat-20230430.htm",
+   "supports": "the dividend of $0.32 a quarter and the $10.0 billion repurchase program"
+  },
+  {
+   "id": "AT3",
+   "published": "2001-01-24",
+   "filed": "EDGAR filing date (no acceptance time before May 2002)",
+   "title": "Applied Materials, Inc., FY2000 Form 10-K405 (accession 0000006951-01-500003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695101500003/form10k.htm",
+   "supports": "rule T: FY1999 operating income, FY2000 inventories; the split of March 2000"
+  },
+  {
+   "id": "AT5",
+   "published": "2003-01-23",
+   "filed": "accepted 2003-01-23 13:57 ET, before the close",
+   "title": "Applied Materials, Inc., FY2002 Form 10-K (accession 0000006951-03-000003)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6951/000000695103000003/form10k.htm",
+   "supports": "FY1998 EPS and diluted shares; rule T: FY1999 sales, margins and expenses, FY2001 operating income, FY2002 inventories; the split of April 2002"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-08-11",
+   "title": "Yahoo Finance daily prices, AMAT and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMAT/history",
+   "supports": "close $138.83 as traded on AS_OF, days before 2000-03-16 and 2002-04-17 on the basis after those 2-for-1 splits, 52-week range, realized vol, beta, the 9.8-yr ex-FY13 P/E distribution from 2013-10-28"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

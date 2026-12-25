@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMAT  ·  Applied Materials, Inc.  ·  $507.18  ·  RETROSPECTIVE as of 2026-08-14
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.28  [OVERVALUED]
+  Point-in-time: 20 sources, latest published 2026-08-14; latest print Q3 FY26 (Aug 13)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Semiconductor Systems         $ 31.35  $31.35  $38.84    +0.00    +7.49
+    +4.5% revenue in FY25
+  Applied Global Services       $  9.63  $ 9.63  $11.92    +0.00    +2.29
+    +2.6% revenue in FY25
+  Corporate and Other           $  1.79  $ 1.79  $ 2.21    +0.00    +0.42
+    +13.9% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 42.77  $42.77  $52.97    +0.00   +10.20
+  FY2026E = FY25 $28.368B × (1 + 50.8%: the Q4 FY26 net sales guide (Q3 FY26 release), YoY, applied to the year (no FY26 net sales guide in numbers)); split pro rata to FY25 net sales by segment (FY2025 10-K)
+  Q3 FY26 (Aug 13): revenue $9.115B +24.8% YoY (+15.2% QoQ); inventories +13.0%; R&D + SG&A +13.7%;
+  gross margin 50.31% (+153.2bp); operating margin 33.74% (+315.5bp); EPS $3.17 vs $2.22
+  Net sales: $9,115M against $7,302M a year earlier and $7,910M the quarter before; the release calls net sales 'revenue'; margins as reported; the operating margin is after the items that the reconciliation lists beside the amortization of purchased intangible assets (acquisition integration and deal costs $5M), the year-ago one after acquisition integration and deal costs $1M; inventories $6,564M against $5,807M a year earlier; diluted EPS $3.17 under U.S. GAAP against $2.22 a year earlier (the company's non-GAAP $3.50 also leaves out the amortization of purchased intangible assets, so it is not used); the release gives no new orders and no backlog; company action: on February 11, 2026 it settled with the Commerce Department's Bureau of Industry and Security: 'the Company has agreed to pay $252.5 million to BIS in a one-time payment'; 'The DOJ and the SEC have informed the Company that they have closed their respective inquiries'; the release: 'Based on the increased demand visibility we are receiving from our customers, we expect another strong growth year for Applied Materials in 2027.'
+  Q4 FY26 outlook (Q3 FY26 release): 'Total revenue 10,250 +/- 500 (in millions)', against Q4 FY25's $6,800M: +43.4% to +58.1% YoY; non-GAAP EPS of $3.82 to $4.22 for the quarter (without acquisition charges, so display only); no net sales, EPS or margin guide for the year in numbers
+
+  FY2026E EPS check:  $42.770B × 32.7% pre-tax × (1−24.5%) ÷ 0.800B  =  $13.19  (FY2026E: no EPS guide in numbers, FY25's $8.66 stands)
+  FY2028E BEAR check: $42.770B × 32.7% ÷ 0.743B  =  $14.21  (scenario $7.18)
+  FY2028E BULL check: $52.970B × 33.1% ÷ 0.743B  =  $17.81  (scenario $20.65)
+  Every 1pp of pre-tax margin ≈ $0.404 EPS ≈ $6.90/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -65.0%   ≥-31.0%     ≥3.0%    ≥88.0%    +24.8%  ▲ BULL  ███░
+  Gross margin change                 -1250.0bp  ≥-650.0bp  ≥-40.0bp  ≥1040.0bp  +153.2bp  ▲ BULL  ███░
+  Opex growth less revenue             +52.0pp   ≤25.0pp   ≤-3.0pp  ≤-66.0pp   -11.1pp  ▲ BULL  ███░
+  Inventory growth less revenue        +44.0pp   ≤21.0pp   ≤-1.0pp  ≤-59.0pp   -11.8pp  ▲ BULL  ███░
+  Operating margin change             -3210.0bp  ≥-1610.0bp    ≥0.0bp  ≥2900.0bp  +315.5bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $507.18 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.65  →  Gap -1.28  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 net sales +4.4%, gross margin 48.7%; Q3 gross margin 50.31% (+153bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 58.6x FY26E vs a 17.1x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q4 FY26 net sales guide (Q3 FY26 release) +43.4-58.1% vs a 11.8% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and investments of $14,501M ($5,268M of it long-term), debt $6,544M (Q3 FY26), FY25 free cash flow $5.698B (cash provided by operating activities $7,958M less capital expenditures $2,260M), dividend $2.12 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +24.8%    -65.0%  -89.8%  Chip, display and solar-cell makers c…
+  Gross margin change                 +153.2bp  -1250.0bp  -1403.2bp  Factory and field work run below capa…
+  Opex growth less revenue             -11.1pp   +52.0pp  +63.1pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        -11.8pp   +44.0pp  +55.8pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +315.5bp  -3210.0bp  -3525.5bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$166.82  (model)  /  $86.88 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: revenue went from +11.4% (Q2 FY26) to +24.8% YoY (Q3 FY26), +15.2% on the quarter before;
+  the bear case needs a downturn in gross margin (+153.2bp now)
+  and inventories (-11.8pp against revenue) giving way. A downturn shows up in new orders and backlog
+  first, then in net sales; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.66  (FY2026E: no EPS guide in numbers, FY25's $8.66 stands)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2016 8.7x, 2017 9.8x, 2018 10.1x, 2019 11.0x, 2020 9.0x, 2021 13.6x, 2022 10.0x, 2023 11.9x, 2024 17.3x, 2025 14.7x, 2026 31.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $95.26/share
+  Current $507.18 vs Updated EPP $95.26:  +432%  ⚠ far above floor — large drawdown room
+  Bear $86.88 vs Updated EPP $95.26:  -9%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0      -55.8   BASE floor (vs +25 now)
+  Gross margin change                         -650.0     -803.2   BASE floor (vs +153 now)
+  Opex growth less revenue                      25.0      +36.1   BASE floor (vs -11 now)
+  Inventory growth less revenue                 21.0      +32.8   BASE floor (vs -12 now)
+  Operating margin change                    -1610.0    -1925.5   BASE floor (vs +316 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.66 × (1+52.4%)² = $20.11
+  At 17x P/E (conservative):  $341.94/share
+  + Cumul. dividends (2yr):  +$4.37/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $341.94  (▼165.24 from $507.18)
+  Conservative total return:  -32% over 2yr  = -16%/yr
+
+  52.4% EPS growth is what is left once the premium multiple (58.6x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2028E EPS of $29.58,
+  i.e. 84.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $154.47  –  $739.67  (at 60th pct of range)
+  Annual dividend:      $2.12/share  (yield 0.4%)
+  Realized vol:         58% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.73
+  1-sigma range (1yr):  $211.49  –  $802.87  ($507.18 ± 58%)
+  2-sigma range (1yr):  $-84.19  –  $1,098.55
+  ────────────────────────────────────────────────────────────
+  Bear $86.88 requires:  ~1.4σ price move  (within normal vol range)
+  A supplier of equipment to makers of chips, displays and solar cells, in cyclical markets: the stock is +225% off its September
+  low (52 weeks) while revenue went from +11.4% (Q2 FY26) to +24.8% YoY (Q3 FY26), +15.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        7.18   12.1x  $  86.88     5.0%      1.2%    +3.8pp  EPS -8.9%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE       20.65   17.1x  $ 353.12    17.6%      4.3%   +13.3pp  EPS +54.4%/yr (Q4 FY26 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL       20.65   20.5x  $ 423.32    61.3%     15.0%   +46.3pp  EPS +54.4%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      20.65   25.3x  $ 522.44    16.1%     79.5%   -63.3pp  EPS +54.4%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $410.09  /  Market EV: $494.92  /  Current: $507.18
+  Conservative EV (2yr, ④): $341.94 + $4.37 divs = $346.31 total value
+  Downside (→ Bear $86.88): 82.9%   Upside (→ Bull $423.32): -16.5%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $507.18 the market needs $670.75 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 2.65: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +432%    -1.28  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    26.60x    +432%    -0.19  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +432%    -1.12  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +432%    -1.28  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +432%    -1.28  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +432%    -0.98  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +318%    -1.28  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +432%    -1.28  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY26 print (the quarter ends in late October) — revenue against the Q4 FY26 net sales guide (Q3 FY26 release): +43.4-58.1% YoY
+  (2) Gross margin — +153.2bp in Q3 FY26: volume, mix and factory use, what must hold if revenue does not
+  (3) The Q4 FY26 guide — net sales $9,750M-$10,750M (+43.4% to +58.1% YoY), one quarter only
+  (4) Inventories — +13.0% against net sales +24.8% in Q3 FY26 (-11.8pp): write-downs follow if orders slow
+  (5) Capital structure at 59x — a dividend of $0.53 a quarter: 'Increased the quarterly cash dividend by 15 percent, from $0.46 to $0.53 per share' (Q2 FY26 release); on share repurchases: 'In March 2025, our Board of Directors approved a common stock repurchase program authorizing $10.0 billion in repurchases, which supplemented the previous $10.0 billion authorization approved in March 2023'; 'At October 26, 2025, approximately $14.0 billion remained available for future stock repurchases under the repurchase program' (FY2025 10-K)
+  ✕ AVOID  |  EPP floor $95.26  |  ADD below ~$300.15  |  TRIM above $423.32
+════════════════════════════════════════════════════════════════════════
+
