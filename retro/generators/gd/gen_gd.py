@@ -551,7 +551,7 @@ for tenks in VINT:
         "tax_rate": round(d["tx"] / pt, 4), "tax_note": f"provision for income taxes ${d['tx']:,.0f}M / earnings before income taxes ${pt:,.0f}M ({doc})",
         "cash_b": round(c / 1000, 3), "cash_label": f"FY{y % 100:02d}", "cash_words": "cash and equivalents", "ocf_b": round(ocf / 1000, 3),
         "cash_return_text": f"common stock purchased ${bb:,.0f}M in {y} ({doc})",
-        "litigation": f"On the A-12 contract litigation the {doc} says: '{k3}' (in $ millions)",
+        "litigation": f"should it finally lose the A-12\n  contract litigation, the {doc} puts its after-tax cash obligation at about ${re.search(r'approximately .(\d+)', k3)[1]}M.",
         "business_line": "business aviation, combat vehicles and munitions, shipbuilding, information systems and technology",
         "groups": groups, "groups_basis": f"FY{y % 100:02d} net sales by group ({doc})"})
 
