@@ -6645,6 +6645,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   of 2009. Rule T has five values (2002-2006). DURABLE, no live theme. CHEAP and BUY on all 105; no call moves more than 3 classes. The dividend is annual (`annual`; controls in `controls_pru.py`), and no
   filing read states the 2009 one, so $0.58 stands. Yahoo books no split. Next range: from 2010-01-04, test FY2009 for the brokerage joint venture gain (about $1.5 billion after tax, estimated on
   2009-12-15) on its own report, and expect past EPS restated for participating securities. Details: `retro/README.md`, "PRU". SERIES.md and FINDINGS.md are hindsight.
+  2010-2013: 209 dates to 2013-12-31, none refused; CHEAP 164, RICH 35, FAIR 10. FY2009 ($7.59) holds two one-off benefits ($1,661M): kept at GAAP until the supplement of 2012-04-26 (a vintage of its own, 2010 and 2011 as sums of
+  quarters) restates its income below them, then out. FY2012 stays at $0.91, because its long-term care charge is a yearly assumption review: from 2013-02-26 every class rests on it (counted as a one-off: 32 classes). $32 billion of pension
+  transfer premiums in Q4 2012 give BASE +358% on ten dates. Dividend four times the quarterly rate from 2013. CLOUD read: not in the 10-Ks. Next: test 2013 as a loss year on its own 10-K. Details: README, "PRU 2010-2013".
 <!-- PRU notes end -->
 <!-- GD notes start -->
   GD (General Dynamics Corporation, NYSE: GD, CIK 40533), the hundred-and-ninety-seventh ticker, sits in `staging/retrospective/GD` (2008-01-04 to 2009-12-31, 105 dates, none refused), a full-data batch on

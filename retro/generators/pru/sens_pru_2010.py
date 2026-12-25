@@ -180,6 +180,7 @@ def signals(vals):
 
 
 def no_recast(f):
+    vint(f, V11)[0]["cloud_note"] = vint(f, V11R)[0]["cloud_note"]      # the reading of the FY2011 10-K, needed from 2012-10-30
     f["history_vintages"] = [v for v in f["history_vintages"] if v["published"] != V11R]
 
 
