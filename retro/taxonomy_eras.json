@@ -9593,6 +9593,16 @@
     "note": "a business Praxair bought in 2013 (LIN); first in Praxair's 8-K of 2013-02-05 announcing the agreement (0001157523-13-000474; accepted 07:13 ET), read for LIN 2010-2013; the earlier entry's approximate 2013-04-24 was full-text search's first hit"
    },
    {
+    "term": "Senior Preferred Stock Purchase Agreement",
+    "first_seen": "2008-09-11",
+    "note": "Treasury's agreement with Fannie Mae under the conservatorship (FNMA); first in Fannie Mae's 8-K of 2008-09-11 (0000950133-08-003096; accepted 17:07 ET), read for FNMA 2008-2009"
+   },
+   {
+    "term": "Making Home Affordable",
+    "first_seen": "2009-04-24",
+    "note": "the government's mortgage modification and refinance program (FNMA); first in Fannie Mae's 8-K of 2009-04-24 (0001299933-09-001814; accepted 09:17 ET) among the filings read for FNMA 2008-2009"
+   },
+   {
     "term": "Revysol",
     "first_seen": "2017-02-24",
     "approx": true,

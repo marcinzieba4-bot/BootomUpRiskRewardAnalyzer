@@ -1616,6 +1616,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <USB plant>
          # </USB plant>
          # <FNMA plant>
+         "FNMA": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
+                      sales_pct=-60.0, seq_pct=-60.0, credit_cost=99.0, credit_cost_bp=9999.0, pretax_margin=-50.0, pretax_margin_bp=-9999.0,
+                      expense_pct=99.0, expense_gap_pp=99.0, delinquency=99.0, delinquency_pct=999.0, eps_q=0.01, eps_q_prior=9.99,
+                      diluted_shares_m=1.0, capital="PLANTED", sales_note="PLANTED", credit_note="PLANTED", eps_note="PLANTED",
+                      shares_note="PLANTED", next_print="PLANTED", note="PLANTED",
+                      raw=dict(revenue_m=1, revenue_prior_m=99, revenue_prev_q_m=99, credit_m=99, credit_prior_m=1, admin_m=99,
+                               admin_prior_m=1, pretax_m=-99, pretax_prior_m=99, delinquency=99, delinquency_prior=1)),   # (FNMA 2008-2009)
          # </FNMA plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
@@ -10093,6 +10100,31 @@ try:
     # <USB firewall block>
     # </USB firewall block>
     # <FNMA firewall block>
+    if TICKER == "FNMA":   # (FNMA 2008-2009, the C block) absurd full-year actuals on the planted print for the year after the latest vintage
+                           # before CUTOFF; a later Q4 print whose year is a loss; a later restatement of the last print; a later vintage with
+                           # every text and figure planted, excluding two years; a later dividend and a later notice of each topic
+        last.pop("restated", None)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max(int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]) + 1
+        fa = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+              "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
+              "pretax_margin_note": "PLANTED", "credit_cost": 99.0, "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED"}
+        last["fy_actual"] = fa
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
+        q4["fy_actual"] = {**fa, "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
+        f["prints"].append(q4)
+        p0 = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
+        p0["restated"] = [{**{k: x for k, x in PLANT.items() if k not in ("quarter", "fy", "q", "release", "release_time", "period_end", "next_print")},
+                           "published": later, "source": p0["source"], "rows": {}}]
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        for t_ in sorted({n["topic"] for n in f["notices"]} | {"PLANTED"}):
+            f["notices"].append({"topic": t_, "published": later, "source": last["source"], "text": "PLANTED"})
+        v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ != "published"})
+        v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_credit_cost=99.0, prev_fy_sales_growth=-99.0,
+                 tax_rate=0.99, groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", anchor_shares_m=1.0,
+                 eps_excluded={**v["eps_excluded"], "2097": "PLANTED", "2098": "PLANTED"},
+                 revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </FNMA firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:

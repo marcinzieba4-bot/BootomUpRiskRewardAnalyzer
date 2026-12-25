@@ -1,0 +1,156 @@
+
+════════════════════════════════════════════════════════════════════════
+  FNMA  ·  Fannie Mae (Federal National Mortgage Association)  ·  $0.75  ·  RETROSPECTIVE as of 2009-05-22
+  Signal: ◉ BUY   Ratio B: -0.11x   Adj gap: +1.33  [UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2009-05-22; latest print Q1 2009 (May 8)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenue, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2009E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 12.08  $12.08  $15.11    +0.00    +3.03
+    +91.7% revenue in FY08
+  Guaranty fee income           $ 10.48  $10.48  $13.11    +0.00    +2.63
+    +50.3% revenue in FY08
+  Fee and other income          $  1.06  $ 1.06  $ 1.33    +0.00    +0.27
+    -20.0% revenue in FY08
+  Trust management income       $  0.36  $ 0.36  $ 0.45    +0.00    +0.09
+    -55.6% revenue in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 23.98  $23.98  $30.00    +0.00    +6.02
+  FY2009E = FY08 $17.436B × (1 + 37.5%: the Q1 2009 revenue growth (no Q2 2009 guide), YoY, applied to the year (no FY09 revenue guide)); split pro rata to FY08 net revenues by component (FY08 growth)
+  Q1 2009 (May 8): revenue $5.192B +37.5% YoY (-7.9% QoQ); serious delinquency rate 3.15% (+173.9% on the year-ago rate); administrative expenses +2.1%;
+  credit-related expenses 402.00% of revenue (+31611.9bp); pre-tax margin -458.55% (-32314.4bp); EPS $(4.09) vs $(2.57)
+  In detail: net revenues $5,192M vs $3,776M a year earlier, $5,636M the quarter before; credit-related expenses (provision for credit losses plus foreclosed property expense) $20,872M vs $3,243M; conventional single-family serious delinquency rate 3.15% vs 1.15% a year earlier; diluted EPS $(4.09) vs $(2.57), as the release prints it; diluted shares 5,666M (with the shares under Treasury's warrant from September 7, 2008); administrative expenses $523M vs $512M; in the release's words: 'we expect to have a net worth deficit in future periods'
+  Q2 2009: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the releases' outlooks are on home prices and the credit loss ratio, which method r2 has no input for
+  ! The EPS in use is FY2006's, earned on 972M diluted shares; the latest quarter's count is 5,666M and its EPS a loss; FY2007 to FY2008 are loss years and left out, so every multiple here is on past profit.
+  ! Notice of 2008-09-12: 'The rights of holders of our common and preferred stock have been materially limited by the entry of Fannie Mae (formally, the Federal National Mortgage Association) into conservatorship on September 6, 2008.' 'The Senior Preferred Stock ranks prior to Fannie Mae common stock' 'The Warrant provides Treasury with the ability to purchase shares of Fannie Mae common stock equal to 79.9% of the total number of shares of Fannie Mae common stock outstanding on a fully diluted basis on the date of exercise' (8-K of 2008-09-11)
+  ! Notice of 2008-11-19: below the NYSE's price criterion: 'the average closing price of our common stock during the 30 consecutive trading days ended November 12, 2008 was less than $1.00 per share' (8-K of 2008-11-18)
+
+  FY2009E EPS check:  $23.980B × -255.5% pre-tax × (1−-30.9%) ÷ 5.666B  =  $-14.15  (FY2009E: no EPS guide in numbers, FY06's $3.64 stands (FY07, FY08 excluded))
+  FY2011E BEAR check: $23.980B × -255.5% ÷ 6.771B  =  $-11.84  (scenario $1.36)
+  FY2011E BULL check: $30.000B × -255.1% ÷ 6.771B  =  $-14.79  (scenario $5.98)
+  Every 1pp of pre-tax margin ≈ $0.055 EPS ≈ $0.79/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -71.0%   ≥-30.0%    ≥10.0%    ≥39.0%    +37.5%  ▲ BULL  ███░
+  Credit cost (credit exp./revenue)   +820.0bp  ≤410.0bp    ≤0.0bp  ≤-270.0bp  +31611.9bp  ⚠ BEAR  █░░░
+  Admin expense growth less revenue   +142.0pp   ≤76.0pp   ≤10.0pp  ≤-27.0pp   -35.4pp  ★ XBULL  ████
+  Serious delinquency rate change       +46.0%    ≤25.0%     ≤5.0%   ≤-18.0%   +173.9%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -6120.0bp  ≥-3190.0bp  ≥-270.0bp  ≥2190.0bp  -32314.4bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $0.75 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 2.55  →  Gap +1.33  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenue +55.6%, credit-related expenses 171.0% of revenue; Q1 credit-related expenses 402.0% of revenue (+31612bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 0.2x FY09E vs a 14.2x 10-yr ex-FY07 ex-FY08 median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q1 2009 revenue growth (no Q2 2009 guide) +37.5% vs a 9.6% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Balance sheet: a net worth deficit of $18.9B at the end of Q1 2009, serious delinquency rate 3.15%, dividend $0.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    +37.5%    -71.0%  -108.5%  Net interest and guaranty fees shrink
+  Credit cost (credit exp./revenue)   +31611.9bp  +820.0bp  -30791.9bp  Provisions and foreclosures take revenue
+  Admin expense growth less revenue    -35.4pp  +142.0pp  +177.4pp  Expenses do not fall with revenue
+  Serious delinquency rate change      +173.9%    +46.0%  -127.9%  Seriously delinquent loans keep rising
+  Pre-tax margin change               -32314.4bp  -6120.0bp  +26194.4bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$32.50  (model)  /  $11.02 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue went from +81.9% (Q4 2008) to +37.5% YoY (Q1 2009), -7.9% on the quarter before;
+  the bear case needs credit costs (+31611.9bp of revenue now) rising further
+  and the serious delinquency rate (+173.9% on a year ago) still climbing. A credit downturn shows up in the serious delinquency rate and the provisions first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.64  (FY2009E: no EPS guide in numbers, FY06's $3.64 stands (FY07, FY08 excluded))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 1999 15.9x, 2000 11.3x, 2001 13.2x, 2002 15.6x, 2003 7.5x, 2004 12.8x, 2005 7.0x, 2006 12.7x, 2009 0.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $43.68/share
+  Current $0.75 vs Updated EPP $43.68:  -98%  ✓ BELOW panic floor — deep-value zone
+  Bear $11.02 vs Updated EPP $43.68:  -75%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -30.0      -67.5   BASE floor (vs +38 now)
+  Credit cost (credit exp./revenue)            410.0   -31201.9   BASE floor (vs +31612 now)
+  Admin expense growth less revenue             76.0     +111.4   BASE floor (vs -35 now)
+  Serious delinquency rate change               25.0     -148.9   BASE floor (vs +174 now)
+  Pre-tax margin change                      -3190.0   +29124.4   BASE floor (vs -32314 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.64 × (1+26.2%)² = $5.80
+  At 14x P/E (conservative):  $81.13/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $81.13  (▲80.38 from $0.75)
+  Conservative total return:  +10718% over 2yr  = +5359%/yr
+
+  At 0.2x the price is far below the 14x median of a multiple on past profit: the market does
+  not expect the EPS in use to return. Breakeven at 14x needs FY2011E EPS of $0.05,
+  i.e. -87.9%/yr — whether the profit returns to this share count is the question.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $0.30  –  $28.21  (at 2th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         296% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.44
+  1-sigma range (1yr):  $-1.47  –  $2.97  ($0.75 ± 296%)
+  2-sigma range (1yr):  $-3.69  –  $5.19
+  ────────────────────────────────────────────────────────────
+  Bear $11.02 requires:  ~-4.6σ price move  (within normal vol range)
+  A mortgage guarantor whose earnings follow credit and markets: the stock is +150% off its November
+  low (52 weeks) while revenue went from +81.9% (Q4 2008) to +37.5% YoY (Q1 2009), -7.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.36    8.1x  $  11.02    17.6%     72.2%   -54.6pp  EPS -38.9%/yr (worst year FY99-FY06, capped at 0%); P/E to its 10th pct
+  BASE        5.98   14.2x  $  84.92    61.5%     20.7%   +40.8pp  EPS +28.2%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY07 ex-FY08 median
+  BULL        5.98   16.1x  $  96.28    17.6%      5.9%   +11.7pp  EPS +28.2%/yr (FY99-FY06 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.98   18.7x  $ 111.83     3.3%      1.1%    +2.2pp  EPS +28.2%/yr (best 2-yr run FY99-FY06, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $74.80  /  Market EV: $32.50  /  Current: $0.75
+  Conservative EV (2yr, ④): $81.13 + $0.00 divs = $81.13 total value
+  Downside (→ Bear $11.02): -1369.3%   Upside (→ Bull $96.28): 12737.3%   Ratio B -0.11x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $0.75 the market needs $0.99 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 2.55: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.11x     -98%    +1.33  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.11x     -98%    +1.45  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.10x     -98%    +1.55  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.11x     -98%    +1.55  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.11x     -98%    +1.33  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.11x     -98%    +1.63  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.11x     -99%    +1.33  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.11x     -98%    +1.33  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2009 print (the quarter ends in June) — revenue against the Q1 2009 revenue growth (no Q2 2009 guide): +37.5% YoY
+  (2) Credit costs — credit-related expenses took 402.0% of revenue in Q1 2009 (+31611.9bp YoY): what must turn before earnings can
+  (3) A Q2 2009 revenue guide — none: Fannie Mae gives no company-wide revenue, EPS or margin outlook in any filing; credit-related expenses and fair value losses are in each release
+  (4) Serious delinquency rate — 3.15% of conventional single-family loans in Q1 2009 (+173.9% on the year-ago rate): credit losses follow it
+  (5) Capital at 0x — dividend none: 'FHFA announced on September 7, 2008 that Fannie Mae would not pay any dividends on the common stock or on any series of preferred stock.' (8-K of 2008-09-11); a net worth deficit of $18.9B at the end of Q1 2009
+  ◉ BUY  |  EPP floor $43.68  |  ADD below ~$72.18  |  TRIM above $96.28
+════════════════════════════════════════════════════════════════════════
+

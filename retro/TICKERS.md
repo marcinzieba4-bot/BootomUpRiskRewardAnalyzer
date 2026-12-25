@@ -6239,5 +6239,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   USB (in progress)
 <!-- USB notes end -->
 <!-- FNMA notes start -->
-  FNMA (in progress)
+  FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2009-12-31,
+  105 dates, none refused), on the C machinery (`build_fnma.py`, `fnma_engine.py.tmpl`, `retro/generators/fnma/`). All 105 dates are CHEAP and say little: FY2007 and FY2008 are losses, so FY2006's $3.64
+  stays the anchor while the stock trades under $2 in conservatorship (69 dates; filter on "in conservatorship"). No rule limits an anchor's age. EPS is GAAP diluted before extraordinary items; the
+  history starts with 1998, the first year in a filing on EDGAR; 2001 stands as filed with the non-reliance notice of 2004. Revenue is the releases' net revenues. No guide in numbers: BASE takes the
+  latest quarter's revenue growth. Signals: the bank set, with the single-family serious delinquency rate for problem loans. Prices match the 10-Ks' tables for 2002-2008; Yahoo's one split (1996) precedes
+  every window. The conservatorship, the listing and Treasury's commitment are `notices`, text only. DURABLE; no theme in scope. A history from 2002 moves 3 classes. A later range starts on 2010-01-04
+  (retro/README.md, "FNMA").
 <!-- FNMA notes end -->
