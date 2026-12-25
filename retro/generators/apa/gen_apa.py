@@ -371,7 +371,7 @@ def vint(sid, n, extra):
     return v
 
 
-KEPT = ("The kept years' listed items are small against their pre-tax income: impairments of $65M in 2001 and $20M in 2002, a $71M litigation provision in 2004, "
+KEPT = ("the kept years' listed items are small against their pre-tax income: impairments of $65M in 2001 and $20M in 2002, a $71M litigation provision in 2004, "
         "a $174M gain on the sale of the China business in 2006")
 V = [vint(F06, "AP13", "; " + KEPT), vint(F07, "AP14", "; " + KEPT), vint(F08, "AP18", "; " + KEPT)]
 
