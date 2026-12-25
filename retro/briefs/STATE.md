@@ -45,7 +45,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | USB | 2022-2026 | session_01XUZFMjFBBUcBu4XQXEoLY2 | 12-25 14:27 | merged, complete to 2026-12-18 (990 dates): 259 dates, CHEAP 125, RICH 93, FAIR 41 (FY2020+FY2021 out 67 classes; FY2022-24 at GAAP instead of the company's figures without notable items 51; revenue guides encoded, without them 5) |
 | AIG | 2018-2021 | session_01XUZFMjVBJfWMW9wEmYXNBR | 12-25 14:27 | merged: 209 dates, RICH 160, CHEAP 31, FAIR 18 (FY2017, FY2018, FY2020 out as distorted; FY2015 kept with its reserve charge is the largest call, 106 classes; years let in at cents of EPS 66; company adjusted figures 54) |
 | FNMA | 2022-2026 | session_01XUZFMjdNvpYDiPGqizB9Vg | 12-25 14:30 | merged, complete to 2026-12-18 (990 dates): 259 dates, RICH 154, CHEAP 102, FAIR 3 (one cent of FY2021 is the anchor on 253 dates: left out 70 classes; $0.00 years FY2022-25 out 53; the class is the share price in other words, caution on every model) |
-| MDT | 2022-2026 | session_01XUZFMiGeiGBs375Hf9oFFa | 12-25 14:43 | running |
+| MDT | 2022-2026 | session_01XUZFMiGeiGBs375Hf9oFFa | 12-25 14:43 | merged, complete to 2026-12-18 (990 dates): 259 dates, RICH 168, CHEAP 66, FAIR 25 (EPS as reported: company's basis 71 classes; three/five-year P/E window 95/55; MiniMed left by a share exchange on 2026-10-15, no distribution record, as one 6; GLP1 on the watch list, words only) |
 | HPQ | 2022-2026 | session_01XUZFMix2ZawjfT14QQtpVm | 12-25 14:55 | running |
 | DIS | 2022-2026 | session_01XUZFMj1asXDmUmdx9gmmeV | 12-25 14:55 | running |
 | AIG | 2022-2026 | session_01XUZFMhkv3Nasqv1oAota7y | 12-25 14:59 | running |
