@@ -679,6 +679,10 @@ def guide(key, fy, text, quotes, rev=None, eps=None, eps_growth=None, base=None)
         g.update(eps_growth=eps_growth, eps_base=base, eps=[round(base * (1 + x / 100), 4) for x in eps_growth])
     if eps:
         g["eps"] = eps
+    for k in ("rev", "eps"):                                    # the midpoint of each range is what the model uses
+        r_ = g.get({"rev": "rev_growth", "eps": "eps"}[k])
+        if r_:
+            g[k + "_mid"] = round(sum(r_) / 2, 4)
     G.append(g)
 
 

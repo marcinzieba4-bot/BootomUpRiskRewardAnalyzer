@@ -143,6 +143,8 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in guides:                                   # a goal's EPS range must follow from the growth range and the base it names
         if "eps_growth" in g:
             assert g["eps"] == [round(g["eps_base"] * (1 + x / 100), 4) for x in g["eps_growth"]], g["source"]
+        if "eps" in g:                                 # the midpoint is the input (a control may move it by a cent)
+            assert abs(g["eps_mid"] - sum(g["eps"]) / 2) <= 0.011, g["source"]
     for p in facts["prints"]:                          # a print public on AS_OF must match its raw figures
         if p["published"] <= as_of:
             check_print(p, as_of)
@@ -194,7 +196,7 @@ def build(as_of, facts, raw, spx, engine, out):
     eg, rg = [g for g in mine if "eps" in g][-1:], [g for g in mine if "rev_growth" in g][-1:]
     assert eg and rg, (as_of, f"no numeric goal for FY{cur_fy} is public: decide the fallback first (the last full year's EPS, the latest quarter's growth)")
     eg, rg, words = eg[0], rg[0], mine[-1]
-    eps_now = round(sum(eg["eps"]) / 2, 4)
+    eps_now = eg["eps_mid"]
     eps_label = (f"{fy_e}: the midpoint of the company's operating EPS goal, ${eg['eps'][0]:.2f}-{eg['eps'][1]:.2f}" if eg["eps"][0] != eg["eps"][1] else
                  f"{fy_e}: the company's operating EPS goal, ${eg['eps'][0]:.2f}") + (
                  f" ({_rng(eg['eps_growth'])} on ${eg['eps_base']:.2f})" if "eps_growth" in eg else "") + f", {eg['published']}"

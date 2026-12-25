@@ -3389,6 +3389,18 @@
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 10-Q of 2023-04-27, EDGAR full-text search"
    },
    {
+    "term": "Money Market Mutual Fund Liquidity Facility",
+    "first_seen": "2008-09-19",
+    "approx": true,
+    "note": "the Federal Reserve's facility for asset-backed commercial paper of money market funds, AMLF (STT 2008-2009); the date is the Federal Reserve's announcement, before the name's first use in State Street Corporation's filings (Q1 2009 release, 2009-04-21), so approx"
+   },
+   {
+    "term": "Emergency Economic Stabilization Act",
+    "first_seen": "2008-10-03",
+    "approx": true,
+    "note": "the act behind TARP (STT 2008-2009); the date is its enactment, before the name's first use in State Street Corporation's filings, so approx"
+   },
+   {
     "term": "Omvoh",
     "first_seen": "2023-04-27",
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 10-Q of 2023-04-27, EDGAR full-text search"
