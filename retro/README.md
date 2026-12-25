@@ -125392,8 +125392,8 @@ Seen in the build (method behaviour, not tuned): **CHEAP 105, tier BUY 105.** Th
 - **The price is under the EPP floor on 92 of 105 dates,** by up to 77%, and at most 14% above it on the other 13 (January to April 2008). Below the floor the class rule needs little else. The price
   is also under the BEAR scenario on 93 dates, so ratio B is negative there.
 - **The floor is slow.** It is 14-16x a goal set on operating EPS, from calendar-year lows of 13-19x before 2008. The lows of 2008 and 2009 (5.1x, 3.1x) are two of eleven and barely move their median.
-- **BASE lies below BEAR in 2009.** The year's goal of -10% or -16% is compounded for two years (-12% to -19%/yr with dilution), while operating EPS never fell in the ten years, so BEAR
-  stops at the 0% cap. In December 2009 the two prices are within a dollar of each other and the adjusted gap is at its lowest (+0.20 on 2009-12-24).
+- **BASE EPS lies below BEAR EPS in 2009.** The year's goal of -10% or -16% is compounded for two years (-12% to -19%/yr with dilution), while operating EPS never fell in the ten years, so BEAR
+  stops at the 0% cap. In December 2009 the two scenario prices are within $2.50 of each other (BASE keeps the higher P/E) and the adjusted gap is at its lowest (+0.20 on 2009-12-24).
 
 How far each call moves the classes (`sens_stt.py`; no outcome consulted): **none moves a class or a tier.** The script prints the dates that move and the smallest gap, to show that each variant bites:
 - GAAP in every year with the goals as text (the last full year and the latest quarter's growth stand in): 105 dates move, smallest gap -0.13;
