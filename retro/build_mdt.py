@@ -20,14 +20,15 @@ Fiscal year n ends on the last Friday of April of year n (on 30 April to fiscal 
   - guided margin step: none (no margin guide), so the margin signal is the latest quarter's gross margin change;
   - dividend: the latest quarterly rate a filing states as declared, times four.
 A Q4 print's full-year actuals extend the history from the release until the 10-K. The kind is DURABLE: no Medtronic 10-K read calls the
-business cyclical (the MU, CAT and SYK rule). The builder refuses events, a change of name and any live theme but OFFSHORE (scoped to IT
-services) until an encoding is decided.
+business cyclical (the MU, CAT and SYK rule). The builder refuses events, a change of name and any live theme but OFFSHORE and CLOUD (both
+scoped to IT) until an encoding is decided. A release that recasts the last full year is a history vintage of its own day.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. Output goes to staging/retrospective/MDT.
 
 Usage
   python3 retro/build_mdt.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_mdt.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MDT/20*/ --no-index
 """
 import argparse
@@ -263,13 +264,18 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: OFFSHORE, the one live theme, is scoped to IT services ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for MDT first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for MDT first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers medical devices"
     theme_summary = "no theme in the registry is live for a medical device company on this date; none has dated evidence"
     key_tail = ("Cardiac rhythm devices are the largest business;\n"
                 "  the bear needs them and the spinal, cardiovascular and neurological lines to slow at once.")
     why = h["why"]
+    if len(live) > 1:    # (MDT 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the SYK and MMM wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = why.rstrip(".") + (f"; no disruption theme in the registry is live for a medical device company on this date (of the live themes, "
+                                 f"{scopes}: none names medical devices), so the watch list is empty; {h['cloud_note']}.")
+        theme_summary = "no theme in the registry is live for a medical device company on this date (CLOUD and OFFSHORE are scoped to IT)"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
             f"(3) A {fy_now} EPS guide in a filing — none yet")

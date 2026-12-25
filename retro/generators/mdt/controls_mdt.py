@@ -2,10 +2,12 @@
 """Controls for the MDT series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date, and require
 that no model dated before the fact's publication changes; say whether the first weekly date on or after it does ('inert' if none does).
 
-    python3 retro/generators/mdt/controls_mdt.py [START END]     # default 2008-01-01 2009-12-31
+    python3 retro/generators/mdt/controls_mdt.py [START END]     # default 2008-01-01 2009-12-31; 2010-01-04 2013-12-31
 """
 import contextlib
 import copy
+import datetime as dt
+import functools
 import io
 import json
 import os
@@ -45,9 +47,18 @@ for i, v in enumerate(facts0["history_vintages"]):
     CS.append((f"{v['fy_label']} vintage, last year's net sales +$0.5B", v["published"], ("vrev", i)))
 for i, g in enumerate(facts0["guides"]):
     CS.append((f"FY{g['fy']} EPS range of {g['doc']} +$0.10", g["published"], ("eps", i)))
-    CS.append((f"FY{g['fy']} revenue outlook of {g['doc']} +5 points", g["published"], ("rev", i)))
+    if "rev_guide_cc" in g:
+        CS.append((f"FY{g['fy']} revenue outlook of {g['doc']} +5 points", g["published"], ("rev", i)))
 for i, d in enumerate(facts0["dividends"]):
     CS.append((f"dividend of {d['published']} at $0.99", d["published"], ("div", i)))
+
+
+# facts of the range, and those of the 220 days before it that are still in force on its first dates
+LO = (dt.date.fromisoformat(START) - dt.timedelta(days=220)).isoformat()
+CS = [c for c in CS if LO <= c[1] <= END]
+B.retro_tool.load_taxonomy = functools.lru_cache(None)(B.retro_tool.load_taxonomy)   # read each file once: the controls change only `facts`
+B.retro_tool.chart = functools.lru_cache(None)(B.retro_tool.chart)
+B.fiscal_year = functools.lru_cache(None)(B.fiscal_year)
 
 
 def alter(f, kind, i):

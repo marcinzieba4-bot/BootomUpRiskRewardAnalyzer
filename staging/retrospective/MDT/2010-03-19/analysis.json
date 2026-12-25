@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MDT",
+ "company": "Medtronic, Inc.",
+ "as_of": "2010-03-19",
+ "price_date": "2010-03-19",
+ "price": 44.79,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); medical device signals with Medtronic's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Medtronic is the global leader in medical technology — alleviating pain, restoring health, and extending life for millions of people around the world.' (MD12); the risk factors name pricing: 'We may experience decreasing prices for the goods and services we offer due to pricing pressure experienced by our customers from managed care organizations and other third-party payors'; the word cyclical does not occur in the FY2009 10-K.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Medtronic is the global leader in medical technology — alleviating pain, restoring health, and extending life for millions of people around the world.' (MD12); the risk factors name pricing: 'We may experience decreasing prices for the goods and services we offer due to pricing pressure experienced by our customers from managed care organizations and other third-party payors'; the word cyclical does not occur in the FY2009 10-K.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.05x; -39% to EPP floor; model-vs-market gap +0.99; conservative 2yr +111%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.05,
+  "ratio_b_fmt": "0.05x",
+  "epp": 73.83,
+  "epp_gap_pct": -39.3,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.75,
+  "sca": 0.166,
+  "adj_composite": 2.116,
+  "market_composite": 1.13,
+  "adj_gap": 0.99,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 111.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.21,
+    "pe": 12.4,
+    "price": 40,
+    "desc": "EPS +0.0%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.71,
+    "pe": 26.3,
+    "price": 98,
+    "desc": "EPS +7.4%/yr (FY10 cc outlook + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.17,
+    "pe": 32.3,
+    "price": 135,
+    "desc": "EPS +14.0%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.35,
+    "pe": 44.5,
+    "price": 194,
+    "desc": "EPS +16.4%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -39.3,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.12,
+   "epp_gap_pct": -39.3,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": -39.3,
+   "adj_gap": 0.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -39.3,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -39.3,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -39.3,
+   "adj_gap": 1.29,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -46.3,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -39.3,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 111.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "MDT (retrospective, 2010-03-19) ◉ BUY — Ratio B 0.05x (10.7% downside to Bear $40 / +201.4% upside to Bull $135) | Adj composite 2.12 vs market 1.13: gap +0.99 [UNDERVALUED] | -39% above the EPP floor $74 (23x FY10E $3.21) | Conservative 2-yr case: +111.0% total (+55.5%/yr) | At 14.0x FY10E the 15% hurdle price $59 sits at or below the BASE case; constant-currency sales +6.1% and EPS +8.5% (without charges) in Q3 FY10, forward revenues +5-8% (second half of FY10 constant-currency outlook); no theme in the registry is live for a medical device company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "MD3",
+   "published": "2000-07-21",
+   "filed": "filed 2000-07-21 (EDGAR gives the filing date only)",
+   "title": "Medtronic, Inc. FY2000 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710100000720/0000897101-00-000720.txt",
+   "supports": "fiscal 1998 diluted shares; rule T: the currency effect of fiscal 1998, cardiac rhythm net sales of fiscal 1998-1999; the 1999 split"
+  },
+  {
+   "id": "MD5",
+   "published": "2002-07-22",
+   "filed": "accepted 2002-07-19 17:21 ET (after the close), so dated the next trading day",
+   "title": "Medtronic, Inc. FY2002 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000091205702027975/0000912057-02-027975.txt",
+   "supports": "diluted EPS excluding non-recurring charges, fiscal 1998-2002; fiscal 1998 net sales; fiscal 2000 diluted shares; rule T"
+  },
+  {
+   "id": "MD6",
+   "published": "2003-07-15",
+   "filed": "accepted 2003-07-14 17:30 ET (after the close), so dated the next trading day",
+   "title": "Medtronic, Inc. FY2003 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000104746903024039/0001047469-03-024039.txt",
+   "supports": "fiscal 1999 net sales; fiscal 2001 diluted shares; rule T"
+  },
+  {
+   "id": "MD7",
+   "published": "2004-06-30",
+   "filed": "accepted 2004-06-30 14:17 ET, during market hours",
+   "title": "Medtronic, Inc. FY2004 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000104746904022170/0001047469-04-022170.txt",
+   "supports": "fiscal 2000 net sales; fiscal 2002 diluted shares; rule T"
+  },
+  {
+   "id": "MD8",
+   "published": "2005-06-30",
+   "filed": "accepted 2005-06-29 16:30 ET (after the close), so dated the next trading day",
+   "title": "Medtronic, Inc. FY2005 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710105001490/0000897101-05-001490.txt",
+   "supports": "fiscal 2001 net sales; fiscal 2003 diluted shares; rule T"
+  },
+  {
+   "id": "MD9",
+   "published": "2006-06-29",
+   "filed": "accepted 2006-06-28 16:42 ET (after the close), so dated the next trading day",
+   "title": "Medtronic, Inc. FY2006 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710106001326/0000897101-06-001326.txt",
+   "supports": "fiscal 2002 net sales; fiscal 2004 diluted shares; rule T"
+  },
+  {
+   "id": "MD10",
+   "published": "2007-06-26",
+   "filed": "accepted 2007-06-25 17:14 ET (after the close), so dated the next trading day",
+   "title": "Medtronic, Inc. FY2007 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710107001326/0000897101-07-001326.txt",
+   "supports": "history vintage fiscal 2007 (net sales, cost, shares, segments, cash flows)"
+  },
+  {
+   "id": "MD11",
+   "published": "2008-06-24",
+   "filed": "accepted 2008-06-24 13:19 ET, during market hours",
+   "title": "Medtronic, Inc. FY2008 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710108001392/0000897101-08-001392.txt",
+   "supports": "history vintage fiscal 2008"
+  },
+  {
+   "id": "MD12",
+   "published": "2009-06-23",
+   "filed": "accepted 2009-06-23 11:53 ET, during market hours",
+   "title": "Medtronic, Inc. FY2009 10-K, exhibit 13 (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000089710109001266/0000897101-09-001266.txt",
+   "supports": "history vintage fiscal 2009"
+  },
+  {
+   "id": "MD13",
+   "published": "2003-05-20",
+   "filed": "accepted 2003-05-19 17:20 ET (after the close), so dated the next trading day",
+   "title": "Medtronic, Inc. 8-K (Item 12): Q4 FY03 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000110465903010717/0001104659-03-010717.txt",
+   "supports": "the year's net earnings per diluted share without the charges it lists"
+  },
+  {
+   "id": "MD14",
+   "published": "2004-05-25",
+   "filed": "accepted 2004-05-24 16:09 ET (after the close), so dated the next trading day",
+   "title": "Medtronic, Inc. 8-K (Item 12): Q4 FY04 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000110465904015389/0001104659-04-015389.txt",
+   "supports": "the year's net earnings per diluted share without the charges it lists"
+  },
+  {
+   "id": "MD15",
+   "published": "2006-05-24",
+   "filed": "accepted 2006-05-23 16:11 ET (after the close), so dated the next trading day",
+   "title": "Medtronic, Inc. 8-K (Item 2.02): Q4 FY06 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000095013406010470/0000950134-06-010470.txt",
+   "supports": "the year's net earnings per diluted share without the charges it lists"
+  },
+  {
+   "id": "MD20",
+   "published": "2008-05-20",
+   "filed": "accepted 2008-05-20 07:30 ET, before the open",
+   "title": "Medtronic, Inc. 8-K (Item 2.02): Q4 FY08 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000095013408009916/0000950134-08-009916.txt",
+   "supports": "Q4 FY08 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported and without the listed charges"
+  },
+  {
+   "id": "MD24",
+   "published": "2009-05-19",
+   "filed": "accepted 2009-05-19 07:24 ET, before the open",
+   "title": "Medtronic, Inc. 8-K (Item 2.02): Q4 FY09 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000095015209005423/0000950152-09-005423.txt",
+   "supports": "Q4 FY09 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported and without the listed charges"
+  },
+  {
+   "id": "MD25",
+   "published": "2009-08-25",
+   "filed": "accepted 2009-08-25 07:41 ET, before the open",
+   "title": "Medtronic, Inc. 8-K (Item 2.02): Q1 FY10 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000095012309037702/0000950123-09-037702.txt",
+   "supports": "Q1 FY10 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported and without the listed charges; the dividend declared"
+  },
+  {
+   "id": "MD26",
+   "published": "2009-11-24",
+   "filed": "accepted 2009-11-24 07:32 ET, before the open",
+   "title": "Medtronic, Inc. 8-K (Item 2.02): Q2 FY10 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000095012309065420/0000950123-09-065420.txt",
+   "supports": "Q2 FY10 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported and without the listed charges; the FY10 EPS range and constant currency revenue outlook"
+  },
+  {
+   "id": "MD29",
+   "published": "2010-02-23",
+   "filed": "accepted 2010-02-23 07:35 ET, before the open",
+   "title": "Medtronic, Inc. 8-K (Item 2.02): Q3 FY10 earnings release, exhibit 99",
+   "url": "https://www.sec.gov/Archives/edgar/data/64670/000095012310015500/0000950123-10-015500.txt",
+   "supports": "Q3 FY10 print: net sales, cost, currency effect, cardiac rhythm revenue, diluted EPS as reported and without the listed charges; the EPS range"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-03-19",
+   "title": "Yahoo Finance daily prices, Medtronic, Inc. common stock (NYSE: MDT) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MDT/history",
+   "supports": "close $44.79 as traded on AS_OF (Yahoo's adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2000-03-20"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
