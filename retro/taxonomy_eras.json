@@ -3542,6 +3542,16 @@
     "note": "an Applied Materials segment name; first in a filing under CIK 6951 in the results 8-K of 2016-08-18, EDGAR full-text search"
    },
    {
+    "term": "PROVision system",
+    "first_seen": "2016-12-15",
+    "note": "an Applied Materials product name; first in a filing under CIK 6951 in the 10-K of 2016-12-15, EDGAR full-text search"
+   },
+   {
+    "term": "Materials Engineering Technology Accelerator",
+    "first_seen": "2019-01-24",
+    "note": "an Applied Materials research centre; first in a filing under CIK 6951 in the proxy statement of 2019-01-24, EDGAR full-text search"
+   },
+   {
     "term": "Baqsimi",
     "first_seen": "2019-07-30",
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2019-07-30 (ex.99), EDGAR full-text search"

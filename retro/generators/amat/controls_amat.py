@@ -4,6 +4,7 @@ range, and require that no model dated before the fact's publication changes; re
 
     python3 retro/generators/amat/controls_amat.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-06-01] [--to 2009-12-31]
     python3 retro/generators/amat/controls_amat.py --start 2009-10-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # 2010-2013
+    python3 retro/generators/amat/controls_amat.py --start 2013-10-01 --end 2017-12-31 --from 2014-01-01 --to 2017-12-31     # 2014-2017
 
 A print's control raises its revenue by a tenth (the rates re-derived, as the builder checks them), its text control changes the sentence on sales;
 full-year actuals raise EPS $0.10 (an excluded year comes back at $0.50); each vintage's last-year EPS and net sales are raised; a guide's figures or
