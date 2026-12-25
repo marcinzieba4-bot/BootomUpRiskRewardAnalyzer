@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $27.79 | Hewlett-Packard Q4 fiscal 2013 results | 2.30 | +1.03 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.7% | -18.3pp | +14.5% | ✗ |
 | 2013-12-27 | $28.19 | Hewlett-Packard Q4 fiscal 2013 results | 2.30 | +1.01 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.4% | -19.6pp | +12.0% | ✗ |
 | 2013-12-31 | $27.98 | Hewlett-Packard Q4 fiscal 2013 results | 2.30 | +0.82 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.8% | -17.6pp | +12.4% | ✗ |
+| 2014-01-10 | $27.70 | Hewlett-Packard Q4 fiscal 2013 results | 2.30 | +0.83 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -10.8% | -19.4pp | +12.1% | ✗ |
+| 2014-01-17 | $29.80 | Hewlett-Packard Q4 fiscal 2013 results | 2.30 | +0.75 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.6% | -27.2pp | +3.1% | ✗ |
+| 2014-01-24 | $28.49 | Hewlett-Packard Q4 fiscal 2013 results | 2.30 | +0.80 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -19.3% | -30.3pp | +6.9% | ✗ |
+| 2014-01-31 | $29.00 | Hewlett-Packard Q4 fiscal 2013 results | 2.30 | +0.78 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -21.4% | -34.6pp | +3.9% | ✗ |
+| 2014-02-07 | $29.07 | Hewlett-Packard Q4 fiscal 2013 results | 2.30 | +0.77 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -20.1% | -29.2pp | +2.5% | ✗ |
+| 2014-02-14 | $30.02 | Hewlett-Packard Q4 fiscal 2013 results | 2.30 | +0.73 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -26.2% | -32.0pp | -1.9% | ✗ |
+| 2014-02-21 | $29.79 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.80 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -19.0% | -27.8pp | -2.0% | ✗ |
+| 2014-02-28 | $29.88 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.80 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -16.9% | -25.9pp | -3.1% | ✗ |
+| 2014-03-07 | $30.34 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.78 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -12.4% | -23.2pp | -5.3% | ✗ |
+| 2014-03-14 | $29.07 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.83 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -7.8% | -21.8pp | -1.7% | ✗ |
+| 2014-03-21 | $31.95 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.69 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -11.0% | -25.4pp | -11.0% | ✗ |
+| 2014-03-28 | $32.04 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.68 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -12.2% | -26.3pp | -11.6% | ✗ |
+| 2014-04-04 | $32.64 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.65 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -13.7% | -28.7pp | -13.4% | ✗ |
+| 2014-04-11 | $32.45 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.66 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -12.9% | -29.9pp | -13.2% | ✗ |
+| 2014-04-17 | $31.93 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.68 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -8.8% | -24.8pp | -12.1% | ✗ |
+| 2014-04-25 | $31.58 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.71 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -7.5% | -23.9pp | -11.5% | ✗ |
+| 2014-05-02 | $32.49 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.66 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -13.1% | -28.1pp | -14.3% | ✗ |
+| 2014-05-09 | $32.36 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.66 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.5% | -31.4pp | -14.5% | ✗ |
+| 2014-05-16 | $32.52 | Hewlett-Packard Q1 fiscal 2014 results | 2.35 | +0.64 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -16.5% | -30.8pp | -15.4% | ✗ |
+| 2014-05-23 | $33.72 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.41 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -19.2% | -31.4pp | -18.9% | ✗ |
+| 2014-05-30 | $33.50 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.41 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -8.8% | -22.2pp | -18.6% | ✗ |
+| 2014-06-06 | $33.84 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.40 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -6.5% | -18.9pp | -19.6% | ✗ |
+| 2014-06-13 | $35.16 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.31 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -13.7% | -25.3pp | -22.8% | ✗ |
+| 2014-06-20 | $34.22 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.37 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -11.1% | -21.4pp | -20.9% | ✗ |
+| 2014-06-27 | $33.91 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.38 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -20.1% | -26.4pp | -20.4% | ✗ |
+| 2014-07-03 | $34.00 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.38 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -12.7% | -22.9pp | -20.7% | ✗ |
+| 2014-07-11 | $33.97 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.37 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -9.8% | -22.7pp | -20.8% | ✗ |
+| 2014-07-18 | $34.81 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.32 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -7.1% | -20.8pp | -22.7% | ✗ |
+| 2014-07-25 | $35.43 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.28 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -7.3% | -21.2pp | -24.0% | ✗ |
+| 2014-08-01 | $35.19 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.29 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -6.6% | -23.6pp | -23.5% | ✗ |
+| 2014-08-08 | $35.17 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.29 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -6.0% | -23.2pp | -23.4% | ✗ |
+| 2014-08-15 | $35.07 | Hewlett-Packard Q2 fiscal 2014 results | 2.35 | +0.29 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -4.1% | -20.4pp | -23.0% | ✗ |
+| 2014-08-22 | $36.84 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.15 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -9.6% | -23.6pp | -26.5% | ✗ |
+| 2014-08-29 | $38.00 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.22 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -12.0% | -25.0pp | -28.5% | ✓ |
+| 2014-09-05 | $37.58 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.19 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -10.7% | -23.5pp | -27.6% | ✓ |
+| 2014-09-12 | $36.56 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.14 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -7.9% | -20.8pp | -25.3% | ✗ |
+| 2014-09-19 | $36.79 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.15 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -8.1% | -18.7pp | -25.5% | ✗ |
+| 2014-09-26 | $35.37 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.07 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.5% | -14.1pp | -22.1% | ✓ |
+| 2014-10-03 | $35.20 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.06 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.9% | -11.2pp | -21.2% | ✓ |
+| 2014-10-10 | $33.50 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | +0.04 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.7% | -10.2pp | -16.9% | ✓ |
+| 2014-10-17 | $34.16 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.00 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -4.4% | -21.6pp | -18.3% | ✗ |
+| 2014-10-24 | $34.93 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.06 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -6.9% | -20.6pp | -20.0% | ✓ |
+| 2014-10-31 | $35.88 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.13 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.6% | -18.2pp | -21.9% | ✓ |
+| 2014-11-07 | $36.38 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.16 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -4.1% | -13.1pp | -22.9% | ✓ |
+| 2014-11-14 | $36.92 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.29 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.8% | -9.4pp | -23.8% | ✓ |
+| 2014-11-21 | $37.26 | Hewlett-Packard Q3 fiscal 2014 results | 2.05 | -0.32 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.7% | -11.4pp | -24.2% | ✓ |
+| 2014-11-28 | $39.06 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.47 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -10.5% | -21.0pp | -27.5% | ✗ |
+| 2014-12-05 | $39.55 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.43 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -9.0% | -19.3pp | -28.1% | ✗ |
+| 2014-12-12 | $38.01 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.48 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.3% | -20.2pp | -24.8% | ✗ |
+| 2014-12-19 | $39.90 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.33 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -11.8% | -25.2pp | -28.0% | ✗ |
+| 2014-12-26 | $40.70 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.28 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -13.6% | -26.1pp | -29.1% | ✗ |
+| 2015-01-02 | $40.24 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.31 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -14.1% | -27.1pp | -28.0% | ✗ |
+| 2015-01-09 | $40.67 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.27 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -15.9% | -31.0pp | -28.4% | ✗ |
+| 2015-01-16 | $38.34 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.41 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -10.2% | -27.2pp | -23.6% | ✗ |
+| 2015-01-23 | $40.08 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.29 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -14.7% | -29.3pp | -26.4% | ✗ |
+| 2015-01-30 | $36.13 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.58 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.3% | -22.8pp | -17.7% | ✗ |
+| 2015-02-06 | $37.95 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.44 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -6.5% | -22.1pp | -21.1% | ✗ |
+| 2015-02-13 | $38.56 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.37 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.5% | -18.6pp | -21.6% | ✗ |
+| 2015-02-20 | $38.39 | Hewlett-Packard Q4 fiscal 2014 results | 2.25 | +0.38 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -3.6% | -19.0pp | -20.7% | ✗ |
+| 2015-02-26 | $34.01 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.72 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.9% | +3.7pp | -9.8% | ✗ |
+| 2015-03-06 | $33.18 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.67 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.4% | +2.6pp | -6.6% | ✗ |
+| 2015-03-13 | $32.43 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.62 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.0% | +5.2pp | -3.6% | ✗ |
+| 2015-03-20 | $33.28 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.68 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.3% | +5.6pp | -5.3% | ✗ |
+| 2015-03-27 | $31.49 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.54 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +26.7% | +8.9pp | +0.7% | ✗ |
+| 2015-04-02 | $31.40 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.54 | 1.54x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +31.9% | +13.4pp | +1.7% | ✗ |
+| 2015-04-10 | $32.11 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.60 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +25.4% | +9.1pp | +0.3% | ✗ |
+| 2015-04-17 | $32.53 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.63 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.4% | +12.4pp | -0.4% | ✗ |
+| 2015-04-24 | $33.26 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.69 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.8% | +12.6pp | -1.8% | ✗ |
+| 2015-05-01 | $33.80 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.73 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.3% | +11.9pp | -2.6% | ✗ |
+| 2015-05-08 | $33.41 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.71 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.3% | +15.9pp | -0.5% | ✗ |
+| 2015-05-15 | $33.60 | Hewlett-Packard Q1 fiscal 2015 results | 2.05 | -0.72 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.9% | +15.6pp | -0.1% | ✗ |
+| 2015-05-22 | $34.76 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.81 | 2.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | +10.3pp | -2.4% | ✗ |
+| 2015-05-29 | $33.40 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.73 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.8% | +9.2pp | +2.3% | ✗ |
+| 2015-06-05 | $32.92 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.69 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.9% | +11.4pp | +4.4% | ✗ |
+| 2015-06-12 | $32.41 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.65 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.3% | +7.2pp | +6.7% | ✗ |
+| 2015-06-19 | $31.80 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.62 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +29.2% | +8.9pp | +9.3% | ✗ |
+| 2015-06-26 | $30.53 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.50 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +38.0% | +17.8pp | +14.6% | ✗ |
+| 2015-07-02 | $30.69 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.51 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +32.4% | +11.4pp | +14.7% | ✗ |
+| 2015-07-10 | $30.65 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.51 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +35.4% | +14.2pp | +15.5% | ✗ |
+| 2015-07-17 | $30.36 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.49 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.0% | +21.2pp | +17.2% | ✗ |
+| 2015-07-24 | $30.81 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.53 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +44.5% | +21.5pp | +16.2% | ✗ |
+| 2015-07-31 | $30.52 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.50 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +45.3% | +23.8pp | +18.0% | ✗ |
+| 2015-08-07 | $29.41 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.32 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +52.0% | +28.4pp | +23.2% | ✗ |
+| 2015-08-14 | $28.71 | Hewlett-Packard Q2 fiscal 2015 results | 2.05 | -0.27 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.0% | +31.9pp | +27.0% | ✗ |
+| 2015-08-21 | $27.47 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.73 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +56.7% | +29.3pp | +33.4% | ✗ |
+| 2015-08-28 | $28.03 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.78 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +58.3% | +31.1pp | +31.5% | ✗ |
+| 2015-09-04 | $26.99 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.69 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +65.3% | +31.9pp | +37.2% | ✗ |
+| 2015-09-11 | $27.15 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.70 | 1.36x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +64.0% | +32.7pp | +37.1% | ✗ |
+| 2015-09-18 | $26.54 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.54 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +71.1% | +38.6pp | +41.1% | ✗ |
+| 2015-09-25 | $25.01 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.41 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +83.8% | +50.0pp | +50.6% | ✗ |
+| 2015-10-02 | $26.07 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.50 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +78.6% | +44.5pp | +45.2% | ✗ |
+| 2015-10-09 | $29.30 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.91 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.3% | +31.6pp | +29.9% | ✗ |
+| 2015-10-16 | $28.86 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.88 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +74.1% | +44.0pp | +32.8% | ✗ |
+| 2015-10-23 | $29.03 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.89 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +75.6% | +47.7pp | +33.2% | ✗ |
+| 2015-10-30 | $26.96 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | -0.69 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +83.1% | +55.2pp | +44.7% | ✗ |
+| 2015-11-06 | $14.01 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | +0.91 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.4% | +32.8pp | +27.4% | ✓ |
+| 2015-11-13 | $13.11 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | +1.20 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.3% | +37.2pp | +37.0% | ✓ |
+| 2015-11-20 | $14.06 | Hewlett-Packard Q3 fiscal 2015 results | 1.85 | +0.89 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.6% | +36.8pp | +28.6% | ✓ |
+| 2015-11-27 | $12.61 | HP Inc. Q4 fiscal 2015 results | 1.70 | +0.38 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.7% | +48.1pp | +44.1% | ✓ |
+| 2015-12-04 | $12.32 | HP Inc. Q4 fiscal 2015 results | 1.70 | +0.42 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.4% | +49.0pp | +48.5% | ✓ |
+| 2015-12-11 | $12.21 | HP Inc. Q4 fiscal 2015 results | 1.70 | +0.43 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +81.9% | +45.4pp | +50.7% | ✓ |
+| 2015-12-18 | $11.51 | HP Inc. Q4 fiscal 2015 results | 1.70 | +0.54 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +94.0% | +55.3pp | +60.8% | ✓ |
+| 2015-12-24 | $11.73 | HP Inc. Q4 fiscal 2015 results | 1.70 | +0.51 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.1% | +55.5pp | +58.8% | ✓ |
+| 2015-12-31 | $11.84 | HP Inc. Q4 fiscal 2015 results | 1.70 | +0.49 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.3% | +50.8pp | +58.1% | ✓ |
+| 2016-01-08 | $10.58 | HP Inc. Q4 fiscal 2015 results | 1.70 | +0.69 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +116.3% | +68.7pp | +78.0% | ✓ |
+| 2016-01-15 | $10.11 | HP Inc. Q4 fiscal 2015 results | 1.70 | +0.77 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +137.0% | +84.1pp | +87.7% | ✓ |
+| 2016-01-22 | $9.80 | HP Inc. Q4 fiscal 2015 results | 1.70 | +1.05 | -0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +154.0% | +100.7pp | +95.2% | ✓ |
+| 2016-01-29 | $9.71 | HP Inc. Q4 fiscal 2015 results | 1.70 | +1.05 | -0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +156.0% | +104.2pp | +98.8% | ✓ |
+| 2016-02-05 | $9.91 | HP Inc. Q4 fiscal 2015 results | 1.70 | +0.79 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +125.4% | +80.0pp | +96.3% | ✓ |
+| 2016-02-12 | $9.42 | HP Inc. Q4 fiscal 2015 results | 1.70 | +1.05 | -0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +127.7% | +80.6pp | +107.6% | ✓ |
+| 2016-02-19 | $10.32 | HP Inc. Q4 fiscal 2015 results | 1.70 | +0.70 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +117.5% | +70.4pp | +90.4% | ✓ |
+| 2016-02-26 | $10.64 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.74 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +130.3% | +83.1pp | +85.5% | ✓ |
+| 2016-03-04 | $11.18 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.63 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +120.2% | +81.2pp | +77.5% | ✓ |
+| 2016-03-11 | $11.70 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.55 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +118.5% | +76.4pp | +70.8% | ✓ |
+| 2016-03-18 | $12.18 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.46 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +101.7% | +63.0pp | +65.0% | ✓ |
+| 2016-03-24 | $12.07 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.48 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +89.8% | +58.1pp | +67.4% | ✓ |
+| 2016-04-01 | $12.26 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.44 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +87.4% | +55.7pp | +65.5% | ✓ |
+| 2016-04-08 | $12.06 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.47 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +81.1% | +49.5pp | +68.9% | ✓ |
+| 2016-04-15 | $12.52 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.39 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.3% | +50.2pp | +63.2% | ✓ |
+| 2016-04-22 | $12.61 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.17 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.1% | +47.1pp | +62.6% | ✓ |
+| 2016-04-29 | $12.27 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.50 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.7% | +51.0pp | +67.5% | ✓ |
+| 2016-05-06 | $11.59 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.54 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +96.2% | +62.3pp | +77.8% | ✓ |
+| 2016-05-13 | $11.50 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.55 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +106.7% | +68.8pp | +79.7% | ✓ |
+| 2016-05-20 | $11.66 | HP Inc. Q1 fiscal 2016 results | 1.80 | +0.54 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +99.0% | +62.3pp | +77.8% | ✓ |
+| 2016-05-27 | $13.17 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.58 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.4% | +40.5pp | +57.9% | ✓ |
+| 2016-06-03 | $13.44 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.56 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.6% | +42.0pp | +55.1% | ✓ |
+| 2016-06-10 | $13.50 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.56 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +83.5% | +46.6pp | +55.2% | ✓ |
+| 2016-06-17 | $13.12 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.59 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.0% | +49.2pp | +60.6% | ✓ |
+| 2016-06-24 | $12.26 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.65 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +102.9% | +63.0pp | +72.8% | ✓ |
+| 2016-07-01 | $12.73 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.61 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.7% | +52.9pp | +67.2% | ✓ |
+| 2016-07-08 | $13.08 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.59 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.1% | +50.1pp | +63.4% | ✓ |
+| 2016-07-15 | $13.85 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.53 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.9% | +45.0pp | +55.1% | ✓ |
+| 2016-07-22 | $14.11 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.51 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.2% | +37.0pp | +52.9% | ✓ |
+| 2016-07-29 | $14.01 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.52 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.5% | +39.5pp | +54.6% | ✓ |
+| 2016-08-05 | $14.28 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.50 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.0% | +36.6pp | +52.2% | ✓ |
+| 2016-08-12 | $14.28 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.50 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.5% | +41.5pp | +52.9% | ✓ |
+| 2016-08-19 | $14.42 | HP Inc. Q2 fiscal 2016 results | 1.95 | +0.48 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +77.6% | +42.8pp | +52.1% | ✓ |
+| 2016-08-26 | $14.39 | HP Inc. Q3 fiscal 2016 results | 2.45 | +1.13 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.3% | +38.6pp | +53.2% | ✓ |
+| 2016-09-02 | $14.49 | HP Inc. Q3 fiscal 2016 results | 2.45 | +1.12 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +77.5% | +40.2pp | +52.9% | ✓ |
+| 2016-09-09 | $14.07 | HP Inc. Q3 fiscal 2016 results | 2.45 | +1.15 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +83.2% | +43.9pp | +58.1% | ✓ |
+| 2016-09-16 | $14.53 | HP Inc. Q3 fiscal 2016 results | 2.45 | +1.11 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.8% | +39.5pp | +53.8% | ✓ |
+| 2016-09-23 | $15.09 | HP Inc. Q3 fiscal 2016 results | 2.45 | +0.87 | 0.89x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +78.4% | +38.7pp | +48.8% | ✓ |
+| 2016-09-30 | $15.53 | HP Inc. Q3 fiscal 2016 results | 2.45 | +0.83 | 0.94x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +72.9% | +34.0pp | +45.4% | ✓ |
+| 2016-10-07 | $15.58 | HP Inc. Q3 fiscal 2016 results | 2.45 | +0.83 | 0.95x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +69.6% | +31.2pp | +45.6% | ✓ |
+| 2016-10-14 | $14.48 | HP Inc. Q3 fiscal 2016 results | 2.45 | +1.11 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.0% | +36.9pp | +57.2% | ✓ |
+| 2016-10-21 | $13.80 | HP Inc. Q3 fiscal 2016 results | 2.45 | +1.16 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.6% | +47.0pp | +65.2% | ✓ |
+| 2016-10-28 | $14.09 | HP Inc. Q3 fiscal 2016 results | 2.45 | +1.14 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.9% | +42.4pp | +62.1% | ✓ |
+| 2016-11-04 | $14.71 | HP Inc. Q3 fiscal 2016 results | 2.45 | +1.10 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.8% | +39.8pp | +55.6% | ✓ |
+| 2016-11-11 | $15.82 | HP Inc. Q3 fiscal 2016 results | 2.45 | +0.81 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +64.9% | +32.0pp | +45.1% | ✓ |
+| 2016-11-18 | $15.87 | HP Inc. Q3 fiscal 2016 results | 2.45 | +0.80 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +59.1% | +29.3pp | +45.0% | ✓ |
+| 2016-11-25 | $15.18 | HP Inc. Q4 fiscal 2016 results | 2.15 | +1.00 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.5% | +32.2pp | +51.7% | ✓ |
+| 2016-12-02 | $15.12 | HP Inc. Q4 fiscal 2016 results | 2.15 | +1.00 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.3% | +29.4pp | +52.5% | ✓ |
+| 2016-12-09 | $15.78 | HP Inc. Q4 fiscal 2016 results | 2.15 | +0.76 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +52.2% | +31.5pp | +46.4% | ✓ |
+| 2016-12-16 | $15.05 | HP Inc. Q4 fiscal 2016 results | 2.15 | +1.01 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.7% | +34.1pp | +53.7% | ✓ |
+| 2016-12-23 | $15.10 | HP Inc. Q4 fiscal 2016 results | 2.15 | +1.00 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.5% | +26.5pp | +53.1% | ✓ |
+| 2016-12-30 | $14.84 | HP Inc. Q4 fiscal 2016 results | 2.15 | +0.82 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.6% | +29.3pp | +55.7% | ✓ |
+| 2017-01-06 | $15.00 | HP Inc. Q4 fiscal 2016 results | 2.15 | +0.81 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.6% | +30.1pp | +53.9% | ✓ |
+| 2017-01-13 | $14.77 | HP Inc. Q4 fiscal 2016 results | 2.15 | +0.82 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.9% | +32.5pp | +56.2% | ✓ |
+| 2017-01-20 | $14.73 | HP Inc. Q4 fiscal 2016 results | 2.15 | +0.82 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.2% | +33.3pp | +56.3% | ✓ |
+| 2017-01-27 | $14.80 | HP Inc. Q4 fiscal 2016 results | 2.15 | +0.82 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.9% | +36.5pp | +55.3% | ✓ |
+| 2017-02-03 | $15.27 | HP Inc. Q4 fiscal 2016 results | 2.15 | +0.79 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +53.1% | +31.0pp | +50.4% | ✓ |
+| 2017-02-10 | $15.72 | HP Inc. Q4 fiscal 2016 results | 2.15 | +0.76 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +52.9% | +31.8pp | +46.3% | ✓ |
+| 2017-02-17 | $15.95 | HP Inc. Q4 fiscal 2016 results | 2.15 | +0.74 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +52.9% | +30.7pp | +44.5% | ✓ |
+| 2017-02-24 | $17.65 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.50 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +40.8% | +18.7pp | +30.8% | ✓ |
+| 2017-03-03 | $17.35 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.53 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +19.4% | -2.4pp | +32.9% | ✗ |
+| 2017-03-10 | $17.39 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.52 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +13.4% | -6.2pp | +32.0% | ✗ |
+| 2017-03-17 | $17.56 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.50 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +20.1% | -2.9pp | +30.3% | ✗ |
+| 2017-03-24 | $17.23 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.54 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.9% | -4.9pp | +32.4% | ✗ |
+| 2017-03-31 | $17.88 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.47 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +15.1% | -9.1pp | +27.3% | ✓ |
+| 2017-04-07 | $17.37 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.52 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +20.5% | -6.5pp | +30.8% | ✗ |
+| 2017-04-13 | $18.20 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.45 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +17.3% | -11.8pp | +24.7% | ✓ |
+| 2017-04-21 | $18.29 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.44 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +18.4% | -9.5pp | +24.0% | ✓ |
+| 2017-04-28 | $18.82 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.39 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +9.2% | -18.3pp | +20.3% | ✗ |
+| 2017-05-05 | $18.91 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.38 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +13.3% | -13.5pp | +19.6% | ✓ |
+| 2017-05-12 | $19.30 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.23 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +5.0% | -19.8pp | +16.9% | ✗ |
+| 2017-05-19 | $19.00 | HP Inc. Q1 fiscal 2017 results | 2.00 | +0.36 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +6.1% | -18.1pp | +18.3% | ✗ |
+| 2017-05-26 | $18.47 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.48 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +14.6% | -6.5pp | +21.4% | ✓ |
+| 2017-06-02 | $18.98 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.33 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +4.4% | -12.4pp | +17.9% | ✓ |
+| 2017-06-09 | $17.80 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.54 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.1% | -5.2pp | +25.3% | ✗ |
+| 2017-06-16 | $17.35 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.57 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.5% | -1.4pp | +28.1% | ✗ |
+| 2017-06-23 | $17.80 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.53 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +22.9% | -2.3pp | +24.5% | ✗ |
+| 2017-06-30 | $17.48 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.55 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.6% | +0.2pp | +26.6% | ✓ |
+| 2017-07-07 | $17.35 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.56 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.7% | +1.1pp | +27.3% | ✓ |
+| 2017-07-14 | $18.42 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.47 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +21.6% | -5.0pp | +19.7% | ✓ |
+| 2017-07-21 | $19.15 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.29 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +17.8% | -6.8pp | +14.9% | ✓ |
+| 2017-07-28 | $19.17 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.29 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.4% | -8.2pp | +14.6% | ✓ |
+| 2017-08-04 | $19.37 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.26 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.0% | -12.4pp | +13.2% | ✓ |
+| 2017-08-11 | $18.90 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.32 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +8.2% | -15.5pp | +15.5% | ✗ |
+| 2017-08-18 | $18.51 | HP Inc. Q2 fiscal 2017 results | 2.05 | +0.45 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +9.4% | -13.9pp | +17.4% | ✓ |
+| 2017-08-25 | $19.31 | HP Inc. Q3 fiscal 2017 results | 1.75 | +0.04 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.7% | -22.4pp | +11.9% | ✗ |
+| 2017-09-01 | $19.36 | HP Inc. Q3 fiscal 2017 results | 1.75 | +0.03 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +0.5% | -21.7pp | +11.0% | ✗ |
+| 2017-09-08 | $19.12 | HP Inc. Q3 fiscal 2017 results | 1.75 | +0.05 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.0% | -19.1pp | +11.8% | ✗ |
+| 2017-09-15 | $19.47 | HP Inc. Q3 fiscal 2017 results | 1.75 | +0.03 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +4.1% | -20.3pp | +9.2% | ✗ |
+| 2017-09-22 | $19.94 | HP Inc. Q3 fiscal 2017 results | 1.75 | -0.03 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.4% | -25.2pp | +6.0% | ✗ |
+| 2017-09-29 | $19.96 | HP Inc. Q3 fiscal 2017 results | 1.75 | -0.04 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -1.2% | -22.9pp | +5.1% | ✗ |
+| 2017-10-06 | $20.58 | HP Inc. Q3 fiscal 2017 results | 1.75 | -0.11 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -13.3% | -33.2pp | +1.2% | ✗ |
+| 2017-10-13 | $21.71 | HP Inc. Q3 fiscal 2017 results | 1.75 | -0.26 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -19.7% | -40.0pp | -4.8% | ✗ |
+| 2017-10-20 | $22.02 | HP Inc. Q3 fiscal 2017 results | 1.75 | -0.28 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -18.0% | -38.0pp | -6.7% | ✗ |
+| 2017-10-27 | $21.50 | HP Inc. Q3 fiscal 2017 results | 1.75 | -0.23 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -13.8% | -34.9pp | -5.1% | ✗ |
+| 2017-11-03 | $21.47 | HP Inc. Q3 fiscal 2017 results | 1.75 | -0.22 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -11.6% | -34.1pp | -5.5% | ✗ |
+| 2017-11-10 | $21.23 | HP Inc. Q3 fiscal 2017 results | 1.75 | -0.19 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -2.4% | -26.2pp | -5.1% | ✗ |
+| 2017-11-17 | $21.75 | HP Inc. Q3 fiscal 2017 results | 1.75 | -0.26 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -1.7% | -26.7pp | -7.7% | ✗ |
+| 2017-11-24 | $21.24 | HP Inc. Q4 fiscal 2017 results | 2.35 | +0.87 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.5% | -24.0pp | -5.7% | ✗ |
+| 2017-12-01 | $21.41 | HP Inc. Q4 fiscal 2017 results | 2.35 | +0.86 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -0.6% | -23.4pp | -6.7% | ✗ |
+| 2017-12-08 | $21.07 | HP Inc. Q4 fiscal 2017 results | 2.35 | +0.88 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.0% | -19.6pp | -5.5% | ✗ |
+| 2017-12-15 | $20.92 | HP Inc. Q4 fiscal 2017 results | 2.35 | +0.89 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.2% | -19.3pp | -5.0% | ✗ |
+| 2017-12-22 | $21.26 | HP Inc. Q4 fiscal 2017 results | 2.35 | +0.87 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.5% | -21.4pp | -6.6% | ✗ |
+| 2017-12-29 | $21.01 | HP Inc. Q4 fiscal 2017 results | 2.35 | +0.88 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.6% | -21.4pp | -5.4% | ✗ |
