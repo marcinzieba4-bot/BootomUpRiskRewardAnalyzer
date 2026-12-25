@@ -1,0 +1,334 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "STT",
+ "company": "State Street Corporation",
+ "as_of": "2016-01-22",
+ "price_date": "2016-01-22",
+ "price": 55.83,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, assets under custody, expense, servicing fee and pre-tax margin signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'With $28.19 trillion of assets under custody and administration and $2.45 trillion of assets under management as of December 31, 2014, we are a leading specialist in meeting the needs of institutional investors worldwide.' 'a 10% increase or decrease in worldwide equity valuations, over the relevant periods on which our servicing and management fees are calculated, would result in a corresponding change in our total revenue of approximately 2% ...' 'We operate in a highly competitive environment and face global competition in all areas of our business.' (FY2014 10-K, business description and MD&A): DURABLE, risk 2: the 10-K ties results to markets and names a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); no theme in taxonomy_eras.json is live for a custody bank and asset manager on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2014 10-K names the cloud only as technology the company itself adopts: 'We created a new technology platform, including transferring certain core software applications to a private cloud'; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the FY2014 10-K names no electronic commerce, and no retailer among the company's risks: its business serves institutional investors ('for retail and institutional fund assets' is its one use of the word for clients); STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2014 10-K names neither streaming nor television; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the FY2014 10-K names energy only as tax-advantaged investments of the company's own ('increased our investments in alternative energy projects')), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'With $28.19 trillion of assets under custody and administration and $2.45 trillion of assets under management as of December 31, 2014, we are a leading specialist in meeting the needs of institutional investors worldwide.' 'a 10% increase or decrease in worldwide equity valuations, over the relevant periods on which our servicing and management fees are calculated, would result in a corresponding change in our total revenue of approximately 2% ...' 'We operate in a highly competitive environment and face global competition in all areas of our business.' (FY2014 10-K, business description and MD&A): DURABLE, risk 2: the 10-K ties results to markets and names a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); no theme in taxonomy_eras.json is live for a custody bank and asset manager on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2014 10-K names the cloud only as technology the company itself adopts: 'We created a new technology platform, including transferring certain core software applications to a private cloud'; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the FY2014 10-K names no electronic commerce, and no retailer among the company's risks: its business serves institutional investors ('for retail and institutional fund assets' is its one use of the word for clients); STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2014 10-K names neither streaming nor television; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': the FY2014 10-K names energy only as tax-advantaged investments of the company's own ('increased our investments in alternative energy projects')), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.38x; +22% to EPP floor; model-vs-market gap -0.94; conservative 2yr +20%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.38,
+  "ratio_b_fmt": "1.38x",
+  "epp": 45.7,
+  "epp_gap_pct": 22.2,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.45,
+  "sca": 0.137,
+  "adj_composite": 1.587,
+  "market_composite": 2.53,
+  "adj_gap": -0.94,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 19.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.45,
+    "pe": 9.8,
+    "price": 24.01,
+    "desc": "EPS -26.7%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.44,
+    "pe": 14.1,
+    "price": 62.6,
+    "desc": "EPS -1.4%/yr (Q3 2015 revenue growth + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.09,
+    "pe": 15.5,
+    "price": 78.89,
+    "desc": "EPS +5.5%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.41,
+    "pe": 17.2,
+    "price": 127.45,
+    "desc": "EPS +27.3%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.38,
+   "epp_gap_pct": 22.2,
+   "adj_gap": -0.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.89,
+   "epp_gap_pct": 22.2,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 19.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.23,
+   "epp_gap_pct": 22.2,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 19.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 22.2,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.57,
+   "epp_gap_pct": 22.2,
+   "adj_gap": -1.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.38,
+   "epp_gap_pct": 22.2,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.38,
+   "epp_gap_pct": -6.0,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.38,
+   "epp_gap_pct": 22.2,
+   "adj_gap": -0.71,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 19.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "STT (retrospective, 2016-01-22) ◐ WATCHLIST — Ratio B 1.38x (57.0% downside to Bear $24.01 / +41.3% upside to Bull $78.89) | Adj composite 1.59 vs market 2.53: gap -0.94 [OVERVALUED] | +22% above the EPP floor $45.70 (10x FY15E $4.57) | Conservative 2-yr case: +19.6% total (+9.8%/yr) | At 12.2x FY15E the 15% hurdle price $73.84 sits between the BASE and BULL cases; revenue +1.4% YoY in Q3 2015, forward revenues +1.4% (Q3 2015 revenue growth (no Q4 2015 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "STT83",
+   "published": "2015-02-23",
+   "filed": "accepted 2015-02-20 17:25 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2014 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375115000042/stt-20141231_10k.htm",
+   "supports": "the statement of income (2012-2014): the FY14 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT9",
+   "published": "2007-02-20",
+   "filed": "accepted 2007-02-16 20:37 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2006 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000110465907012016/a07-2771_110k.htm",
+   "supports": "the selected financial data (2002-2006), the statement of income: the FY06 history vintage; the 2006 operating-basis EPS; rule T; the risk factors, the listing"
+  },
+  {
+   "id": "STT14",
+   "published": "2008-01-15",
+   "filed": "accepted 2008-01-15 08:56 ET (before the open)",
+   "title": "State Street Corporation Q4 2007 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000115752308000303/a5585176ex99_1.htm",
+   "supports": "Q4 2007 statement of income, assets under custody, diluted EPS; FY2007 actuals and EPS on the operating basis; the 2008 goals; the dividend of $.23"
+  },
+  {
+   "id": "STT16",
+   "published": "2008-02-19",
+   "filed": "accepted 2008-02-15 17:19 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2007 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000104746908001447/a2182320z10-k.htm",
+   "supports": "the selected financial data (2003-2007), the statement of income: the FY07 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT29",
+   "published": "2009-02-05",
+   "filed": "accepted 2009-02-05 07:59 ET (before the open)",
+   "title": "State Street Corporation 8-K of 2009-02-05 (exhibit 99.1): 2008 results updated, a capital plan",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000115752309000883/a5888314-ex991.htm",
+   "supports": "Q4 2008 and FY2008 after a cut in incentive compensation; the 2009 goals; the dividend reduced to $.01"
+  },
+  {
+   "id": "STT30",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 17:08 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2008 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000119312509041171/d10k.htm",
+   "supports": "the selected financial data (2004-2008), the statement of income: the FY08 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT39",
+   "published": "2010-01-20",
+   "filed": "accepted 2010-01-20 08:50 ET (before the open)",
+   "title": "State Street Corporation Q4 2009 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000115752310000203/a6147497ex991.htm",
+   "supports": "Q4 2009 statement of income, assets under custody, diluted EPS; FY2009 actuals and EPS on the operating basis; the 2010 outlook in words"
+  },
+  {
+   "id": "STT41",
+   "published": "2010-02-23",
+   "filed": "accepted 2010-02-22 17:15 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2009 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000119312510036481/d10k.htm",
+   "supports": "the statement of income (2007-2009): the FY09 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT51",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-25 21:46 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2010 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000119312511047982/d10k.htm",
+   "supports": "the statement of income (2008-2010): the FY10 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT58",
+   "published": "2012-02-27",
+   "filed": "accepted 2012-02-27 06:22 ET (before the open)",
+   "title": "State Street Corporation FY2011 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000119312512079737/d262731d10k.htm",
+   "supports": "the statement of income (2009-2011): the FY11 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT67",
+   "published": "2013-02-25",
+   "filed": "accepted 2013-02-22 16:13 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2012 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375113000040/stt-20121231_10k.htm",
+   "supports": "the statement of income (2010-2012): the FY12 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT72",
+   "published": "2014-02-24",
+   "filed": "accepted 2014-02-21 17:08 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation FY2013 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375114000040/stt-20131231_10k.htm",
+   "supports": "the statement of income (2011-2013): the FY13 history vintage; the price table; the risk factors, the listing"
+  },
+  {
+   "id": "STT81",
+   "published": "2015-01-23",
+   "filed": "accepted 2015-01-23 07:39 ET (before the open)",
+   "title": "State Street Corporation Q4 2014 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375115000002/q42014-earningspressrelease.htm",
+   "supports": "Q4 2014 statement of income, assets under custody, diluted EPS; FY2014 actuals; the 2015 outlook for fee revenue"
+  },
+  {
+   "id": "STT82",
+   "published": "2015-02-23",
+   "filed": "accepted 2015-02-20 16:52 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation 8-K of 2015-02-20 (exhibits 99.1 and 99.2): the fourth-quarter 2014 legal accrual increased",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375115000040/exhibit992-financialinform.htm",
+   "supports": "Q4 2014 and FY2014 after a further $65 million of legal accrual"
+  },
+  {
+   "id": "STT85",
+   "published": "2015-04-24",
+   "filed": "accepted 2015-04-24 08:38 ET (before the open)",
+   "title": "State Street Corporation Q1 2015 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375115000101/exhibit991-1q15earningspre.htm",
+   "supports": "Q1 2015 statement of income, assets under custody, diluted EPS"
+  },
+  {
+   "id": "STT88",
+   "published": "2015-07-24",
+   "filed": "accepted 2015-07-24 08:06 ET (before the open)",
+   "title": "State Street Corporation Q2 2015 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375115000176/exhibit991-2q15earningspre.htm",
+   "supports": "Q2 2015 statement of income, assets under custody, diluted EPS; the dividend of $.34"
+  },
+  {
+   "id": "STT89",
+   "published": "2015-10-23",
+   "filed": "accepted 2015-10-23 07:59 ET (before the open)",
+   "title": "State Street Corporation Q3 2015 earnings release (8-K exhibits 99.1 to 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375115000217/exhibit991-3q15earningspre.htm",
+   "supports": "Q3 2015 statement of income, assets under custody, diluted EPS; the 2015 outlook in words; staff reductions"
+  },
+  {
+   "id": "STT86",
+   "published": "2015-05-21",
+   "filed": "accepted 2015-05-21 13:30 ET (during market hours)",
+   "title": "State Street Corporation 8-K (Item 8.01): preferred stock sold",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000119312515196645/d931837d8k.htm",
+   "supports": "750,000 depositary shares at $1,000"
+  },
+  {
+   "id": "STT87",
+   "published": "2015-06-19",
+   "filed": "accepted 2015-06-18 16:23 ET (after the close), so dated the next trading day",
+   "title": "State Street Corporation 8-K (Item 8.01): a notice from the SEC staff",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375115000165/form8-kohiowells.htm",
+   "supports": "the notice on the solicitation of public retirement plans"
+  },
+  {
+   "id": "STT90",
+   "published": "2015-12-17",
+   "filed": "accepted 2015-12-17 06:33 ET (before the open)",
+   "title": "State Street Corporation 8-K (Item 7.01): a review of expenses invoiced to clients",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375115000248/form8-kexpenses.htm",
+   "supports": "the first public estimate of the amounts incorrectly invoiced"
+  },
+  {
+   "id": "STT91",
+   "published": "2016-01-14",
+   "filed": "accepted 2016-01-14 13:25 ET (during market hours)",
+   "title": "State Street Corporation 8-K (Item 7.01): a settlement with the SEC",
+   "url": "https://www.sec.gov/Archives/edgar/data/93751/000009375116000266/form8-k.htm",
+   "supports": "$12 million over the solicitation of public retirement plans"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-01-22",
+   "title": "Yahoo Finance daily prices, State Street Corporation common stock (NYSE: STT) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/STT/history",
+   "supports": "close $55.83 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2006-01-23"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

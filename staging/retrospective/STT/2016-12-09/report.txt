@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  STT  ·  State Street Corporation  ·  $80.53  ·  RETROSPECTIVE as of 2016-12-09
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.18  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2016-12-09; latest print Q3 2016 (Oct 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenue, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2016E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Servicing fees                $  5.16  $ 5.16  $ 5.76    +0.00    +0.60
+    +0.9% revenue in FY15
+  Net interest revenue          $  2.09  $ 2.09  $ 2.34    +0.00    +0.25
+    -7.6% revenue in FY15
+  Management fees               $  1.18  $ 1.18  $ 1.31    +0.00    +0.13
+    -2.7% revenue in FY15
+  Trading services              $  1.15  $ 1.15  $ 1.28    +0.00    +0.13
+    +5.7% revenue in FY15
+  Securities finance            $  0.50  $ 0.50  $ 0.55    +0.00    +0.05
+    +13.5% revenue in FY15
+  Processing fees, gains and o  $  0.30  $ 0.30  $ 0.34    +0.00    +0.04
+    +70.2% revenue in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 10.38  $10.38  $11.58    +0.00    +1.20
+  FY2016E = FY15 $10.360B × (1 + 0.2%: Q3 2016's revenue growth, applied to the last year's revenue); split pro rata to FY15 revenue by component (FY15 growth)
+  Q3 2016 (Oct 26): revenue $2.620B +0.2% YoY (+1.8% QoQ); assets under custody $21.9 trillion +4.6%; total expenses +1.1%;
+  servicing fees +1.1%; pre-tax margin 24.27% (-47.7bp); EPS $1.29 vs $1.31
+  Revenue: total revenue $2,620M vs $2,614M a year earlier, $2,573M the quarter before; assets under custody $21.91 trillion vs $20.95 trillion a year earlier; assets under management $2.45 trillion; servicing fees $1,303M vs $1,289M, management fees $368M vs $287M; diluted EPS from continuing operations $1.29 vs $1.31, GAAP; diluted shares 393M; total expenses $1,984M vs $1,962M; the first quarter with the asset manager bought on July 1, 2016: growth rates carry it, as published ('A pre-tax charge of approximately $42 million to establish a legal reserve related to previously disclosed investigations by U.S. governmental agencies concerning our U.K. transition management business in 2010 and 2011.'); 'have requested information or issued subpoenas in connection with inquiries into the pricing of our indirect foreign exchange trading.' (FY2015 10-K, risk factors and legal proceedings); 'it has entered into an agreement to acquire GE Asset Management, a leading asset manager, from General Electric Company in a cash transaction with a purchase price of $435 million, subject to adjustments, with up to an additional $50 million tied to incremental opportunities with GE.' (8-K, 2016-03-30); 'We completed our acquisition of GE Asset Management.' (Q2 2016 release)
+  Q4 2016: no revenue, EPS or margin guide for the quarter and no usable goal for 2016 in numbers in any filing; FY15's EPS stands (the rollover rule) and Q3 2016's revenue growth stands in (the UNP rule); its outlook: 'Expect approximately flat operating-basis fee revenue growth' without the asset manager bought: a component of revenue, no goal for the total, so no guide is derived (slides of the Q3 2016 release)
+
+  FY2016E EPS check:  $10.380B × 22.2% pre-tax × (1−13.8%) ÷ 0.393B  =  $5.04  (GAAP margin; FY2016E: no usable EPS goal in numbers, so FY15's $4.47 stands (the rollover rule))
+  FY2018E BEAR check: $10.380B × 22.2% ÷ 0.411B  =  $4.82  (scenario $2.40)
+  FY2018E BULL check: $11.580B × 22.6% ÷ 0.411B  =  $5.48  (scenario $4.73)
+  Every 1pp of pre-tax margin ≈ $0.227 EPS ≈ $3.07/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -4.0%     ≥5.0%    ≥13.0%    ≥25.0%     +0.2%  ⚠ BEAR  █░░░
+  Assets under custody growth           -13.0%    ≥-1.0%    ≥12.0%    ≥52.0%     +4.6%  ◦ BASE  ██░░
+  Expense growth less revenue          +40.0pp   ≤20.0pp   ≤-1.0pp  ≤-17.0pp    +0.9pp  ◦ BASE  ██░░
+  Servicing fees growth                  -1.0%     ≥7.0%    ≥15.0%    ≥27.0%     +1.1%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -2420.0bp  ≥-1190.0bp   ≥50.0bp  ≥1110.0bp   -47.7bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   3.66 / 4.00  (back-solved from $80.53 + 15% hurdle)
+  SCA adjustment:    -0.07  ·  EPP-distance adj -0.10  →  Adj composite 1.48  →  Gap -2.18  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 revenue +0.8%; Q3 servicing fees +1.1%, assets under management $2.45T  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.0x FY16E vs a 13.5x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 2016 revenue growth (no Q4 2016 guide) +0.2% vs a 3.6% 9-yr median  (-0.34 × 20%  =  -0.068)
+    +  Tier 1 capital ratio 15.5% at September 30, 2016, dividend $1.52 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +0.2%     -4.0%   -4.2%  Markets, spreads and fee revenue fall
+  Assets under custody growth            +4.6%    -13.0%  -17.6%  Client assets shrink with markets and…
+  Expense growth less revenue           +0.9pp   +40.0pp  +39.1pp  Expenses do not fall with revenue
+  Servicing fees growth                  +1.1%     -1.0%   -2.1%  Servicing fees fall with volumes and …
+  Pre-tax margin change                -47.7bp  -2420.0bp  -2372.3bp  Expenses and one-off charges outrun r…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$34.77  (model)  /  $23.76 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from -1.3% (Q2 2016) to +0.2% YoY (Q3 2016), +1.8% on the quarter before;
+  the bear case needs assets under custody (+4.6% YoY now) shrinking further
+  and servicing fees (+1.1% YoY) falling with them. A market downturn shows up in client assets and asset-based fees first;
+  the bear needs it in net interest revenue and the securities book as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.47  (FY2016E: no usable EPS goal in numbers, so FY15's $4.47 stands (the rollover rule))
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2006 18.7x, 2007 13.0x, 2008 5.1x, 2009 3.6x, 2010 10.6x, 2011 8.1x, 2012 9.3x, 2013 10.8x, 2014 13.9x, 2015 14.5x, 2016 11.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $44.70/share
+  Current $80.53 vs Updated EPP $44.70:  +80%  ⚠ far above floor — large drawdown room
+  Bear $23.76 vs Updated EPP $44.70:  -47%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 5.0       +4.8   BASE floor (vs +0 now)
+  Assets under custody growth                   -1.0       -5.6   BASE floor (vs +5 now)
+  Expense growth less revenue                   20.0      +19.1   BASE floor (vs +1 now)
+  Servicing fees growth                          7.0       +5.9   BASE floor (vs +1 now)
+  Pre-tax margin change                      -1190.0    -1142.3   BASE floor (vs -48 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.47 × (1+0.0%)² = $4.47
+  At 13x P/E (conservative):  $58.11/share
+  + Cumul. dividends (2yr):  +$3.13/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $58.11  (▼22.42 from $80.53)
+  Conservative total return:  -24% over 2yr  = -12%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (18.0x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2018E EPS of $5.95,
+  i.e. 15.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $50.60  –  $81.91  (at 96th pct of range)
+  Annual dividend:      $1.52/share  (yield 1.9%)
+  Realized vol:         31% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.70
+  1-sigma range (1yr):  $55.40  –  $105.66  ($80.53 ± 31%)
+  2-sigma range (1yr):  $30.28  –  $130.78
+  ────────────────────────────────────────────────────────────
+  Bear $23.76 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A custody bank whose earnings follow markets and client assets: the stock is +59% off its June
+  low (52 weeks) while revenue went from -1.3% (Q2 2016) to +0.2% YoY (Q3 2016), +1.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.40    9.9x  $  23.76    40.7%      1.6%   +39.1pp  EPS -26.7%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        4.28   13.5x  $  57.78    44.2%      5.4%   +38.8pp  EPS -2.1%/yr (Q3 2016 revenue growth + margin + buyback); P/E at its 10-yr median
+  BULL        4.73   15.3x  $  72.37    12.7%     18.9%    -6.2pp  EPS +2.9%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.25   16.6x  $ 120.35     2.4%     74.1%   -71.7pp  EPS +27.3%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $47.28  /  Market EV: $106.39  /  Current: $80.53
+  Conservative EV (2yr, ④): $58.11 + $3.13 divs = $61.24 total value
+  Downside (→ Bear $23.76): 70.5%   Upside (→ Bull $72.37): -10.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $80.53 the market needs $106.50 in two years —
+  above the BULL case. That is a market composite of 3.66 against a model
+  read of 1.48: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +80%    -2.18  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +80%    -1.84  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +80%    -2.27  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +80%    -2.10  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +80%    -2.29  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +80%    -1.88  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +39%    -2.08  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +80%    -1.96  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2016 print (the quarter ends in December) — revenue against the Q3 2016 revenue growth (no Q4 2016 guide): +0.2% YoY
+  (2) Client assets — $21.9 trillion under custody at the end of Q3 2016 (+4.6% YoY): asset-based fees follow them
+  (3) A 2016 goal in numbers that keeps the discount accretion in: none is public; FY15's EPS of $4.47 stands in
+  (4) Servicing fees — +1.1% in Q3 2016 against revenue +0.2%: lost clients or repricing would show here first
+  (5) Capital at 18x — dividend $0.38 a quarter (Q3 2016 release: cash dividends declared per share); tier 1 capital ratio 15.5% at September 30, 2016; 'a new common stock purchase program authorizing the purchase of up to $1.4 billion of its common stock.' 'The program will be effective July 1, 2016 and extend through June 30, 2017.' (8-K, 2016-06-30)
+  ✕ AVOID  |  EPP floor $44.70  |  ADD below ~$49.11  |  TRIM above $72.37
+════════════════════════════════════════════════════════════════════════
+
