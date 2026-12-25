@@ -116709,7 +116709,8 @@ How far each call moves the classes (`sens_ge_2022.py`; no outcome consulted):
 an EPS range or an earlier dividend, and the words the readings rest on. Controls: 124, none changes an earlier date, none inert. `leak_scan --show 9999`: 41 hits in 148,869 pairs, all read: share counts converted for the reverse split that equal the next vintage's, and the common opening of a sentence on the EPS basis.
 `forward_refs`: 2, GE's own words on 2028 and on a closing in 2027. `selftext`: 16 misses, all read: "The FY", "GLP", three sums of two printed lines and $35.3 billion written in millions. Models of each vintage were read by eye.
 
-**Firewall** (one cutoff at a time, before any outcome). Pending: run after this commit.
+**Firewall** (one cutoff at a time, before any outcome). At all 37 cutoffs 0 files changed and 0 models hold planted text: 2022-01-03, 01-25, 02-10, 02-11, 04-26, 07-26, 10-25, 11-30, 12-01; 2023-01-04, 01-24, 02-10, 02-15, 04-25, 07-25, 08-08, 10-24; 2024-01-23, 02-02, 03-01, 04-02, 04-11, 04-23, 07-23, 10-22; 2025-01-23, 02-03, 04-22, 07-17, 10-21; 2026-01-22, 01-29, 04-21, 07-16, 09-08, 10-20, 12-19 (731 to 990 models before each).
+Every source date of the range is among them. GE's planted facts now include GENAI and GLP1 readings, a later name, header words and a distribution with its factor.
 
 **Judgement calls that could carry hindsight.** The session knew that GE's break-up succeeded and that the stock rose more than fourfold.
 - Adjusted EPS not used, for the excluded years or the current one (146 classes together). The rule is the section's since 2009, but the builder knew that it would read CHEAP through the whole rise.
