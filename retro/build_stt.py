@@ -38,9 +38,20 @@ theme it has no reading for, and any event, listing, company name, split or dist
     Q2 2010 revenue is the next quarter's guide ('quarter' on the guide);
   - CLOUD, live from 2012-10-30, is read on the 10-K in force ('cloud_note', the USB encoding).
 
+2014-2017 (decided before any of those models was built; retro/README.md, "STT 2014-2017"):
+  - every year is GAAP: each Q4 release's operating basis still leaves out the discount accretion. From the Q1 2017 release that basis keeps it in
+    ('operating_basis'), but no filing of the range prints a full year on it;
+  - the company's range for 2014 revenue growth (3-5%, 2014-01-24) is method r2's full-year guide, with no EPS figure beside it: it is the forward
+    growth, and the last full year's EPS stands for the current year (the rollover rule);
+  - from 2015 the outlooks give fee revenue and net interest revenue only: components, so text (the USB and JPM rule), and the UNP rule stands in;
+  - the Q4 2014 quarter and year are printed again on 2015-02-23 ('restated'); the Q4 2015 release revises 2014 and Q3 2015 before the 10-K does
+    ('revised' on its full year, 'restated' on Q3 2015);
+  - ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the 10-K in force ('theme_text', the USB encoding).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings print, where it is the
 first trading day after it. Every release came before the open: of a Tuesday or a Wednesday, and
-of a Friday on 2013-01-18, 2013-04-19 and 2013-07-19, which meet their own day's close (the ACN Good Friday rule). A 10-Q or 8-K accepted during a
+of a Friday on 2013-01-18, 2013-04-19 and 2013-07-19 and on seven dates of 2014 and 2015, which meet their own day's close (the ACN Good Friday
+rule). A 10-Q or 8-K accepted during a
 session is public before that day's close (2009-11-06, a Friday).
 
 Output goes to staging/retrospective/STT until the series is added to the archive (--out overrides).
@@ -188,6 +199,11 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
                      prev_fy_sales_growth=a["sales_growth"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]}{adj(p)})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]}){adj(p)}')
+            for z, w in a.get("revised", {}).items():  # an earlier year the same release revises (Q4 2015: the expenses invoiced to clients)
+                assert z in h["eps_normalized"] and int(z) < a["fy"], (as_of, z)
+                h["eps_normalized"][z], h["revenue_usd_b"][z] = w["eps_normalized"], w["revenue_usd_b"]
+            if a.get("revised"):
+                h["normalization"] += f'; {a["revised_note"]}'
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     i = public.index(latest)
@@ -201,21 +217,23 @@ def build(as_of, facts, raw, spx, engine, out):
     nq = latest["q"]
     next_q = f"Q{nq % 4 + 1} {latest['fy'] + (1 if nq == 4 else 0)}"
 
+    basis = [b for b in facts.get("operating_basis", []) if b["published"] <= as_of]      # a change in what the company's operating basis leaves out
+
     # ── the company's goals for the current year: the latest numeric range of each, and the latest words on them ──
     mine = [g for g in guides if g["fy"] == cur_fy]
     # a revenue figure for one quarter (an early figure before its release) is that quarter's guide alone, until the quarter is reported
     quarter_guide = [g for g in mine if g.get("quarter") == next_q and "rev_growth" in g][-1:]
     eg, rg = [g for g in mine if "eps" in g][-1:], [g for g in mine if "rev_growth" in g and "quarter" not in g][-1:]
-    assert bool(eg) == bool(rg), (as_of, f"a numeric goal for FY{cur_fy} on one measure only: decide its fallback first")
+    assert rg or not eg, (as_of, f"a numeric EPS goal for FY{cur_fy} without a revenue goal: decide its fallback first")
     no_goal = not eg                                   # from 2010: no goal in numbers on a basis that leaves out one-off items alone
     if no_goal:
         words = mine[-1] if mine else None
-        eg = rg = None
+        eg, rg = None, (rg[0] if rg else None)         # 2014: a revenue goal in numbers without an EPS goal
     if no_goal:
         # ── the fallbacks: the last full year's EPS stands (the rollover rule); the latest quarter's revenue growth stands in (the UNP rule) ──
         eps_now = eps_hist[last_fy]
         eps_label = f"{fy_e}: no usable EPS goal in numbers, so {h['fy_label']}'s ${eps_now:.2f} stands (the rollover rule)"
-        said = f"; in words: {words['text']}" if words else ""
+        said = f"; {'its outlook' if words.get('components') else 'in words'}: {words['text']}" if words else ""
         if quarter_guide:
             q_ = quarter_guide[0]
             fwd = [float(x) for x in q_["rev_growth"]]
@@ -223,6 +241,13 @@ def build(as_of, facts, raw, spx, engine, out):
             guide_text = f"{next_q}: {q_['text']}; no usable goal for {cur_fy} in numbers, so {h['fy_label']}'s EPS stands (the rollover rule)"
             fwd_comment = f"the company's early figure for {next_q}, {q_['published']} (method r2's next-quarter guide)"
             fy_label = f"the revenue growth the company expects for {next_q}, applied to the last year's revenue"
+        elif rg:                                       # method r2's full-year fallback for revenue, the rollover rule for EPS
+            fwd = [float(x) for x in rg["rev_growth"]]
+            fwd_label, fwd_short, fwd_period = f"FY{cur_fy} operating revenue goal (no {next_q} guide)", f"FY{cur_fy} revenue goal", f"FY{cur_fy}"
+            guide_text = (f"{next_q}: no revenue, EPS or margin guide for the quarter in any filing; the company's goal for {cur_fy} revenue stands in (method r2's full-year fallback): "
+                          f"{words['text']}; {h['fy_label']}'s EPS stands (the rollover rule)")
+            fwd_comment = f"the year's operating revenue growth goal of {rg['published']} (no filing guides a quarter; method r2's fallback)"
+            fy_label = f"the FY{cur_fy} operating revenue goal of {rg['published']}, applied to the last year's revenue"
         else:
             fwd = [float(latest["sales_pct"])] * 2
             fwd_label, fwd_short, fwd_period = f"{latest['quarter']} revenue growth (no {next_q} guide)", f"{latest['quarter']} revenue growth", f"FY{cur_fy}"
@@ -231,6 +256,10 @@ def build(as_of, facts, raw, spx, engine, out):
             fwd_comment = "no revenue goal in numbers in any filing: the latest quarter's revenue growth (the UNP rule)"
             fy_label = f"{latest['quarter']}'s revenue growth, applied to the last year's revenue"
         cat3 = f"(3) A {cur_fy} goal in numbers that keeps the discount accretion in: none is public; {h['fy_label']}'s EPS of ${eps_now:.2f} stands in"
+        if rg:
+            cat3 = (f"(3) A change in the {cur_fy} revenue goal of {_rng(rg['rev_growth'])}; no EPS goal in numbers is public, so {h['fy_label']}'s EPS of ${eps_now:.2f} stands in")
+        elif basis:
+            cat3 = f"(3) A {cur_fy} goal in numbers for total revenue or EPS: none is public ({basis[-1]['text']}); {h['fy_label']}'s EPS of ${eps_now:.2f} stands in"
     else:
         eg, rg, words = eg[0], rg[0], mine[-1]
         eps_now = eg["eps_mid"]
@@ -304,8 +333,13 @@ def build(as_of, facts, raw, spx, engine, out):
         readings.add("CLOUD")
         old_scope = "(OFFSHORE is scoped to IT services)"
         assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
+        later = ""                                     # the themes live from 2015 on, read on the same 10-K ('theme_text', the USB encoding)
+        for k, t in h.get("theme_text", {}).items():
+            if themes[k]["live_from"] <= as_of:
+                later += f"; {k}, live from {themes[k]['live_from']}, is scoped to '{themes[k]['scope']}': {t}"
+                readings.add(k)
         why = why.replace(old_scope, f"(OFFSHORE is scoped to IT services; CLOUD, live from {themes['CLOUD']['live_from']}, is scoped to '{themes['CLOUD']['scope']}', "
-                                     f"which names no bank, and {h['cloud_note']})")
+                                     f"which names no bank, and {h['cloud_note']}{later})")
     unread = [k for k, t in themes.items() if t["live_from"] <= as_of and k not in readings]
     if unread:
         sys.exit(f"{as_of}: the STT builder has no reading of the live theme(s) {unread} on the company's filings; decide one first")
@@ -324,7 +358,8 @@ def build(as_of, facts, raw, spx, engine, out):
     company, symbol = h["company"], h["symbol"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
            + [public[i - 1]["source"], dividend_src] + [c["source"] for c in cap] + [x["source"] for x in notices]
-           + [x["source"] for x in ([eg, rg, words] if not no_goal else quarter_guide + ([words] if words else []))] + [t1["source"]])
+           + [x["source"] for x in ([eg, rg, words] if not no_goal else quarter_guide + ([rg] if rg else []) + ([words] if words else []))]
+           + ([basis[-1]["source"]] if no_goal and not rg and basis else []) + [t1["source"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {symbol}) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/STT/history",

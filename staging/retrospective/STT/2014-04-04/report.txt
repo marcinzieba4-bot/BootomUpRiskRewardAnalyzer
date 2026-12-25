@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  STT  ·  State Street Corporation  ·  $68.25  ·  RETROSPECTIVE as of 2014-04-04
+  Signal: ✕ AVOID   Ratio B: 2.21x   Adj gap: -0.67  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2014-04-04; latest print Q4 2013 (Jan 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Servicing fees                $  5.01  $ 5.01  $ 5.84    +0.00    +0.83
+    +9.2% revenue in FY13
+  Net interest revenue          $  2.40  $ 2.40  $ 2.79    +0.00    +0.39
+    -9.3% revenue in FY13
+  Management fees               $  1.15  $ 1.15  $ 1.34    +0.00    +0.19
+    +11.4% revenue in FY13
+  Trading services              $  1.10  $ 1.10  $ 1.29    +0.00    +0.19
+    +5.0% revenue in FY13
+  Securities finance            $  0.37  $ 0.37  $ 0.44    +0.00    +0.07
+    -11.4% revenue in FY13
+  Processing fees, gains and o  $  0.25  $ 0.25  $ 0.29    +0.00    +0.04
+    -18.3% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 10.28  $10.28  $11.99    +0.00    +1.71
+  FY2014E = FY13 $9.884B × (1 + 4.0%: the FY2014 operating revenue goal of 2014-02-27, applied to the last year's revenue); split pro rata to FY13 revenue by component (FY13 growth)
+  Q4 2013 (Jan 24): revenue $2.464B +0.6% YoY (+1.6% QoQ); assets under custody $20.4 trillion +14.6%; total expenses -1.0%;
+  servicing fees +7.1%; pre-tax margin 24.84% (+86.9bp); EPS $1.22 vs $1.00
+  Revenue: total revenue $2,464M vs $2,449M a year earlier, $2,425M the quarter before; assets under custody $20.41 trillion vs $17.81 trillion a year earlier; assets under management $2.35 trillion; servicing fees $1,232M vs $1,150M, management fees $290M vs $260M; diluted EPS from continuing operations $1.22 vs $1.00, GAAP; diluted shares 445M; total expenses $1,846M vs $1,864M; growth rates still carry the hedge fund administrator bought on October 15, 2012, for two weeks, as published ('EPS for the fourth quarter of 2013 reflected the impact of an out-of-period income tax benefit of $71 million, or $0.16 per share' 'pre-tax provisions of $45 million, or $0.06 per share, associated with previously disclosed litigation and non-U.S. regulatory matters'); 'The California Attorney General asserts that the pricing of certain foreign exchange transactions for these pension plans was governed by the custody contracts for these plans and that our pricing was not consistent with the terms of those contracts' (FY2013 10-K, risk factors and legal proceedings)
+  Q1 2014: no revenue, EPS or margin guide for the quarter in any filing; the company's goal for 2014 revenue stands in (method r2's full-year fallback): 'Full-year 2014 operating-basis revenue growth of 3-5% compared to 2013'; no EPS figure (investor day slides of 2014-02-27); FY13's EPS stands (the rollover rule)
+
+  FY2014E EPS check:  $10.280B × 27.2% pre-tax × (1−20.5%) ÷ 0.445B  =  $4.99  (GAAP margin; FY2014E: no usable EPS goal in numbers, so FY13's $4.62 stands (the rollover rule))
+  FY2016E BEAR check: $10.280B × 27.2% ÷ 0.474B  =  $4.69  (scenario $2.48)
+  FY2016E BULL check: $11.990B × 27.6% ÷ 0.474B  =  $5.55  (scenario $5.31)
+  Every 1pp of pre-tax margin ≈ $0.184 EPS ≈ $2.61/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -4.0%     ≥5.0%    ≥13.0%    ≥25.0%     +0.6%  ⚠ BEAR  █░░░
+  Assets under custody growth           -13.0%    ≥-1.0%    ≥12.0%    ≥52.0%    +14.6%  ▲ BULL  ███░
+  Expense growth less revenue          +40.0pp   ≤20.0pp   ≤-1.0pp  ≤-17.0pp    -1.6pp  ▲ BULL  ███░
+  Servicing fees growth                  -1.0%     ≥7.0%    ≥15.0%    ≥27.0%     +7.1%  ◦ BASE  ██░░
+  Pre-tax margin change               -2420.0bp  ≥-1190.0bp   ≥50.0bp  ≥1110.0bp   +86.9bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.90 / 4.00  (back-solved from $68.25 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.23  →  Gap -0.67  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenue +2.4%; Q4 servicing fees +7.1%, assets under management $2.35T  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 14.8x FY14E vs a 14.2x 10-yr median (58th percentile of its own range)  (-0.13 × 25%  =  -0.033)
+    -  Growth vs own history: FY2014 operating revenue goal (no Q1 2014 guide) +3-5% vs a 7.2% 9-yr median  (-0.32 × 20%  =  -0.064)
+    +  Tier 1 capital ratio 17.3% at December 31, 2013, dividend $1.04 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +0.6%     -4.0%   -4.6%  Markets, spreads and fee revenue fall
+  Assets under custody growth           +14.6%    -13.0%  -27.6%  Client assets shrink with markets and…
+  Expense growth less revenue           -1.6pp   +40.0pp  +41.6pp  Expenses do not fall with revenue
+  Servicing fees growth                  +7.1%     -1.0%   -8.1%  Servicing fees fall with volumes and …
+  Pre-tax margin change                +86.9bp  -2420.0bp  -2506.9bp  Expenses and one-off charges outrun r…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$38.10  (model)  /  $24.30 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue went from +2.9% (Q3 2013) to +0.6% YoY (Q4 2013), +1.6% on the quarter before;
+  the bear case needs assets under custody (+14.6% YoY now) shrinking further
+  and servicing fees (+7.1% YoY) falling with them. A market downturn shows up in client assets and asset-based fees first;
+  the bear needs it in net interest revenue and the securities book as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.62  (FY2014E: no usable EPS goal in numbers, so FY13's $4.62 stands (the rollover rule))
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2004 16.6x, 2005 14.4x, 2006 15.7x, 2007 13.0x, 2008 5.1x, 2009 3.6x, 2010 10.6x, 2011 8.0x, 2012 9.2x, 2013 10.4x, 2014 13.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $46.20/share
+  Current $68.25 vs Updated EPP $46.20:  +48%  ⚠ far above floor — large drawdown room
+  Bear $24.30 vs Updated EPP $46.20:  -47%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 5.0       +4.4   BASE floor (vs +1 now)
+  Assets under custody growth                   -1.0      -15.6   BASE floor (vs +15 now)
+  Expense growth less revenue                   20.0      +21.6   BASE floor (vs -2 now)
+  Servicing fees growth                          7.0       -0.1   BASE floor (vs +7 now)
+  Pre-tax margin change                      -1190.0    -1276.9   BASE floor (vs +87 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.62 × (1+0.0%)² = $4.62
+  At 14x P/E (conservative):  $64.68/share
+  + Cumul. dividends (2yr):  +$2.14/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $64.68  (▼3.57 from $68.25)
+  Conservative total return:  -2% over 2yr  = -1%/yr
+
+  At 14.8x the multiple is already near its 14x median, so the conservative
+  case is a growth question: breakeven at 14x needs FY2016E EPS of $4.72,
+  i.e. 1.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $54.57  –  $76.24  (at 63th pct of range)
+  Annual dividend:      $1.04/share  (yield 1.5%)
+  Realized vol:         21% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.37
+  1-sigma range (1yr):  $53.78  –  $82.72  ($68.25 ± 21%)
+  2-sigma range (1yr):  $39.31  –  $97.19
+  ────────────────────────────────────────────────────────────
+  Bear $24.30 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  A custody bank whose earnings follow markets and client assets: the stock is +21% off its April
+  low (52 weeks) while revenue went from +2.9% (Q3 2013) to +0.6% YoY (Q4 2013), +1.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.48    9.8x  $  24.30    12.9%      4.9%    +8.1pp  EPS -26.7%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        4.69   14.2x  $  66.60    45.2%     17.1%   +28.1pp  EPS +0.8%/yr (FY2014 revenue goal + margin + buyback); P/E at its 10-yr median
+  BULL        5.31   16.6x  $  88.15    35.2%     59.5%   -24.3pp  EPS +7.2%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.49   18.2x  $ 136.32     6.6%     18.5%   -11.9pp  EPS +27.3%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $73.34  /  Market EV: $90.28  /  Current: $68.25
+  Conservative EV (2yr, ④): $64.68 + $2.14 divs = $66.82 total value
+  Downside (→ Bear $24.30): 64.4%   Upside (→ Bull $88.15): 29.2%   Ratio B 2.21x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $68.25 the market needs $90.26 in two years —
+  above the BULL case. That is a market composite of 2.90 against a model
+  read of 2.23: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.21x     +48%    -0.67  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.42x     +48%    -0.26  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     6.67x     +48%    -0.99  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.92x     +48%    -0.56  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.59x     +48%    -0.76  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.21x     +48%    -0.37  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.21x     +14%    -0.57  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.21x     +48%    -0.36  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2014 print (the quarter ends in March) — revenue against the FY2014 operating revenue goal (no Q1 2014 guide): +3-5% YoY
+  (2) Client assets — $20.4 trillion under custody at the end of Q4 2013 (+14.6% YoY): asset-based fees follow them
+  (3) A change in the 2014 revenue goal of +3% to +5%; no EPS goal in numbers is public, so FY13's EPS of $4.62 stands in
+  (4) Servicing fees — +7.1% in Q4 2013 against revenue +0.6%: lost clients or repricing would show here first
+  (5) Capital at 15x — dividend $0.26 a quarter (Q1 2013 release: cash dividends declared per share); tier 1 capital ratio 17.3% at December 31, 2013; 'issued and sold 30,000,000 depositary shares' '(equivalent to $25 per Depositary Share)' (8-K, 2014-03-04)
+  ✕ AVOID  |  EPP floor $46.20  |  ADD below ~$56.61  |  TRIM above $88.15
+════════════════════════════════════════════════════════════════════════
+
