@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PRU",
+ "as_of": "2020-03-27",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (PRU, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-09-25",
+   "price": 62.08,
+   "dividends": 2.2,
+   "total_return_pct": 21.2,
+   "benchmark_total_return_pct": 30.8,
+   "excess_pct": -9.6,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2021-03-26",
+   "price": 91.98,
+   "dividends": 4.45,
+   "total_return_pct": 81.8,
+   "benchmark_total_return_pct": 58.4,
+   "excess_pct": 23.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2022-03-25",
+   "price": 120.86,
+   "dividends": 9.1,
+   "total_return_pct": 145.0,
+   "benchmark_total_return_pct": 83.1,
+   "excess_pct": 61.9,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2023-03-27",
+   "price": 79.4,
+   "dividends": 13.95,
+   "total_return_pct": 76.0,
+   "benchmark_total_return_pct": 63.5,
+   "excess_pct": 12.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2022-02-10",
+   "price": 121.38
+  },
+  "low": {
+   "date": "2020-04-03",
+   "price": 46.09
+  },
+  "max_drawdown_pct": -22.3,
+  "return_to_avg_price_m12_m24_pct": 100.7
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}
