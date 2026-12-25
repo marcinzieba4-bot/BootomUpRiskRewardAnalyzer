@@ -6334,6 +6334,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (2015-07-15), $0.28 (2016-09-15), $0.30 (2017-10-18), each when a filing first states it as declared. ECOMMERCE, STREAMING and ENERGY_TRANSITION read as
   out of scope (`theme_text`). The Tax Act is in no model. The investor day of 2013-09-12 lowered the long-term expectations on a picture slide that
   the 2010-2013 models do not quote (words only, no input). Details: "USB 2014-2017" in the README.
+  2018-2021 (2018-01-05 to 2021-12-31, 209 dates, none refused; `gen_usb_1821.py`): RICH 117, CHEAP 85, FAIR 7. FY2017 is the company's $3.42 without notable items
+  (GAAP $3.51), the first year a release prints one; FY2018-FY2020 GAAP, the 2020 reserve build kept as recurring cost. The class turns on the EPS history: CHEAP once 2008 leaves
+  it (2019-02-22), RICH and AVOID from 2021-01-21 on FY2020's $3.06. Q4 2018 restates FY2017 revenue. Dividend $0.37 (2018-07-18), $0.42 (2019-07-17), $0.46 (2021-10-14). The 2019
+  expectations (revenue 5-7%) and the MUFG Union Bank agreement (2021-09-21) are quoted, no input. CRYPTO on the watch list from 2020-10-21, EV out of scope. Details: "USB 2018-2021".
 <!-- USB notes end -->
 <!-- FNMA notes start -->
   FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2017-12-29,

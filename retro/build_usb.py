@@ -28,11 +28,14 @@ model was built or scored):
     2008 release);
   - dividend: the latest declared quarterly rate, each from the first filing that states it ('dividends').
 The kind is DURABLE: the 10-Ks tie results to the economy but do not call the business cyclical (the JPM, USB and SCHW reading). No
-disruption theme in taxonomy_eras.json is live for a bank holding company in 2008-2017: from its live date (2012-10-30) CLOUD is read on
-the 10-K in force ('cloud_note', the C encoding), as ECOMMERCE, STREAMING and ENERGY_TRANSITION are from 2015 ('theme_text', the
-WFC encoding). The builder refuses events and any newly live theme until a reading is decided, and it
+disruption theme in taxonomy_eras.json is live for a bank holding company before 2020-10-21: from its live date (2012-10-30) CLOUD is read
+on the 10-K in force ('cloud_note', the C encoding), as ECOMMERCE, STREAMING and ENERGY_TRANSITION are from 2015 and EV from 2020
+('theme_text', the WFC encoding). CRYPTO, live from 2020-10-21, names banks in its scope: the 10-K's words on digital currencies
+('crypto_quote') put it on the watch list (the WFC and JPM encoding), which changes text only. FY2017's EPS is the company's figure
+excluding notable items ('eps_company', the ACN rule; USB 2018-2021). The builder refuses events and any newly live theme until a reading is decided, and it
 refuses guides, listings, company names, splits and distributions until their encodings are. Long-term growth expectations with no year
-attached ('outlook_words': the investor conference of 2010-09-15, the investor day of 2016-09-15) are quoted from their date and set no input.
+attached ('outlook_words': the investor conference of 2010-09-15, the investor days of 2016-09-15 and 2019-09-12) are quoted from their date
+and set no input, as is the agreement of 2021-09-21 to acquire MUFG Union Bank.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. U.S. Bancorp released before the open, so a print's date is its release day and the weekly date is
@@ -45,6 +48,7 @@ Usage
   python3 retro/build_usb.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_usb.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_usb.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_usb.py --weekly 2018-01-02 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/USB/<AS_OF> [...]
 """
 import argparse
@@ -173,6 +177,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
+    tenk_label = h["fy_label"]                         # the 10-K in force: a Q4 print moves h["fy_label"] on, not the words quoted from it
     h = {**h, "extended": ""}
     for p in prints:
         a = p.get("fy_actual")
@@ -292,7 +297,31 @@ def build(as_of, facts, raw, spx, engine, out):
         for k, t in h.get("theme_text", {}).items():
             if k in live:
                 readings[k] = f"{k}, live from {themes[k]['live_from']}, is scoped to '{themes[k]['scope']}': {t}"
+        # (USB 2018-2021) every 10-K from FY2017 on names digital currencies among the ways customers can pay ('crypto_quote'). CRYPTO is live
+        # from 2020-10-21 and its scope names banks, so from that date the 10-K in force puts it on the watch list, company-acknowledged,
+        # with no market read (the WFC and JPM encoding: no factor pair, the theme signal stays at 2/4, so only text changes)
+        on_watch = "CRYPTO" in live and bool(h.get("crypto_quote"))
+        if on_watch:
+            readings["CRYPTO"] = (f"CRYPTO, live from {themes['CRYPTO']['live_from']}, is scoped to '{themes['CRYPTO']['scope']}': on the watch "
+                                  "list (below)")
         why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in sorted(live, key=lambda k: themes[k]["live_from"]) if k in readings) + ")")
+        if on_watch:
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            stage = "crypto"
+            watch = [{"theme": "CRYPTO", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: U.S. Bancorp's own FY20{tenk_label[2:]} 10-K names '{h['crypto_quote']}' The stock trades at "
+                                 f"{close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated "
+                                 "evidence shows the market pricing crypto disintermediation of U.S. Bancorp's deposits and payments "
+                                 "specifically.")}]
+            sig_name = "Crypto: disintermediation of deposits and payments"
+            trigger = "Payments and deposits move to digital currencies that need no bank faster than the Company adapts its products"
+            theme_summary = "crypto is live and company-acknowledged; no dated evidence ties the multiple to it"
+            empty = "no theme in taxonomy_eras.json is live for a bank holding company on these dates ("
+            tail = "), so the watch list is empty and these words stay here (the PEP obesity rule)"
+            assert why.count(empty) == 1 and why.count(tail) == 1, (as_of, "the vintage's why must hold the empty-watch-list sentence once")
+            why = why.replace(empty, "the themes live on these dates are read on its filings (").replace(
+                tail, "); CRYPTO is scoped to banks, so the digital currency words put it on the watch list, company-acknowledged, with no "
+                      "dated evidence that the market prices it for U.S. Bancorp")
     unread = [k for k in live if k not in readings]
     if unread:
         sys.exit(f"{as_of}: the USB builder has no reading of the live theme(s) {unread} on U.S. Bancorp's filings; decide one first")
