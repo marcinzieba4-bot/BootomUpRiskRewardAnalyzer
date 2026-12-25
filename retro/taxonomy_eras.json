@@ -9618,6 +9618,30 @@
     "note": "the Block 58 development offshore Suriname (APA 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1841666 (from 2001; 12 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or generator of any ticker contains it"
    },
    {
+    "term": "Krabdagu",
+    "first_seen": "2022-02-22",
+    "approx": true,
+    "note": "an oil discovery offshore Suriname (Block 58) (APA 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1841666 (from 2001; 25 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it, nor any model of any ticker before that date (every model.py searched)"
+   },
+   {
+    "term": "Kinetik",
+    "first_seen": "2022-03-15",
+    "approx": true,
+    "note": "Altus Midstream's name after its combination with BCP (APA 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1841666 (from 2001; 45 hits under CIK 1841666, 14 under CIK 6769, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it, nor any model of any ticker before that date (every model.py searched)"
+   },
+   {
+    "term": "King Street #1",
+    "first_seen": "2024-05-02",
+    "approx": true,
+    "note": "an exploration well in Alaska (APA 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1841666 (from 2001; 2 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it, nor any model of any ticker before that date (every model.py searched)"
+   },
+   {
+    "term": "Sockeye-2",
+    "first_seen": "2025-05-08",
+    "approx": true,
+    "note": "an exploration well in Alaska (APA 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 1841666 (from 2001; 3 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or generator of another ticker contains it, nor any model of any ticker before that date (every model.py searched)"
+   },
+   {
     "term": "Imjudo",
     "first_seen": "2022-10-24",
     "approx": true,

@@ -1,0 +1,364 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "APA",
+ "company": "APA Corporation",
+ "as_of": "2023-01-20",
+ "price_date": "2023-01-20",
+ "price": 45.09,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oil and gas producer's signals with Apache's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'APA Corporation (APA or the Company), is an independent energy company that explores for, develops, and produces natural gas, crude oil, and NGLs.' 'The Company’s revenues, earnings, cash flow, capital investments and, ultimately, future rate of growth are highly dependent on the prices the Company receives for its crude oil, natural gas, and NGLs' (the FY2021 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names an oil and gas producer, and the FY2021 10-K does not contain the word 'cloud', the FY2021 10-K contains none of the words 'retail', 'e-commerce' and 'Amazon', nor does it contain 'television', 'broadcast' or 'streaming', it names electric vehicles only among the climate measures and lower-emission products that could reduce demand for its output (read under ENERGY_TRANSITION), it does not contain 'crypto', 'bitcoin' or 'blockchain', nor does it contain 'generative' or 'artificial intelligence'; ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): APA's reserves are oil, gas and NGLs and its 10-K says a change in greenhouse gas rules could hurt its results, which puts the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for APA",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: APA's own FY2021 10-K says 'Exposure has not been material to date, although a change in existing regulations could adversely affect the Company’s cash flows and results of operations.' and, of climate measures and lower-emission products, 'Any such legislation or regulatory programs could also increase the cost of consuming, and thereby reduce demand for, oil, natural gas, and NGLs.' The stock trades at 17.4x FY22E — a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of APA's oil and gas reserves specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'APA Corporation (APA or the Company), is an independent energy company that explores for, develops, and produces natural gas, crude oil, and NGLs.' 'The Company’s revenues, earnings, cash flow, capital investments and, ultimately, future rate of growth are highly dependent on the prices the Company receives for its crude oil, natural gas, and NGLs' (the FY2021 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names an oil and gas producer, and the FY2021 10-K does not contain the word 'cloud', the FY2021 10-K contains none of the words 'retail', 'e-commerce' and 'Amazon', nor does it contain 'television', 'broadcast' or 'streaming', it names electric vehicles only among the climate measures and lower-emission products that could reduce demand for its output (read under ENERGY_TRANSITION), it does not contain 'crypto', 'bitcoin' or 'blockchain', nor does it contain 'generative' or 'artificial intelligence'; ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): APA's reserves are oil, gas and NGLs and its 10-K says a change in greenhouse gas rules could hurt its results, which puts the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for APA. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.35x; +74% to EPP floor; model-vs-market gap +0.85; conservative 2yr +92%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.35,
+  "ratio_b_fmt": "0.35x",
+  "epp": 25.9,
+  "epp_gap_pct": 74.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.4,
+  "sca": 0.1,
+  "adj_composite": 2.4,
+  "market_composite": 1.55,
+  "adj_gap": 0.85,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 92.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.59,
+    "pe": 6.9,
+    "price": 17.87,
+    "desc": "Flat EPS (no EPS change in FY12-FY21 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.88,
+    "pe": 11.6,
+    "price": 91.41,
+    "desc": "EPS +74.5%/yr (Q3 revenue YoY + margin + buyback); P/E at its 2.0-yr ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median"
+   },
+   "BULL": {
+    "eps": 7.88,
+    "pe": 15.6,
+    "price": 122.93,
+    "desc": "EPS +74.5%/yr (FY12-FY21 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.88,
+    "pe": 17.4,
+    "price": 137.11,
+    "desc": "EPS +74.5%/yr (no 2-yr run in FY12-FY21 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 74.1,
+   "adj_gap": 0.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 92.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 74.1,
+   "adj_gap": 1.03,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 92.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.6,
+   "epp_gap_pct": 74.1,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 92.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.33,
+   "epp_gap_pct": 74.1,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 92.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.37,
+   "epp_gap_pct": 74.1,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 92.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 74.1,
+   "adj_gap": 1.15,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 92.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 33.9,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 92.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.35,
+   "epp_gap_pct": 74.1,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 92.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "APA (retrospective, 2023-01-20) ◉ BUY — Ratio B 0.35x (60.4% downside to Bear $17.87 / +172.6% upside to Bull $122.93) | Adj composite 2.40 vs market 1.55: gap +0.85 [UNDERVALUED] | +74% above the EPP floor $25.90 (10x FY22E $2.59) | Conservative 2-yr case: +92.5% total (+46.3%/yr) | At 17.4x FY22E the 15% hurdle price $59.63 sits at or below the BASE case; revenue +74.0% YoY in Q3 2022, forward revenues +74% (Q3 2022 revenue growth (no revenue guide)); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "AP130",
+   "published": "2022-02-22",
+   "filed": "accepted 2022-02-22 14:30 ET, during the session",
+   "title": "APA Corporation FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841666/000178403122000009/0001784031-22-000009.txt",
+   "supports": "history vintage FY2021 (2012-2021); the dividend; the 'why'"
+  },
+  {
+   "id": "AP76",
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-24 12:08 ET, during the session",
+   "title": "Apache Corporation FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000167337917000004/0001673379-17-000004.txt",
+   "supports": "history vintage FY2016 (2007-2016); the dividend; the 'why'"
+  },
+  {
+   "id": "AP100",
+   "published": "2021-02-26",
+   "filed": "accepted 2021-02-25 20:20 ET, after the close: counts from 2021-02-26",
+   "title": "Apache Corporation FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000167337921000007/0001673379-21-000007.txt",
+   "supports": "history vintage FY2020 (2011-2020); the dividend; the 'why'"
+  },
+  {
+   "id": "AP99",
+   "published": "2020-02-28",
+   "filed": "accepted 2020-02-27 17:43 ET, after the close: counts from 2020-02-28",
+   "title": "Apache Corporation FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000173303720000004/0001733037-20-000004.txt",
+   "supports": "history vintage FY2019 (2010-2019); the dividend; the 'why'"
+  },
+  {
+   "id": "AP98",
+   "published": "2019-03-01",
+   "filed": "accepted 2019-02-28 18:03 ET, after the close: counts from 2019-03-01",
+   "title": "Apache Corporation FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000173303719000004/0001733037-19-000004.txt",
+   "supports": "history vintage FY2018 (2009-2018); the dividend; the 'why'"
+  },
+  {
+   "id": "AP97",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-22 17:41 ET, after the close: counts from 2018-02-23",
+   "title": "Apache Corporation FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000167337918000008/0001673379-18-000008.txt",
+   "supports": "history vintage FY2017 (2008-2017); the dividend; the 'why'"
+  },
+  {
+   "id": "AP75",
+   "published": "2016-08-05",
+   "filed": "accepted 2016-08-04 17:29 ET, after the close: counts from 2016-08-05",
+   "title": "Apache Corporation 8-K of 2016-08-04 recasting the FY2015 10-K (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000167337916000014/0001673379-16-000014.txt",
+   "supports": "history vintage FY2015 (2006-2015)"
+  },
+  {
+   "id": "AP73",
+   "published": "2015-03-02",
+   "filed": "accepted 2015-02-27 17:31 ET, after the close: counts from 2015-03-02",
+   "title": "Apache Corporation FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312515070388/0001193125-15-070388.txt",
+   "supports": "history vintage FY2014 (2005-2014); the dividend; the 'why'"
+  },
+  {
+   "id": "AP72",
+   "published": "2014-07-18",
+   "filed": "accepted 2014-07-17 17:58 ET, after the close: counts from 2014-07-18",
+   "title": "Apache Corporation 8-K of 2014-07-17 recasting the FY2013 10-K (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312514271806/0001193125-14-271806.txt",
+   "supports": "history vintage FY2013 (2004-2013)"
+  },
+  {
+   "id": "AP36",
+   "published": "2013-02-14",
+   "filed": "accepted 2013-02-14 10:41 ET, during the session",
+   "title": "Apache Q4 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312513058151/0001193125-13-058151.txt",
+   "supports": "Q4 2012: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP55",
+   "published": "2014-02-13",
+   "filed": "accepted 2014-02-13 10:53 ET, during the session",
+   "title": "Apache Q4 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312514050047/0001193125-14-050047.txt",
+   "supports": "Q4 2013: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP59",
+   "published": "2015-02-12",
+   "filed": "accepted 2015-02-12 10:59 ET, during the session",
+   "title": "Apache Q4 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312515045868/0001193125-15-045868.txt",
+   "supports": "Q4 2014: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP63",
+   "published": "2016-02-25",
+   "filed": "accepted 2016-02-25 11:21 ET, during the session",
+   "title": "Apache Q4 2015 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312516477409/0001193125-16-477409.txt",
+   "supports": "Q4 2015: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP67",
+   "published": "2017-02-23",
+   "filed": "accepted 2017-02-23 11:02 ET, during the session",
+   "title": "Apache Q4 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312517053330/0001193125-17-053330.txt",
+   "supports": "Q4 2016: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP81",
+   "published": "2018-02-22",
+   "filed": "accepted 2018-02-22 13:07 ET, during the session",
+   "title": "Apache Q4 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312518053647/0001193125-18-053647.txt",
+   "supports": "Q4 2017: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP85",
+   "published": "2019-02-28",
+   "filed": "accepted 2019-02-28 09:26 ET, before the open",
+   "title": "Apache Q4 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312519055978/0001193125-19-055978.txt",
+   "supports": "Q4 2018: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP89",
+   "published": "2020-02-27",
+   "filed": "accepted 2020-02-27 09:54 ET, during the session",
+   "title": "Apache Q4 2019 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312520051470/0001193125-20-051470.txt",
+   "supports": "Q4 2019: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP93",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 09:28 ET, before the open",
+   "title": "Apache Q4 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312521055923/0001193125-21-055923.txt",
+   "supports": "Q4 2020: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP110",
+   "published": "2022-02-22",
+   "filed": "accepted 2022-02-22 09:37 ET, during the session",
+   "title": "APA Corporation Q4 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841666/000119312522047840/0001193125-22-047840.txt",
+   "supports": "Q4 2021: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP111",
+   "published": "2022-05-05",
+   "filed": "accepted 2022-05-05 09:38 ET, during the session",
+   "title": "APA Corporation Q1 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841666/000119312522141546/0001193125-22-141546.txt",
+   "supports": "Q1 2022: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP112",
+   "published": "2022-08-04",
+   "filed": "accepted 2022-08-04 09:52 ET, during the session",
+   "title": "APA Corporation Q2 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841666/000119312522211978/0001193125-22-211978.txt",
+   "supports": "Q2 2022: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP113",
+   "published": "2022-11-03",
+   "filed": "accepted 2022-11-03 09:35 ET, during the session",
+   "title": "APA Corporation Q3 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841666/000119312522276503/0001193125-22-276503.txt",
+   "supports": "Q3 2022: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP105",
+   "published": "2020-06-09",
+   "filed": "accepted 2020-06-08 16:16 ET, after the close: counts from 2020-06-09",
+   "title": "Apache Form 25 on the New York Stock Exchange listing",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000119312520163490/0001193125-20-163490.txt",
+   "supports": "the withdrawal from the New York Stock Exchange"
+  },
+  {
+   "id": "AP108",
+   "published": "2021-03-02",
+   "filed": "accepted 2021-03-01 16:53 ET, after the close: counts from 2021-03-02",
+   "title": "APA Corporation 8-K12B on the holding company reorganization",
+   "url": "https://www.sec.gov/Archives/edgar/data/1841666/000119312521063695/0001193125-21-063695.txt",
+   "supports": "the new parent company"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-01-20",
+   "title": "Yahoo Finance daily prices, APA and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/APA/history",
+   "supports": "close $45.09 as traded on AS_OF, 52-week range, realized vol, beta, the 2.0-yr ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 P/E distribution from 2021-01-04"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
