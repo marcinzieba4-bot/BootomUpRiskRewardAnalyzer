@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BIIB",
+ "as_of": "2013-01-18",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (BIIB, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2013-07-18",
+   "price": 223.12,
+   "dividends": 0,
+   "total_return_pct": 54.6,
+   "benchmark_total_return_pct": 14.9,
+   "excess_pct": 39.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2014-01-17",
+   "price": 297.48,
+   "dividends": 0,
+   "total_return_pct": 106.2,
+   "benchmark_total_return_pct": 26.1,
+   "excess_pct": 80.1,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2015-01-16",
+   "price": 352.75,
+   "dividends": 0,
+   "total_return_pct": 144.5,
+   "benchmark_total_return_pct": 40.8,
+   "excess_pct": 103.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2016-01-15",
+   "price": 273.33,
+   "dividends": 0,
+   "total_return_pct": 89.4,
+   "benchmark_total_return_pct": 34.3,
+   "excess_pct": 55.1,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2014-12-19",
+   "price": 360.67
+  },
+  "low": {
+   "date": "2013-01-23",
+   "price": 143.55
+  },
+  "max_drawdown_pct": -22.1,
+  "return_to_avg_price_m12_m24_pct": 122.2
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ }
+}
