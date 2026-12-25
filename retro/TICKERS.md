@@ -6430,7 +6430,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   MET (in progress)
 <!-- MET notes end -->
 <!-- BNY notes start -->
-  BNY (in progress)
+  BNY (The Bank of New York Mellon Corporation, NYSE: BK on these dates, CIK 1390777; The Bank of New York Company, CIK 9626, to 2007-07-01), the hundred-and-eighty-ninth
+  ticker, sits in `staging/retrospective/BNY` (2008-01-04 to 2009-12-31, 105 dates, none refused; `gen_bny.py`, `build_bny.py`, `sens_bny.py`). Yahoo's series is the Bank of New
+  York line, its closes before 2007-07-02 over the merger's 0.9434; 199 printed prices match, and EPS and shares from before the merger are converted at the same ratio. EPS is the
+  company's figure without merger expense where a filing prints one, never the one that also drops amortization. FY2008 is $2.38 in the Q4 2008 release (6 dates) and $1.47 from the 10-K
+  (2009-03-02): the largest call, 14 classes if $2.38 stood. The merger is in growth as published (+67% to +123% from Q3 2007 to Q2 2008), its shares in the dilution term. No guide in numbers.
+  Q3 2009's revenue is negative (securities losses): growth of -141.6% uncapped, the margin n/r at BASE; no class moves on it. Signals are a fee business's (revenue, assets under custody,
+  expense gap, servicing fees, margin). Releases count from their 8-K, one or two days after issue. Dividend $0.24, then $0.09 (2009-04-23). DURABLE, no live theme. CHEAP 55, RICH 49,
+  FAIR 1. The next range starts on 2010-01-04: test FY2009 as a loss year, add the year-to-date growth rule for Q3 2010, read CLOUD. Details: retro/README.md, "BNY".
+  SERIES.md and FINDINGS.md are hindsight only.
 <!-- BNY notes end -->
 <!-- PNC notes start -->
   PNC (in progress)
