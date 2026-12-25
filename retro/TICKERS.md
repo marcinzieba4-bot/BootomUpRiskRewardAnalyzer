@@ -6764,4 +6764,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   FY19's $14.03 (from 2020-02-05) and FY20's $17.31. The 8-K of 2019-05-16 restates 2014-2018 for the pension change and is a vintage of its own; FY2008 leaves with FY2018's release; FY2017 stays at GAAP with its $506M Tax Act
   benefit. The 2021 prints are continuing operations (life and annuities sold); no filing recasts a full year, so $17.31 stands, and pro formas are unused. National General stays in growth as published (0 classes). EPS on operating
   income would move 74 classes, FY2018 taken out 52. DURABLE on 151 dates (label only). Six themes read out of scope. Next range: FY2021 and the recast of the annual years. Details: `retro/README.md`, "ALL 2018-2021".
+  **2022-2026** (259 dates to 2026-12-18, none refused; `gen_all_2022.py`), the last range: CHEAP 209, RICH 30, FAIR 20; last date CHEAP, BUY. FY2022, $(5.22), and FY2023, $(1.20), are out as losses, so FY21's $16.98 from
+  continuing operations ($17.03 once restated) anchors 157 dates to 2025-01-31: read those multiples as a price against 2021. FY24's $16.99 follows (from 2025-02-06), then FY25's $38.06 (from 2026-02-05), kept at GAAP with $1,616M of gains
+  on two benefits businesses. FY2023's adjusted $0.95 leaves out recurring investment losses (the FY2008 rule); taking it in would move 101 classes, EPS on adjusted net income 107 to 122, FY2024 out 42. No outlook in numbers. DURABLE
+  throughout; eight themes read out of scope. Details: `retro/README.md`, "ALL 2022-2026".
 <!-- ALL notes end -->
