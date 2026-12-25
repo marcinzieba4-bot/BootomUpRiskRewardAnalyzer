@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PNC  ·  The PNC Financial Services Group, Inc.  ·  $137.10  ·  RETROSPECTIVE as of 2019-05-03
+  Signal: ◐ WATCHLIST   Ratio B: 1.27x   Adj gap: -0.49  [MODESTLY OVERVALUED]
+  Point-in-time: 18 sources, latest published 2019-05-03; latest print Q1 2019 (Apr 12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 10.14  $10.14  $10.26    +0.00    +0.12
+    +6.7% revenue in FY18
+  Noninterest income            $  7.73  $ 7.73  $ 7.82    +0.00    +0.09
+    +2.6% revenue in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 17.87  $17.87  $18.08    +0.00    +0.21
+  FY2019E = FY18 $17.132B × (1 + 4.3%: the Q1 2019 revenue growth (no Q2 2019 guide), YoY, applied to the year (no FY19 revenue guide with a field)); split pro rata to FY18 revenue by component (net interest income, noninterest income; FY18 growth)
+  Q1 2019 (Apr 12): revenue $4.286B +4.3% YoY (-1.2% QoQ); nonperforming assets -10.9% (loans +4.8%); noninterest expense +2.0%;
+  provision 4.41% of revenue (+217.2bp); pre-tax margin 35.44% (-85.2bp); EPS $2.61 vs $2.43
+  Revenue: revenue (net interest income plus noninterest income) $4,286M vs $4,111M a year earlier, $4,340M the quarter before; provision for credit losses $189M vs $92M; nonperforming assets $1,785M vs $2,004M a year earlier; loans $232,293M vs $221,614M; diluted EPS $2.61 vs $2.43, GAAP; diluted shares 456M; Tier 1 risk-based capital ratio 10.9%; noninterest expense $2,578M vs $2,527M; 'Other noninterest income decreased $17 million reflecting negative derivative fair value adjustments related to Visa Class B common shares of $31 million compared with positive adjustments of $42 million in the fourth quarter partially offset by asset gains and higher revenue from private equity investments.'
+  Q2 2019: no guide of the quarter's revenue or margin, or of FY19 EPS, in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the 10-Q of 2019-05-03 on 2019: 'Revenue growth on the higher end of low-single digits, on a percentage basis' (words, no figure)
+
+  FY2019E EPS check:  $17.870B × 37.5% pre-tax × (1−16.8%) ÷ 0.456B  =  $12.23  (FY2019E: no EPS guide in numbers, FY18's $10.71 stands)
+  FY2021E BEAR check: $17.870B × 37.5% ÷ 0.459B  =  $12.14  (scenario $9.18)
+  FY2021E BULL check: $18.080B × 37.9% ÷ 0.459B  =  $12.42  (scenario $13.78)
+  Every 1pp of pre-tax margin ≈ $0.326 EPS ≈ $3.81/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -16.0%    ≥-4.0%     ≥8.0%    ≥35.0%     +4.3%  ◦ BASE  ██░░
+  Credit cost (provision/revenue)     +3210.0bp  ≤1570.0bp  ≤-70.0bp  ≤-1260.0bp  +217.2bp  ◦ BASE  ██░░
+  Expense growth less revenue          +26.0pp   ≤14.0pp    ≤2.0pp  ≤-32.0pp    -2.2pp  ▲ BULL  ███░
+  Nonperforming assets less loans      +58.0pp   ≤30.0pp    ≤2.0pp  ≤-66.0pp   -15.7pp  ▲ BULL  ███░
+  Pre-tax margin change               -4840.0bp  ≥-2450.0bp  ≥-70.0bp  ≥2230.0bp   -85.2bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   2.91 / 4.00  (back-solved from $137.10 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj +0.00  →  Adj composite 2.42  →  Gap -0.49  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenue +4.9%, provision 2.4% of revenue; Q1 provision 4.4% of revenue (+217bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 12.8x FY19E vs a 11.7x 10-yr median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
+    +  Growth vs own history: Q1 2019 revenue growth (no Q2 2019 guide) +4.3% vs a -0.4% 9-yr median  (+0.47 × 20%  =  +0.094)
+    +  Tier 1 risk-based capital ratio 10.9%, nonperforming assets $1.785B (-10.9% YoY) at the end of Q1 2019, dividend $3.80 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +4.3%    -16.0%  -20.3%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)     +217.2bp  +3210.0bp  +2992.8bp  Loan losses and reserve builds take m…
+  Expense growth less revenue           -2.2pp   +26.0pp  +28.2pp  Noninterest expense does not fall wit…
+  Nonperforming assets less loans      -15.7pp   +58.0pp  +73.7pp  Problem assets grow faster than the l…
+  Pre-tax margin change                -85.2bp  -4840.0bp  -4754.8bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$103.12  (model)  /  $85.37 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue went from +1.9% (Q4 2018) to +4.3% YoY (Q1 2019), -1.2% on the quarter before;
+  the bear case needs credit costs (+217.2bp of revenue now) rising further
+  and nonperforming assets (-15.7pp against loans) outgrowing the loan book. A credit downturn shows up in nonperforming assets and the provision first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $10.71  (FY2019E: no EPS guide in numbers, FY18's $10.71 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2009 9.9x, 2010 8.3x, 2011 7.6x, 2012 10.2x, 2013 8.1x, 2014 10.5x, 2015 11.2x, 2016 10.7x, 2017 13.4x, 2018 10.2x, 2019 11.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $107.10/share
+  Current $137.10 vs Updated EPP $107.10:  +28%  moderate distance to floor
+  Bear $85.37 vs Updated EPP $107.10:  -20%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -4.0       -8.3   BASE floor (vs +4 now)
+  Credit cost (provision/revenue)             1570.0    +1352.8   BASE floor (vs +217 now)
+  Expense growth less revenue                   14.0      +16.2   BASE floor (vs -2 now)
+  Nonperforming assets less loans               30.0      +45.7   BASE floor (vs -16 now)
+  Pre-tax margin change                      -2450.0    -2364.8   BASE floor (vs -85 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $10.71 × (1+1.9%)² = $11.13
+  At 11x P/E (conservative):  $122.43/share
+  + Cumul. dividends (2yr):  +$7.83/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $122.43  (▼14.67 from $137.10)
+  Conservative total return:  -5% over 2yr  = -2%/yr
+
+  1.9% EPS growth is what is left once the premium multiple (12.8x)
+  mean-reverts to 11x. Breakeven at 11x needs FY2021E EPS of $11.75,
+  i.e. 4.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $108.45  –  $152.29  (at 65th pct of range)
+  Annual dividend:      $3.80/share  (yield 2.8%)
+  Realized vol:         21% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.77
+  1-sigma range (1yr):  $108.03  –  $166.17  ($137.10 ± 21%)
+  2-sigma range (1yr):  $78.97  –  $195.23
+  ────────────────────────────────────────────────────────────
+  Bear $85.37 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +25% off its December
+  low (52 weeks) while revenue went from +1.9% (Q4 2018) to +4.3% YoY (Q1 2019), -1.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        9.18    9.3x  $  85.37    12.9%      4.9%    +8.1pp  EPS -7.4%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE       11.57   11.7x  $ 135.37    45.2%     16.9%   +28.3pp  EPS +3.9%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       13.78   12.9x  $ 177.76    35.2%     59.2%   -24.0pp  EPS +13.4%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      17.45   14.7x  $ 256.51     6.6%     19.0%   -12.4pp  EPS +27.6%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $151.87  /  Market EV: $181.09  /  Current: $137.10
+  Conservative EV (2yr, ④): $122.43 + $7.83 divs = $130.25 total value
+  Downside (→ Bear $85.37): 37.7%   Upside (→ Bull $177.76): 29.7%   Ratio B 1.27x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $137.10 the market needs $181.31 in two years —
+  above the BULL case. That is a market composite of 2.91 against a model
+  read of 2.42: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.27x     +28%    -0.49  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.62x     +28%    -0.03  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.33x     +28%    -0.84  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.07x     +28%    -0.37  MODESTLY OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.53x     +28%    -0.60  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.27x     +28%    -0.19  FAIRLY VALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.27x      -2%    -0.29  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.27x     +28%    -0.14  FAIRLY VALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2019 print (the quarter ends in June) — revenue against the Q1 2019 revenue growth (no Q2 2019 guide): +4.3% YoY
+  (2) Credit costs — the provision took 4.4% of revenue in Q1 2019 (+217.2bp YoY): what must turn before earnings can
+  (3) A Q2 2019 revenue guide — none in numbers in any filing; net charge-offs and the provision against them are in each release
+  (4) Nonperforming assets — -10.9% against loans +4.8% in Q1 2019 (-15.7pp): problem loans outgrowing the book would show here first
+  (5) Capital at 13x — dividend $0.95 a quarter: 'On July 5, 2018, the PNC board of directors raised the quarterly cash dividend on common stock to 95 cents per share, an increase of 20 cents per share, or 27 percent, effective with the August 5, 2018 dividend payment date.' (Q2 2018 release); Tier 1 risk-based capital ratio 10.9% at the end of Q1 2019
+  ◐ WATCHLIST  |  EPP floor $107.10  |  ADD below ~$115.06  |  TRIM above $177.76
+════════════════════════════════════════════════════════════════════════
+
