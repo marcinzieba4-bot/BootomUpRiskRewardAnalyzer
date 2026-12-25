@@ -259,6 +259,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 TRV          # the TRV series (The Travelers Companies, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 TRV          # TRV 2014-2017: also readings of the themes live from 2015
     python3 retro/tools/firewall.py 2009-01-01 PRU          # the PRU series (Prudential Financial, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 PRU          # its 2010-2013 dates (cutoffs at each kind of fact of the range and at the CLOUD date)
     python3 retro/tools/firewall.py 2009-01-01 GD           # the GD series (General Dynamics Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 BAX          # the BAX series (Baxter International Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 GLW          # the GLW series (Corning Incorporated) in staging/retrospective
@@ -11043,7 +11044,8 @@ try:
         v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_benefit_ratio=199.0, prev_fy_sales_growth=-99.0,
                  prev_fy_pf_growth=-99.0, tax_rate=0.99, book_value_ps=0.01, groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02",
                  eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2001": "PLANTED"},
-                 revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
+                 revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]},
+                 cloud_note="PLANTED")          # the CLOUD reading (PRU 2010-2013)
     # </PRU firewall block>
     # <GD firewall block>
     if TICKER == "GD":     # absurd full-year actuals on the planted print, a later vintage whose every text and figure the models quote is planted (a
