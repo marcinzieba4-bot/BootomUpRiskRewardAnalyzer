@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ALL  ·  The Allstate Corporation  ·  $48.46  ·  RETROSPECTIVE as of 2008-01-18
+  Signal: ◉ BUY   Ratio B: 0.26x   Adj gap: +0.74  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2008-01-18; latest print Q3 2007 (2007-10-18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2007E revenue, USD bn  →  FY2009E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2007E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Property-Liability            $ 30.43  $30.43  $32.97    +0.00    +2.54
+    +0.8% total revenues in FY06
+  Allstate Financial            $  6.24  $ 6.24  $ 6.76    +0.00    +0.52
+    +2.7% total revenues in FY06
+  Corporate and Other           $  0.17  $ 0.17  $ 0.18    +0.00    +0.01
+    +18.7% total revenues in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 36.84  $36.84  $39.91    +0.00    +3.07
+  FY2007E = FY06 $35.796B × (1 + 2.9%: the Q3 2007 revenue growth (no Q4 2007 guide), YoY, applied to the year (no FY07 revenue guide)); split pro rata to FY06 total revenues by segment (FY06 growth)
+  Q3 2007 (2007-10-18): total revenues $8.992B +2.9% YoY (-4.9% QoQ); premiums and contract charges +0.3% (property-liability written -0.7%); net investment income +3.2%;
+  combined ratio 91.0% (+690.0bp); pre-tax margin 15.41% (-337.8bp); book value per share +6.8%; EPS $1.70 vs $1.83
+  Revenue: total revenues $8,992M vs $8,738M a year earlier (+2.9%), realized capital gains (losses) of $121M vs $(61)M in; insurance premiums and contract charges $7,268M (+0.3%), of which property-liability premiums earned $6,819M vs $6,801M; property-liability premiums written $7,075M (-0.7%), net investment income $1,603M (+3.2%); Property-Liability combined ratio 91.0% vs 84.1%, of which catastrophes +5.0 vs +2.5 points ($343M vs $169M pre-tax) and prior year reserve reestimates +0.8 vs -3.2 points; quarter EPS $1.70 vs $1.83 (diluted); operating income per diluted share $1.54 vs $1.88, without realized capital gains and losses (display only); 585.1M average diluted shares in the quarter vs 633.9M a year earlier; book value per share $37.45 vs $35.08
+  FY07 outlook: Property-Liability combined ratio of 84.0-86.0% (release of 2007-12-18; a ratio without catastrophes and reserve reestimates, no EPS, so no field); no revenue, EPS or margin guide in numbers in any filing for FY07; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2007E EPS check:  $36.840B × 20.1% pre-tax × (1−30.4%) ÷ 0.585B  =  $8.78  (FY2007E: no EPS guide in any filing, FY06's $7.84 stands)
+  FY2009E BEAR check: $36.840B × 20.1% ÷ 0.544B  =  $9.44  (scenario $2.34)
+  FY2009E BULL check: $39.910B × 20.5% ÷ 0.544B  =  $10.43  (scenario $9.34)
+  Every 1pp of pre-tax margin ≈ $0.438 EPS ≈ $4.55/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and contract charges          -2.0%     ≥1.0%     ≥4.0%    ≥11.0%     +0.3%  ⚠ BEAR  █░░░
+  Property-Liability combined ratio   +2000.0bp  ≤940.0bp  ≤-120.0bp  ≤-1880.0bp  +690.0bp  ◦ BASE  ██░░
+  Net investment income growth           -3.0%     ≥1.0%     ≥5.0%    ≥13.0%     +3.2%  ◦ BASE  ██░░
+  Book value per share growth           -15.0%    ≥-2.0%    ≥11.0%    ≥21.0%     +6.8%  ◦ BASE  ██░░
+  Pre-tax margin change               -1590.0bp  ≥-760.0bp   ≥70.0bp  ≥1420.0bp  -337.8bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   1.48 / 4.00  (back-solved from $48.46 + 15% hurdle)
+  SCA adjustment:    +0.22  ·  EPP-distance adj +0.20  →  Adj composite 2.22  →  Gap +0.74  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY06 total revenues +1.2%, premiums and contract charges +0.8%, Property-Liability combined ratio 83.6%; Q3 combined ratio 91.0% (+690bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.2x FY07E vs a 10.4x 10-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2007 revenue growth (no Q4 2007 guide) +2.9% vs a 4.2% 9-yr median  (-0.13 × 20%  =  -0.026)
+    +  Book value $37.45 a share (+6.8% YoY) at the end of Q3 2007 (FY06 $34.84), dividend $1.52 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and contract charges          +0.3%     -2.0%   -2.3%  Premiums shrink as policies in force …
+  Property-Liability combined ratio   +690.0bp  +2000.0bp  +1310.0bp  Losses and expenses take more of prem…
+  Net investment income growth           +3.2%     -3.0%   -6.2%  Yields and invested assets fall
+  Book value per share growth            +6.8%    -15.0%  -21.8%  Investment marks and losses erode cap…
+  Pre-tax margin change               -337.8bp  -1590.0bp  -1252.2bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$45.69  (model)  /  $16.61 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from +6.5% (Q2 2007) to +2.9% YoY (Q3 2007), -4.9% on the quarter before;
+  the bear case needs the combined ratio (+690.0bp YoY now) rising further
+  and book value (+6.8% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment losses show up in book value and, once realized, in revenues.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.84  (FY2007E: no EPS guide in any filing, FY06's $7.84 stands)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 1998 9.5x, 1999 7.0x, 2000 6.0x, 2001 19.3x, 2002 15.3x, 2003 8.0x, 2004 8.9x, 2005 18.8x, 2006 6.4x, 2007 6.3x, 2008 6.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $62.72/share
+  Current $48.46 vs Updated EPP $62.72:  -23%  ✓ BELOW panic floor — deep-value zone
+  Bear $16.61 vs Updated EPP $62.72:  -74%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and contract charges                  1.0       +0.7   BASE floor (vs +0 now)
+  Property-Liability combined ratio            940.0     +250.0   BASE floor (vs +690 now)
+  Net investment income growth                   1.0       -2.2   BASE floor (vs +3 now)
+  Book value per share growth                   -2.0       -8.8   BASE floor (vs +7 now)
+  Pre-tax margin change                       -760.0     -422.2   BASE floor (vs -338 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.84 × (1+4.5%)² = $8.55
+  At 10x P/E (conservative):  $85.55/share
+  + Cumul. dividends (2yr):  +$3.13/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $85.55  (▲37.09 from $48.46)
+  Conservative total return:  +83% over 2yr  = +41%/yr
+
+  At 6.2x the multiple is already near its 10x median, so the conservative
+  case is a growth question: breakeven at 10x needs FY2009E EPS of $4.53,
+  i.e. -24.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $47.69  –  $64.16  (at 5th pct of range)
+  Annual dividend:      $1.52/share  (yield 3.1%)
+  Realized vol:         22% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.87
+  1-sigma range (1yr):  $37.94  –  $58.98  ($48.46 ± 22%)
+  2-sigma range (1yr):  $27.43  –  $69.49
+  ────────────────────────────────────────────────────────────
+  Bear $16.61 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +0% off its January
+  low (52 weeks) while revenue went from +6.5% (Q2 2007) to +2.9% YoY (Q3 2007), -4.9% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.34    7.1x  $  16.61    29.4%     54.7%   -25.3pp  EPS -45.4%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct
+  BASE        8.89   10.4x  $  92.46    52.7%     33.8%   +18.9pp  EPS +6.5%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        9.34   18.2x  $ 169.99    15.1%      9.7%    +5.4pp  EPS +9.2%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      18.75   21.3x  $ 399.38     2.9%      1.8%    +1.0pp  EPS +54.6%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $90.61  /  Market EV: $64.05  /  Current: $48.46
+  Conservative EV (2yr, ④): $85.55 + $3.13 divs = $88.68 total value
+  Downside (→ Bear $16.61): 65.7%   Upside (→ Bull $169.99): 250.8%   Ratio B 0.26x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $48.46 the market needs $64.09 in two years —
+  at or below the BASE case. That is a market composite of 1.48 against a model
+  read of 2.22: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.26x     -23%    +0.74  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.20x     -23%    +1.22  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.67x     -23%    +0.48  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.25x     -23%    +0.76  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.28x     -23%    +0.72  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.26x     -23%    +1.04  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.26x     -44%    +0.74  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.26x     -23%    +0.80  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2007 earnings (late January) — revenue against the Q3 2007 revenue growth (no Q4 2007 guide): +2.9% YoY
+  (2) Underwriting — the combined ratio was 91.0% in Q3 2007 (+690.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY07 outlook — 'Allstate expects its 2007 Property-Liability combined ratio for total year 2007, excluding the effect of catastrophes and prior year reserve re-estimates*, to be at the high end of the previously affirmed outlook of 84.0 to 86.0' (release of 2007-12-18); no figure per share
+  (4) Book value — $37.45 a share at the end of Q3 2007 (+6.8% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 6x — dividend $1.52 a year, $0.38 a quarter (Q1 2007 release: 'Cash dividends declared per share | 0.38 | 0.35'); book value $37.45 a share at the end of Q3 2007; 'As of September 30, 2007, $820 million remained under the current $4.00 billion repurchase program' (Q3 2007 release)
+  ◉ BUY  |  EPP floor $62.72  |  ADD below ~$78.59  |  TRIM above $169.99
+════════════════════════════════════════════════════════════════════════
+
