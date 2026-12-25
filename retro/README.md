@@ -121806,6 +121806,8 @@ For the next range (2018-2021): start with the Q4 FY17 release (8-K accepted 201
 are still on the basis with PayPal and FY2011, FY2014 and FY2016 are out. The builder refuses, until an encoding is decided: a theme after ENERGY_TRANSITION, a dividend, a second distribution or Yahoo factor, events, a name change, and a year without an EPS range after an excluded one.
 Append with a fourth generator that checks this sheet's hash.
 
+The hindsight results are in `staging/retrospective/EBAY/FINDINGS.md`: hypotheses, never inputs.
+
 <!-- end of EBAY -->
 
 ## BIIB (Biogen Idec Inc., later Biogen Inc.): the hundred-and-ninety-second ticker, in staging, 2008-2013
