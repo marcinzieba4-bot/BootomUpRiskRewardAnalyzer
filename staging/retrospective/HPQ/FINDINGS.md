@@ -1,0 +1,42 @@
+# HPQ 2008-2009: findings (HINDSIGHT — hypotheses, never inputs)
+
+Computed on 2026-12-25 from `outcome.json`, after all 105 models were built, validated (`retro_tool run`, controls, leak, forward-reference
+and self-text scans) and firewalled at 18 cutoffs, and after the README section was committed. Every three-year window has closed. Nothing here
+may feed back into the HPQ fact sheet, builder, engine or any other ticker (CLAUDE.md, "Tickers are separate"). Tables:
+`python3 retro/generators/hpq/findings_tables.py`. Rows name the latest print; excess is against SPY, in points.
+
+| dates | n | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | median 3y total return | median 3y excess | call_check hit | landings |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| all (CHEAP, BUY) | 105 | +9.5 | -25.4 | +7.7 | 33 | 11 | +4.8 | -26.6 | -78.2 | 44 | BEAR 84, BASE 21 |
+| Q4 FY07 print | 7 | +18.0 | +29.7 | +15.2 | 7 | 0 | -6.2 | +8.1 | +7.4 | 7 | BEAR 3, BASE 4 |
+| Q1 FY08 | 13 | +8.9 | +22.9 | +12.9 | 13 | 0 | -4.8 | -9.2 | -13.4 | 13 | BEAR 2, BASE 11 |
+| Q2 FY08 | 13 | +14.8 | +16.3 | +4.4 | 13 | 0 | +6.9 | -19.3 | -24.0 | 13 | BEAR 13 |
+| Q3 FY08 | 14 | +13.8 | -10.6 | +2.9 | 0 | 2 | +15.8 | -38.5 | -55.7 | 2 | BEAR 14 |
+| Q4 FY08 | 12 | +13.9 | -25.5 | +27.4 | 0 | 4 | +30.8 | -20.8 | -77.1 | 4 | BEAR 12 |
+| Q1 FY09 | 13 | +15.6 | -38.4 | +21.9 | 0 | 5 | +30.7 | -28.0 | -98.9 | 5 | BEAR 12, BASE 1 |
+| Q2 FY09 | 13 | +0.8 | -48.4 | -5.4 | 0 | 0 | +10.6 | -45.4 | -98.0 | 0 | BEAR 8, BASE 5 |
+| Q3 FY09 | 14 | -23.2 | -64.0 | -44.6 | 0 | 0 | -18.1 | -64.5 | -106.5 | 0 | BEAR 14 |
+| Q4 FY09 | 6 | -30.2 | -61.8 | -48.0 | 0 | 0 | -30.4 | -70.7 | -104.7 | 0 | BEAR 6 |
+| price under the floor | 59 | +14.5 | -24.7 | +15.9 | 15 | 11 | +22.8 | -22.9 | -76.0 | 26 | BEAR 51, BASE 8 |
+| price above the floor | 46 | -4.8 | -46.8 | -17.6 | 18 | 0 | -9.0 | -52.5 | -98.8 | 18 | BEAR 33, BASE 13 |
+| fragile: a three-year window would leave CHEAP | 10 | -26.4 | -64.7 | -45.2 | 0 | 0 | -23.6 | -68.2 | -107.5 | 0 | BEAR 10 |
+
+2y total return, lowest and highest: 2009-09-25 -51.0% 2009-03-06 +60.3%
+
+What the tables suggest (to test on other tickers and periods, never rules for this archive):
+
+- **One call on every date, and it mostly failed at two years.** All 105 dates are CHEAP and BUY. 33 beat SPY over two years, 11 cleared the 15%/yr hurdle, and the median excess
+  is -25.4pp on a median total return of +7.7%. Neither class nor tier varies, so the series cannot rank dates.
+- **The entry quarter made the difference.** The 33 dates to August 2008 all beat SPY over two years, on small gains (medians of +4% to +15%). No later date did.
+- **The best absolute returns came at the low and still lagged.** Dates on the Q4 FY08 and Q1 FY09 prints returned a median of +27% and +22% over two years, behind a stronger recovery in SPY. 9 of the
+  11 dates that cleared the hurdle are among them.
+- **From August 2009 the call failed outright.** The 20 dates on the last two prints lost a median 45% to 48% over two years. Their multiples were among the highest of the range (13.5-16.2x), all above the
+  panic floor, and still read as CHEAP against a median of 16-17x.
+- **The dates whose class was fragile did badly, but so did their neighbours.** The 10 dates that a three-year P/E window moves to FAIR all lagged SPY. So did every other date after August 2008, so this range
+  does not separate the warning from the period.
+- **A price under the panic floor marked better entries in absolute terms:** a median +15.9% over two years on 59 dates, against -17.6% on the 46 above it. Neither group beat SPY at the median.
+- **The guide-based EPS did not warn.** Current-year EPS stood at $3.09-3.70 while the shares went on to halve. The variants without guides change no class either.
+- **Two-year landings are BEAR on 84 dates and BASE on 21,** never BULL or XBULL. Those scenarios grow EPS at 25-81%/yr, rates measured from FY2003 and FY2005, two years with heavy charges.
+- **Three years were worse than two:** a median of -26.6%, 78pp behind SPY.
+
+The sample is one company over 24 months with overlapping windows, so the 105 rows are a handful of independent observations.
