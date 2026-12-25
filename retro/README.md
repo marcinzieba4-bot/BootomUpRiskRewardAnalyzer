@@ -116193,7 +116193,8 @@ stays within 3% of that quarter's own release (adjustments and disposals), and t
 25,250 pairs, all read: two closing prices ($12.03, $11.75) that equal a later quarter's margin figure. `forward_refs`: 0 in 59 facts. `selftext`: 6 misses, all read: the words "The FY" and one tax amount the sheet derives and says so. No year after
 AS_OF appears in a model or report. Models of each vintage were read by eye.
 
-<!-- firewall -->
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). At all 16 cutoffs above 0 files changed and 0 models hold planted text: 0, 2, 7, 14, 27, 38, 39, 40, 40, 55, 59, 61, 67, 80, 93 and 105
+models before each. Positive controls: a print planted on 2008-06-03 reaches 2008-06-06 and not 2008-05-30, and the same print citing a source dated after AS_OF is refused.
 
 **Regression.** The shared files gain only GE's entries; no shared code changes.
 
