@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ALL  ·  The Allstate Corporation  ·  $56.11  ·  RETROSPECTIVE as of 2014-04-25
+  Signal: ◎ ACCUMULATE   Ratio B: 1.01x   Adj gap: +0.27  [MODESTLY UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2014-04-25; latest print Q4 2013 (2014-02-06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Property-Liability            $ 30.37  $30.37  $30.48    +0.00    +0.11
+    +3.9% total revenues in FY13
+  Allstate Financial            $  5.11  $ 5.11  $ 5.13    +0.00    +0.02
+    +1.8% total revenues in FY13
+  Corporate and Other           $  0.03  $ 0.03  $ 0.03    +0.00    +0.00
+    -26.2% total revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 35.51  $35.51  $35.64    +0.00    +0.13
+  FY2014E = FY13 $34.507B × (1 + 2.9%: the Q4 2013 revenue growth (no Q1 2014 guide), YoY, applied to the year (no FY14 revenue guide)); split pro rata to FY13 total revenues by segment (FY13 growth)
+  Q4 2013 (2014-02-06): total revenues $8.792B +2.9% YoY (+3.9% QoQ); premiums and contract charges +4.3% (property-liability written +4.7%); net investment income -0.7%;
+  combined ratio 88.7% (-1300.0bp); pre-tax margin 14.14% (+777.3bp); book value per share +6.9%; EPS $1.76 vs $0.81
+  Revenue: total revenues $8,792M vs $8,547M a year earlier (+2.9%), realized capital gains (losses) of $142M vs $204M in; insurance premiums and contract charges $7,624M (+4.3%), of which property-liability premiums earned $7,014M vs $6,744M; property-liability premiums written $6,950M (+4.7%), net investment income $1,026M (-0.7%); Property-Liability combined ratio 88.7% vs 101.7%, of which catastrophes +1.7 vs +15.7 points ($117M vs $1,061M pre-tax) and prior year reserve reestimates -0.9 vs -2.3 points; quarter EPS $1.76 vs $0.81 (diluted); operating income per diluted share $1.70 vs $0.59, without realized capital gains and losses (display only); 459.6M average diluted shares in the quarter vs 487.0M a year earlier; book value per share $45.31 vs $42.39; 'Net income for the year includes a number of previously announced unusual after-tax items, including an estimated $521 million loss on the pending disposition of LBL; a $319 million loss on extinguishment of debt; $150 million in settlement charges and a $118 million curtailment gain arising from changes in other postretirement benefit offerings.' (LBL is Lincoln Benefit Life)
+  FY14 outlook: Property-Liability combined ratio of 87.0-89.0% (Q4 2013 release; a ratio without catastrophes, reserve reestimates, business combination expenses and the amortization of purchased intangible assets, no EPS, so no field); no revenue, EPS or margin guide in numbers in any filing for FY14; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2014E EPS check:  $35.510B × 9.8% pre-tax × (1−32.9%) ÷ 0.460B  =  $5.10  (FY2014E: no EPS guide in any filing, FY13's $4.81 stands)
+  FY2016E BEAR check: $35.510B × 9.8% ÷ 0.419B  =  $5.60  (scenario $1.47)
+  FY2016E BULL check: $35.640B × 10.2% ÷ 0.419B  =  $5.85  (scenario $5.55)
+  Every 1pp of pre-tax margin ≈ $0.519 EPS ≈ $5.60/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and contract charges          -2.0%     ≥1.0%     ≥4.0%    ≥11.0%     +4.3%  ▲ BULL  ███░
+  Property-Liability combined ratio   +2000.0bp  ≤940.0bp  ≤-120.0bp  ≤-1880.0bp  -1300.0bp  ▲ BULL  ███░
+  Net investment income growth           -3.0%     ≥1.0%     ≥5.0%    ≥13.0%     -0.7%  ⚠ BEAR  █░░░
+  Book value per share growth           -15.0%    ≥-2.0%    ≥11.0%    ≥21.0%     +6.9%  ◦ BASE  ██░░
+  Pre-tax margin change               -1590.0bp  ≥-760.0bp   ≥70.0bp  ≥1420.0bp  +777.3bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   2.13 / 4.00  (back-solved from $56.11 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.40  →  Gap +0.27  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 total revenues +3.6%, premiums and contract charges +3.4%, Property-Liability combined ratio 92.0%; Q4 combined ratio 88.7% (-1300bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 11.7x FY14E vs a 10.8x 10-yr ex-FY08 median (56th percentile of its own range)  (-0.10 × 25%  =  -0.025)
+    +  Growth vs own history: Q4 2013 revenue growth (no Q1 2014 guide) +2.9% vs a 2.7% 9-yr median  (+0.02 × 20%  =  +0.004)
+    +  Book value $45.31 a share (+6.9% YoY) at the end of Q4 2013 (FY13 $45.31), dividend $1.12 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and contract charges          +4.3%     -2.0%   -6.3%  Premiums shrink as policies in force …
+  Property-Liability combined ratio   -1300.0bp  +2000.0bp  +3300.0bp  Losses and expenses take more of prem…
+  Net investment income growth           -0.7%     -3.0%   -2.3%  Yields and invested assets fall
+  Book value per share growth            +6.9%    -15.0%  -21.9%  Investment marks and losses erode cap…
+  Pre-tax margin change               +777.3bp  -1590.0bp  -2367.3bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$29.44  (model)  /  $10.29 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: revenue went from +4.1% (Q3 2013) to +2.9% YoY (Q4 2013), +3.9% on the quarter before;
+  the bear case needs the combined ratio (-1300.0bp YoY now) rising further
+  and book value (+6.9% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment losses show up in book value and, once realized, in revenues.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.81  (FY2014E: no EPS guide in any filing, FY13's $4.81 stands)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2004 9.0x, 2005 18.7x, 2006 6.4x, 2007 6.4x, 2009 8.6x, 2010 16.2x, 2011 15.1x, 2012 5.9x, 2013 8.6x, 2014 10.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $38.48/share
+  Current $56.11 vs Updated EPP $38.48:  +46%  ⚠ far above floor — large drawdown room
+  Bear $10.29 vs Updated EPP $38.48:  -73%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and contract charges                  1.0       -3.3   BASE floor (vs +4 now)
+  Property-Liability combined ratio            940.0    +2240.0   BASE floor (vs -1300 now)
+  Net investment income growth                   1.0       +1.7   BASE floor (vs -1 now)
+  Book value per share growth                   -2.0       -8.9   BASE floor (vs +7 now)
+  Pre-tax margin change                       -760.0    -1537.3   BASE floor (vs +777 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.81 × (1+5.4%)² = $5.35
+  At 10x P/E (conservative):  $53.46/share
+  + Cumul. dividends (2yr):  +$2.31/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $53.46  (▼2.65 from $56.11)
+  Conservative total return:  -1% over 2yr  = -0%/yr
+
+  5.4% EPS growth is what is left once the premium multiple (11.7x)
+  mean-reverts to 10x. Breakeven at 10x needs FY2016E EPS of $5.38,
+  i.e. 5.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $45.60  –  $57.28  (at 90th pct of range)
+  Annual dividend:      $1.12/share  (yield 2.0%)
+  Realized vol:         16% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.01
+  1-sigma range (1yr):  $46.96  –  $65.26  ($56.11 ± 16%)
+  2-sigma range (1yr):  $37.82  –  $74.40
+  ────────────────────────────────────────────────────────────
+  Bear $10.29 requires:  ~5.0σ price move  (unusual — requires fundamental break)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +22% off its June
+  low (52 weeks) while revenue went from +4.1% (Q3 2013) to +2.9% YoY (Q4 2013), +3.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.47    7.0x  $  10.29    11.1%     15.8%    -4.7pp  EPS -44.7%/yr (worst year FY04-FY13 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        5.55   10.8x  $  59.94    38.8%     55.2%   -16.4pp  EPS +7.4%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median
+  BULL        5.55   18.3x  $ 101.56    42.1%     24.4%   +17.8pp  EPS +7.4%/yr (FY04-FY13 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.42   20.7x  $ 319.19     8.0%      4.6%    +3.4pp  EPS +79.1%/yr (best 2-yr run FY04-FY13 ex-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $92.61  /  Market EV: $74.18  /  Current: $56.11
+  Conservative EV (2yr, ④): $53.46 + $2.31 divs = $55.77 total value
+  Downside (→ Bear $10.29): 81.7%   Upside (→ Bull $101.56): 81.0%   Ratio B 1.01x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $56.11 the market needs $74.21 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.13 against a model
+  read of 2.40: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.01x     +46%    +0.27  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.75x     +46%    +0.73  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)    12.04x     +46%    -0.17  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.94x     +46%    +0.31  MODESTLY UNDERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.09x     +46%    +0.23  MODESTLY UNDERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             1.01x     +46%    +0.57  UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.01x      +6%    +0.37  MODESTLY UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.01x     +46%    +0.38  MODESTLY UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2014 earnings (early May) — revenue against the Q4 2013 revenue growth (no Q1 2014 guide): +2.9% YoY
+  (2) Underwriting — the combined ratio was 88.7% in Q4 2013 (-1300.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY14 outlook — 'Our 2014 full-year outlook is an underlying combined ratio in the range of 87 to 89, reflecting continued growth across our brands, stable auto margins and the sustainability of homeowners margin improvement' (Q4 2013 release); no figure per share
+  (4) Book value — $45.31 a share at the end of Q4 2013 (+6.9% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 12x — dividend $1.12 a year, $0.28 a quarter ('On February 19, 2014, we declared a common shareholder dividend of $0.28 to be payable on April 1, 2014.' FY2013 10-K); book value $45.31 a share at the end of Q4 2013; 'In February 2014, a new $2.5 billion common share repurchase program was authorized and is expected to be completed by August 2015' (FY2013 10-K); 'has completed the sale of Lincoln Benefit Life Company to Resolution Life Holdings, Inc' (release of 2014-04-01); 'given improved financial market conditions and the success of Allstate’s efforts to maintain strong capital and liquidity positions, we have elected not to participate' (release of 2009-05-19); '2013 included previously announced settlement charges of $103 million, after-tax, related to the level of lump sum pension benefit payments made to retiring employees (“settlement charges”) in the quarter' (Q4 2013 release)
+  ◎ ACCUMULATE  |  EPP floor $38.48  |  ADD below ~$50.95  |  TRIM above $101.56
+════════════════════════════════════════════════════════════════════════
+

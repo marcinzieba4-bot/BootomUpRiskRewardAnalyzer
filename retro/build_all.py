@@ -21,8 +21,8 @@ or scored):
   - forward revenue growth: no guide, so the latest quarter's revenue growth stands in (the UNP rule); no margin guide, no step;
   - diluted shares: each year from the latest filing that reports it (the filings restate the years before the 1998 split);
   - dividend: four times the latest quarterly rate, each from the first filing that states it.
-The kind is CYCLICAL where the vintage 10-K calls the property and casualty market cyclical (label only). OFFSHORE, the only theme live
-until 2012-10-29, is scoped to IT services, and CLOUD is read on the 10-K's own words ('theme_reads'); the builder refuses events, name and listing changes, distributions, splits and any later live theme
+The kind is CYCLICAL where the vintage 10-K calls the property and casualty market cyclical, else DURABLE (label only). OFFSHORE, the only theme live
+until 2012-10-29, is scoped to IT services, and every later live theme is read on the 10-K's own words ('theme_reads'); the builder refuses events, name and listing changes, distributions, splits and any live theme
 without a reading ('theme_reads') until their encoding is decided. Repurchases, deals, the Treasury program and announced charges ('capital') are text only.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with a results release, where it is the
@@ -32,6 +32,7 @@ Usage
   python3 retro/build_all.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_all.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_all.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_all.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ALL/<AS_OF>
 """
 import argparse

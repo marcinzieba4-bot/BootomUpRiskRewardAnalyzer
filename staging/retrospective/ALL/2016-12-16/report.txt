@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ALL  ·  The Allstate Corporation  ·  $74.11  ·  RETROSPECTIVE as of 2016-12-16
+  Signal: ✕ AVOID   Ratio B: 2.19x   Adj gap: -0.65  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2016-12-16; latest print Q3 2016 (2016-11-03)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenue, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2016E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Property-Liability            $ 31.97  $31.97  $31.94    +0.00    -0.03
+    +1.7% total revenues in FY15
+  Allstate Financial            $  4.40  $ 4.40  $ 4.40    +0.00    +0.00
+    -2.8% total revenues in FY15
+  Corporate and Other           $  0.04  $ 0.04  $ 0.04    +0.00    +0.00
+    +25.0% total revenues in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 36.41  $36.41  $36.38    +0.00    -0.03
+  FY2016E = FY15 $35.653B × (1 + 2.1%: the Q3 2016 revenue growth (no Q4 2016 guide), YoY, applied to the year (no FY16 revenue guide)); split pro rata to FY15 total revenues by segment (FY15 growth)
+  Q3 2016 (2016-11-03): total revenues $9.221B +2.1% YoY (+0.6% QoQ); premiums and contract charges +3.1% (property-liability written +2.1%); net investment income -7.3%;
+  combined ratio 95.5% (+190.0bp); pre-tax margin 8.30% (-228.2bp); book value per share +8.3%; EPS $1.31 vs $1.54
+  Revenue: total revenues $9,221M vs $9,028M a year earlier (+2.1%), realized capital gains (losses) of $33M vs $33M in; insurance premiums and contract charges $8,440M (+3.1%), of which property-liability premiums earned $7,869M vs $7,650M; property-liability premiums written $8,311M (+2.1%), net investment income $748M (-7.3%); Property-Liability combined ratio 95.5% vs 93.6%, of which catastrophes +6.1 vs +3.5 points ($481M vs $270M pre-tax) and prior year reserve reestimates +1.3 vs +0.6 points; quarter EPS $1.31 vs $1.54 (diluted); operating income per diluted share $1.26 vs $1.52, without realized capital gains and losses (display only); 375.9M average diluted shares in the quarter vs 402.1M a year earlier; book value per share $51.48 vs $47.54
+  FY16 outlook: Property-Liability combined ratio of 88.0-90.0% (Q3 2016 release; a ratio without catastrophes, reserve reestimates and the amortization of purchased intangible assets, no EPS, so no field); no revenue, EPS or margin guide in numbers in any filing for FY16; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2016E EPS check:  $36.410B × 9.2% pre-tax × (1−33.9%) ÷ 0.376B  =  $5.90  (FY2016E: no EPS guide in any filing, FY15's $5.05 stands)
+  FY2018E BEAR check: $36.410B × 9.2% ÷ 0.338B  =  $6.55  (scenario $3.28)
+  FY2018E BULL check: $36.380B × 9.6% ÷ 0.338B  =  $6.83  (scenario $5.80)
+  Every 1pp of pre-tax margin ≈ $0.641 EPS ≈ $7.95/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and contract charges          -2.0%     ≥1.0%     ≥4.0%    ≥11.0%     +3.1%  ◦ BASE  ██░░
+  Property-Liability combined ratio   +2000.0bp  ≤940.0bp  ≤-120.0bp  ≤-1880.0bp  +190.0bp  ◦ BASE  ██░░
+  Net investment income growth           -3.0%     ≥1.0%     ≥5.0%    ≥13.0%     -7.3%  ⚠ BEAR  █░░░
+  Book value per share growth           -15.0%    ≥-2.0%    ≥11.0%    ≥21.0%     +8.3%  ◦ BASE  ██░░
+  Pre-tax margin change               -1590.0bp  ≥-760.0bp   ≥70.0bp  ≥1420.0bp  -228.2bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   2.44 / 4.00  (back-solved from $74.11 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj -0.10  →  Adj composite 1.79  →  Gap -0.65  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 total revenues +1.2%, premiums and contract charges +4.4%, Property-Liability combined ratio 94.9%; Q3 combined ratio 95.5% (+190bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 14.7x FY16E vs a 12.4x 10-yr ex-FY08 median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    ·  Growth vs own history: Q3 2016 revenue growth (no Q4 2016 guide) +2.1% vs a 2.1% 9-yr median  (-0.00 × 20%  =  -0.000)
+    +  Book value $51.48 a share (+8.3% YoY) at the end of Q3 2016 (FY15 $47.34), dividend $1.32 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and contract charges          +3.1%     -2.0%   -5.1%  Premiums shrink as policies in force …
+  Property-Liability combined ratio   +190.0bp  +2000.0bp  +1810.0bp  Losses and expenses take more of prem…
+  Net investment income growth           -7.3%     -3.0%   +4.3%  Yields and invested assets fall
+  Book value per share growth            +8.3%    -15.0%  -23.3%  Investment marks and losses erode cap…
+  Pre-tax margin change               -228.2bp  -1590.0bp  -1361.8bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$41.59  (model)  /  $24.27 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: revenue went from +2.0% (Q2 2016) to +2.1% YoY (Q3 2016), +0.6% on the quarter before;
+  the bear case needs the combined ratio (+190.0bp YoY now) rising further
+  and book value (+8.3% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment losses show up in book value and, once realized, in revenues.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.05  (FY2016E: no EPS guide in any filing, FY15's $5.05 stands)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2006 8.3x, 2007 6.4x, 2009 8.6x, 2010 16.2x, 2011 15.1x, 2012 5.9x, 2013 8.6x, 2014 7.9x, 2015 11.3x, 2016 11.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $40.40/share
+  Current $74.11 vs Updated EPP $40.40:  +83%  ⚠ far above floor — large drawdown room
+  Bear $24.27 vs Updated EPP $40.40:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and contract charges                  1.0       -2.1   BASE floor (vs +3 now)
+  Property-Liability combined ratio            940.0     +750.0   BASE floor (vs +190 now)
+  Net investment income growth                   1.0       +8.3   BASE floor (vs -7 now)
+  Book value per share growth                   -2.0      -10.3   BASE floor (vs +8 now)
+  Pre-tax margin change                       -760.0     -531.8   BASE floor (vs -228 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.05 × (1+5.2%)² = $5.59
+  At 12x P/E (conservative):  $67.08/share
+  + Cumul. dividends (2yr):  +$2.72/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $67.08  (▼7.03 from $74.11)
+  Conservative total return:  -6% over 2yr  = -3%/yr
+
+  5.2% EPS growth is what is left once the premium multiple (14.7x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2018E EPS of $5.95,
+  i.e. 8.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $56.03  –  $74.16  (at 100th pct of range)
+  Annual dividend:      $1.32/share  (yield 1.8%)
+  Realized vol:         15% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.67
+  1-sigma range (1yr):  $63.14  –  $85.08  ($74.11 ± 15%)
+  2-sigma range (1yr):  $52.17  –  $96.05
+  ────────────────────────────────────────────────────────────
+  Bear $24.27 requires:  ~4.5σ price move  (unusual — requires fundamental break)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +28% off its January
+  low (52 weeks) while revenue went from +2.0% (Q2 2016) to +2.1% YoY (Q3 2016), +0.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.28    7.4x  $  24.27    26.1%     10.4%   +15.7pp  EPS -19.5%/yr (worst year FY06-FY15 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        5.80   12.4x  $  71.92    55.2%     36.2%   +19.0pp  EPS +7.2%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median
+  BULL        5.80   16.7x  $  96.86    15.8%     44.9%   -29.1pp  EPS +7.2%/yr (FY06-FY15 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      16.19   18.9x  $ 305.99     3.0%      8.5%    -5.5pp  EPS +79.1%/yr (best 2-yr run FY06-FY15 ex-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $70.43  /  Market EV: $98.06  /  Current: $74.11
+  Conservative EV (2yr, ④): $67.08 + $2.72 divs = $69.80 total value
+  Downside (→ Bear $24.27): 67.3%   Upside (→ Bull $96.86): 30.7%   Ratio B 2.19x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $74.11 the market needs $98.01 in two years —
+  above the BULL case. That is a market composite of 2.44 against a model
+  read of 1.79: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.19x     +83%    -0.65  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.26x     +83%    -0.25  MODESTLY OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +83%    -1.06  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.91x     +83%    -0.60  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.54x     +83%    -0.70  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.19x     +83%    -0.35  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.19x     +33%    -0.55  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.19x     +83%    -0.50  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2016 earnings (early February) — revenue against the Q3 2016 revenue growth (no Q4 2016 guide): +2.1% YoY
+  (2) Underwriting — the combined ratio was 95.5% in Q3 2016 (+190.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY16 outlook — 'The property-liability underlying combined ratio of 88.0 for the first three quarters was at the favorable end of our annual outlook range of 88 - 90' (Q3 2016 release); no figure per share
+  (4) Book value — $51.48 a share at the end of Q3 2016 (+8.3% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 15x — dividend $1.32 a year, $0.33 a quarter ('On February 12, 2016, we declared a common shareholder dividend of $0.33 payable on April 1, 2016.' FY2015 10-K); book value $51.48 a share at the end of Q3 2016; 'As of September 30, 2016, there was $938 million remaining on the $1.5 billion authorization, which is expected to be completed by November 2017' (Q3 2016 release); 'has agreed to acquire SquareTrade, a rapidly growing consumer protection plan provider that distributes through many of America’s major retailers. The privately held company will be purchased for approximately $1.4 billion' (release of 2016-11-28); 'given improved financial market conditions and the success of Allstate’s efforts to maintain strong capital and liquidity positions, we have elected not to participate' (release of 2009-05-19); '2013 included previously announced settlement charges of $103 million, after-tax, related to the level of lump sum pension benefit payments made to retiring employees (“settlement charges”) in the quarter' (Q4 2013 release)
+  ✕ AVOID  |  EPP floor $40.40  |  ADD below ~$61.13  |  TRIM above $96.86
+════════════════════════════════════════════════════════════════════════
+
