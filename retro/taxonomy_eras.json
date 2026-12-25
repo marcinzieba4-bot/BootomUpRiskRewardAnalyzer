@@ -9480,6 +9480,54 @@
     "note": "Sanofi and Regeneron's alirocumab (SNW 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 256 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
    },
    {
+    "term": "TATEX",
+    "first_seen": "2012-07-16",
+    "approx": true,
+    "note": "the French business-to-business express company (FDX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 15 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Supaswift",
+    "first_seen": "2013-07-15",
+    "approx": true,
+    "note": "the southern African service provider's business (FDX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 11 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "FedEx One Rate",
+    "first_seen": "2014-07-14",
+    "approx": true,
+    "note": "FedEx's flat-rate shipping option (FDX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 4 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "Bongo International",
+    "first_seen": "2014-12-18",
+    "approx": true,
+    "note": "the cross-border e-commerce company (FDX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 27 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "FedEx OnSite",
+    "first_seen": "2017-07-17",
+    "approx": true,
+    "note": "FedEx's retail pickup network (FDX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 14 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "FedEx SameDay Bot",
+    "first_seen": "2019-07-16",
+    "approx": true,
+    "note": "FedEx's delivery robot (FDX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 6 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "ShopRunner",
+    "first_seen": "2020-12-17",
+    "approx": true,
+    "note": "the e-commerce platform (FDX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 33 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "FedEx Dataworks",
+    "first_seen": "2021-03-18",
+    "approx": true,
+    "note": "FedEx's data organization (FDX 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1048911 (from 2001; 77 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder or template of any ticker contains it"
+   },
+   {
     "term": "KEVZARA",
     "first_seen": "2017-02-01",
     "approx": true,
