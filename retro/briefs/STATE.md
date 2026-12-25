@@ -23,6 +23,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | USB | 2010-2013 | session_01XUZFMj7MtNosBqerWUkPS9 | 12-25 13:18 | running |
 | MDT | 2010-2013 | session_01XUZFMkyJ2JWk1f53ckrt11 | 12-25 13:18 | running |
 | HPQ | 2010-2013 | session_01XUZFMiL4MJ4Boz2AY8Eoat | 12-25 13:21 | running |
+| DIS | 2010-2013 | session_01XUZFMmDMMe8ZEFuh8o8ikq | 12-25 13:21 | running |
 
 ## Decisions given to sessions
 
