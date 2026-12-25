@@ -185,3 +185,75 @@ $1.26) returned +70.6%.
 ## Not concluded
 
 One stock, 208 overlapping windows and about three price swings ($6 to $1.3, to $5, to $1), which followed news that no input of the model reads. The split at $3 was seen after the fact, so it is not a rule.
+
+# FNMA 2018-2021: hindsight findings
+
+**HINDSIGHT,** under the same rule as above: hypotheses, never inputs. The models, README part and firewall result of this range were committed and pushed before any of its outcomes was computed.
+Tables: `python3 retro/generators/fnma/findings_tables.py 2018,2019,2020,2021`. Every date has its full three years.
+
+**The classes were the wrong way round.** None of 73 CHEAP dates cleared 15% a year over two years (median -66.7%); 38 of 73 RICH dates did (median +34.5%). The tiers say the same: 0 of 102 BUY dates cleared it, and 41 of 60 AVOID dates did.
+The median two-year return over all dates was -49.5%.
+
+## Returns by stage
+
+**One year**
+
+| Dates | Number | Median return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| FY2016's $0.01, FY2017 not yet known (2018-01-01 to 2018-02-13) | 6 | +18.8% | -44.6% to +43.3% | 3 | 4 |
+| FY2016's $0.01, FY2017 loss known (2018-02-14 to 2019-02-13) | 52 | +94.0% | +10.4% to +206.2% | 51 | 51 |
+| FY2018's $0.57 (2019-02-14 to 2020-02-12) | 52 | -30.0% | -50.0% to +33.6% | 2 | 2 |
+| FY2019's $0.03, to the FY2020 10-K (2020-02-13 to 2021-02-11) | 52 | -46.5% | -66.3% to +47.5% | 9 | 0 |
+| FY2019's $0.03, after it (2021-02-12 to 2021-12-31) | 47 | -56.4% | -76.5% to -33.3% | 0 | 0 |
+| all RICH (2018-01-01 to 2021-12-31) | 73 | +68.7% | -68.7% to +173.3% | 50 | 51 |
+| all FAIR (2018-01-01 to 2021-12-31) | 63 | -30.2% | -76.5% to +206.2% | 6 | 6 |
+| all CHEAP (2018-01-01 to 2021-12-31) | 73 | -51.1% | -69.8% to +47.5% | 9 | 0 |
+| all (2018-01-01 to 2021-12-31) | 209 | -31.9% | -76.5% to +206.2% | 65 | 57 |
+
+**Two years**
+
+| Dates | Number | Median return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| FY2016's $0.01, FY2017 not yet known (2018-01-01 to 2018-02-13) | 6 | +55.6% | +46.6% to +81.5% | 6 | 6 |
+| FY2016's $0.01, FY2017 loss known (2018-02-14 to 2019-02-13) | 52 | +38.4% | -37.2% to +154.2% | 36 | 44 |
+| FY2018's $0.57 (2019-02-14 to 2020-02-12) | 52 | -52.6% | -79.9% to +0.0% | 0 | 0 |
+| FY2019's $0.03, to the FY2020 10-K (2020-02-13 to 2021-02-11) | 52 | -73.5% | -85.4% to -40.7% | 0 | 0 |
+| FY2019's $0.03, after it (2021-02-12 to 2021-12-31) | 47 | -65.1% | -82.8% to +30.5% | 0 | 1 |
+| all RICH (2018-01-01 to 2021-12-31) | 73 | +34.5% | -85.4% to +154.2% | 38 | 46 |
+| all FAIR (2018-01-01 to 2021-12-31) | 63 | -62.7% | -82.8% to +142.5% | 4 | 4 |
+| all CHEAP (2018-01-01 to 2021-12-31) | 73 | -66.7% | -79.9% to +30.5% | 0 | 1 |
+| all (2018-01-01 to 2021-12-31) | 209 | -49.5% | -85.4% to +154.2% | 42 | 51 |
+
+**Three years**
+
+| Dates | Number | Median return | Range | Cleared 15%/yr | Beat SPY |
+|---|---|---|---|---|---|
+| FY2016's $0.01, FY2017 not yet known (2018-01-01 to 2018-02-13) | 6 | -2.9% | -12.7% to +4.5% | 0 | 0 |
+| FY2016's $0.01, FY2017 loss known (2018-02-14 to 2019-02-13) | 52 | -16.8% | -72.1% to +66.2% | 5 | 2 |
+| FY2018's $0.57 (2019-02-14 to 2020-02-12) | 52 | -82.1% | -88.2% to -67.9% | 0 | 0 |
+| FY2019's $0.03, to the FY2020 10-K (2020-02-13 to 2021-02-11) | 52 | -73.9% | -86.7% to -22.7% | 0 | 0 |
+| FY2019's $0.03, after it (2021-02-12 to 2021-12-31) | 47 | +2.9% | -42.5% to +313.4% | 11 | 16 |
+| all RICH (2018-01-01 to 2021-12-31) | 73 | -26.8% | -86.7% to +66.2% | 5 | 2 |
+| all FAIR (2018-01-01 to 2021-12-31) | 63 | -75.5% | -88.2% to -15.0% | 0 | 0 |
+| all CHEAP (2018-01-01 to 2021-12-31) | 73 | -30.3% | -79.0% to +313.4% | 11 | 16 |
+| all (2018-01-01 to 2021-12-31) | 209 | -48.7% | -88.2% to +313.4% | 16 | 18 |
+
+## What stands out (hypotheses)
+
+1. **The anchor set the class, and the anchor was noise.** RICH before February 2019 meant a $0.01 EPS, and FAIR in 2019 a $0.57 one. The same stock at the same $2 to $3 changed class on the day of a 10-K. The dates on $0.01 returned
+   +38% to +56% over two years at the median, and the dates on $0.57 and $0.03 lost 53% to 74%.
+2. **The class only looks inverted.** All 38 RICH dates that cleared the hurdle fall before February 2019, and so do the four FAIR ones. The 19 RICH dates after it lost 76% at the median. That is one price swing (about $1.1 at the end of 2018, up to $3.9 in
+   2019, down to $0.35 in 2022) met by one change of anchor. It is no reason to buy what the model calls RICH.
+3. **The price split of 2014-2017 held on one side only.** At $3 or more, none of 25 dates cleared the hurdle over two years (none of 56 before). Below $2.50 it no longer helped by itself: 42 of 56 dates to February 2019 cleared, and 0 of 97 later ones.
+4. **Better business results went with worse returns.** From 2019 to 2021 revenue, net worth and credit costs all improved and the signals scored BULL to XBULL. The holder lost most of the money, because the liquidation preference took each
+   dollar of net worth.
+5. **After the fall of June 2021 the low price needed three years.** The 28 dates after it returned -27% at the median over two years and +38% over three, with a range of -10% to +313%.
+
+**What to try on the live model** (test on other companies first; never by re-reading this batch):
+- show "no read" when the anchor EPS is a few cents, or when it changes more than tenfold between two annual reports;
+- score net worth and earnings growth only after checking who owns the increase;
+- for a stock in conservatorship or under a senior claim that grows with earnings, treat BUY and CHEAP as unavailable instead of as an opportunity.
+
+## Not concluded
+
+One stock, 209 overlapping windows and one large price swing. Returns followed court rulings, elections and the terms of the senior claim, which no input of the model reads. Nothing here shows that the reverse of the class would work elsewhere.
