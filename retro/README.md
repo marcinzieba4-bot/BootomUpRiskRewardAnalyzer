@@ -125388,7 +125388,9 @@ to net sales, and that each Q4 release agrees with its 10-K on net sales, cost a
 before the first date) inert; none changes an earlier date. `leak_scan`: 2 hits in 11,818 pairs, both the lowest close of 2007-09-07 ($52.69), which equals a later gross margin of 52.69%; positive control 105 of 105.
 `forward_refs`: 0. `selftext`: 0 misses in 357 tokens (source ids allowed). Models of each vintage were read by eye for sentences about later filings.
 
-**Firewall:** FIREWALL_RESULT
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time): at all 11 cutoffs 0 files changed and 0 models hold planted text: 3, 8, 15, 28, 41, 55, 59, 67, 80, 93 and
+105 models before 2008-01-24, 02-27, 04-17, 07-17, 10-16, 2009-01-22, 02-20, 04-16, 07-16, 10-15 and 2010-01-01. Positive controls (in memory): a print planted on 2008-07-01 reaches 2008-07-03 and not 2008-06-27,
+and one whose source is dated after AS_OF is refused.
 
 **Regression.** The shared files gain only BAX's entries; no shared code changes.
 
