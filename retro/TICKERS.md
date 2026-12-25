@@ -6565,6 +6565,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-2021 (209 dates, none refused; `gen_apa_2018.py`, `sens_apa_2018.py`; two registrants, so `--filings` holds one folder per CIK): FY2017 fails the one-off test on benefits and FY2018 on charges, FY2019 and
   FY2020 are losses, so FY2012's $1.00 is the anchor on every date (FY11's $4.48 instead: 73 classes) and two to four years are usable. The class follows the quarter's revenue growth (+199.0% in Q2 2021). CHEAP 135, RICH 53, FAIR 21; only 79
   dates agree on all variants. The 90 percent dividend cut enters with the proxy statement (2020-04-03), Nasdaq alone on 2020-06-18, the name APA Corporation (CIK 1841666) on 2021-03-02. EV and CRYPTO are out of scope.
+  2022-2026 (259 dates to 2026-12-18, none refused; `gen_apa_2022.py`, `sens_apa_2022.py`; the parent's own reports, CIK 1841666): FY2021 to FY2025 all pass the one-off tests at GAAP ($2.59, $11.02, $9.25, $2.27,
+  $3.99), so the last full year is the anchor again; FY2023 passes by a hair (1.985 times the year without its benefits, the line is twice): out, 10 classes move and the last date goes from RICH to FAIR. Altus Midstream leaves the
+  figures on 2022-02-22, Callon enters them in Q2 2024 (BASE takes its revenue, not its shares: 23 classes). The FY2024 10-K came after its release, which carries the year on 2025-02-28. GENAI and GLP1 are out of scope.
+  CHEAP 179, RICH 72 (every date from 2025-08-08), FAIR 8; the last date is RICH, ACCUMULATE. BASE on production moves 67 classes.
 <!-- APA notes end -->
 <!-- FDX notes start -->
   FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2021-12-31, 731 dates, none refused), a full-data batch on the UPS

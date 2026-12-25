@@ -33,6 +33,9 @@ filings' verdict. ECOMMERCE (2015-01-01) and STREAMING (2015-08-04) are read as 
 charges) fail the one-off tests and FY2019 and FY2020 are losses, gaps like the earlier ones, so FY2012 stays the last usable year; the listing is Nasdaq
 alone from June 2020; the new parent's name, APA Corporation, applies from its filing (2021-03-02); EV (2020-01-01) and CRYPTO (2020-10-21) are read as
 out of scope.
+2022-2026 (retro/README.md, "APA 2022-2026"; decided before any model of those years was built or scored): FY2021 to FY2025 all pass the one-off tests at
+GAAP (FY2023 by a very narrow margin), so the last full year reported stands as current-FY EPS again; the reports are APA Corporation's own; GENAI
+(2022-11-30) and GLP1 (2023-08-08) are read as out of scope on each 10-K's words; the FY2024 10-K came after its release, so that print carries the year.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the date the release counts from (EDGAR's acceptance time; after the close, the next trading day).
@@ -291,10 +294,11 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
-    assert live_k and live_k == ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"][:len(live_k)], \
+    assert live_k and live_k == ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"][:len(live_k)], \
         (as_of, "a live theme needs its scope reading for an oil and gas producer first", live)
     why = h["why"]
     short = "APA" if renames else "Apache"
+    owner = "Apache" if h["company"] == "Apache Corporation" else "APA"      # whose 10-K the vintage is (Apache's own to FY2020)
     if len(live) > 1:                              # from CLOUD's 2012-10-30: every live theme with its registered scope (the DVN reading)
         assert h.get("cloud_words"), (as_of, "CLOUD's reading states what the vintage's 10-K says of cloud")
         out_live = [x for x in live if x[1] != "ENERGY_TRANSITION"]
@@ -313,20 +317,20 @@ def build(as_of, facts, raw, spx, engine, out):
         val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
         stage = "transition"
         watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
-                  "reason": (f"Live: Apache's own {h['cloud_words'].split()[1]} 10-K says '{h['transition_quote']}' The stock trades at "
+                  "reason": (f"Live: {owner}'s own {h['cloud_words'].split()[1]} 10-K says '{h['transition_quote']}' The stock trades at "
                              f"{close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated "
                              f"evidence shows the market pricing decarbonisation of {short}'s oil and gas reserves specifically.")}]
         sig_name = "Energy transition: oil, gas demand"
         trigger = "Climate rules raise costs and cut demand"
         theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
-        why += (f"; ENERGY_TRANSITION is live (from {et['live_from']}, scoped to '{et['scope']}'): {short}'s reserves are oil, gas and NGLs and {'its' if not renames else "Apache's"} "
+        why += (f"; ENERGY_TRANSITION is live (from {et['live_from']}, scoped to '{et['scope']}'): {short}'s reserves are oil, gas and NGLs and {'its' if not renames or owner == 'APA' else "Apache's"} "
                 "10-K says a change in greenhouse gas rules could hurt its results, which puts the theme on the watch list, company-acknowledged, with "
                 f"no dated evidence that the market prices it for {short}")
     cat4 = (f"(4) Volumes — production {latest['boe_pct']:+.1f}% in {latest['quarter']} against revenue {latest['sales_pct']:+.1f}%: "
             "the gap is realized oil and gas prices" + (" and the derivative line in revenues" if "deriv_m" in latest["raw"] else "")
             + (" and the gains or losses on divestitures in revenues" if "divest_m" in latest["raw"] else "")
             + (" and sales of purchased oil and gas" if "purch_m" in latest["raw"] else "")
-            + (" and the loss on previously sold Gulf of Mexico properties" if "gom_m" in latest["raw"] else ""))
+            + ((" and " + latest.get("gom_text", "the loss on previously sold Gulf of Mexico properties")) if "gom_m" in latest["raw"] else ""))
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"

@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  APA  ·  APA Corporation  ·  $34.38  ·  RETROSPECTIVE as of 2023-06-16
+  Signal: ◉ BUY   Ratio B: 0.00x   Adj gap: +0.75  [UNDERVALUED]
+  Point-in-time: 23 sources, latest published 2023-06-16; latest print Q1 2023 (May 3)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Oil                           $  3.62  $ 3.62  $ 3.55    +0.00    -0.07
+    +49.1% revenue in FY22
+  Natural gas                   $  0.83  $ 0.83  $ 0.82    +0.00    -0.01
+    +30.0% revenue in FY22
+  Natural gas liquids           $  0.43  $ 0.43  $ 0.42    +0.00    -0.01
+    +15.6% revenue in FY22
+  Other revenues                $  1.54  $ 1.54  $ 1.51    +0.00    -0.03
+    +103.6% revenue in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  6.42  $ 6.42  $ 6.30    +0.00    -0.12
+  FY2023E = FY22 $12.132B × (1 − 47.0%: the Q1 2023 revenue growth (no revenue guide), YoY, applied to the year (no FY23 revenue guide)); split pro rata to FY22 revenues by product (FY2022 10-K)
+  Q1 2023 (May 3): revenue $2.030B -47.0% YoY; production -2.4%; lease operating expense $9.05 a Boe (-4.4%);
+  pre-tax margin 39.90% (-2013.0bp); EPS $0.78 vs $5.43 (-85.6%)
+  Revenue: revenues $2,030M vs $3,828M a year earlier, with derivative instrument gains or losses of $53M vs $(62)M, gains or losses on divestitures of $1M vs $1,176M and sales of purchased oil and gas of $239M vs $349M in them; production 394.2 thousand Boe a day vs 404.0 (the noncontrolling interest's share of Egypt included); lease operating expenses $321M, $9.05 a Boe vs $9.46; GAAP diluted EPS $0.78 vs $5.43; diluted shares 312M; shown only: the company's 'adjusted earnings' of $1.19 a diluted share vs $1.87, which leave out unrealized derivative results as well as one-offs
+  FY23 outlook (Q1 2023 release, 2023-05-04, display only): 'APA is lowering full-year upstream capital investment guidance to $1.9- to $2.0 billion' — a capital budget, no input of method r2; BASE takes Q1 2023 revenue growth; deals (2022-08-04, text only): an acquisition, completed: properties in the Texas Delaware Basin; 'The purchase price was $505 million, and the transaction closed on July 29 for a total cost of $555 million, after including post-effective date adjustments to date.'
+
+  FY2023E EPS check:  $6.420B × 47.3% pre-tax × (1−28.8%) ÷ 0.312B  =  $6.92  (FY2023E: no EPS guide in numbers, FY22's $11.02 (GAAP) stands)
+  FY2025E BEAR check: $6.420B × 47.3% ÷ 0.300B  =  $7.20  (scenario $11.02)
+  FY2025E BULL check: $6.300B × 47.7% ÷ 0.300B  =  $7.12  (scenario $199.50)
+  Every 1pp of pre-tax margin ≈ $0.146 EPS ≈ $0.60/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Oil-equivalent production             -14.0%    ≥-1.0%    ≥12.0%    ≥32.0%     -2.4%  ⚠ BEAR  █░░░
+  Lease operating expense per Boe       +35.0%    ≤25.0%    ≤15.0%   ≤-11.0%     -4.4%  ▲ BULL  ███░
+  Revenue growth                        -70.0%   ≥-22.0%    ≥25.0%    ≥98.0%    -47.0%  ⚠ BEAR  █░░░
+  EPS growth                            -99.0%   ≥-24.0%    ≥50.0%   ≥236.0%    -85.6%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -8960.0bp  ≥-4340.0bp  ≥280.0bp  ≥5470.0bp  -2013.0bp  ◦ BASE  ██░░
+  Energy transition: oil, gas demand    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from $34.38 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj -0.10  →  Adj composite 1.75  →  Gap +0.75  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 production 145 MMBoe (+2.1%), lease operating expense $9.98 a Boe (+13.9%) (FY2022 10-K); Q1 $9.05 (-4.4% YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 3.1x FY23E vs a 4.1x 2.4-yr ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median (15th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q1 2023 revenue growth (no revenue guide) -47% vs a -13.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and short-term investments $0.154B, long-term debt $5.796B and short-term debt $0.002B (Q1 2023), FY22 free cash flow $3.173B (operating cash flow $4,943M less additions to oil and gas property $1,770M (FY2022 10-K)), dividend $1.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Oil-equivalent production              -2.4%    -14.0%  -11.6%  Decline rates, asset sales, curtailments
+  Lease operating expense per Boe        -4.4%    +35.0%  +39.4%  Field services, power and currency
+  Revenue growth                        -47.0%    -70.0%  -23.0%  Oil and gas prices fall
+  EPS growth                            -85.6%    -99.0%  -13.4%  Write-downs and costs outrun prices
+  Pre-tax margin change               -2013.0bp  -8960.0bp  -6947.0bp  Costs and write-downs outrun prices
+  Energy transition: oil, gas demand    +2.0/4    +1.0/4  -1.0/4  Climate rules raise costs and cut demand
+
+  Bear composite:  1.00  →  Bear scenario price: ~$134.37  (model)  /  $33.06 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: production went from +7.5% (Q4 2022) to -2.4% YoY (Q1 2023), revenue -47.0%;
+  the bear case needs unit costs (-4.4% a Boe now) rising faster than oil and gas
+  prices, with the pre-tax margin (-2013.0bp now) giving way. An oil and gas producer's downturn shows up in commodity prices
+  first; the bear needs prices to stop covering costs, debt and drilling.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $11.02  (FY2023E: no EPS guide in numbers, FY22's $11.02 (GAAP) stands)
+  Min viable P/E at panic:          2x  [median of calendar-year P/E lows: 2021 5.5x, 2022 2.5x, 2023 2.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $22.04/share
+  Current $34.38 vs Updated EPP $22.04:  +56%  ⚠ far above floor — large drawdown room
+  Bear $33.06 vs Updated EPP $22.04:  +50%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Oil-equivalent production                     -1.0       +1.4   BASE floor (vs -2 now)
+  Lease operating expense per Boe               25.0      +29.4   BASE floor (vs -4 now)
+  Revenue growth                               -22.0      +25.0   BASE floor (vs -47 now)
+  EPS growth                                   -24.0      +61.6   BASE floor (vs -86 now)
+  Pre-tax margin change                      -4340.0    -2327.0   BASE floor (vs -2013 now)
+  Energy transition: oil, gas demand             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $11.02 × (1+0.0%)² = $11.02
+  At 4x P/E (conservative):  $44.08/share
+  + Cumul. dividends (2yr):  +$2.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $44.08  (▲9.70 from $34.38)
+  Conservative total return:  +34% over 2yr  = +17%/yr
+
+  At 3.1x the multiple is already near its 4x median, so the conservative
+  case is a growth question: breakeven at 4x needs FY2025E EPS of $8.08,
+  i.e. -14.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $30.15  –  $50.58  (at 21th pct of range)
+  Annual dividend:      $1.00/share  (yield 2.9%)
+  Realized vol:         53% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.11
+  1-sigma range (1yr):  $16.30  –  $52.46  ($34.38 ± 53%)
+  2-sigma range (1yr):  $-1.79  –  $70.55
+  ────────────────────────────────────────────────────────────
+  Bear $33.06 requires:  ~0.1σ price move  (within normal vol range)
+  An oil and gas producer whose revenue follows prices: the stock is +12% off its August
+  low (52 weeks) while production went from +7.5% (Q4 2022) to -2.4% YoY (Q1 2023), revenue -47.0%.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       11.02    3.0x  $  33.06    36.7%     72.2%   -35.5pp  EPS +0.0%/yr (worst year FY21-FY22, capped at 0%); P/E to its 10th pct
+  BASE        3.32    4.1x  $  13.61    47.2%     20.7%   +26.5pp  EPS -45.1%/yr (Q1 revenue YoY + margin + buyback); P/E at its 2.4-yr ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 ex-FY18 ex-FY19 ex-FY20 median
+  BULL      199.50    7.4x  $1,476.30    13.5%      5.9%    +7.6pp  EPS +325.5%/yr (FY21-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     199.50    9.0x  $1,795.50     2.6%      1.1%    +1.4pp  EPS +325.5%/yr (no 2-yr run in FY21-FY22: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $263.98  /  Market EV: $134.37  /  Current: $34.38
+  Conservative EV (2yr, ④): $44.08 + $2.06 divs = $46.14 total value
+  Downside (→ Bear $33.06): 3.8%   Upside (→ Bull $1476.30): 4194.1%   Ratio B 0.00x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $34.38 the market needs $45.47 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.00 against a model
+  read of 1.75: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.00x     +56%    +0.75  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.00x     +56%    +0.53  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.00x     +56%    +0.53  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.00x     +56%    +0.53  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.00x     +56%    +0.75  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.00x     +56%    +1.05  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.00x     -38%    +1.05  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.00x     +56%    +0.75  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (around the start of August) — revenue against the Q1 2023 revenue growth (no revenue guide): -47% YoY
+  (2) Unit costs — lease operating expense -4.4% a Boe in Q1 2023: what must hold if prices do not
+  (3) The FY23 outlook — capital spending, not revenue or EPS (Q1 2023 release): prices set revenue
+  (4) Volumes — production -2.4% in Q1 2023 against revenue -47.0%: the gap is realized oil and gas prices and the derivative line in revenues and the gains or losses on divestitures in revenues and sales of purchased oil and gas
+  (5) Capital structure at 3x — dividend $0.25 a quarter; 'The Company also repurchased 36.2 million shares of its common stock for $1.4 billion during 2022.'
+  ◉ BUY  |  EPP floor $22.04  |  ADD below ~$11.57  |  TRIM above $1,476.30
+════════════════════════════════════════════════════════════════════════
+
