@@ -28,6 +28,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | BIIB | 2010-2013 | session_01XUZFMhw2WCTZ3r36SZJwcb | 12-25 18:22 | running |
 | FDX | 2010-2013 | session_01XUZFMjNv1sEZPwBry7xDJr | 12-25 18:22 | running |
 | APA | 2014-2017 | session_01XUZFMn1Af5FRhi1Tsi7TKr | 12-25 18:38 | running |
+| BNY | 2014-2017 | session_01XUZFMiQobfkA2WqjNCDkd7 | 12-25 18:41 | running |
 
 ## Decisions given to sessions
 
