@@ -1,0 +1,296 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MET",
+ "company": "MetLife, Inc.",
+ "as_of": "2014-02-21",
+ "price_date": "2014-02-21",
+ "price": 50.52,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums and fees, benefit ratio, investment income, book value and pre-tax margin signals with MetLife's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'With a more than 140-year history, we have grown to become a leading global provider of insurance, annuities and employee benefit programs, serving 90 million customers.' (FY2012 10-K); 'The life insurance industry remains highly competitive.' (Item 7); the 10-K calls neither the company nor its business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance and employee benefits group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2012 10-K does not mention cloud computing), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'With a more than 140-year history, we have grown to become a leading global provider of insurance, annuities and employee benefit programs, serving 90 million customers.' (FY2012 10-K); 'The life insurance industry remains highly competitive.' (Item 7); the 10-K calls neither the company nor its business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance and employee benefits group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2012 10-K does not mention cloud computing), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; +58% to EPP floor; model-vs-market gap -1.50; conservative 2yr -20%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 32.01,
+  "epp_gap_pct": 57.8,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.15,
+  "sca": -0.036,
+  "adj_composite": 2.014,
+  "market_composite": 3.51,
+  "adj_gap": -1.5,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -19.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.36,
+    "pe": 7.6,
+    "price": 17.94,
+    "desc": "EPS -10.0%/yr (worst year FY03-FY13 ex-FY09 ex-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.06,
+    "pe": 13.0,
+    "price": 39.78,
+    "desc": "EPS +2.6%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY12 median"
+   },
+   "BULL": {
+    "eps": 3.08,
+    "pe": 14.2,
+    "price": 43.74,
+    "desc": "EPS +2.8%/yr (FY03-FY13 ex-FY09 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.04,
+    "pe": 16.2,
+    "price": 81.65,
+    "desc": "EPS +31.6%/yr (best 2-yr run FY03-FY13 ex-FY09 ex-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 57.8,
+   "adj_gap": -1.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 57.8,
+   "adj_gap": -1.23,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 57.8,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 57.8,
+   "adj_gap": -1.43,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 57.8,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 57.8,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 24.0,
+   "adj_gap": -1.4,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 57.8,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MET (retrospective, 2014-02-21) ✕ AVOID — Ratio B infx (64.5% downside to Bear $17.94 / -13.4% upside to Bull $43.74) | Adj composite 2.01 vs market 3.51: gap -1.50 [OVERVALUED] | +58% above the EPP floor $32.01 (11x FY14E $2.91) | Conservative 2-yr case: -19.8% total (-9.9%/yr) | At 17.4x FY14E the 15% hurdle price $66.81 sits above the BULL case; revenue +6.5% YoY in Q4 2013, forward revenues +6.5% (Q4 2013 revenue growth (no Q1 2014 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "ME70",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-26 21:13 ET, after the close: the next trading day",
+   "title": "MetLife FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312513077792/0001193125-13-077792.txt",
+   "supports": "2008-2012 EPS and revenue, the 2010-2012 diluted share counts, the business; the first quarterly dividend"
+  },
+  {
+   "id": "ME6",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-02-28 17:16 ET, after the close: the next trading day",
+   "title": "MetLife FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012306002375/0000950123-06-002375.txt",
+   "supports": "the 2003 diluted share count; rule T: 2001-2002 and book value per share 2004-2005"
+  },
+  {
+   "id": "ME7",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:58 ET, after the close: the next trading day",
+   "title": "MetLife FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012307003039/0000950123-07-003039.txt",
+   "supports": "2002-2006 EPS and revenue, the 2004-2006 diluted share counts, the business; rule T: 2002-2006"
+  },
+  {
+   "id": "ME14",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 17:01 ET, after the close: the next trading day",
+   "title": "MetLife FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012308002274/0000950123-08-002274.txt",
+   "supports": "2003-2007 EPS and revenue, the 2005-2007 diluted share counts, the business"
+  },
+  {
+   "id": "ME22",
+   "published": "2008-11-14",
+   "filed": "accepted 2008-11-13 17:43 ET, after the close: the next trading day",
+   "title": "MetLife 8-K of 2008-11-13 (Item 8.01, exhibit 99.1: selected financial data updated)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012308015263/0000950123-08-015263.txt",
+   "supports": "2003-2007 EPS and revenue without Reinsurance Group of America"
+  },
+  {
+   "id": "ME25",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 20:20 ET, after the close: the next trading day",
+   "title": "MetLife FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012309003725/0000950123-09-003725.txt",
+   "supports": "2004-2008 EPS and revenue, the 2006-2008 diluted share counts, the business"
+  },
+  {
+   "id": "ME33",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 17:02 ET, after the close: the next trading day",
+   "title": "MetLife FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012310018284/0000950123-10-018284.txt",
+   "supports": "2005-2009 EPS and revenue, the 2007-2009 diluted share counts, the business"
+  },
+  {
+   "id": "ME43",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-24 20:25 ET, after the close: the next trading day",
+   "title": "MetLife FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000095012311018077/0000950123-11-018077.txt",
+   "supports": "2006-2010 EPS and revenue, the 2008-2010 diluted share counts, the business"
+  },
+  {
+   "id": "ME61",
+   "published": "2012-05-23",
+   "filed": "accepted 2012-05-22 21:31 ET, after the close: the next trading day",
+   "title": "MetLife 8-K of 2012-05-22 (Item 8.01, exhibit 99.1: the FY2011 10-K revised)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312512243946/0001193125-12-243946.txt",
+   "supports": "2007-2011 EPS and revenue on the new accounting for acquisition costs"
+  },
+  {
+   "id": "ME69",
+   "published": "2013-02-14",
+   "filed": "accepted 2013-02-13 17:19 ET, after the close: the next trading day",
+   "title": "MetLife Q4 2012 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312513055776/0001193125-13-055776.txt",
+   "supports": "the Q4 2012 print and the 2012 year"
+  },
+  {
+   "id": "ME63",
+   "published": "2012-11-01",
+   "filed": "accepted 2012-10-31 16:19 ET, after the close: the next trading day",
+   "title": "MetLife Q3 2012 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312512443844/0001193125-12-443844.txt",
+   "supports": "the Q3 2012 print; the goodwill impairment after tax"
+  },
+  {
+   "id": "ME71",
+   "published": "2013-05-02",
+   "filed": "accepted 2013-05-01 16:17 ET, after the close: the next trading day",
+   "title": "MetLife Q1 2013 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312513192438/0001193125-13-192438.txt",
+   "supports": "the Q1 2013 print"
+  },
+  {
+   "id": "ME73",
+   "published": "2013-08-01",
+   "filed": "accepted 2013-07-31 16:19 ET, after the close: the next trading day",
+   "title": "MetLife Q2 2013 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312513312599/0001193125-13-312599.txt",
+   "supports": "the Q2 2013 print"
+  },
+  {
+   "id": "ME74",
+   "published": "2013-10-31",
+   "filed": "accepted 2013-10-30 17:04 ET, after the close: the next trading day",
+   "title": "MetLife Q3 2013 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312513418798/0001193125-13-418798.txt",
+   "supports": "the Q3 2013 print"
+  },
+  {
+   "id": "ME76",
+   "published": "2014-02-13",
+   "filed": "accepted 2014-02-12 16:45 ET, after the close: the next trading day",
+   "title": "MetLife Q4 2013 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312514048270/0001193125-14-048270.txt",
+   "supports": "the Q4 2013 print and the 2013 year"
+  },
+  {
+   "id": "ME75",
+   "published": "2013-11-07",
+   "filed": "accepted 2013-11-06 19:01 ET, after the close: the next trading day",
+   "title": "MetLife Q3 2013 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000073702613000010/0000737026-13-000010.txt",
+   "supports": "the fourth quarter 2013 dividend; the September 2013 share issue"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-02-21",
+   "title": "Yahoo Finance daily prices, MET and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MET/history",
+   "supports": "close $50.52 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY09 ex-FY12 P/E distribution from 2004-02-23"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2016 after 2014 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

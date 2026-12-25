@@ -3,6 +3,7 @@
 fact's publication changes (retro/tools/controls.py covers quarterly dividends only; MetLife declares one a year and has capital notes).
 
     python3 retro/generators/met/controls_met.py 2008-01-01 2008-12-31 2009-01-05 2009-12-31     # the ranges the series was built in
+    python3 retro/generators/met/controls_met.py --since 2013-10-01 --part 1/2 2014-01-06 2017-12-31     # facts from a day on, in parts to run in turn or side by side
 """
 import contextlib
 import copy
@@ -17,7 +18,10 @@ import tempfile
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 import build_met as B  # noqa: E402
 
-RANGES = list(zip(sys.argv[1::2], sys.argv[2::2]))
+argv = sys.argv[1:]
+opt = lambda k, x: (argv.pop(argv.index(k) + 1), argv.remove(k))[0] if k in argv else x
+SINCE, (PART, PARTS) = opt("--since", ""), map(int, opt("--part", "1/1").split("/"))
+RANGES = list(zip(argv[::2], argv[1::2]))
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
@@ -49,12 +53,14 @@ def alter(kind, i):
         x["annual"] = 3.96
     elif kind == "guides" and x["eps_lo"] is not None:
         x["eps_lo"] += 0.02
+    elif kind == "distributions":
+        x["name"] += " CTRL"
     else:
         x["text"] += " CTRL"
     return f
 
 
-jobs = [(k, i) for k in ("prints", "history_vintages", "guides", "dividends", "capital") for i in range(len(facts0[k]))]
+jobs = [(k, i) for k in ("prints", "history_vintages", "guides", "dividends", "capital", "distributions") for i in range(len(facts0[k])) if facts0[k][i]["published"] >= SINCE][PART - 1::PARTS]
 
 
 def job(j):
