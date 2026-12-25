@@ -6677,6 +6677,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Signals: the MU, LRCX and TXN set, quarters as reported against the release's own year-ago column; new orders, backlog and segments display only. CYCLICAL on its own words. Dividend $0.06 a quarter.
   Closes as traded; the reports' 176 quarterly highs and lows of closes for FY1998-FY2009 agree within 0.03%. The splits of 2000 and 2002 are in `splits`; no figure used needs a factor.
   CHEAP and BUY on all 105: the ten-year median P/E is 25-32x. A two- or three-year window moves 77 and 76 classes, BULL and XBULL at BASE's rate 40. At least one variant is RICH on 28 dates of April to November 2009.
+  2010-2013 (209 dates from 2010-01-08, none refused; `gen_amat_2010.py`): GAAP $0.70 (FY2010) and $1.45 (FY2011). FY2012 ($0.09) and FY2013 ($0.21) are distorted by goodwill impairments (16% and 46% of EPS without the listed one-offs,
+  after tax) and out: $1.45 stands from November 2011 to the end. From fiscal 2010 the company's figure keeps stock pay in but still leaves out amortization, so it stays unused. Every release prints a next-quarter outlook against the quarter before
+  (`seq_stated`; "approximately flat" is 0%, "up slightly" words); fiscal 2012's $9.1-9.5 billion sets the segment bridge only. Dividend $0.07 to $0.10, each from the first filing with the rate. Varian and Tokyo Electron are text. CLOUD out of scope.
+  CHEAP on all 209, BUY 197. FY2012 and FY2013 at any figure move 47 to 60 classes, a two-year window 85, one quarter's outlook none.
 <!-- AMAT notes end -->
 <!-- STT notes start -->
   STT (State Street Corporation, NYSE: STT, CIK 93751), the two-hundred-and-first ticker, sits in `staging/retrospective/STT` (2008-01-04 to 2009-12-31, 105 dates, none refused;

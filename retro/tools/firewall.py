@@ -11095,7 +11095,7 @@ try:
     if TICKER == "AMAT":   # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF and on one that excludes its own
                            # year; a later vintage whose every text and figure the models quote is planted, excluding a year; a later guide in dollars, one as a
                            # change on the quarter before and one in words for every quarter and year guided and for those after the latest print; a later note
-                           # on each topic; a later dividend, event, split and change of name (AMAT 2008-2009)
+                           # on each topic; a later dividend, event, split and change of name (AMAT 2008-2009); a later range for a year and later theme readings (2010-2013)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         public_ = [p for p in f["prints"] if p["published"] < cutoff]
         y0 = max([int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]] + [p["fy_actual"]["fy"] for p in public_ if p.get("fy_actual")]) + 1
@@ -11110,6 +11110,9 @@ try:
         for q in sorted({g["quarter"] for g in f["guides"] if g["published"] < cutoff} | {nxt_, f"FY{y0}"}):
             base_ = {"fy": y0, "published": later, "source": last["source"], "doc": "PLANTED", "quarter": q}
             f["guides"].append({**base_, "words": "PLANTED"})
+            if q.startswith("FY"):      # a later range for the year's net sales (2010-2013)
+                f["guides"].append({**base_, "level_stated": True, "level_k": [10, 20], "prior_label": "PLANTED", "prior_sales_k": 1000, "prior_source": last["source"], "yoy_pct": [-99.0, -98.0],
+                                    "quote": "PLANTED", "display": "PLANTED"})
             if q.startswith("Q"):
                 num_ = {**base_, "prior_label": "PLANTED", "prior_sales_k": 1000, "prior_source": last["source"], "quote": "PLANTED", "display": "PLANTED"}
                 f["guides"].append({**num_, "level_stated": True, "level_k": [10, 20], "yoy_pct": [-99.0, -98.0]})
@@ -11123,6 +11126,7 @@ try:
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ != "published"})
         v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0, tax_rate=0.99, fcf_b=-99.0, dividend_annual=9.99,
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={**v["eps_excluded"], "2098": "PLANTED"},
+                 theme_reads={k_: "PLANTED" for k_ in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},
                  revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </AMAT firewall block>
     # <STT firewall block>

@@ -3,10 +3,11 @@
 range, and require that no model dated before the fact's publication changes; report how many dates on or after it change ('inert': none).
 
     python3 retro/generators/amat/controls_amat.py [--start 2008-01-01] [--end 2009-12-31] [--from 2007-06-01] [--to 2009-12-31]
+    python3 retro/generators/amat/controls_amat.py --start 2009-10-01 --end 2013-12-31 --from 2010-01-01 --to 2013-12-31     # 2010-2013
 
 A print's control raises its revenue by a tenth (the rates re-derived, as the builder checks them), its text control changes the sentence on sales;
 full-year actuals raise EPS $0.10 (an excluded year comes back at $0.50); each vintage's last-year EPS and net sales are raised; a guide's figures or
-words and each note's text are changed. Four processes, under a minute.
+words, each dividend rate and each note's text are changed. Four processes, under a minute.
 """
 import argparse
 import contextlib
@@ -94,6 +95,7 @@ KINDS = {"print": ("prints", lambda x: f"{x['quarter']} print, revenue +10%", bu
          "vintage": ("history_vintages", lambda x: f"{x['fy_label']} vintage, last year's EPS and revenue up", bump_vintage),
          "guide": ("guides", lambda x: f"guide for {x['quarter']} ({x['doc']})", bump_guide),
          "fy": ("prints", lambda x: f"{x['quarter']} full-year EPS +0.10", bump_fy),
+         "dividend": ("dividends", lambda x: f"dividend rate of {x['published']}", lambda x: x.update(quarterly=x["quarterly"] + 0.5)),
          "note": ("notes", lambda x: f"note of {x['published']} ({x['topic']})", lambda x: x.update(text="CTRL"))}
 CS = [(k, i) for k, (key, _, _) in KINDS.items() for i, x in enumerate(facts0.get(key, [])) if a.frm <= x["published"] <= a.to and (k != "fy" or "fy_actual" in x)]
 
