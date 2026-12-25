@@ -20,7 +20,9 @@ sys.path.insert(0, os.path.join(REPO, "retro"))
 import build_fnma as B  # noqa: E402
 import retro_tool as T  # noqa: E402
 
-facts0 = json.load(open(B.FACTS, encoding="utf-8"))
+sheet = json.load(open(B.FACTS, encoding="utf-8"))
+# the facts of 2008-2009 alone: a later range extends the sheet (sens_fnma_1013.py reads the whole of it)
+facts0 = {k: [x for x in v if x["published"] <= "2009-12-31"] if isinstance(v, list) else v for k, v in sheet.items()}
 engine0 = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
 dates = B.weekly_dates("2008-01-01", "2009-12-31", sorted(raw), facts0["prints"])

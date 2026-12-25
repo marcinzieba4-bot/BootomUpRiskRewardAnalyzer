@@ -2,6 +2,7 @@
 """HINDSIGHT. Tables for staging/retrospective/FNMA/FINDINGS.md from outcome.json (labels, never inputs).
 
     python3 retro/generators/fnma/findings_tables.py 2008,2009
+    python3 retro/generators/fnma/findings_tables.py 2010,2011,2012,2013
 
 Run it only after the models, README section and firewall result are committed. Nothing it prints may feed a fact sheet, a builder or a rule.
 """
@@ -21,10 +22,14 @@ GROUPS = [("before the FY2007 loss", "2008-01-04", "2008-02-22"), ("FY2007 loss 
           ("Q1 and Q2 2008 prints, before conservatorship", "2008-05-07", "2008-09-05"), ("conservatorship, 2008", "2008-09-12", "2008-12-31"),
           ("conservatorship, to the Q2 2009 print", "2009-01-01", "2009-08-06"), ("conservatorship, after it", "2009-08-07", "2009-12-31"),
           ("all", "2008-01-01", "2009-12-31")]
+if "2010" in sys.argv[1]:
+    GROUPS = [("on the NYSE", "2010-01-04", "2010-07-02"), ("over the counter, to the third amendment", "2010-07-09", "2012-08-16"),
+              ("third amendment, to the FY2012 10-K", "2012-08-17", "2013-04-01"), ("FY2012's $0.24, CHEAP", "2013-04-02", "2013-12-31"),
+              ("FY2012's $0.24, RICH", "2013-04-02", "2013-12-31"), ("all", "2010-01-04", "2013-12-31")]
 for h in ("1y", "2y", "3y"):
     print(f"\n{h}\n| Dates | Number | Median return | Range | Cleared 15%/yr | Beat SPY |\n|---|---|---|---|---|---|")
     for n, a, b in GROUPS:
-        x = [r[4][h] for r in R if a <= r[0] <= b and r[4].get(h)]
+        x = [r[4][h] for r in R if a <= r[0] <= b and r[4].get(h) and (r[2] == n[-5:] or n[-5:] != "CHEAP") and (r[2] == n[-4:] or n[-4:] != "RICH")]
         v = [y["total_return_pct"] for y in x]
         if v:
             print(f"| {n} ({a} to {b}) | {len(v)} | {st.median(v):+.1f}% | {min(v):+.1f}% to {max(v):+.1f}% | "

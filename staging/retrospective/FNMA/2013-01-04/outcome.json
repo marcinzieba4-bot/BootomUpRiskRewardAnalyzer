@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "FNMA",
+ "as_of": "2013-01-04",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (FNMA, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2013-07-03",
+   "price": 1.6,
+   "dividends": 0,
+   "total_return_pct": 515.4,
+   "benchmark_total_return_pct": 11.2,
+   "excess_pct": 504.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2014-01-03",
+   "price": 2.95,
+   "dividends": 0,
+   "total_return_pct": 1034.6,
+   "benchmark_total_return_pct": 27.2,
+   "excess_pct": 1007.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2015-01-02",
+   "price": 2.19,
+   "dividends": 0,
+   "total_return_pct": 742.3,
+   "benchmark_total_return_pct": 45.3,
+   "excess_pct": 697.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2016-01-04",
+   "price": 1.67,
+   "dividends": 0,
+   "total_return_pct": 542.3,
+   "benchmark_total_return_pct": 45.1,
+   "excess_pct": 497.2,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2014-03-10",
+   "price": 5.82
+  },
+  "low": {
+   "date": "2013-01-16",
+   "price": 0.27
+  },
+  "max_drawdown_pct": -74.1,
+  "return_to_avg_price_m12_m24_pct": 1213.0
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}

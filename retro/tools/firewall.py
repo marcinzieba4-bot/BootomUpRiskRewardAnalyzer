@@ -232,6 +232,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 USB          # the USB series (U.S. Bancorp) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 USB          # its 2010-2013 dates (cutoffs at each kind of fact of the range and at CLOUD's live date)
     python3 retro/tools/firewall.py 2009-01-01 FNMA         # the FNMA series (Federal National Mortgage Association (Fannie Mae)) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 FNMA         # FNMA 2010-2013: also a planted move of the listing and a planted reading of CLOUD
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
@@ -10358,6 +10359,10 @@ try:
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         for t_ in sorted({n["topic"] for n in f["notices"]} | {"PLANTED"}):
             f["notices"].append({"topic": t_, "published": later, "source": last["source"], "text": "PLANTED"})
+        # (FNMA 2010-2013) a later move of the listing, effective before the cutoff, and a planted reading of CLOUD (every text of v)
+        f.setdefault("listings", []).append({"published": later, "effective": "2000-01-03", "exchange": "PLANTED", "symbol": "PLANTED", "source": last["source"],
+                                             "note": "PLANTED", "extra_sources": []})
+        v["cloud_note"] = "PLANTED"
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ != "published"})
         v.update(kind="CYCLICAL", prev_fy_op_margin=-99.0, prev_fy_pretax_margin=-99.0, prev_fy_credit_cost=99.0, prev_fy_sales_growth=-99.0,
                  tax_rate=0.99, groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", anchor_shares_m=1.0,
