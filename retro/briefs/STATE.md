@@ -40,6 +40,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | BNY | 2018-2021 | session_01XUZFMjAinuP3DxiitFsSpB | 12-25 19:03 | running |
 | PNC | 2018-2021 | session_01XUZFMmevFhpksne8WiKgfA | 12-25 19:06 | running |
 | FDX | 2018-2021 | session_01XUZFMiMNjA7gXJxjtZp7dZ | 12-25 19:08 | running |
+| TRV | 2022-2026 | session_01XUZFMhyudvjx3RkwxJZ9ks | 12-25 19:19 | running |
 
 ## Decisions given to sessions
 
