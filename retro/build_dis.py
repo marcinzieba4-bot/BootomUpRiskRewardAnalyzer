@@ -56,7 +56,7 @@ RULE_T_UNITS = {"media_rev": 1, "parks_rev": 1, "revenue": 1, "seg_margin": 10, 
 RAW_KEYS = {k + s for k in ("rev", "media", "parks", "seg", "corp") for s in ("_m", "_prior_m")}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "media_pct", "parks_pct",
               "seg_margin", "seg_margin_bp", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_gaap", "eps_gaap_prior", "items_note",
-              "segments_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "capex_note", "outlook", "buyback_quote", "next_print",
+              "segments_note", "diluted_shares_m", "net_debt_m", "net_debt_date", "capex_note", "outlook", "buyback_quote", "buyback_note", "next_print",
               "fy_actual", "restates", "restates_note"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_reported", "revenue_usd_b", "diluted_shares_m", "sales_growth", "pretax_margin",
             "pretax_margin_note", "tax_rate", "tax_note", "groups", "groups_basis"}
@@ -234,7 +234,7 @@ def build(as_of, facts, raw, spx, engine, out):
     chg = "" if latest["eps_q"] == latest["eps_gaap"] else f"; EPS from continuing operations as reported {usd(latest['eps_gaap'])}"
     segments = (f"Segments: {latest['segments_note']}; corporate and unallocated shared expenses ${r_['corp_m']:,.0f}M vs ${r_['corp_prior_m']:,.0f}M; "
                 f"items: {latest['items_note']}{chg}")
-    bought = f"'{latest['buyback_quote'].rstrip('.')}'" if latest["buyback_quote"] else f"the {latest['quarter']} release names no share repurchase"
+    bought = f"'{latest['buyback_quote'].rstrip('.')}'" if latest["buyback_quote"] else latest["buyback_note"]
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"

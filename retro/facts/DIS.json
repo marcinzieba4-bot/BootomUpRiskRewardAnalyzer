@@ -2098,7 +2098,8 @@
    "capex_note": "$291M in the quarter against $249M a year earlier",
    "outlook": "“We faced a challenging first quarter with many of our businesses impacted to various degrees by the economic downturn,”",
    "buyback_quote": "",
-   "next_print": "Q2 FY09 results (the next quarterly release)"
+   "next_print": "Q2 FY09 results (the next quarterly release)",
+   "buyback_note": "$104M of common stock repurchased in the quarter against $1,045M a year earlier"
   },
   {
    "quarter": "Q2 FY09",
@@ -2140,7 +2141,8 @@
    "capex_note": "$749M in the first six months against $596M a year earlier",
    "outlook": "“We had a difficult second quarter due to the weak economy and other factors,”",
    "buyback_quote": "",
-   "next_print": "Q3 FY09 results (the next quarterly release)"
+   "next_print": "Q3 FY09 results (the next quarterly release)",
+   "buyback_note": "$104M of common stock repurchased in the first six months against $1,967M a year earlier"
   },
   {
    "quarter": "Q3 FY09",
@@ -2182,7 +2184,8 @@
    "capex_note": "$1,127M in the first nine months against $949M a year earlier",
    "outlook": "“While a tough global economy impacted our performance in the quarter, we remain encouraged by the relative strength of our business,”",
    "buyback_quote": "",
-   "next_print": "Q4 FY09 results (the next quarterly release)"
+   "next_print": "Q4 FY09 results (the next quarterly release)",
+   "buyback_note": "$104M of common stock repurchased in the first nine months against $2,994M a year earlier"
   },
   {
    "quarter": "Q4 FY09",
@@ -2225,6 +2228,7 @@
    "outlook": "“Although last year was a difficult one due in part to the weak global economy, I’m pleased with the way our businesses have responded to the downturn,”",
    "buyback_quote": "",
    "next_print": "Q1 FY10 results (the next quarterly release)",
+   "buyback_note": "$138M of common stock repurchased in the year against $4,453M a year earlier",
    "fy_actual": {
     "fy": 2009,
     "fy_label": "FY09",

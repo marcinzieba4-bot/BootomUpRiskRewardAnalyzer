@@ -1613,7 +1613,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          "DIS": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0, media_pct=-60.0,
                      parks_pct=-60.0, seg_margin=1.0, seg_margin_bp=-999.0, op_margin=1.0, op_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
                      eps_gaap=0.01, eps_gaap_prior=9.99, items_note="PLANTED", segments_note="PLANTED", diluted_shares_m=1.0, net_debt_m=99999.0,
-                     net_debt_date="PLANTED", capex_note="PLANTED", outlook="PLANTED", buyback_quote="PLANTED", next_print="PLANTED",
+                     net_debt_date="PLANTED", capex_note="PLANTED", outlook="PLANTED", buyback_quote="", buyback_note="PLANTED", next_print="PLANTED",
                      raw={k + s_: 1.0 for k in ("rev", "media", "parks", "seg", "corp") for s_ in ("_m", "_prior_m")}),
          # </DIS plant>
          # <AIG plant>
