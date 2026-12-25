@@ -6271,6 +6271,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   ($(0.70)) is a loss; FY2012 becomes $2.04 with the aircraft lessor back in continuing operations and stays narrowly. The releases print no consolidated revenues: a quarter counts from its 10-Q or 10-K (8 dates wait).
   From Q4 2014 the combined ratio is Commercial Insurance's. ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the 10-Ks (`theme_notes`), none live. RICH 180, CHEAP 28 (all 2014-02-21 to 2015-02-20); no call tested
   moves a class after 2015-10-30. The 2011 share exchange in BASE's trend is the largest call (43 to 67 classes). Next range: FY2017 (Tax Act) and the new General Insurance segment are unread.
+  2018-2021 adds 209 dates (2018-01-05 to 2021-12-31, none refused; `gen_aig_2018.py`, `sens_aig_2018.py`). FY2017 (the Tax Act), FY2018 ($0.04, one-offs of $470M over $36M of income) and FY2020 (the Fortitude sale) are out as distorted,
+  so FY15's $1.65 anchors every date to 2020-02-21 and FY19's $3.69 the rest. The combined ratio is General Insurance's from the Q4 2017 report. Quarters count from the 10-Q or 10-K, often filed during market hours. The FY2017 vintage starts with
+  2008's negative revenues: no revenue CAGR, a flat bridge (display only). The FY2020 10-K has no five-year or quarterly table. The Q3 2021 release prints the earlier year first. EV and CRYPTO are read, none live. RICH 160, CHEAP 31, FAIR 18:
+  leaving FY2015 out moves 106 classes, letting any of FY2016-FY2018 in 66. Next range: the anchor is FY19's $3.69; the Q4 2021 release and FY2021 10-K are unread.
 <!-- AIG notes end -->
 <!-- HPQ notes start -->
   HPQ (Hewlett-Packard Company, NYSE: HPQ, CIK 47217), the hundred-and-eighty-third ticker, sits in `staging/retrospective/HPQ` (2008-01-04 to 2009-12-31, 105 dates, none refused), a

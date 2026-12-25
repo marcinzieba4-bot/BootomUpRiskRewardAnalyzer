@@ -33,6 +33,9 @@ uses ('gi_name'); a growth rate without a value reads "n/r"; the warrants of Jan
 is read on the 10-K in force ('cloud_note').
 From 2014 (retro/README.md, "AIG 2014-2017"): each later theme is read the same way ('theme_notes'); a quarter whose release prints no
 consolidated revenues counts from its 10-Q or 10-K; the property and casualty line is the Commercial Insurance segment's from Q4 2014.
+From 2018 (retro/README.md, "AIG 2018-2021"): FY2017, FY2018 and FY2020 are excluded as years distorted by one-off charges; the property and
+casualty line is General Insurance; a 10-Q or 10-K accepted during market hours is public before that day's close; a history that starts
+with 2008's negative revenues has no revenue CAGR, so the segment bridge's bull is flat (display only).
 
 The builder refuses guides, events, listings, company names, distributions and every live theme without a reading until an encoding
 is decided. The weekly date is the last trading day of the week, or in a print's week the first trading day after it; a print dated on a
@@ -43,6 +46,7 @@ Usage
   python3 retro/build_aig.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_aig.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_aig.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_aig.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AIG/<AS_OF>
 """
 import argparse
@@ -328,7 +332,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if same_day:
         rt = same_day[-1].get("release_time", "")
         assert "before the open" in rt or "after the close: the next trading day" in rt, (as_of, same_day[-1]["quarter"], rt)
-        tag = (f"(day of the {same_day[-1]['quarter']} print, " + ("before the open)" if "before the open" in rt else "public the evening before)"))
+        tag = (f"(day of the {same_day[-1]['quarter']} print, " + ("its 10-Q or 10-K public before the close)" if "during market hours" in rt else
+                                                                         "before the open)" if "before the open" in rt else "public the evening before)"))
 
     ids = (list(h["sources"]) + sorted(set(h["eps_sources"].values()) | set(h["shares_sources"].values()), key=lambda x: int(x[2:]))
            + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
@@ -364,6 +369,10 @@ def build(as_of, facts, raw, spx, engine, out):
         swap.update({"{PREV_SALES[0]:+.1f}%": "{_now(PREV_SALES[0], '%')}", "to {L['sales_pct']:+.1f}% YoY": "to {_now(L['sales_pct'], '%')} YoY",
                      "B {L['sales_pct']:+.1f}% YoY": "B {_now(L['sales_pct'], '%')} YoY",
                      'f"revenue {L[\'sales_pct\']:+.1f}% YoY in': 'f"revenue {_now(L[\'sales_pct\'], \'%\')} YoY in'})
+    # a history that starts with negative revenues (2008) has no revenue CAGR: the segment bridge's bull is flat (the short-history rule)
+    if rev[min(rev)] <= 0:
+        cagr = "REV_CAGR_10Y      = _cagr(REVENUE_HIST[_RY[0]], REVENUE_HIST[_RY[-1]], _RY[-1] - _RY[0]) if len(_RY) > 1 else 0.0"
+        swap[cagr] = f"REV_CAGR_10Y      = 0.0   # FY{min(rev) % 100:02d}'s revenues are negative: no CAGR to measure, a flat bridge (display only)"
     for old, new_ in swap.items():
         assert engine.count(old) == 1, old
         engine = engine.replace(old, new_)

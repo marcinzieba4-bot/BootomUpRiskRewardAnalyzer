@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AIG",
+ "company": "American International Group, Inc.",
+ "as_of": "2019-05-03",
+ "price_date": "2019-05-03",
+ "price": 47.11,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with AIG's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "AIG is 'a leading global insurance organization serving customers in more than 80 countries and jurisdictions.' (FY2018 10-K, Note 1); 'we had pre-tax catastrophe losses of $2.9 billion in 2018' (Item 1A); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for an insurance and financial services group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2018 10-K does not contain the word cloud; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2018 10-K does not mention e-commerce; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2018 10-K does not mention streaming; ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2018 10-K speaks of climate change as a risk 'with implications for the insurance industry in areas such as catastrophe risk perception, pricing and modeling assumptions', not of stranded reserves), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "AIG is 'a leading global insurance organization serving customers in more than 80 countries and jurisdictions.' (FY2018 10-K, Note 1); 'we had pre-tax catastrophe losses of $2.9 billion in 2018' (Item 1A); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for an insurance and financial services group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2018 10-K does not contain the word cloud; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2018 10-K does not mention e-commerce; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2018 10-K does not mention streaming; ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2018 10-K speaks of climate change as a risk 'with implications for the insurance industry in areas such as catastrophe risk perception, pricing and modeling assumptions', not of stranded reserves), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; +160% to EPP floor; model-vs-market gap -1.56; conservative 2yr -49%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 18.15,
+  "epp_gap_pct": 159.6,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.55,
+  "sca": 0.109,
+  "adj_composite": 1.459,
+  "market_composite": 3.02,
+  "adj_gap": -1.56,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -48.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.16,
+    "pe": 7.4,
+    "price": 1.18,
+    "desc": "EPS -68.5%/yr (worst year FY12-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.06,
+    "pe": 13.8,
+    "price": 14.63,
+    "desc": "EPS -19.7%/yr (Q4 revenue YoY + margin + buyback); P/E at its 7.3-yr ex-FY09 ex-FY10 ex-FY11 ex-FY16 ex-FY17 ex-FY18 median"
+   },
+   "BULL": {
+    "eps": 1.43,
+    "pe": 26.8,
+    "price": 38.32,
+    "desc": "EPS -6.8%/yr (FY12-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.24,
+    "pe": 36.2,
+    "price": 153.49,
+    "desc": "EPS +60.3%/yr (best 2-yr run FY12-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 159.6,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 9.79,
+   "epp_gap_pct": 159.6,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 159.6,
+   "adj_gap": -1.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 159.6,
+   "adj_gap": -1.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 159.6,
+   "adj_gap": -1.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 159.6,
+   "adj_gap": -1.26,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 103.9,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 159.6,
+   "adj_gap": -1.49,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AIG (retrospective, 2019-05-03) ✕ AVOID — Ratio B infx (97.5% downside to Bear $1.18 / -18.7% upside to Bull $38.32) | Adj composite 1.46 vs market 3.02: gap -1.56 [OVERVALUED] | +160% above the EPP floor $18.15 (11x FY19E $1.65) | Conservative 2-yr case: -48.9% total (-24.4%/yr) | At 28.6x FY19E the 15% hurdle price $62.30 sits above the BULL case; revenue -0.6% YoY in Q4 2018, forward revenues -0.6% (Q4 2018 revenue growth (no Q1 2019 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AG149",
+   "published": "2019-02-15",
+   "filed": "accepted 2019-02-15 13:22 ET, during market hours",
+   "title": "AIG FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527219000023/0000005272-19-000023.txt",
+   "supports": "2014-2018 EPS and revenue, the 2016-2018 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG75",
+   "published": "2012-05-04",
+   "filed": "accepted 2012-05-04 12:04 ET, during the session",
+   "title": "AIG 8-K of 2012-05-04 (Item 8.01): the FY2011 10-K recast for the acquisition cost standard",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746912005364/0001047469-12-005364.txt",
+   "supports": "2007-2011 EPS and revenue under the new standard"
+  },
+  {
+   "id": "AG85",
+   "published": "2013-02-22",
+   "filed": "accepted 2013-02-21 16:08 ET, after the close: the next trading day",
+   "title": "AIG FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746913001390/0001047469-13-001390.txt",
+   "supports": "2008-2012 EPS and revenue, the 2010-2012 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG97",
+   "published": "2014-02-21",
+   "filed": "accepted 2014-02-20 16:11 ET, after the close: the next trading day",
+   "title": "AIG FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000104746914001096/0001047469-14-001096.txt",
+   "supports": "2009-2013 EPS and revenue, the 2011-2013 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG107",
+   "published": "2015-02-23",
+   "filed": "accepted 2015-02-20 17:07 ET, after the close: the next trading day",
+   "title": "AIG FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527215000002/0000005272-15-000002.txt",
+   "supports": "2010-2014 EPS and revenue, the 2012-2014 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG118",
+   "published": "2016-02-22",
+   "filed": "accepted 2016-02-19 17:15 ET, after the close: the next trading day",
+   "title": "AIG FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527216000035/0000005272-16-000035.txt",
+   "supports": "2011-2015 EPS and revenue, the 2013-2015 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG129",
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-23 16:09 ET, after the close: the next trading day",
+   "title": "AIG FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527217000017/0000005272-17-000017.txt",
+   "supports": "2012-2016 EPS and revenue, the 2014-2016 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG138",
+   "published": "2018-02-20",
+   "filed": "accepted 2018-02-16 16:45 ET, after the close: the next trading day",
+   "title": "AIG FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527218000022/0000005272-18-000022.txt",
+   "supports": "2013-2017 EPS and revenue, the 2015-2017 diluted share counts, the business and the quarterly table"
+  },
+  {
+   "id": "AG148",
+   "published": "2019-02-14",
+   "filed": "accepted 2019-02-13 16:53 ET, after the close: the next trading day",
+   "title": "AIG Q4 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420419007284/0001144204-19-007284.txt",
+   "supports": "the Q4 2018 insurance figures, EPS, one-off items and book value; the repurchase authorization"
+  },
+  {
+   "id": "AG144",
+   "published": "2018-11-01",
+   "filed": "accepted 2018-10-31 16:21 ET, after the close: the next trading day",
+   "title": "AIG Q3 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420418056472/0001144204-18-056472.txt",
+   "supports": "the Q3 2018 insurance figures and book value"
+  },
+  {
+   "id": "AG117",
+   "published": "2016-02-12",
+   "filed": "accepted 2016-02-11 16:24 ET, after the close: the next trading day",
+   "title": "AIG Q4 2015 results release (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312516459857/0001193125-16-459857.txt",
+   "supports": "the Q4 2015 insurance figures, EPS, one-off items and book value; the $0.32 dividend"
+  },
+  {
+   "id": "AG150",
+   "published": "2019-03-14",
+   "filed": "accepted 2019-03-14 14:48 ET, during market hours",
+   "title": "AIG 8-K of 2019-03-14 (Item 3.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420419013931/0001144204-19-013931.txt",
+   "supports": "the Series A preferred stock"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-05-03",
+   "title": "Yahoo Finance daily prices, AIG and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AIG/history",
+   "supports": "close $47.11 as traded on AS_OF, 52-week range, realized vol, beta, the 7.3-yr ex-FY09 ex-FY10 ex-FY11 ex-FY16 ex-FY17 ex-FY18 P/E distribution from 2012-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
