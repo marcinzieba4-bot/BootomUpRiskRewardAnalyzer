@@ -6762,6 +6762,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   fiscal 2021 ($0.07, a debt charge larger than its net income, no figure without it) is excluded. Second two-for-one split: named 2018-09-17, effective 2018-11-07. The fiscal 2021 guide is withdrawn from 2020-03-20, so $2.67 stands
   on 94 dates to the end. No dividend from 2020-03-27 to 2021-02-24. Comparable store sales n/r from Q1 FY21. RICH 132, CHEAP 56, FAIR 21. BASE takes the latest quarter's sales growth, -52.5% to +128.8% around the closures: the
   26 CHEAP dates from 2021-05-20 to 2021-11-12 rest on it alone. A five-year window moves 47 classes, the anchor 41, the guides without the tax cut 39.
+  2022-2026: 259 dates (2022-01-07 to 2026-12-18, none refused; `gen_tjx_2022.py`, `sens_tjx_2022.py`). EPS: 2022 $2.85 ($2.70, a debt charge), 2023 $3.11 ($2.97, a Russian stake written down), 2024 $3.86 with its 53rd week, 2025 $4.26, 2026 $4.73
+  ($4.87, a card-fee settlement); fiscal 2021 stays excluded. $2.67 ends on 2022-02-18. From 2022-05-18 the releases guide the pretax margin: its step from the year before enters BASE (`op_margin_guide_bp`). The fiscal 2027 ranges leave
+  out tariff refunds; three quarters take the release's own adjusted gross margin (`gross_margin_published`). Fiscal 2023's comparable store sales are U.S. only. RICH 196, CHEAP 41, FAIR 22; the last date is RICH, WATCHLIST. The 26 CHEAP
+  dates to 2022-08-12 rest on growth over closed stores, the 15 from 2023-08-17 on fiscal 2024's margin step and extra week. A three-year window moves 70 classes, fiscal 2021 kept 62, a five-year window 43, no margin step 33.
 <!-- TJX notes end -->
 <!-- ALL notes start -->
   ALL (The Allstate Corporation, NYSE: ALL, CIK 899051), the two-hundred-and-third ticker, sits in `staging/retrospective/ALL` (2008-01-04 to 2009-12-31, 105 dates, none refused), a

@@ -127540,7 +127540,7 @@ FY2017 10-K drops 2007. Net interest revenue is called net interest income from 
 
 <!-- end of STT -->
 
-## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging, 2008-2021
+## TJX (The TJX Companies, Inc.): the two-hundred-and-second ticker, in staging, 2008-2026
 
 The TJX series shares nothing with the other tickers but the machinery: its own fact sheet (`retro/facts/TJX.json`), generator (`retro/generators/tjx/gen_tjx.py`), builder
 (`retro/build_tjx.py`, HD's with TJX's calendar) and engine (`retro/templates/tjx_engine.py.tmpl`, the LOW signal layout). The method is still r2. No fact, parameter, outcome or
@@ -128016,6 +128016,130 @@ Judgement calls that could carry hindsight:
 nine-month EPS was $1.92 with it. Look for a figure without the charge alone, and for a guide for fiscal 2023, which ends the $2.67 anchor either way. Q4 FY22's growth is against a quarter with about 13% of store days closed.
 Watch for a return of comparable store sales and what they are measured against: a figure against fiscal 2020 is no yearly change. The equity stake in a Russian retailer is on the balance sheet. Fiscal 2024 should have 53 weeks
 by the year-end rule. Fiscal 2021 stays out of the EPS history until it leaves the ten years with fiscal 2031.
+
+### TJX 2022-2026: pretax margin guides, a Russian stake written down, a 53-week year, a card-fee settlement, tariff refunds
+
+The last range. Everything not named here follows the rules above.
+
+```bash
+python3 -I retro/generators/tjx/gen_tjx_2022.py --filings <dir> --check     # the docstring lists the downloads; earlier facts must hash to the 2008-2021 sheet
+python3 retro/build_tjx.py --weekly 2022-01-03 2026-12-18                   # 259 dates, 2022-01-07 .. 2026-12-18, none refused
+python3 retro/generators/tjx/controls_tjx.py 2022-01-03 2026-12-18
+python3 retro/generators/tjx/sens_tjx_2022.py <scratch>
+```
+
+The four earlier generators' `--check` report DIFFERS since this range was appended; this one asserts that every earlier fact is unchanged (sha256 `f0a77fe3...`).
+
+Read: the FY2022 to FY2026 10-Ks, the 20 earnings releases, every other 8-K of the range by item and the ones on other events by text; the 10-Qs were searched for the pension offer and the tariff refunds. No filing
+accepted after 2026-12-18 was opened. 622 strings pass `verbatim.py`. The 10-Ks of the range print no table of quarterly prices, so Yahoo could not be compared with one. Decided on 2026-12-25, before any outcome of these
+dates was computed:
+
+- **Release timing.** All 20 earnings 8-Ks were accepted before the open. The weekly rule takes the next day for all. The 10-Ks (2022-03-30, 2023-03-29, 2024-04-03, 2025-04-02, 2026-03-31) and the 8-K of 2022-03-03 came
+  during the session.
+- **Units.** From the Q4 FY23 release the statements are in millions, before in thousands. No year is restated beyond that rounding (asserted for sales, EPS and shares).
+- **EPS without one-offs, where the company gives a figure that removes one-offs alone:**
+
+  | Fiscal year | Used | Reported | Left out |
+  |---|---|---|---|
+  | 2022 | $2.85 | $2.70 | a debt extinguishment charge |
+  | 2023 | $3.11 | $2.97 | the write-down of a minority investment in a Russian retailer ($218 million) and the tax benefit of its sale |
+  | 2024 | $3.86 | $3.86 | nothing; the company's adjusted $3.76 removes the 53rd week, no one-off: not used |
+  | 2025 | $4.26 | $4.26 | nothing |
+  | 2026 | $4.73 | $4.87 | the net gain of a litigation settlement over card fees ($221 million before tax) |
+
+  - Fiscal 2021 stays excluded and is reported in every vintage (`eps_excluded`). It leaves the ten years with fiscal 2031.
+  - The closing of an online store (about $0.03 in Q3 FY24) stays in: no figure without it.
+  - A pension payout offer of 2023 was announced with a possible charge; none was booked.
+- **When the $2.67 anchor ends.** The Q4 FY22 release gives fiscal 2022 at $2.85 and no EPS range for fiscal 2023, so $2.85 stands from 2022-02-24. The last date on $2.67 is 2022-02-18, 24 months after that figure was
+  published. It is the anchor on 101 dates in all, seven of them here. From 2022-05-19 every date has the midpoint of a range.
+- **Guides are EPS ranges**, without one-offs where the release gives the range that way:
+
+  | Fiscal year | EPS, by release | Basis |
+  |---|---|---|
+  | 2023 | none, then $3.13-3.20, 3.05-3.13, 3.07-3.11 | without the write-down and the tax benefit |
+  | 2024 | $3.39-3.51, 3.49-3.58, 3.66-3.72, 3.71-3.74 | includes about $0.10 from the 53rd week |
+  | 2025 | $3.94-4.02, 4.03-4.09, 4.09-4.13, 4.15-4.17 | |
+  | 2026 | $4.34-4.43, 4.34-4.43, 4.52-4.57, 4.63-4.66 | |
+  | 2027 | $4.93-5.02, 5.08-5.15, 5.15-5.20, 5.17-5.20 | the last two without tariff refunds ($5.31-5.36, $5.33-5.36 with them) |
+
+- **The pretax profit margin is guided in numbers from the Q1 FY23 release,** for the first time in the releases of this series. The r2 rule for a numeric margin guide then applies: BASE adds the guided step and the
+  margin signal reads it. The guide is a margin after interest, and the engine's is before it. So only the step is taken, the guided margin less the year before's as the company states both (9.6%, 9.7%, 11.0%, 11.5% and
+  11.7%, one-offs out, the 53rd week in), and it is added to the history's operating margin (`op_margin_guide_bp`). The steps run from -15 to +110 basis points and move BASE by -1.4 to +10.2 points a year.
+  Total sales are still never guided, so BASE and the growth factor keep the latest quarter's net sales growth.
+- **A known double count.** The guided EPS already holds the year's margin step, and BASE carries the step forward two more years. This is how r2 treats every company with a margin guide; it is sized below.
+- **Growth against closed stores.** Q4 FY22 (+26.6%) is measured against a quarter with 13% of store days closed, Q1 FY23 (+13.1%) against one with 14%, Q2 FY23 (-1.9%) against 3%. They stay as reported (the 2018-2021
+  rule) and carry BASE on 38 dates, 2022-02-24 to 2022-11-11. The seven dates before rest on Q3 FY22's +23.9%, against a quarter with few closures but depressed sales. A year's rate against fiscal 2020 (+9.5%,
+  +6.5%, +7.1%, +6.6%) would move 22 classes, all less cheap, 19 of them CHEAP: see the table.
+- **Comparable store sales.** Q4 FY22 has none (n/r; the open-only +10% spans two years). In fiscal 2023 the company returns to its own definition, year on year, but for U.S. stores only (0%, -5%, -2%, +4%). It is the
+  company's one figure for the year, so the signal takes it and the text says U.S. All divisions count again from Q1 FY24; from fiscal 2026 the measure includes online sales ("comparable sales").
+- **Margins.** The write-down and the debt charge have lines of their own and are added back (`one_offs_k`). The settlement gain and the tariff refunds have none. The releases size them before tax ($221 million; $219 million
+  in Q2 and $77 million in Q3 FY27), so they are taken out of the operating margin. For the gross margin of these three quarters the release's own adjusted figure is used, to a decimal (31.1%, 31.4%, 32.1%; `gross_margin_published`).
+- **The extra week.** Fiscal 2024 has 53 weeks, as the year-end rule says. Q4 FY24 has 14 weeks against 13 (+13.0%), Q4 FY25 the reverse (-0.4%). The FY2024 10-K puts the week at "an estimated 2%" of the year's sales, but
+  no filing gives the quarter's growth on equal weeks, so both stay as reported.
+- **The Russian stake.** The 8-K of 2022-03-03 commits to the sale and warns of a write-down: words for fiscal 2023. The charge enters with the Q1 FY23 release. Models name no chain.
+- **Tariffs.** The fiscal 2026 ranges assume that tariffs can be offset (text). Refunds enter only with the Q2 FY27 release; the 10-Q of May 2026 names the amount paid and no refund.
+- **Joint ventures abroad** (Mexico and the Middle East, fiscal 2025, about $550 million paid) change no figure the models use, so they are left out.
+- **Dividends:** $0.295 a quarter (2022-05-18), $0.3325 (2023-05-17), $0.375 (2024-05-22), $0.425 (2025-05-21), $0.48 (2026-05-20). The February releases only announce an intention.
+- **Themes.** ECOMMERCE stays on the watch list in each 10-K's words; online sales are about 2% to 3% of the total. GENAI (live 2022-11-30): no 10-K names generative AI; the FY2025 and FY2026 10-Ks name artificial intelligence as a
+  tool rivals may use better. That is no substitute for a store's goods, so it is out of scope. GLP1 (2023-08-08: food, drinks and devices) is out of scope, and no 10-K names the drugs. DURABLE, risk 2, unchanged.
+- **Adds nothing:** director, officer, bylaw and voting 8-Ks, the credit lines, a multi-year margin target (February 2023) and the plan for more stores (August 2026).
+- **Anachronism list:** no new term. The models print no name that first appears in a filing of these years.
+
+**Checks.** `run` passes on 259 of 259 dates (warnings: fiscal-year labels and one share count that reads like a year). The 731 earlier models rebuild byte for byte. `leak_scan --show 9999`: 14 hits, all one chance: an operating
+margin computed for BULL in 2022 equals the one reported for Q1 FY26 (10.04%). `forward_refs`: 21, twenty fiscal years of the releases' own repurchase plans and the coming year-end that the FY2023 10-K states. `selftext`: 9 misses, eight sums computed
+here and the next print's month. Controls: 101 altered facts, none changes an earlier date, all 101 change the first weekly date on or after publication. Firewall: 0 files changed at 31 cutoffs: 2022-01-03, each source date of
+the range, 2022-11-30, 2023-05-02 and 2023-08-08 (themes) and 2026-12-19, with a planted adjusted gross margin and scope label among the later facts.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 196, CHEAP 41, FAIR 22; AVOID 141, ACCUMULATE 43, BUY 41, WATCHLIST 34.** RICH / CHEAP / FAIR by year: 2022 23 / 26 / 3, 2023 32 / 14 / 6, 2024 39 / 1 / 12, 2025 52 / 0 / 0, 2026 50 / 0 / 1.
+- **The last date, 2026-12-18, is RICH and WATCHLIST** at $140.01, 27.0x fiscal 2027's $5.185, the 82nd percentile. The conservative case returns -1.6% over two years. All variants agree.
+- **CHEAP comes in two groups.** 2022-02-18 to 2022-08-12 (26 dates) rests on growth against closed stores. 2023-08-17 to 2024-01-05 (15 dates, with gaps) rests on fiscal 2024's guide: a margin step of 105 to 110 basis points and sales growth of 7.7%
+  and 9.0% make BASE +19.8% and +21.5% a year, while the price is at the 88th percentile of its range or higher.
+- **From 2024-05-10 to 2026-09-04 all 122 dates are RICH.** The price is at the 90th percentile or higher on 119, against a median that rises from 19.8x to 22.8x.
+- **The price test that binds** for RICH is the gap of the composite (-0.5 or lower) on all 196 dates, alone on 55 (2022-01-07, 2026-12-18). Ratio B agrees on 141 and the conservative return on 77 (2022-11-17). For CHEAP, Ratio B passes on all 41 and the gap
+  too on 18 (2022-03-04, 2023-11-16).
+- **The multiple** runs from 17.7x (2022-07-01) to 34.1x (2026-02-20), the 18th to 100th percentile. The EPP floor rises from 18x to 21x; the price is above it on every date, by 4% at the lowest. BEAR is flat throughout.
+- **BASE growth** is between +0.3%/yr (from 2025-02-27, on Q4 FY25's 13 weeks against 14) and +28.9%/yr (from 2022-02-24).
+- **All robustness variants agree** on 180 of 259 dates: 41 in 2022, 25 in 2023, 32 in 2024, 52 in 2025, 30 in 2026. In early 2022 that is no comfort: no variant changes the growth input.
+
+How far each call moves the classes (259 dates re-run with one input changed; no outcome read):
+
+| Change | Classes | Tiers |
+|---|---|---|
+| a three-year P/E window | 70 (all cheaper) | 119 |
+| the last full year's net sales growth as forward growth | 65 (29 cheaper, 36 less cheap) | 83 |
+| fiscal 2021 kept, at $0.07 or at $0.26 | 62 (all less cheap) | 118 |
+| every data signal at its XBULL value | 61 (all cheaper) | 0 |
+| every data signal at its BEAR value | 57 (all less cheap) | 0 |
+| the comparable store sales outlook as forward growth | 56 (all less cheap) | 65 |
+| a five-year P/E window | 43 (all cheaper) | 93 |
+| the last full year's EPS as the anchor, not the guide's midpoint | 40 (all less cheap) | 84 |
+| no guided margin step at all | 33 (28 less cheap, 5 cheaper) | 50 |
+| growth over closed stores as a year's rate against fiscal 2020 (Q3 FY22 to Q2 FY23) | 22 (18 CHEAP to RICH, 1 to FAIR, 3 FAIR to RICH) | 23 |
+| the 53rd week out of the fiscal 2024 guides alone | 21 (all less cheap) | 36 |
+| no 53rd week (the same, with fiscal 2024 at $3.76, fiscal 2018 and 2013 without theirs) | 20 (19 less cheap) | 43 |
+| EPP floor at the 10th-percentile P/E | 16 (all less cheap) | 0 |
+| reported EPS throughout, the guides too | 14 (11 cheaper) | 27 |
+| fiscal 2022 at the reported $2.70 | 8 (all cheaper) | 4 |
+| Q4 FY24 and Q4 FY25 with the 14-week quarter at 13 weeks | 6 (FAIR to RICH) | 11 |
+| fiscal 2023 with the write-down and its tax benefit, the guides too | 5 | 11 |
+| the step in BASE, the margin signal on the latest quarter's change | 5 (RICH to FAIR) | 0 |
+| fiscal 2021's days kept in the P/E window at $2.67 | 4 (all less cheap) | 2 |
+| quarterly margins as reported, the one-offs in | 3 (all cheaper) | 0 |
+| fiscal 2026 with the settlement's gain, the fiscal 2027 guides with the refunds | 2 (cheaper) | 9 |
+| open-only comparable store sales as the signal in Q3 and Q4 FY22 | 2 (RICH to FAIR) | 0 |
+| the guided step from the computed margin, not the stated one | 1 (2023-09-01) | 3 |
+| fiscal 2023's U.S. comparable store sales as not reported | 0 | 0 |
+| scenario prices not rounded | 0 | 3 |
+| no ECOMMERCE on the watch list | 0 | 0 |
+
+Judgement calls that could carry hindsight:
+- the growth rule kept through the closures: it makes 19 of the 26 CHEAP dates of 2022, and the builder knows how the stock did after;
+- the pretax margin guide read as r2's margin guide (33 classes), and the 53rd week left in fiscal 2024's ranges (21): without the step none of the 15 CHEAP dates of late 2023 is left, without the week four;
+- fiscal 2021 kept out (62 classes), decided in the range before;
+- the write-down, the settlement and the refunds as one-offs (the company's own figures; 14 classes with the older ones);
+- U.S. comparable store sales as the signal for fiscal 2023 (no class);
+- the frozen ten-year window; DURABLE, ECOMMERCE on the watch list only and artificial intelligence out of scope (text only).
 
 <!-- end of TJX -->
 

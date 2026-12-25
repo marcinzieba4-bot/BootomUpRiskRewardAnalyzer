@@ -2,7 +2,7 @@
 """How far each TJX 2022-2026 encoding choice moves the classes (retro/README.md, "TJX 2022-2026"): the 259 dates are rebuilt in a scratch folder with one
 choice changed and classified; the repository is untouched and no outcome is read.
 
-    python3 retro/generators/tjx/sens_tjx_2022.py <scratch folder> [K N]      # K N: the Kth of N shares of the variants
+    python3 retro/generators/tjx/sens_tjx_2022.py <scratch folder> [K N]      # K N: every Nth variant from the Kth
 """
 import contextlib, copy, io, json, multiprocessing, os, re, runpy, shutil, sys, types
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -141,13 +141,12 @@ def v_weeks(f):
 
 def v_margins(f):
     """quarterly margins as reported: every one-off back in, the guided steps left alone"""
-    for p in f["prints"]:
+    for p in [p for p in f["prints"] if p["published"] >= "2021-06-01"]:
         p["raw"].pop("gross_margin_published", None)
         x = p["raw"].pop("one_offs_k", [0, 0])
         p["raw"]["op_k"] -= x[0]
         p["raw"]["op_prior_k"] -= x[1]
-        if p["published"] >= "2021-06-01":
-            reprint(p)
+        reprint(p)
 
 
 def v_anchor(f):
