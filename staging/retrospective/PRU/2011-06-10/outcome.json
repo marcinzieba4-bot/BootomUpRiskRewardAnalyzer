@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PRU",
+ "as_of": "2011-06-10",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (PRU, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2011-12-09",
+   "price": 50.39,
+   "dividends": 1.45,
+   "total_return_pct": -12.2,
+   "benchmark_total_return_pct": -0.2,
+   "excess_pct": -12.0,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2012-06-08",
+   "price": 47.97,
+   "dividends": 1.45,
+   "total_return_pct": -16.3,
+   "benchmark_total_return_pct": 6.4,
+   "excess_pct": -22.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2013-06-10",
+   "price": 72.36,
+   "dividends": 3.85,
+   "total_return_pct": 29.1,
+   "benchmark_total_return_pct": 33.7,
+   "excess_pct": -4.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2014-06-10",
+   "price": 89.57,
+   "dividends": 5.84,
+   "total_return_pct": 61.6,
+   "benchmark_total_return_pct": 60.6,
+   "excess_pct": 1.0,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2013-06-10",
+   "price": 72.36
+  },
+  "low": {
+   "date": "2011-10-03",
+   "price": 43.91
+  },
+  "max_drawdown_pct": -32.7,
+  "return_to_avg_price_m12_m24_pct": -5.3
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ }
+}

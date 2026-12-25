@@ -125484,7 +125484,7 @@ year was $6.27. The other ten dates are FAIR only because BASE carries one quart
 
 - `retro_tool run` passes on all 209 dates. Its warnings are repurchase periods, guided years, a "+2099bp" and counts of trading days.
 - **Controls:** 59 of 63 change models from their publication on, 4 are superseded before a weekly date, and none changes an earlier date.
-- **Scans:** `leak_scan` 6 hits in 300,515 pairs, all coincidences (three counts of trading days, two closes, one earlier benefit ratio). `forward_refs` 2, both dates the filings themselves announce. `selftext` 7, all sums or
+- **Scans:** `leak_scan` 6 hits in 300,515 pairs, all coincidences (three counts of trading days, three closing prices). `forward_refs` 2, both dates the filings themselves announce. `selftext` 7, all sums or
   differences the script computes.
 - **Firewall:** 52 cutoffs (every fact date of the range, 2010-01-04, 2012-10-30 and 2014-01-01), 0 files changed, 0 models with planted text. As a positive control, a print planted on 2012-07-02 reaches 2012-07-06 and
   not 2012-06-29, and a source dated after the as-of date is refused.
