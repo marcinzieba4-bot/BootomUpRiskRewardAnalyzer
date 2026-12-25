@@ -37,7 +37,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | MET | 2014-2017 | session_01XUZFMkrdvCDzfUHTMkyyBG | 12-25 18:52 | merged: 208 dates, RICH 144, CHEAP 56, FAIR 8 (FY2016 kept at $0.63, 52% against the 50% line, 74-89x and 39 RICH dates: 13 classes if out; FY2012 out 39, FY2009 out 41; the Brighthouse distribution of 2017-08-04 by the spin-off rule, 0 classes against a split) |
 | TRV | 2018-2021 | session_01XUZFMn9FpxwK7xEJG9RSnk | 12-25 18:58 | merged: 209 dates, RICH 175, FAIR 28, CHEAP 6 (BASE on premium growth rather than revenue 16 classes; FY2017 excluded 14; FY2011 excluded 10; core income rather than GAAP 3). One correction to 2014-2017: a quoted sentence cited to Item 1 stands in Item 7, text only in 107 models, 0 classes |
 | APA | 2018-2021 | session_01XUZFMjGQMxLejU5LastoSQ | 12-25 19:01 | running |
-| BNY | 2018-2021 | session_01XUZFMjAinuP3DxiitFsSpB | 12-25 19:03 | running |
+| BNY | 2018-2021 | session_01XUZFMjAinuP3DxiitFsSpB | 12-25 19:03 | merged: 209 dates, RICH 110, CHEAP 98, FAIR 1 (the company's yearly EPS from its Q4 releases kept: GAAP from FY2013 on 53 classes; the investor-day profile of 2019 as text 10; FY2017 at $3.57 from the 8-K of 2018-03-08 8; Q4 2019 revenue with $790M of gains as published 6) |
 | PNC | 2018-2021 | session_01XUZFMmevFhpksne8WiKgfA | 12-25 19:06 | running |
 | FDX | 2018-2021 | session_01XUZFMiMNjA7gXJxjtZp7dZ | 12-25 19:08 | running |
 | TRV | 2022-2026 | session_01XUZFMhyudvjx3RkwxJZ9ks | 12-25 19:19 | running |
