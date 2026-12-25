@@ -1,0 +1,265 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HPQ",
+ "company": "HP Inc.",
+ "as_of": "2024-12-20",
+ "price_date": "2024-12-20",
+ "price": 32.94,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); hardware signals with Hewlett-Packard's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'HP is a global technology leader and creator of solutions that enable people to bring their ideas to life and connect to the things that matter most.' 'The markets for each of our key business segments are characterized by strong competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Economic weakness and uncertainty is expected to continue to adversely affect demand for our products and services and, as a result, our business and financial performance.' (FY2024 10-K); DURABLE: no 10-K of the company of FY2007-FY2024 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json that are live on this date none covers the business that stays after the separation, personal systems and printing: OFFSHORE (IT services) and CLOUD (on-premise hardware, storage, databases and data-center outsourcing) covered businesses distributed to the shareholders on 2015-11-01; ECOMMERCE (physical retail), STREAMING (television networks), ENERGY_TRANSITION (oil, gas and coal), EV (combustion-engine vehicles and fuel retail), CRYPTO (payments networks and banks), GENAI (software seats, services hours and content that generative AI replaces), GLP1 (food, drink and medical devices) never covered the company; on GENAI the FY2024 10-K speaks of AI as competition over new products and as a source of risk, and nowhere says that it replaces a computer or a printer: 'We expect the proliferation of AI to have a significant impact on our industry and the markets in which we compete, and the development and use of AI presents competitive, reputational, and liability risks.' 'Moreover, our actions to drive demand to AI products may result in cannibalization of demand for our traditional, non-AI products.'",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'HP is a global technology leader and creator of solutions that enable people to bring their ideas to life and connect to the things that matter most.' 'The markets for each of our key business segments are characterized by strong competition among major corporations with long-established positions and a large number of new and rapidly growing firms.' 'Economic weakness and uncertainty is expected to continue to adversely affect demand for our products and services and, as a result, our business and financial performance.' (FY2024 10-K); DURABLE: no 10-K of the company of FY2007-FY2024 calls its own business cyclical (the MU, INTC and CSCO rule: the word does not appear); of the themes in taxonomy_eras.json that are live on this date none covers the business that stays after the separation, personal systems and printing: OFFSHORE (IT services) and CLOUD (on-premise hardware, storage, databases and data-center outsourcing) covered businesses distributed to the shareholders on 2015-11-01; ECOMMERCE (physical retail), STREAMING (television networks), ENERGY_TRANSITION (oil, gas and coal), EV (combustion-engine vehicles and fuel retail), CRYPTO (payments networks and banks), GENAI (software seats, services hours and content that generative AI replaces), GLP1 (food, drink and medical devices) never covered the company; on GENAI the FY2024 10-K speaks of AI as competition over new products and as a source of risk, and nowhere says that it replaces a computer or a printer: 'We expect the proliferation of AI to have a significant impact on our industry and the markets in which we compete, and the development and use of AI presents competitive, reputational, and liability risks.' 'Moreover, our actions to drive demand to AI products may result in cannibalization of demand for our traditional, non-AI products.'. durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.32x; +47% to EPP floor; model-vs-market gap -0.59; conservative 2yr +7%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.32,
+  "ratio_b_fmt": "2.32x",
+  "epp": 22.47,
+  "epp_gap_pct": 46.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.85,
+  "sca": 0.123,
+  "adj_composite": 1.873,
+  "market_composite": 2.46,
+  "adj_gap": -0.59,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 7.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.99,
+    "pe": 6.3,
+    "price": 6.24,
+    "desc": "EPS -44.4%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.8,
+    "pe": 9.6,
+    "price": 36.48,
+    "desc": "EPS +8.8%/yr (Q4 FY24 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.8,
+    "pe": 11.7,
+    "price": 44.46,
+    "desc": "EPS +8.8%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.31,
+    "pe": 13.3,
+    "price": 110.52,
+    "desc": "EPS +60.9%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.32,
+   "epp_gap_pct": 46.6,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.43,
+   "epp_gap_pct": 46.6,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 7.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 7.82,
+   "epp_gap_pct": 46.6,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.06,
+   "epp_gap_pct": 46.6,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.64,
+   "epp_gap_pct": 46.6,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.32,
+   "epp_gap_pct": 46.6,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.32,
+   "epp_gap_pct": 2.6,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.32,
+   "epp_gap_pct": 46.6,
+   "adj_gap": -0.41,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 7.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "HPQ (retrospective, 2024-12-20) ✕ AVOID — Ratio B 2.32x (81.1% downside to Bear $6.24 / +35.0% upside to Bull $44.46) | Adj composite 1.87 vs market 2.46: gap -0.59 [OVERVALUED] | +47% above the EPP floor $22.47 (7x FY25E $3.21) | Conservative 2-yr case: +7.3% total (+3.7%/yr) | At 10.3x FY25E the 15% hurdle price $43.56 sits between the BASE and BULL cases; revenue +1.7% YoY in Q4 FY24, forward revenues +1.7% (Q4 FY24 revenue growth (no Q1 FY25 guide)); no theme in the registry covers personal computers and printers on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "HQ110",
+   "published": "2017-12-15",
+   "filed": "accepted 2017-12-14 16:27 ET, after the close: counts from 2017-12-15",
+   "title": "HP Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721717000043/0000047217-17-000043.txt",
+   "supports": "history vintage FY2017 (selected data: FY2013-FY2017); the 'why'"
+  },
+  {
+   "id": "HQ117",
+   "published": "2018-12-14",
+   "filed": "accepted 2018-12-13 16:07 ET, after the close: counts from 2018-12-14",
+   "title": "HP Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721718000052/0000047217-18-000052.txt",
+   "supports": "history vintage FY2018 (selected data: FY2014-FY2018); the 'why'"
+  },
+  {
+   "id": "HQ124",
+   "published": "2019-12-13",
+   "filed": "accepted 2019-12-12 16:26 ET, after the close: counts from 2019-12-13",
+   "title": "HP Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721719000071/0000047217-19-000071.txt",
+   "supports": "history vintage FY2019 (selected data: FY2015-FY2019); the 'why'; the proposal of Xerox (display)"
+  },
+  {
+   "id": "HQ137",
+   "published": "2020-12-11",
+   "filed": "accepted 2020-12-10 16:12 ET, after the close: counts from 2020-12-11",
+   "title": "HP Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721720000045/0000047217-20-000045.txt",
+   "supports": "history vintage FY2020 (selected data: FY2016-FY2020); the 'why'"
+  },
+  {
+   "id": "HQ143",
+   "published": "2021-12-10",
+   "filed": "accepted 2021-12-09 16:46 ET, after the close: counts from 2021-12-10",
+   "title": "HP Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721721000060/0000047217-21-000060.txt",
+   "supports": "history vintage FY2021 (statements: FY2019-FY2021); the 'why'"
+  },
+  {
+   "id": "HQ154",
+   "published": "2023-09-12",
+   "filed": "accepted 2023-09-11 17:08 ET, after the close: counts from 2023-09-12",
+   "title": "HP Inc. FY2022 10-K/A (amendment 1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721723000075/0000047217-23-000075.txt",
+   "supports": "history vintage FY2022 as revised (statements: FY2020-FY2022)"
+  },
+  {
+   "id": "HQ157",
+   "published": "2023-12-18",
+   "filed": "accepted 2023-12-15 21:31 ET, after the close: counts from 2023-12-18",
+   "title": "HP Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721723000100/0000047217-23-000100.txt",
+   "supports": "history vintage FY2023 (statements: FY2021-FY2023); the 'why'"
+  },
+  {
+   "id": "HQ161",
+   "published": "2024-11-27",
+   "filed": "accepted 2024-11-26 16:17 ET, after the close: counts from 2024-11-27",
+   "title": "HP Inc. Q4 fiscal 2024 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721724000075/0000047217-24-000075.txt",
+   "supports": "the Q4 FY24 print, FY2024 and the FY2025 outlook; the $0.2894 quarterly dividend"
+  },
+  {
+   "id": "HQ162",
+   "published": "2024-12-13",
+   "filed": "accepted 2024-12-12 20:31 ET, after the close: counts from 2024-12-13",
+   "title": "HP Inc. FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721724000080/0000047217-24-000080.txt",
+   "supports": "history vintage FY2024 (statements: FY2022-FY2024); the 'why'"
+  },
+  {
+   "id": "HQ160",
+   "published": "2024-08-29",
+   "filed": "accepted 2024-08-28 16:18 ET, after the close: counts from 2024-08-29",
+   "title": "HP Inc. Q3 fiscal 2024 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721724000068/0000047217-24-000068.txt",
+   "supports": "the Q3 FY24 print and the FY2024 outlook; the repurchase authorization"
+  },
+  {
+   "id": "HQ90",
+   "published": "2015-10-01",
+   "filed": "accepted 2015-10-01 07:59 ET, before the open",
+   "title": "Hewlett-Packard 8-K on the terms of the separation",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000119312515334592/0001193125-15-334592.txt",
+   "supports": "the terms: one share for each share"
+  },
+  {
+   "id": "HQ91",
+   "published": "2015-11-06",
+   "filed": "accepted 2015-11-05 16:34 ET, after the close: counts from 2015-11-06",
+   "title": "HP Inc. 8-K on the completion of the separation",
+   "url": "https://www.sec.gov/Archives/edgar/data/47217/000119312515368382/0001193125-15-368382.txt",
+   "supports": "the completion; the new name; the business that stays"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-12-20",
+   "title": "Yahoo Finance daily prices, HPQ and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HPQ/history",
+   "supports": "close $32.94 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2014-12-22; days before 2015-11-02 hold Hewlett Packard Enterprise in the price"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2025 after 2024 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

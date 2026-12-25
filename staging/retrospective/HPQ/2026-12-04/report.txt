@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  HPQ  ·  HP Inc.  ·  $31.50  ·  RETROSPECTIVE as of 2026-12-04
+  Signal: ✕ AVOID   Ratio B: 3.23x   Adj gap: -0.89  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2026-12-04; latest print Q4 FY26 (Nov 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2027E revenue, USD bn  →  FY2029E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2027E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Personal Systems              $ 46.10  $46.10  $47.67    +0.00    +1.57
+    +6.5% revenue in FY25
+  Printing                      $ 19.98  $19.98  $20.66    +0.00    +0.68
+    -3.7% revenue in FY25
+  Corporate Investments         $  0.07  $ 0.07  $ 0.08    +0.00    +0.01
+    +148.0% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 66.15  $66.15  $68.41    +0.00    +2.26
+  FY2027E = FY26 $60.527B × (1 + 9.3%: Q4 FY26 revenue growth (no Q1 FY27 guide), applied to the year (no FY27 revenue guide)); split pro rata to FY25 net revenue by segment before inter-segment eliminations (FY2025 10-K)
+  Q4 FY26 (Nov 24): revenue $16.004B +9.3% YoY (+2.1% QoQ); inventories +44.5%; R&D + SG&A +0.1%;
+  gross margin 17.50% (-273.8bp); operating margin 5.27% (-127.7bp); EPS $0.84 vs $0.84
+  Revenue: net revenue $16,004M vs $14,639M a year earlier, $15,677M the quarter before; 'Fourth quarter net revenue was $16.0 billion, up 9.3% (up 8.6% in constant currency) from the prior-year period'; inventory $12,296M (2026-10-31) vs $8,512M a year earlier (the release's prior year-end column); GAAP diluted EPS $0.84 vs $0.84; diluted shares 919M; for the year: 'Both GAAP and non-GAAP diluted net EPS included a $0.26 favorable impact from tariff refunds'
+  Q1 FY27: no revenue guide in numbers, so the latest quarter's revenue growth stands in (the UNP rule); FY27 (Q4 FY26 release): 'For fiscal 2027, HP estimates non-GAAP diluted net EPS to be in the range of $3.15 to $3.45.' 'Other than these known adjustments, certain items such as certain litigation charges (benefits) and tax adjustments cannot be reasonably estimated or predicted or is dependent on future events outside of our control and reconciliation is not available without unreasonable effort.'; no GAAP range, so no field
+
+  FY2027E EPS check:  $66.150B × 4.5% pre-tax × (1−11.6%) ÷ 0.919B  =  $2.88  (FY2027E: the Q4 FY26 release guides non-GAAP EPS only, so FY26's $2.62 stands)
+  FY2029E BEAR check: $66.150B × 4.5% ÷ 0.795B  =  $3.33  (scenario $0.81)
+  FY2029E BULL check: $68.410B × 4.9% ÷ 0.795B  =  $3.75  (scenario $3.54)
+  Every 1pp of pre-tax margin ≈ $0.636 EPS ≈ $6.11/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-7.0%    ≥10.0%    ≥29.0%     +9.3%  ◦ BASE  ██░░
+  Gross margin change                 -450.0bp  ≥-230.0bp  ≥-20.0bp   ≥90.0bp  -273.8bp  ⚠ BEAR  █░░░
+  Opex growth less revenue             +20.0pp    ≤8.0pp   ≤-4.0pp  ≤-10.0pp    -9.2pp  ▲ BULL  ███░
+  Inventory growth less revenue        +22.0pp    ≤7.0pp   ≤-7.0pp  ≤-24.0pp   +35.1pp  ⚠ BEAR  █░░░
+  Operating margin change             -320.0bp  ≥-130.0bp   ≥60.0bp  ≥580.0bp  -127.7bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   2.69 / 4.00  (back-solved from $31.50 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.80  →  Gap -0.89  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY26 net revenue +9.5%, gross margin 19.2%; Q4 gross margin 17.50% (-274bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 12.0x FY27E vs a 9.6x 10-yr median (82nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q4 FY26 revenue growth (no Q1 FY27 guide) +9.3% vs a 0.5% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and restricted cash $4.394B, debt $9.275B (Q4 FY26), FY25 free cash flow $2.800B (net cash provided by operating activities $3,697M less investment in property, plant, equipment and purchased intangibles, net $897M), dividend $1.24 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +9.3%    -25.0%  -34.3%  Businesses and consumers cut spending…
+  Gross margin change                 -273.8bp  -450.0bp  -176.2bp  Price cuts, product mix and lower sup…
+  Opex growth less revenue              -9.2pp   +20.0pp  +29.2pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue        +35.1pp   +22.0pp  -13.1pp  Inventory builds ahead of demand: wri…
+  Operating margin change             -127.7bp  -320.0bp  -192.3bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers perso…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$14.09  (model)  /  $5.18 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from +12.5% (Q3 FY26) to +9.3% YoY (Q4 FY26), +2.1% on the quarter before;
+  the bear case needs a downturn in gross margin (-273.8bp now)
+  and inventories (+35.1pp against revenue) giving way. Weaker PC and printing demand shows up in the next quarter's revenue and in
+  inventory first; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.62  (FY2027E: the Q4 FY26 release guides non-GAAP EPS only, so FY26's $2.62 stands)
+  Min viable P/E at panic:          7x  [median of calendar-year P/E lows: 2016 10.0x, 2017 6.4x, 2018 6.1x, 2019 7.7x, 2020 3.4x, 2021 4.5x, 2022 8.1x, 2023 7.8x, 2024 9.8x, 2025 8.3x, 2026 6.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $18.34/share
+  Current $31.50 vs Updated EPP $18.34:  +72%  ⚠ far above floor — large drawdown room
+  Bear $5.18 vs Updated EPP $18.34:  -72%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -7.0      -16.3   BASE floor (vs +9 now)
+  Gross margin change                         -230.0      +43.8   BASE floor (vs -274 now)
+  Opex growth less revenue                       8.0      +17.2   BASE floor (vs -9 now)
+  Inventory growth less revenue                  7.0      -28.1   BASE floor (vs +35 now)
+  Operating margin change                     -130.0       -2.3   BASE floor (vs -128 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.62 × (1+14.3%)² = $3.42
+  At 9x P/E (conservative):  $30.80/share
+  + Cumul. dividends (2yr):  +$2.55/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $30.80  (▼0.70 from $31.50)
+  Conservative total return:  +6% over 2yr  = +3%/yr
+
+  14.3% EPS growth is what is left once the premium multiple (12.0x)
+  mean-reverts to 9x. Breakeven at 9x needs FY2029E EPS of $3.22,
+  i.e. 10.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $17.56  –  $36.23  (at 75th pct of range)
+  Annual dividend:      $1.24/share  (yield 3.9%)
+  Realized vol:         48% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.58
+  1-sigma range (1yr):  $16.47  –  $46.53  ($31.50 ± 48%)
+  2-sigma range (1yr):  $1.45  –  $61.55
+  ────────────────────────────────────────────────────────────
+  Bear $5.18 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A maker of computers and printers whose sales follow IT and consumer spending: the stock is +73% off its February
+  low (52 weeks) while revenue went from +12.5% (Q3 FY26) to +9.3% YoY (Q4 FY26), +2.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.81    6.4x  $   5.18    29.4%      6.1%   +23.3pp  EPS -44.4%/yr (worst year FY17-FY26, capped at 0%); P/E to its 10th pct
+  BASE        3.54    9.6x  $  33.98    52.7%     21.3%   +31.3pp  EPS +16.3%/yr (Q4 FY26 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        3.54   11.2x  $  39.65    15.1%     61.0%   -45.9pp  EPS +16.3%/yr (FY17-FY26 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.78   12.7x  $  86.11     2.9%     11.5%    -8.7pp  EPS +60.9%/yr (best 2-yr run FY17-FY26, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $27.86  /  Market EV: $41.68  /  Current: $31.50
+  Conservative EV (2yr, ④): $30.80 + $2.55 divs = $33.36 total value
+  Downside (→ Bear $5.18): 83.6%   Upside (→ Bull $39.65): 25.9%   Ratio B 3.23x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $31.50 the market needs $41.66 in two years —
+  above the BULL case. That is a market composite of 2.69 against a model
+  read of 1.80: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.23x     +72%    -0.89  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.86x     +72%    -0.52  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    10.97x     +72%    -1.19  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.80x     +72%    -0.80  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.80x     +72%    -0.98  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.23x     +72%    -0.59  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.23x     +20%    -0.79  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.23x     +72%    -0.65  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY27 print (February) — revenue against the Q4 FY26 revenue growth (no Q1 FY27 guide): +9.3% YoY
+  (2) Gross margin — -273.8bp in Q4 FY26: discounts, product mix and volume, what must hold if revenue does not
+  (3) Q1 FY27 revenue: no guide in numbers; FY2027E: the Q4 FY26 release guides non-GAAP EPS only, so FY26's $2.62 stands
+  (4) Inventory — +44.5% against revenue +9.3% in Q4 FY26 (+35.1pp): price cuts and write-downs follow if orders slow
+  (5) Capital structure at 12x — dividend $0.31 a quarter (8-K of 2026-11-24); 'HP’s dividend payment of $0.30 per share in the fourth quarter resulted in cash usage of $270 million. HP also utilized $0.5 billion of cash during the quarter to repurchase approximately 15.9 million shares of common stock in the open market.' (Q4 FY26 release)
+  ✕ AVOID  |  EPP floor $18.34  |  ADD below ~$28.88  |  TRIM above $39.65
+════════════════════════════════════════════════════════════════════════
+

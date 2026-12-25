@@ -735,3 +735,262 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $36.57 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.84 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -10.2% | -15.0pp | -20.1% | ✗ |
 | 2021-12-23 | $37.65 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.79 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -14.3% | -17.7pp | -22.2% | ✗ |
 | 2021-12-31 | $37.67 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.69 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -14.6% | -17.4pp | -22.1% | ✗ |
+| 2022-01-07 | $38.65 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.74 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.1% | -20.3pp | -24.0% | ✗ |
+| 2022-01-14 | $38.42 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.74 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.0% | -22.4pp | -23.4% | ✗ |
+| 2022-01-21 | $34.86 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.90 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -10.5% | -23.6pp | -15.5% | ✗ |
+| 2022-01-28 | $36.30 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.83 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -11.6% | -24.8pp | -18.8% | ✗ |
+| 2022-02-04 | $37.60 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.78 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -18.2% | -31.3pp | -21.7% | ✗ |
+| 2022-02-11 | $37.33 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.79 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -18.3% | -35.0pp | -21.2% | ✗ |
+| 2022-02-18 | $36.20 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.84 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -15.3% | -33.3pp | -18.8% | ✗ |
+| 2022-02-25 | $34.45 | HP Inc. Q4 fiscal 2021 results | 2.25 | +0.90 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -9.0% | -28.0pp | -14.7% | ✗ |
+| 2022-03-02 | $36.31 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.57 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -13.3% | -33.4pp | -19.1% | ✗ |
+| 2022-03-11 | $36.29 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.58 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -9.9% | -34.7pp | -18.9% | ✗ |
+| 2022-03-18 | $37.09 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.53 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -13.6% | -31.9pp | -20.6% | ✗ |
+| 2022-03-25 | $39.84 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.30 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -19.7% | -37.4pp | -25.9% | ✗ |
+| 2022-04-01 | $35.60 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.59 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -8.8% | -27.0pp | -17.0% | ✗ |
+| 2022-04-08 | $38.63 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.46 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -18.7% | -37.5pp | -23.5% | ✗ |
+| 2022-04-14 | $37.47 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.51 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -18.2% | -37.9pp | -21.2% | ✗ |
+| 2022-04-22 | $36.79 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.53 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -19.0% | -39.4pp | -19.9% | ✗ |
+| 2022-04-29 | $36.63 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.53 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.1% | -44.1pp | -19.6% | ✗ |
+| 2022-05-06 | $37.09 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.52 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.7% | -46.5pp | -20.7% | ✗ |
+| 2022-05-13 | $36.78 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.53 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -12.9% | -45.8pp | -20.1% | ✗ |
+| 2022-05-20 | $34.65 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.63 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -2.1% | -41.5pp | -15.1% | ✗ |
+| 2022-05-27 | $38.75 | HP Inc. Q1 fiscal 2022 results | 2.00 | +0.43 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -10.1% | -40.7pp | -24.0% | ✗ |
+| 2022-06-02 | $39.89 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.10 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -3.2% | -32.7pp | -26.0% | ✗ |
+| 2022-06-10 | $35.28 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.47 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.8% | -33.0pp | -15.9% | ✗ |
+| 2022-06-17 | $33.55 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.53 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +13.4% | -39.3pp | -11.2% | ✗ |
+| 2022-06-24 | $35.23 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.47 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.1% | -33.5pp | -15.2% | ✗ |
+| 2022-07-01 | $31.87 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.61 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.4% | -30.1pp | -5.9% | ✗ |
+| 2022-07-08 | $32.11 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.59 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.6% | -29.7pp | -6.4% | ✗ |
+| 2022-07-15 | $31.66 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.61 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.7% | -24.6pp | -4.9% | ✗ |
+| 2022-07-22 | $32.47 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.57 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.7% | -20.1pp | -6.9% | ✗ |
+| 2022-07-29 | $33.39 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.53 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.6% | -20.9pp | -9.3% | ✗ |
+| 2022-08-05 | $33.58 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.52 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.9% | -24.5pp | -9.6% | ✗ |
+| 2022-08-12 | $34.65 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.47 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +3.6% | -24.4pp | -12.4% | ✗ |
+| 2022-08-19 | $34.23 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.48 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.3% | -28.4pp | -11.1% | ✗ |
+| 2022-08-26 | $31.39 | HP Inc. Q2 fiscal 2022 results | 2.00 | +0.61 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.1% | -21.6pp | -2.8% | ✗ |
+| 2022-09-01 | $28.17 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.49 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.0% | -9.6pp | +8.6% | ✓ |
+| 2022-09-09 | $28.26 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.48 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.5% | -9.2pp | +8.5% | ✗ |
+| 2022-09-16 | $27.23 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.53 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.9% | -17.1pp | +13.0% | ✗ |
+| 2022-09-23 | $25.35 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.63 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.0% | -11.5pp | +22.0% | ✓ |
+| 2022-09-30 | $24.92 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.64 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.6% | -11.8pp | +24.9% | ✓ |
+| 2022-10-07 | $25.04 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.63 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.0% | -8.2pp | +25.1% | ✓ |
+| 2022-10-14 | $25.44 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.61 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.6% | -11.5pp | +23.9% | ✓ |
+| 2022-10-21 | $26.79 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.54 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.1% | -15.4pp | +18.4% | ✓ |
+| 2022-10-28 | $28.05 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.47 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.1% | -11.7pp | +13.9% | ✓ |
+| 2022-11-04 | $28.29 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.46 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.8% | -20.2pp | +13.6% | ✓ |
+| 2022-11-11 | $30.55 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.33 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.4% | -23.3pp | +5.8% | ✗ |
+| 2022-11-18 | $29.48 | HP Inc. Q3 fiscal 2022 results | 2.10 | +0.39 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.3% | -17.6pp | +10.2% | ✓ |
+| 2022-11-25 | $30.15 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.83 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.5% | -14.4pp | +8.4% | ✗ |
+| 2022-12-02 | $29.64 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.79 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.2% | -21.4pp | +10.7% | ✓ |
+| 2022-12-09 | $28.21 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.71 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +36.9% | -20.3pp | +16.8% | ✗ |
+| 2022-12-16 | $26.72 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.63 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +36.1% | -25.3pp | +23.6% | ✗ |
+| 2022-12-23 | $26.76 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.63 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +32.3% | -26.6pp | +23.7% | ✗ |
+| 2022-12-30 | $26.87 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.64 | 1.35x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +29.6% | -27.8pp | +23.3% | ✓ |
+| 2023-01-06 | $28.36 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.73 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +27.1% | -29.8pp | +17.0% | ✓ |
+| 2023-01-13 | $27.91 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.70 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.7% | -24.6pp | +19.1% | ✓ |
+| 2023-01-20 | $27.91 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.70 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.3% | -30.1pp | +19.3% | ✓ |
+| 2023-01-27 | $29.23 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.78 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.5% | -29.6pp | +14.2% | ✓ |
+| 2023-02-03 | $30.51 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.85 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.0% | -36.3pp | +9.6% | ✓ |
+| 2023-02-10 | $29.97 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.82 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.8% | -34.8pp | +11.9% | ✓ |
+| 2023-02-17 | $30.16 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.84 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.8% | -34.3pp | +11.5% | ✓ |
+| 2023-02-24 | $29.22 | HP Inc. Q4 fiscal 2022 results | 1.80 | -0.78 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.1% | -28.0pp | +15.4% | ✓ |
+| 2023-03-02 | $28.81 | HP Inc. Q1 fiscal 2023 results | 1.70 | -0.90 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.7% | -38.1pp | +17.4% | ✓ |
+| 2023-03-10 | $27.45 | HP Inc. Q1 fiscal 2023 results | 1.70 | -0.83 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.2% | -32.6pp | +23.1% | ✓ |
+| 2023-03-17 | $28.04 | HP Inc. Q1 fiscal 2023 results | 1.70 | -0.86 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.0% | -37.6pp | +20.4% | ✓ |
+| 2023-03-24 | $27.72 | HP Inc. Q1 fiscal 2023 results | 1.70 | -0.85 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.6% | -36.0pp | +21.7% | ✓ |
+| 2023-03-31 | $29.35 | HP Inc. Q1 fiscal 2023 results | 1.70 | -0.96 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.6% | -36.5pp | +14.8% | ✓ |
+| 2023-04-06 | $29.29 | HP Inc. Q1 fiscal 2023 results | 1.70 | -0.96 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.3% | -42.1pp | +14.8% | ✓ |
+| 2023-04-14 | $29.82 | HP Inc. Q1 fiscal 2023 results | 1.70 | -0.99 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.0% | -46.1pp | +12.2% | ✓ |
+| 2023-04-21 | $29.48 | HP Inc. Q1 fiscal 2023 results | 1.70 | -0.98 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.9% | -40.0pp | +13.4% | ✓ |
+| 2023-04-28 | $29.71 | HP Inc. Q1 fiscal 2023 results | 1.70 | -1.00 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.1% | -42.9pp | +12.3% | ✓ |
+| 2023-05-05 | $30.13 | HP Inc. Q1 fiscal 2023 results | 1.70 | -1.03 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.7% | -46.6pp | +10.6% | ✓ |
+| 2023-05-12 | $28.90 | HP Inc. Q1 fiscal 2023 results | 1.70 | -0.96 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.4% | -39.6pp | +15.1% | ✓ |
+| 2023-05-19 | $30.54 | HP Inc. Q1 fiscal 2023 results | 1.70 | -1.07 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.5% | -42.9pp | +8.8% | ✓ |
+| 2023-05-26 | $31.30 | HP Inc. Q1 fiscal 2023 results | 1.70 | -1.13 | 3.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.6% | -44.7pp | +6.0% | ✓ |
+| 2023-06-01 | $29.42 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.39 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -7.9% | -50.9pp | +12.3% | ✗ |
+| 2023-06-09 | $29.80 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.52 | 1.30x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -8.3% | -51.0pp | +10.0% | ✓ |
+| 2023-06-16 | $31.00 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.59 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -13.7% | -53.6pp | +5.0% | ✓ |
+| 2023-06-23 | $29.61 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.51 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -11.7% | -53.5pp | +9.3% | ✓ |
+| 2023-06-30 | $30.71 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.57 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -13.1% | -55.6pp | +4.6% | ✓ |
+| 2023-07-07 | $31.13 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.60 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -11.4% | -56.1pp | +2.8% | ✓ |
+| 2023-07-14 | $32.79 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.68 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.5% | -59.7pp | -3.1% | ✓ |
+| 2023-07-21 | $32.24 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.65 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -16.1% | -58.2pp | -2.2% | ✓ |
+| 2023-07-28 | $32.63 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.68 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.9% | -56.4pp | -4.1% | ✓ |
+| 2023-08-04 | $32.43 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.68 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -16.1% | -60.5pp | -4.1% | ✓ |
+| 2023-08-11 | $32.77 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.69 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.3% | -61.2pp | -5.6% | ✓ |
+| 2023-08-18 | $31.06 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.61 | 1.54x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -6.4% | -57.0pp | -0.9% | ✓ |
+| 2023-08-25 | $30.84 | HP Inc. Q2 fiscal 2023 results | 1.90 | -0.61 | 1.54x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -3.6% | -52.8pp | -0.7% | ✓ |
+| 2023-08-31 | $29.71 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.45 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +3.6% | -42.8pp | +2.6% | ✗ |
+| 2023-09-08 | $29.45 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.33 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +7.2% | -41.5pp | +3.1% | ✗ |
+| 2023-09-15 | $27.34 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.19 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +9.8% | -42.1pp | +10.7% | ✗ |
+| 2023-09-22 | $26.77 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.16 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.0% | -44.2pp | +12.6% | ✗ |
+| 2023-09-29 | $25.70 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.10 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.4% | -45.2pp | +16.6% | ✗ |
+| 2023-10-06 | $25.90 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.11 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +11.5% | -48.2pp | +15.1% | ✗ |
+| 2023-10-13 | $26.50 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.15 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +11.7% | -45.2pp | +11.7% | ✗ |
+| 2023-10-20 | $26.01 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.12 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.0% | -47.7pp | +13.1% | ✗ |
+| 2023-10-27 | $25.84 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.11 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +16.8% | -53.5pp | +13.2% | ✗ |
+| 2023-11-03 | $27.42 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.22 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +6.7% | -53.7pp | +6.0% | ✗ |
+| 2023-11-10 | $27.62 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.24 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -0.3% | -58.1pp | +4.5% | ✗ |
+| 2023-11-17 | $28.31 | HP Inc. Q3 fiscal 2023 results | 1.90 | -0.28 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -11.2% | -62.1pp | +1.0% | ✗ |
+| 2023-11-24 | $28.64 | HP Inc. Q4 fiscal 2023 results | 2.40 | +0.01 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -7.0% | -57.0pp | -1.1% | ✗ |
+| 2023-12-01 | $29.50 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.05 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -9.7% | -60.9pp | -4.7% | ✓ |
+| 2023-12-08 | $29.46 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.05 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -7.2% | -58.9pp | -5.3% | ✓ |
+| 2023-12-15 | $30.78 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.13 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.0% | -60.7pp | -10.0% | ✓ |
+| 2023-12-22 | $30.18 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.10 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -15.7% | -63.3pp | -8.9% | ✓ |
+| 2023-12-29 | $30.09 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.09 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -16.9% | -64.6pp | -9.1% | ✓ |
+| 2024-01-05 | $29.95 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.09 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -20.1% | -70.1pp | -9.3% | ✓ |
+| 2024-01-12 | $29.81 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.08 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -21.3% | -70.1pp | -9.6% | ✓ |
+| 2024-01-19 | $29.12 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.04 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -22.2% | -68.5pp | -8.2% | ✓ |
+| 2024-01-26 | $30.00 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.10 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -27.5% | -72.6pp | -11.7% | ✓ |
+| 2024-02-02 | $28.68 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.02 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -23.0% | -66.5pp | -8.5% | ✗ |
+| 2024-02-09 | $28.42 | HP Inc. Q4 fiscal 2023 results | 2.40 | +0.00 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -23.6% | -64.9pp | -8.6% | ✗ |
+| 2024-02-16 | $28.58 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.01 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -24.6% | -64.0pp | -10.0% | ✗ |
+| 2024-02-23 | $29.27 | HP Inc. Q4 fiscal 2023 results | 2.40 | -0.07 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -29.5% | -66.7pp | -13.1% | ✓ |
+| 2024-03-01 | $29.41 | HP Inc. Q1 fiscal 2024 results | 2.55 | +0.04 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -27.7% | -64.2pp | -14.4% | ✓ |
+| 2024-03-08 | $30.74 | HP Inc. Q1 fiscal 2024 results | 2.55 | -0.06 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -29.3% | -63.5pp | -18.8% | ✓ |
+| 2024-03-15 | $30.42 | HP Inc. Q1 fiscal 2024 results | 2.55 | -0.03 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -30.2% | -62.6pp | -18.6% | ✓ |
+| 2024-03-22 | $30.05 | HP Inc. Q1 fiscal 2024 results | 2.55 | -0.02 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -31.5% | -58.7pp | -18.3% | ✓ |
+| 2024-03-28 | $30.22 | HP Inc. Q1 fiscal 2024 results | 2.55 | -0.03 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -28.0% | -52.0pp | -19.4% | ✓ |
+| 2024-04-05 | $29.11 | HP Inc. Q1 fiscal 2024 results | 2.55 | +0.04 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -25.0% | -54.4pp | -16.7% | ✓ |
+| 2024-04-12 | $28.53 | HP Inc. Q1 fiscal 2024 results | 2.55 | +0.08 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -27.9% | -63.8pp | -15.3% | ✓ |
+| 2024-04-19 | $27.81 | HP Inc. Q1 fiscal 2024 results | 2.55 | +0.14 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -20.2% | -66.6pp | -13.4% | ✓ |
+| 2024-04-26 | $28.00 | HP Inc. Q1 fiscal 2024 results | 2.55 | +0.13 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -21.1% | -64.4pp | -14.3% | ✓ |
+| 2024-05-03 | $28.18 | HP Inc. Q1 fiscal 2024 results | 2.55 | +0.10 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.9% | -61.7pp | -15.3% | ✓ |
+| 2024-05-10 | $29.72 | HP Inc. Q1 fiscal 2024 results | 2.55 | -0.02 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.9% | -60.3pp | -20.0% | ✓ |
+| 2024-05-17 | $31.19 | HP Inc. Q1 fiscal 2024 results | 2.55 | -0.13 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -25.9% | -68.2pp | -24.2% | ✓ |
+| 2024-05-24 | $32.75 | HP Inc. Q1 fiscal 2024 results | 2.55 | -0.24 | 4.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.9% | -59.5pp | -28.2% | ✓ |
+| 2024-05-31 | $36.50 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.42 | 14.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.6% | -65.8pp | -35.6% | ✓ |
+| 2024-06-07 | $36.45 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.43 | 13.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.5% | -64.3pp | -35.5% | ✓ |
+| 2024-06-14 | $35.51 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.39 | 9.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.4% | -61.7pp | -33.7% | ✓ |
+| 2024-06-21 | $36.37 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.43 | 13.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -29.0% | -68.8pp | -35.3% | ✓ |
+| 2024-06-28 | $35.02 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.39 | 8.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.0% | -64.7pp | -32.9% | ✓ |
+| 2024-07-05 | $34.63 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.37 | 7.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -29.9% | -66.9pp | -32.3% | ✓ |
+| 2024-07-12 | $36.73 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.46 | 16.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.7% | -65.1pp | -36.3% | ✓ |
+| 2024-07-19 | $37.15 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.47 | 20.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.9% | -64.9pp | -37.0% | ✓ |
+| 2024-07-26 | $36.34 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.45 | 13.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.7% | -61.1pp | -35.6% | ✓ |
+| 2024-08-02 | $33.72 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.33 | 5.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.2% | -55.2pp | -30.5% | ✓ |
+| 2024-08-09 | $33.54 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.33 | 5.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.5% | -51.3pp | -29.9% | ✓ |
+| 2024-08-16 | $35.91 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.44 | 11.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.7% | -52.4pp | -34.4% | ✓ |
+| 2024-08-23 | $35.66 | HP Inc. Q2 fiscal 2024 results | 2.55 | -0.43 | 10.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.1% | -49.0pp | -33.8% | ✓ |
+| 2024-08-30 | $36.18 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.76 | 14.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.2% | -48.3pp | -34.6% | ✓ |
+| 2024-09-06 | $33.82 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.66 | 6.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.4% | -41.8pp | -29.8% | ✓ |
+| 2024-09-13 | $33.32 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.64 | 5.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.6% | -25.1pp | -28.6% | ✓ |
+| 2024-09-20 | $34.76 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.71 | 8.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.7% | -30.9pp | -31.2% | ✓ |
+| 2024-09-27 | $35.41 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.74 | 10.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.0% | -42.5pp | -32.3% | ✓ |
+| 2024-10-04 | $35.99 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.77 | 13.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.2% | -41.1pp | -33.1% | ✓ |
+| 2024-10-11 | $37.01 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.81 | 24.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.0% | -48.9pp | -34.7% | ✓ |
+| 2024-10-18 | $37.28 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.82 | 30.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.2% | -46.3pp | -35.0% | ✓ |
+| 2024-10-25 | $36.88 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.81 | 21.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.4% | -36.2pp | -34.1% | ✓ |
+| 2024-11-01 | $36.28 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.79 | 15.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.2% | -49.1pp | -32.7% | ✓ |
+| 2024-11-08 | $36.82 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.81 | 21.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.3% | -41.7pp | -33.6% | ✓ |
+| 2024-11-15 | $36.72 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.81 | 19.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.6% | -44.9pp | -33.2% | ✓ |
+| 2024-11-22 | $38.13 | HP Inc. Q3 fiscal 2024 results | 2.20 | -0.96 | 173.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.5% | -38.8pp | -35.4% | ✓ |
+| 2024-11-29 | $35.43 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.78 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.6% | -25.9pp | -30.2% | ✓ |
+| 2024-12-06 | $36.20 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.85 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.5% | -28.7pp | -31.3% | ✓ |
+| 2024-12-13 | $34.55 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.72 | 2.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.9% | -30.1pp | -27.8% | ✓ |
+| 2024-12-20 | $32.94 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.59 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -2.2% | -27.8pp | -24.0% | ✓ |
+| 2024-12-27 | $33.28 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.61 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -24.3% | - |
+| 2025-01-03 | $33.14 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.60 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -23.9% | - |
+| 2025-01-10 | $33.20 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.61 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -23.8% | - |
+| 2025-01-17 | $32.51 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.56 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -21.9% | - |
+| 2025-01-24 | $32.73 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.59 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -22.1% | - |
+| 2025-01-31 | $32.50 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.56 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -21.1% | - |
+| 2025-02-07 | $32.27 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.54 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -20.1% | - |
+| 2025-02-14 | $33.64 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.67 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -23.0% | - |
+| 2025-02-21 | $34.63 | HP Inc. Q4 fiscal 2024 results | 1.85 | -0.77 | 3.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -24.8% | - |
+| 2025-02-28 | $30.87 | HP Inc. Q1 fiscal 2025 results | 1.85 | -0.56 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -15.0% | - |
+| 2025-03-07 | $30.54 | HP Inc. Q1 fiscal 2025 results | 1.85 | -0.53 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -13.5% | - |
+| 2025-03-14 | $28.41 | HP Inc. Q1 fiscal 2025 results | 1.85 | -0.24 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -6.4% | - |
+| 2025-03-21 | $28.68 | HP Inc. Q1 fiscal 2025 results | 1.85 | -0.28 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | -6.5% | - |
+| 2025-03-28 | $27.90 | HP Inc. Q1 fiscal 2025 results | 1.85 | -0.20 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -3.2% | - |
+| 2025-04-04 | $22.61 | HP Inc. Q1 fiscal 2025 results | 1.85 | +0.32 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +20.3% | - |
+| 2025-04-11 | $23.44 | HP Inc. Q1 fiscal 2025 results | 1.85 | +0.25 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +17.0% | - |
+| 2025-04-17 | $23.83 | HP Inc. Q1 fiscal 2025 results | 1.85 | +0.20 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +16.1% | - |
+| 2025-04-25 | $25.28 | HP Inc. Q1 fiscal 2025 results | 1.85 | +0.05 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +10.3% | - |
+| 2025-05-02 | $25.95 | HP Inc. Q1 fiscal 2025 results | 1.85 | -0.02 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +8.3% | - |
+| 2025-05-09 | $26.46 | HP Inc. Q1 fiscal 2025 results | 1.85 | -0.08 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +7.0% | - |
+| 2025-05-16 | $29.32 | HP Inc. Q1 fiscal 2025 results | 1.85 | -0.36 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -2.6% | - |
+| 2025-05-23 | $27.98 | HP Inc. Q1 fiscal 2025 results | 1.85 | -0.24 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +2.8% | - |
+| 2025-05-30 | $24.90 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.52 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +15.9% | - |
+| 2025-06-06 | $25.18 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.56 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +14.9% | - |
+| 2025-06-13 | $23.84 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.31 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +22.0% | - |
+| 2025-06-20 | $24.11 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.33 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +21.3% | - |
+| 2025-06-27 | $24.77 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.51 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +19.0% | - |
+| 2025-07-03 | $26.00 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.65 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +14.3% | - |
+| 2025-07-11 | $25.42 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.59 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +18.0% | - |
+| 2025-07-18 | $25.06 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.55 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +20.6% | - |
+| 2025-07-25 | $25.68 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.62 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +18.7% | - |
+| 2025-08-01 | $24.45 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.49 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +25.3% | - |
+| 2025-08-08 | $26.11 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.70 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +17.7% | - |
+| 2025-08-15 | $26.74 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.77 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +15.1% | - |
+| 2025-08-22 | $27.74 | HP Inc. Q2 fiscal 2025 results | 1.80 | -0.89 | 3.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +11.2% | - |
+| 2025-08-29 | $28.54 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.94 | 4.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.3% | - |
+| 2025-09-05 | $29.34 | HP Inc. Q3 fiscal 2025 results | 1.85 | -1.00 | 5.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +5.2% | - |
+| 2025-09-12 | $27.97 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.89 | 3.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.9% | - |
+| 2025-09-19 | $28.16 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.91 | 4.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.4% | - |
+| 2025-09-26 | $26.71 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.73 | 3.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +13.8% | - |
+| 2025-10-03 | $26.64 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.74 | 3.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +13.8% | - |
+| 2025-10-10 | $25.55 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.61 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +18.2% | - |
+| 2025-10-17 | $27.37 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.83 | 3.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.2% | - |
+| 2025-10-24 | $27.66 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.87 | 3.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +8.3% | - |
+| 2025-10-31 | $27.67 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.87 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.2% | - |
+| 2025-11-07 | $26.28 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.69 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +13.3% | - |
+| 2025-11-14 | $24.53 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.48 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +22.2% | - |
+| 2025-11-21 | $23.96 | HP Inc. Q3 fiscal 2025 results | 1.85 | -0.31 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +26.5% | - |
+| 2025-11-28 | $24.42 | HP Inc. Q4 fiscal 2025 results | 2.00 | -0.05 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +24.4% | - |
+| 2025-12-05 | $25.91 | HP Inc. Q4 fiscal 2025 results | 2.00 | -0.33 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +16.1% | - |
+| 2025-12-12 | $24.74 | HP Inc. Q4 fiscal 2025 results | 2.00 | -0.09 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +21.2% | - |
+| 2025-12-19 | $23.26 | HP Inc. Q4 fiscal 2025 results | 2.00 | +0.10 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +37.4% | - |
+| 2025-12-26 | $23.26 | HP Inc. Q4 fiscal 2025 results | 2.00 | +0.10 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-01-02 | $22.12 | HP Inc. Q4 fiscal 2025 results | 2.00 | +0.24 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-09 | $21.47 | HP Inc. Q4 fiscal 2025 results | 2.00 | +0.32 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-01-16 | $20.37 | HP Inc. Q4 fiscal 2025 results | 2.00 | +0.43 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-01-23 | $19.43 | HP Inc. Q4 fiscal 2025 results | 2.00 | +0.51 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-01-30 | $19.44 | HP Inc. Q4 fiscal 2025 results | 2.00 | +0.51 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-02-06 | $19.65 | HP Inc. Q4 fiscal 2025 results | 2.00 | +0.50 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-02-13 | $19.26 | HP Inc. Q4 fiscal 2025 results | 2.00 | +0.52 | 0.88x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-02-20 | $18.59 | HP Inc. Q4 fiscal 2025 results | 2.00 | +0.56 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-26 | $18.81 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.78 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-06 | $19.46 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.74 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-13 | $18.93 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.77 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $18.27 | HP Inc. Q1 fiscal 2026 results | 2.15 | +1.01 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $19.44 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.74 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $19.51 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.74 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-10 | $18.26 | HP Inc. Q1 fiscal 2026 results | 2.15 | +1.01 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-17 | $19.88 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.70 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-24 | $19.79 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.71 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-01 | $20.83 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.62 | 0.96x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-08 | $22.68 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.46 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2026-05-15 | $20.81 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.63 | 0.96x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $25.24 | HP Inc. Q1 fiscal 2026 results | 2.15 | +0.11 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-05-29 | $27.04 | HP Inc. Q2 fiscal 2026 results | 2.35 | -0.32 | 3.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $25.58 | HP Inc. Q2 fiscal 2026 results | 2.35 | -0.14 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-06-12 | $25.24 | HP Inc. Q2 fiscal 2026 results | 2.35 | -0.11 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-06-18 | $23.50 | HP Inc. Q2 fiscal 2026 results | 2.35 | +0.11 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-06-26 | $22.88 | HP Inc. Q2 fiscal 2026 results | 2.35 | +0.21 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-07-02 | $21.93 | HP Inc. Q2 fiscal 2026 results | 2.35 | +0.44 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-10 | $24.22 | HP Inc. Q2 fiscal 2026 results | 2.35 | +0.02 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-17 | $24.84 | HP Inc. Q2 fiscal 2026 results | 2.35 | -0.06 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-24 | $25.75 | HP Inc. Q2 fiscal 2026 results | 2.35 | -0.16 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-31 | $27.27 | HP Inc. Q2 fiscal 2026 results | 2.35 | -0.34 | 3.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-07 | $30.05 | HP Inc. Q2 fiscal 2026 results | 2.35 | -0.56 | 6.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-14 | $30.11 | HP Inc. Q2 fiscal 2026 results | 2.35 | -0.56 | 6.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $29.71 | HP Inc. Q2 fiscal 2026 results | 2.35 | -0.53 | 5.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-28 | $30.52 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.36 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-04 | $32.64 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.57 | 3.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $35.48 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.74 | 5.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $34.40 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.68 | 4.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $31.30 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.41 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-02 | $32.12 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.49 | 3.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-09 | $30.20 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.32 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-16 | $30.01 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.29 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-23 | $33.64 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.61 | 3.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $28.78 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.16 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-06 | $28.46 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.12 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-13 | $29.36 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.21 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $27.96 | HP Inc. Q3 fiscal 2026 results | 2.20 | -0.07 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-27 | $32.15 | HP Inc. Q4 fiscal 2026 results | 1.80 | -0.96 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $31.50 | HP Inc. Q4 fiscal 2026 results | 1.80 | -0.89 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $28.39 | HP Inc. Q4 fiscal 2026 results | 1.80 | -0.57 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $29.85 | HP Inc. Q4 fiscal 2026 results | 1.80 | -0.70 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

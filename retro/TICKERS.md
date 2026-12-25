@@ -6301,6 +6301,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $2,270M of net tax adjustments are under the $3,057M without them (on the 10-K's gross $2.8 billion it would go, 22 classes); FY2021's $5.33 stays with the Oracle proceeds. The May 2020 release withdraws the fiscal 2020 outlook
   (`withdrawn`), so FY2019's $2.07 stands. The Xerox offer is text only. EV and CRYPTO out of scope. FY2010 leaves with the Q4 FY20 release: BEAR -66.4 to -36.5%/yr. Dividends $0.1602, $0.1762, $0.1938, $0.25. A later range starts
   with the Q1 FY22 release (February 2022), source ids from HQ144.
+  2022-2026 (259 dates to 2026-12-18, none refused; `gen_hpq_2022.py`, `sens_hpq_2022.py`): RICH 160, CHEAP 61, FAIR 38; the last date is RICH and AVOID. The 10-K/A of September 2023 revises FY2020-FY2022 ($1.98, $5.36, $2.98) and is a
+  vintage from 2023-09-12. GAAP ranges set EPS; the company's non-GAAP ones would move 163 classes. The Q4 FY26 release guides fiscal 2027 on non-GAAP EPS only (`nongaap_only`, no field), so FY2026's $2.62 stands. The Q3 FY25 release has
+  no yearly range, so $2.47 stands. The separation leaves the window at the end of October 2025: 67 classes still move if Yahoo's factor is kept, none after 2025-06-13. FY2021's Oracle proceeds set BEAR (43 classes without the year).
+  GENAI and GLP1 out of scope, the 10-Ks' own words on AI quoted. Poly and tariffs stay in the figures. Dividends $0.2625, $0.2756, $0.2894, $0.30, $0.31. Outcomes and FINDINGS.md are hindsight only.
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
   MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 990 weekly dates 2008-01-04 to 2026-12-18, none refused). Method and checks: `retro/README.md`, "MDT".
