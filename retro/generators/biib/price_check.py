@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare Yahoo's BIIB highs and lows with the quarterly high and low prices the registrant's 10-Ks print (1997-2016).
+"""Compare Yahoo's BIIB highs and lows with the quarterly high and low prices the registrant's 10-Ks print (1997-2017; the later ones print no table).
 
     python3 retro/generators/biib/price_check.py <dir>     # <dir>: the downloads of gen_biib.py's docstring
 
@@ -22,7 +22,7 @@ SRC = {"0000936392-99-000364": (1998, 1997, 6), "0000936392-00-000180": (1999, 1
        "0000950135-08-001029": (2007, 2006, 1), "0000950135-09-000730": (2008, 2007, 1),
        "0000950123-10-010528": (2009, 2008, 1), "0000950123-11-009300": (2010, 2009, 1), "0001193125-12-039072": (2011, 2010, 1),
        "0000875045-13-000006": (2012, 2011, 1), "0000875045-14-000004": (2013, 2012, 1), "0000875045-15-000005": (2014, 2013, 1),
-       "0000875045-16-000042": (2015, 2014, 1), "0000875045-17-000009": (2016, 2015, 1)}
+       "0000875045-16-000042": (2015, 2014, 1), "0000875045-17-000009": (2016, 2015, 1), "0000875045-18-000005": (2017, 2016, 1)}
 QS = ("First", "Second", "Third", "Fourth")
 
 
@@ -59,4 +59,4 @@ for acc, (_, _, div) in SRC.items():
             if abs(c / v - 1) > 0.012:
                 bad += 1
                 print(f"{acc} {y} Q{k + 1} {lab}: 10-K {v:.2f}, Yahoo {c:.2f} ({(c / v - 1) * 100:+.1f}%)")
-print(f"{n} printed quarterly highs and lows of 1997-2016, {bad} differ from Yahoo's by more than 1.2%")
+print(f"{n} printed quarterly highs and lows of 1997-2017, {bad} differ from Yahoo's by more than 1.2%")

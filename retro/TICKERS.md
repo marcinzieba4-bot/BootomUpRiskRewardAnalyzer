@@ -6535,6 +6535,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   year's reported revenues. Biogen Inc. from 2015-03-30. Bioverativ (hemophilia, distributed 2017-02-01) is a `distributions` record: Yahoo books nothing for it, closes as traded, the history never restated, the 2017 guides
   as reported (like for like: 4 classes). The anti-CD20 line takes its name from Q1 2016. ECOMMERCE, STREAMING and ENERGY_TRANSITION do not apply; the Tax Act enters nothing. 138 CHEAP, 43 FAIR, 27 RICH; CHEAP from
   2015-07-24 to 2017-09-01 on a BULL case of 27% EPS growth a year. Leaving out 2004-2006 moves 53 to 66 classes, none after 2015-07-17. Build in one --weekly range: a cut inside a week leaves a stray date.
+  2018-2021 (209 dates, none refused; `gen_biib_2018.py`, sources BI73-BI95; README "BIIB 2018-2021"): GAAP ranges to 2020; the 2021 guides give non-GAAP EPS only (`eps_nongaap_only`, shown), so FY20's $24.80 stands all 2021
+  (rollover rule). FY17's $11.92 stays in with the tax charge (63.8% on the one-off test) and sets BEAR at -29.6% a year. Aducanumab (stopped, revived, approved), TECFIDERA's generics and Nightstar are `company_actions` text from the first
+  company filing: no 8-K announced the stop of March 2019 or the approval of June 2021. Constant-currency growth in percent is `cc_pct`. EV and CRYPTO do not apply. 207 CHEAP, 2 RICH, all BUY: the multiple (7-20x) against a 18-21x median.
+  The 2021 calls rest on the $24.80: the last four quarters' EPS moves 30 classes, the non-GAAP range 25 to 50, nearly all to RICH. No variant moves a class from October 2018 to January 2021.
 <!-- BIIB notes end -->
 <!-- APA notes start -->
   APA (Apache Corporation, NYSE: APA, CIK 6769), the hundred-and-ninety-third ticker, sits in `staging/retrospective/APA` (2008-01-04 to

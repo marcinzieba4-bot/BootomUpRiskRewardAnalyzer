@@ -29,12 +29,17 @@ full year's reported revenues. The change of name (`company_names`) counts from 
 the first print that uses it; the distribution of Bioverativ is a `distributions` record (Yahoo books no factor, so nothing is undone: prices as
 traded, the drop in the series, the history as each filing reports it). ECOMMERCE, STREAMING and ENERGY_TRANSITION have readings.
 
+From 2018 (retro/README.md, "BIIB 2018-2021"): the same encodings. The history is the ten years to each 10-K's year, so 2007 leaves with the FY2017 10-K.
+For 2021 the company guides revenues in dollars and non-GAAP EPS only ('eps_nongaap_only', shown): no GAAP range exists, so the last full year's EPS
+stands (the rollover rule). From Q4 2020 the releases state total revenue growth at constant currency in percent ('cc_pct'). EV and CRYPTO have readings.
+
 Output goes to staging/retrospective/BIIB until the series is added to the archive (--out archive/retrospective/BIIB).
 
 Usage
   python3 retro/build_biib.py --weekly 2008-01-01 2009-12-31      # 5 refused (2008-01-04 .. 2008-02-01), 100 built (2008-02-07 .. 2009-12-31)
   python3 retro/build_biib.py --weekly 2010-01-04 2013-12-31      # 209 built (2010-01-08 .. 2013-12-31)
   python3 retro/build_biib.py --weekly 2014-01-06 2017-12-31      # 208 built (2014-01-10 .. 2017-12-29)
+  python3 retro/build_biib.py --weekly 2018-01-01 2021-12-31      # 209 built (2018-01-05 .. 2021-12-31)
   python3 retro/build_biib.py --gate-md                           # rewrite staging/retrospective/BIIB/GATE.md (every range)
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BIIB/<AS_OF> --no-index
 """
@@ -59,10 +64,12 @@ FACTS = os.path.join(HERE, "facts", "BIIB.json")
 ENGINE = os.path.join(HERE, "templates", "biib_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "BIIB")
 SYMBOL = "BIIB"
-RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-04", "2013-12-31"), ("2014-01-06", "2017-12-31")]         # the ranges built, for --gate-md
+RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-04", "2013-12-31"), ("2014-01-06", "2017-12-31"),
+          ("2018-01-01", "2021-12-31")]         # the ranges built, for --gate-md
 # the engine's comment on a short history, and what is true of it once the history holds three years (every rule can then be measured)
 SHORT_NOTE = "# (retro/README.md, \"BIIB\": the history starts with FY2007, so most of these bounds are in use)."
 LONG_NOTE = "# (retro/README.md, \"BIIB\": the history starts with FY2007 and holds three years or more here, so no bound is in use)."
+TEN_NOTE = "# (retro/README.md, \"BIIB\": the history holds the ten years to the latest 10-K here, so no bound is in use)."
 # Yahoo's split factors on BIIB; the builder refuses a date on or after a factor that has no split record
 YAHOO_FACTORS = {"1999-12-21": 2.0, "2001-01-18": 3.0}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -120,11 +127,13 @@ def check_print(p):
     g = lambda a, b: round((a / b - 1) * 100, 1)
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_m"], r["rev_prior_m"]),
             "product_pct": g(r["product_m"], r["product_prior_m"]), "jv_pct": g(r["jv_m"], r["jv_prior_m"]),
-            "lc_pct": g(r["rev_m"] - (r["fx_m"] or 0.0), r["rev_prior_m"]), "lc_stated": r["fx_m"] is not None,
+            "lc_pct": r["cc_pct"] if "cc_pct" in r else g(r["rev_m"] - (r["fx_m"] or 0.0), r["rev_prior_m"]), "lc_stated": r["fx_m"] is not None or "cc_pct" in r,
             "gross_margin": round(m, 2), "gross_margin_bp": round((m - m0) * 100, 1), "pretax_margin": round(t, 2),
             "pretax_margin_bp": round((t - t0) * 100, 1), "diluted_shares_m": r["diluted_shares_m"]}
     for k, v in want.items():
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+    if "cc_pct" in r:                              # (2020 on) growth at constant currency in percent, as the release's own reconciliation states it
+        assert r["fx_m"] is None and abs(r["cc_pct"] - want["sales_pct"]) < 5, (p["quarter"], "growth at constant currency")
     assert r["product_m"] + r["jv_m"] < r["rev_m"], (p["quarter"], "product and joint business revenues within total revenues")
 
 
@@ -165,8 +174,8 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a biotechnology company in 2008-2017 (OFFSHORE is scoped to IT services; CLOUD,
-    # ECOMMERCE, STREAMING and ENERGY_TRANSITION to other businesses: the fact sheet's theme_readings); the builder refuses events until a theme encoding is decided
+    # no disruption theme in taxonomy_eras.json is live for a biotechnology company in 2008-2021 (OFFSHORE is scoped to IT services; CLOUD,
+    # ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO to other businesses: the fact sheet's theme_readings); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the BIIB builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
@@ -217,7 +226,7 @@ def build(as_of, facts, raw, spx, engine, out):
     #    words give no field, so what stood before them stands: the last figure for the year, else the last full year's EPS (the rollover
     #    rule) and the latest quarter's total revenue growth ──
     KNOWN = {"fy", "published", "source", "doc", "eps_quote", "rev_quote", "nongaap_quote", "eps_guide", "eps_bound", "rev_growth_guide",
-             "rev_guide_usd_b", "prior_fy", "prior_revenue_m", "prior_source", "scope_quote", "basis_note"}
+             "rev_guide_usd_b", "prior_fy", "prior_revenue_m", "prior_source", "scope_quote", "basis_note", "eps_nongaap_only"}
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     assert all(set(g) <= KNOWN for g in guides), (as_of, "a guide field with no encoding yet")
     eps_g = next((g for g in reversed(guides) if "eps_guide" in g), None)
@@ -235,8 +244,10 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_used = f"the last range, ${e_lo:.2f}-{e_hi:.2f} ({eps_g['doc']}), sets the year's EPS" if now_g is not eps_g else "its midpoint sets the year's EPS"
     else:
         eps_now = eps_hist[last_fy]
-        eps_label = f"{fy_e}: no EPS range in any filing" + (", a floor only" if now_g else "") + f", FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + gap_text
-        eps_used = f"a floor sets no EPS, so FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        ng_only = bool(now_g) and "eps_nongaap_only" in now_g       # (2021) a guide with no GAAP range: the rollover rule, the non-GAAP range shown only
+        assert not ng_only or all("eps_nongaap_only" in g for g in guides), (as_of, "a non-GAAP-only guide beside another kind needs its encoding first")
+        eps_label = f"{fy_e}: no GAAP EPS range in any filing (a non-GAAP range only)" + f", FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + gap_text if ng_only else f"{fy_e}: no EPS range in any filing" + (", a floor only" if now_g else "") + f", FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + gap_text
+        eps_used = f"{'no GAAP range is published' if ng_only else 'a floor sets no EPS'}, so FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     if rev_g:
         dollars = rev_g.get("rev_guide_usd_b")         # (2016 on) a range in dollars: growth on the last full year's reported revenues
         if dollars:
@@ -264,7 +275,8 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_label = f"{latest['quarter']} revenue growth {basis}, applied to the year"
         rev_used = f"words set no figure, so {latest['quarter']} revenue growth carries forward"
     fy_rev_b = last_rev * (1 + g_now / 100)
-    guide_text = (f"{fy_now} guide ({now_g['doc']}): '{now_g['eps_quote']}' ({eps_used}); '{now_g['rev_quote']}' ({rev_used}); '{now_g['nongaap_quote']}' is shown only"
+    ng_text = f"the non-GAAP EPS range, '{now_g['nongaap_quote']}'," if now_g and "eps_nongaap_only" in now_g else f"'{now_g['nongaap_quote']}'" if now_g else ""
+    guide_text = (f"{fy_now} guide ({now_g['doc']}): '{now_g['eps_quote']}' ({eps_used}); '{now_g['rev_quote']}' ({rev_used}); {ng_text} is shown only"
                   + (f"; '{now_g['scope_quote']}'" if now_g.get("scope_quote") else "") + (f"; {now_g['basis_note']}" if now_g.get("basis_note") else "")
                   if now_g else f"{fy_now}: no EPS or revenue guide in any filing")
     margin_guided = False                          # no pre-tax margin guide in numbers: no guided step
@@ -321,6 +333,8 @@ def build(as_of, facts, raw, spx, engine, out):
         why += ("; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, "
                 f"{scopes}: " + "; ".join(f"{k} {readings[k]}" for _, k, _ in live if k in readings) + "), so the watch list is empty")
     cat3 = f"(3) The {fy_now} guide — {now_g['eps_quote'].rstrip('.')} ({now_g['doc']})" if now_g else f"(3) A {fy_now} guide in a filing — none in force"
+    if now_g and "eps_nongaap_only" in now_g:
+        cat3 = f"(3) The {fy_now} guide — revenues '{now_g['rev_quote']}' and non-GAAP EPS '{now_g['nongaap_quote']}' ({now_g['doc']}); no GAAP EPS range is published"
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
             "where acquired research charges, amortization and the TYSABRI profit share land")
 
@@ -357,7 +371,7 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "RITUXAN joint business" not in engine and "Anti" in jv_name
     if len(eps_hist) >= 3:
         assert engine.count(SHORT_NOTE) == 1
-        engine = engine.replace(SHORT_NOTE, LONG_NOTE)
+        engine = engine.replace(SHORT_NOTE, LONG_NOTE if 2007 in eps_hist else TEN_NOTE)
 
     company, exchange, name_src = h["company"], h["exchange"], []
     if renamed and h["published"] < renamed[0]["published"]:

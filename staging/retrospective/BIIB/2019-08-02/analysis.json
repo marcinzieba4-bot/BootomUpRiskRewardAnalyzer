@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BIIB",
+ "company": "Biogen Inc.",
+ "as_of": "2019-08-02",
+ "price_date": "2019-08-02",
+ "price": 242.27,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Biogen is a global biopharmaceutical company focused on discovering, developing and delivering worldwide innovative therapies for people living with serious neurological and neurodegenerative diseases, including in our core growth areas of multiple sclerosis (MS) and neuroimmunology, Alzheimer’s disease (AD) and dementia, movement disorders, including Parkinson's disease, and neuromuscular disorders, including spinal muscular atrophy (SMA) and amyotrophic lateral sclerosis (ALS).' (FY2018 10-K, Item 1); its risk factors: 'Further, following the completion of the spin-off of our hemophilia business on February 1, 2017, our revenues are further reliant and concentrated on sales of our MS products in an increasingly competitive market, revenues from sales of our product for SMA and our financial rights in our anti-CD20 therapeutic programs.' and 'Sales of our products depend, to a significant extent, on adequate coverage, pricing and reimbursement from third-party payors, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2011 contains the word 'cloud'; ECOMMERCE names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2013 contains the word 'e-commerce'; STREAMING names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the word 'streaming'; ENERGY_TRANSITION names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the words 'climate change'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Biogen is a global biopharmaceutical company focused on discovering, developing and delivering worldwide innovative therapies for people living with serious neurological and neurodegenerative diseases, including in our core growth areas of multiple sclerosis (MS) and neuroimmunology, Alzheimer’s disease (AD) and dementia, movement disorders, including Parkinson's disease, and neuromuscular disorders, including spinal muscular atrophy (SMA) and amyotrophic lateral sclerosis (ALS).' (FY2018 10-K, Item 1); its risk factors: 'Further, following the completion of the spin-off of our hemophilia business on February 1, 2017, our revenues are further reliant and concentrated on sales of our MS products in an increasingly competitive market, revenues from sales of our product for SMA and our financial rights in our anti-CD20 therapeutic programs.' and 'Sales of our products depend, to a significant extent, on adequate coverage, pricing and reimbursement from third-party payors, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': CLOUD names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2011 contains the word 'cloud'; ECOMMERCE names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2013 contains the word 'e-commerce'; STREAMING names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the word 'streaming'; ENERGY_TRANSITION names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the words 'climate change'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.05x; -38% to EPP floor; model-vs-market gap +1.06; conservative 2yr +168%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.05,
+  "ratio_b_fmt": "0.05x",
+  "epp": 390.0,
+  "epp_gap_pct": -37.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.8,
+  "sca": 0.162,
+  "adj_composite": 2.162,
+  "market_composite": 1.1,
+  "adj_gap": 1.06,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 168.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 14.87,
+    "pe": 13.1,
+    "price": 195,
+    "desc": "EPS -29.6%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 35.47,
+    "pe": 19.7,
+    "price": 699,
+    "desc": "EPS +8.7%/yr (FY19 revenue guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 45.38,
+    "pe": 25.1,
+    "price": 1139,
+    "desc": "EPS +23.0%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 64.43,
+    "pe": 27.2,
+    "price": 1752,
+    "desc": "EPS +46.5%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -37.9,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 168.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": -37.9,
+   "adj_gap": 1.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 168.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -37.9,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 168.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -37.9,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 168.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -37.9,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 168.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -37.9,
+   "adj_gap": 1.36,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 168.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -49.5,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 168.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -37.9,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 168.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BIIB (retrospective, 2019-08-02) ◉ BUY — Ratio B 0.05x (19.5% downside to Bear $195 / +370.1% upside to Bull $1139) | Adj composite 2.16 vs market 1.10: gap +1.06 [UNDERVALUED] | -38% above the EPP floor $390 (13x FY19E $30.00) | Conservative 2-yr case: +168.1% total (+84.0%/yr) | At 8.1x FY19E the 15% hurdle price $320 sits at or below the BASE case; product revenues +4.5% in Q2 2019, forward revenues +4.1-5.6% (FY19 revenue guide on FY18's $13.453B as reported); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BI74",
+   "published": "2019-02-07",
+   "filed": "2019-02-06 17:21 ET, after the close",
+   "title": "Biogen Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504519000006/biib-20181231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI48",
+   "published": "2014-02-07",
+   "filed": "2014-02-06 17:28 ET, after the close",
+   "title": "Biogen Idec Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504514000004/biib-20131231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI49",
+   "published": "2015-02-05",
+   "filed": "2015-02-04 16:39 ET, after the close",
+   "title": "Biogen Idec Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504515000005/biib-20141231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI50",
+   "published": "2016-02-04",
+   "filed": "2016-02-03 16:25 ET, after the close",
+   "title": "Biogen Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504516000042/biib-20151231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI51",
+   "published": "2017-02-03",
+   "filed": "2017-02-02 16:24 ET, after the close",
+   "title": "Biogen Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504517000009/biib-20161231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI73",
+   "published": "2018-02-02",
+   "filed": "2018-02-01 16:35 ET, after the close",
+   "title": "Biogen Inc. FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504518000005/biib-20171231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI81",
+   "published": "2019-01-29",
+   "filed": "2019-01-29 06:42 ET, before the open",
+   "title": "Biogen Inc. Q4 2018 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504519000002/q42018pressrelease.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  {
+   "id": "BI82",
+   "published": "2019-04-24",
+   "filed": "2019-04-24 06:38 ET, before the open",
+   "title": "Biogen Inc. Q1 2019 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504519000014/q12019pressrelease.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues"
+  },
+  {
+   "id": "BI83",
+   "published": "2019-07-23",
+   "filed": "2019-07-23 06:36 ET, before the open",
+   "title": "Biogen Inc. Q2 2019 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504519000027/q22019pressrelease.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  {
+   "id": "BI72",
+   "published": "2017-02-02",
+   "filed": "2017-02-02 07:46 ET, before the open",
+   "title": "Biogen Inc. 8-K of 2017-02-02 (Items 1.01, 2.01 and 8.01: Bioverativ separated)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504517000007/a8-kbioverativspinxoff.htm",
+   "supports": "the distribution, its ratio and its date"
+  },
+  {
+   "id": "W0",
+   "published": "2019-08-02",
+   "title": "Yahoo Finance daily prices, BIIB and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BIIB/history",
+   "supports": "close $242.27 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
