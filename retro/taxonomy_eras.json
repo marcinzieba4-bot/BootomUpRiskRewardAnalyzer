@@ -7595,6 +7595,18 @@
     "note": "a Novartis product name (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1114448 (from 2001; searched 2026-12-23), 0001171843-17-005301; a Form 6-K can follow the announcement it carries, so an upper bound and approx; no fact sheet, builder or template of any ticker contains it"
    },
    {
+    "term": "SquareTrade",
+    "first_seen": "2016-11-28",
+    "approx": true,
+    "note": "a protection-plan company Allstate agreed to buy in 2016 (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 899051 (from 2001; searched 2026-12-25); no fact sheet, builder or template of any ticker contains it"
+   },
+   {
+    "term": "InfoArmor",
+    "first_seen": "2018-08-27",
+    "approx": true,
+    "note": "an identity-protection company Allstate agreed to buy in 2018 (NOT 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 899051 (from 2001; searched 2026-12-25); no fact sheet, builder or template of any ticker contains it"
+   },
+   {
     "term": "Lutathera",
     "first_seen": "2017-10-30",
     "approx": true,
