@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BNY",
+ "company": "The Bank of New York Mellon Corporation",
+ "as_of": "2019-05-24",
+ "price_date": "2019-05-24",
+ "price": 45.16,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, assets under custody, expense, securities servicing fee and pre-tax margin signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'With a more than 230-year history, BNY Mellon is a global company that manages and services assets for financial institutions, corporations and individual investors in 35 countries.' 'We are dependent on fee-based business for a substantial majority of our revenue and our fee-based revenues could be adversely affected by slowing in market activity, weak financial markets, underperformance and/or negative trends in savings rates or in investment preferences.' 'Many businesses in which we operate are intensely competitive around the world.' (FY2018 10-K, business description and risk factors): DURABLE, risk 2: the 10-K ties results to markets and names intense competition, a cycle and a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); no theme in taxonomy_eras.json is live for a custody bank and asset manager on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2018 10-K and its annual report do not contain the word cloud; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', which names no bank, and the FY2018 annual report does not contain the word; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', which names no bank, and the FY2018 annual report does not contain the word; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', which names no bank, and the FY2018 annual report names climate change as a cause of events that could disturb operations and markets: 'Catastrophic events, including those caused by climate change, could also negatively impact the purchase of our products and services if those events result in reduced capital markets activity, lower asset price levels, or disruptions in general economic activity, or in financial market settlement functions'), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'With a more than 230-year history, BNY Mellon is a global company that manages and services assets for financial institutions, corporations and individual investors in 35 countries.' 'We are dependent on fee-based business for a substantial majority of our revenue and our fee-based revenues could be adversely affected by slowing in market activity, weak financial markets, underperformance and/or negative trends in savings rates or in investment preferences.' 'Many businesses in which we operate are intensely competitive around the world.' (FY2018 10-K, business description and risk factors): DURABLE, risk 2: the 10-K ties results to markets and names intense competition, a cycle and a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); no theme in taxonomy_eras.json is live for a custody bank and asset manager on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2018 10-K and its annual report do not contain the word cloud; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', which names no bank, and the FY2018 annual report does not contain the word; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', which names no bank, and the FY2018 annual report does not contain the word; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', which names no bank, and the FY2018 annual report names climate change as a cause of events that could disturb operations and markets: 'Catastrophic events, including those caused by climate change, could also negatively impact the purchase of our products and services if those events result in reduced capital markets activity, lower asset price levels, or disruptions in general economic activity, or in financial market settlement functions'), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.08x; -2% to EPP floor; model-vs-market gap -0.12; conservative 2yr +26%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.08,
+  "ratio_b_fmt": "0.08x",
+  "epp": 46.31,
+  "epp_gap_pct": -2.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.85,
+  "sca": 0.15,
+  "adj_composite": 2.2,
+  "market_composite": 2.32,
+  "adj_gap": -0.12,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 26.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.9,
+    "pe": 11.0,
+    "price": 42.9,
+    "desc": "EPS -3.8%/yr (worst year FY10-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.8,
+    "pe": 13.2,
+    "price": 50.16,
+    "desc": "EPS -4.9%/yr (Q1 revenue YoY + margin + buyback); P/E at its 9.4-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 5.01,
+    "pe": 14.4,
+    "price": 72.14,
+    "desc": "EPS +9.1%/yr (FY10-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.59,
+    "pe": 15.2,
+    "price": 84.97,
+    "desc": "EPS +15.2%/yr (best 2-yr run FY10-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.08,
+   "epp_gap_pct": -2.5,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -2.5,
+   "adj_gap": 0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": -2.5,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -2.5,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -2.5,
+   "adj_gap": -0.21,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.08,
+   "epp_gap_pct": -2.5,
+   "adj_gap": 0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.08,
+   "epp_gap_pct": -23.4,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.08,
+   "epp_gap_pct": -2.5,
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 26.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BK (retrospective, 2019-05-24) ◉ BUY — Ratio B 0.08x (5.0% downside to Bear $42.90 / +59.7% upside to Bull $72.14) | Adj composite 2.20 vs market 2.32: gap -0.12 [FAIRLY VALUED] | -2% above the EPP floor $46.31 (11x FY19E $4.21) | Conservative 2-yr case: +26.3% total (+13.2%/yr) | At 10.7x FY19E the 15% hurdle price $59.72 sits between the BASE and BULL cases; revenue -6.7% YoY in Q1 2019, forward revenues -6.7% (Q1 2019 revenue growth (no Q2 2019 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BNY104",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-27 06:54 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2018 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077719000050/form10-k_ex131x4q18.htm",
+   "supports": "the financial summary (2014-2018) and the statement of income: the FY18 history vintage; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY47",
+   "published": "2012-02-29",
+   "filed": "accepted 2012-02-28 16:30 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2011 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312512085349/d260593dex131.htm",
+   "supports": "the financial summary (2007-2011), the statement of income: the FY11 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY55",
+   "published": "2013-03-01",
+   "filed": "accepted 2013-02-28 16:48 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2012 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312513084562/d448545dex131.htm",
+   "supports": "the financial summary (2008-2012), the statement of income: the FY12 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY62",
+   "published": "2014-03-03",
+   "filed": "accepted 2014-02-28 16:14 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2013 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000144530514000745/bkq4201310-kex131.htm",
+   "supports": "the financial summary (2009-2013), the statement of income, the reconciliation of EPS: the FY13 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY72",
+   "published": "2015-03-02",
+   "filed": "accepted 2015-02-27 16:38 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2014 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000162828015001194/bkq4201410-kex131.htm",
+   "supports": "the financial summary (2010-2014), the statement of income, the reconciliation of EPS: the FY14 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY83",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 08:20 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2015 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077716000204/bk4q201510-kex131.htm",
+   "supports": "the financial summary (2011-2015), the statement of income, the reconciliation of EPS: the FY15 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY90",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-28 07:59 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2016 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077717000065/bk4q201610-kex131.htm",
+   "supports": "the financial summary (2012-2016), the statement of income, the reconciliation of EPS: the FY16 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY96",
+   "published": "2018-02-28",
+   "filed": "accepted 2018-02-28 06:30 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2017 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077718000069/form10-k_ex131x4q17.htm",
+   "supports": "the financial summary (2013-2017) and the statement of income: the FY17 history vintage; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY103",
+   "published": "2019-01-16",
+   "filed": "accepted 2019-01-16 06:39 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q4 2018 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077719000004/ex991_earningsreleasex4q18.htm",
+   "supports": "Q4 2018 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS; FY2018 actuals"
+  },
+  {
+   "id": "BNY105",
+   "published": "2019-04-17",
+   "filed": "accepted 2019-04-17 06:35 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q1 2019 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077719000062/ex991_earningsreleasex1q19.htm",
+   "supports": "Q1 2019 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "BNY100",
+   "published": "2018-07-19",
+   "filed": "accepted 2018-07-19 06:33 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q2 2018 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077718000112/ex991_earningsreleasex2q18.htm",
+   "supports": "Q2 2018 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "BNY102",
+   "published": "2018-12-11",
+   "filed": "accepted 2018-12-10 16:06 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation 8-K (Item 8.01): share repurchase of up to an additional $830 million",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312518346122/d671158d8k.htm",
+   "supports": "the addition to the 2018 capital plan"
+  },
+  {
+   "id": "BNY97",
+   "published": "2018-03-08",
+   "filed": "accepted 2018-03-08 06:52 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation investor day presentation of 2018-03-08 (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312518074146/d544369dex991.htm",
+   "supports": "FY2017 operating EPS and its reconciliation; the outlook for parts of 2018 and the profile of 2019"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-05-24",
+   "title": "Yahoo Finance daily prices, The Bank of New York Mellon Corporation common stock (NYSE: BK) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BNY/history",
+   "supports": "close $45.16 as traded on AS_OF, 52-week range, realized vol, beta, the 9.4-yr ex-FY09 P/E distribution from 2010-01-04"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

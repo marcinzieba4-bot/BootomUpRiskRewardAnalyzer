@@ -43,6 +43,13 @@ From 2014 (retro/README.md, "BNY 2014-2017"; no 2008-2013 model changes):
   - growth goals over three years ('goals') guide no quarter and no year: named in the texts, never an input;
   - ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the 10-K in force ('theme_notes'), as CLOUD is: their scopes name no bank.
 
+From 2018 (retro/README.md, "BNY 2018-2021"; no 2008-2017 model changes):
+  - an 8-K that first prints the last year's EPS without its one-off items is a vintage from its own day (2018-03-08); notices still count
+    from the 10-K ('tenk_published');
+  - goals and outlook words end with the report on the year they speak of (a 'goals' entry with 'closed'); a later entry brings its own words;
+  - EV is read like the other era themes; CRYPTO, live from 2020-10-21, names banks in its scope: the 10-K's words on cryptocurrencies
+    ('crypto_quote') put it on the watch list, with no factor and no market read (the USB encoding), so only text changes.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings print, where it is the
 first trading day after it. The company filed each release with an 8-K one day or more after it was issued, and a print counts from
 EDGAR's acceptance time. A print dated on a week's last trading day dates its own week and meets that day's close: it was accepted during
@@ -232,16 +239,18 @@ def build(as_of, facts, raw, spx, engine, out):
                        "BASE line has no economic meaning (the MS rule: no cap)")
     cat3 = (f"(3) A {next_q} revenue guide — none: the company gives no company-wide revenue, EPS or margin outlook in numbers in any filing; "
             "fees, net interest revenue and securities " + ("gains and losses" if modern else "losses") + " are in each release")
-    goals = [x for x in facts.get("goals", []) if x["published"] <= as_of][-1:]     # growth goals over several years: text only, no input
+    goals = [x for x in facts.get("goals", []) if x["published"] <= as_of][-1:]     # goals and outlook words: text only, no input
+    goals = [x for x in goals if not x.get("closed")]                                # they end with the report on the last year they speak of
     no_guide = "no revenue guide in any filing"
     if goals:
-        for a_, b_ in (("no revenue, EPS or margin guide in numbers in any filing", "no revenue, EPS or margin guide for the quarter or the year in any filing"),):
+        for a_, b_ in (("no revenue, EPS or margin guide in numbers in any filing",
+                        goals[0].get("guide_words", "no revenue, EPS or margin guide for the quarter or the year in any filing")),):
             assert guide_text.count(a_) == 1
             guide_text = guide_text.replace(a_, b_) + f"; {goals[0]['text']}"
         a_ = "gives no company-wide revenue, EPS or margin outlook in numbers in any filing"
         assert cat3.count(a_) == 1
-        cat3 = cat3.replace(a_, "gives no company-wide revenue, EPS or margin outlook for a quarter or a year, only growth goals over three years")
-        no_guide = "no revenue guide for a quarter or a year in any filing"
+        cat3 = cat3.replace(a_, goals[0].get("cat3_words", "gives no company-wide revenue, EPS or margin outlook for a quarter or a year, only growth goals over three years"))
+        no_guide = goals[0].get("no_guide", "no revenue guide for a quarter or a year in any filing")
     margin_guided = False                              # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -250,7 +259,7 @@ def build(as_of, facts, raw, spx, engine, out):
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
     exchange = h["exchange"]
     cap = [c for c in facts.get("capital", []) if c["published"] <= as_of][-1:]     # the latest public capital action, text only
-    notices = [x for x in facts.get("notices", []) if h["published"] <= x["published"] <= as_of]     # deals, litigation, tax: since the latest 10-K, text only
+    notices = [x for x in facts.get("notices", []) if h.get("tenk_published", h["published"]) <= x["published"] <= as_of]     # deals, litigation, tax: since the latest 10-K, text only
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -307,6 +316,27 @@ def build(as_of, facts, raw, spx, engine, out):
             assert why.count(tail_) == 1, (as_of, k)
             why = why.replace(tail_, tail_[:-1] + f"; {k}, live from {themes[k]['live_from']}, is scoped to '{themes[k]['scope']}', which names no bank, and {note})")
             last_read = k
+    if "CRYPTO" in themes and themes["CRYPTO"]["live_from"] <= as_of and h.get("crypto_quote"):      # its scope names banks (the USB encoding)
+        readings.add("CRYPTO")
+        fy_10k = max(int(y) for y in vintages[-1]["eps_normalized"])      # the 10-K in force, not the year a Q4 print adds
+        own = f" It also says of its own plans: '{h['crypto_own_quote']}'" if h.get("crypto_own_quote") else ""
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "crypto"
+        watch = [{"theme": "CRYPTO", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: the company's FY{fy_10k} annual report says '{h['crypto_quote']}'{own} The stock trades at {close / eps_now:.1f}x {fy_e_s} EPS, "
+                             f"{val_word}. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing a loss of custody or payments "
+                             "business to cryptocurrencies at this company.")}]
+        sig_name = "Crypto: disintermediation of custody and payments"
+        trigger = "Clients hold and move assets in cryptocurrencies outside banks faster than the company adapts its services"
+        theme_summary = "crypto is live and company-acknowledged; no dated evidence ties the multiple to it"
+        tail_ = f"and {h['theme_notes'][last_read]})"
+        for a_, b_ in (("no theme in taxonomy_eras.json is live for a custody bank and asset manager on these dates (", "the themes live on these dates are read on its filings ("),
+                       (tail_, tail_[:-1] + f"; CRYPTO, live from {themes['CRYPTO']['live_from']}, is scoped to '{themes['CRYPTO']['scope']}': on the watch list)"),
+                       (", so the watch list is empty and these words stay here (the PEP obesity rule)",
+                        "; CRYPTO names banks, so the words on cryptocurrencies put it on the watch list, company-acknowledged, with no dated evidence that the market prices "
+                        "it for this company")):
+            assert why.count(a_) == 1, (as_of, a_)
+            why = why.replace(a_, b_)
     unread = [k for k, t in themes.items() if t["live_from"] <= as_of and k not in readings]
     if unread:
         sys.exit(f"{as_of}: the BNY builder has no reading of the live theme(s) {unread} on the company's filings; decide one first")

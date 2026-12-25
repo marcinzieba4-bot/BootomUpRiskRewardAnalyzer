@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BNY",
+ "as_of": "2020-11-06",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (BNY, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2021-05-06",
+   "price": 51.89,
+   "dividends": 0.62,
+   "total_return_pct": 49.7,
+   "benchmark_total_return_pct": 20.5,
+   "excess_pct": 29.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2021-11-05",
+   "price": 58.82,
+   "dividends": 1.3,
+   "total_return_pct": 71.4,
+   "benchmark_total_return_pct": 35.4,
+   "excess_pct": 36.0,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2022-11-04",
+   "price": 42.49,
+   "dividends": 2.72,
+   "total_return_pct": 28.9,
+   "benchmark_total_return_pct": 10.9,
+   "excess_pct": 18.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2023-11-06",
+   "price": 44.99,
+   "dividends": 4.3,
+   "total_return_pct": 40.5,
+   "benchmark_total_return_pct": 29.7,
+   "excess_pct": 10.9,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2022-02-09",
+   "price": 63.66
+  },
+  "low": {
+   "date": "2022-10-12",
+   "price": 37.29
+  },
+  "max_drawdown_pct": -41.4,
+  "return_to_avg_price_m12_m24_pct": 38.8
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}

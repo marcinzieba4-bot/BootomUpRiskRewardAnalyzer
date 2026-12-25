@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  BK  ·  The Bank of New York Mellon Corporation  ·  $37.67  ·  RETROSPECTIVE as of 2020-10-23
+  Signal: ◉ BUY   Ratio B: 0.02x   Adj gap: +0.73  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2020-10-23; latest print Q3 2020 (Oct 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Securities servicing fees     $  7.31  $ 7.31  $ 7.59    +0.00    +0.28
+    +0.2% revenue in FY19
+  Investment management and pe  $  3.38  $ 3.38  $ 3.50    +0.00    +0.12
+    -7.1% revenue in FY19
+  Net interest revenue          $  3.18  $ 3.18  $ 3.30    +0.00    +0.12
+    -11.7% revenue in FY19
+  Other fee revenue, securitie  $  2.53  $ 2.53  $ 2.63    +0.00    +0.10
+    +40.5% revenue in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 16.40  $16.40  $17.02    +0.00    +0.62
+  FY2020E = FY19 $16.462B × (1 − 0.4%: the Q3 2020 revenue growth (no Q4 2020 guide), YoY, applied to the year); split pro rata to FY19 revenue by component (FY19 growth)
+  Q3 2020 (Oct 16): revenue $3.847B -0.4% YoY (-4.1% QoQ); assets under custody and administration $38.6 trillion +7.8%; noninterest expense +3.5%;
+  securities servicing fees -1.8%; pre-tax margin 30.08% (-325.8bp); EPS $0.98 vs $1.07
+  Revenue: revenue (fee and other revenue, income of consolidated investment management funds and net interest revenue) $3,847M vs $3,861M a year earlier, $4,010M the quarter before; assets under custody and administration $38.6 trillion vs $35.8 trillion a year earlier; assets under management $2,041 billion; securities servicing fees $1,860M vs $1,895M; diluted EPS $0.98 vs $1.07, GAAP; provision for credit losses $9M vs $(16)M; Tier 1 capital ratio 15.7%; diluted shares 891M; noninterest expense $2,681M vs $2,590M; securities servicing fees are the sum of asset, issuer and clearing services; waived money market fees are in, as published ('Fee revenue decreased 1% primarily reflecting higher money market fee waivers')
+  Q4 2020: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the expected effects of single items are components, which method r2 has no input for
+
+  FY2020E EPS check:  $16.400B × 33.9% pre-tax × (1−20.1%) ÷ 0.891B  =  $4.99  (FY2020E: no EPS guide in numbers, FY19's $4.02 stands)
+  FY2022E BEAR check: $16.400B × 33.9% ÷ 0.841B  =  $5.29  (scenario $3.67)
+  FY2022E BULL check: $17.020B × 34.3% ÷ 0.841B  =  $5.56  (scenario $4.64)
+  Every 1pp of pre-tax margin ≈ $0.147 EPS ≈ $1.90/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-8.0%     ≥8.0%    ≥32.0%     -0.4%  ◦ BASE  ██░░
+  Assets under custody growth           -20.0%    ≥-1.0%    ≥17.0%    ≥31.0%     +7.8%  ◦ BASE  ██░░
+  Expense growth less revenue          +43.0pp   ≤24.0pp    ≤4.0pp  ≤-23.0pp    +3.9pp  ▲ BULL  ███░
+  Securities servicing fees growth       -8.0%     ≥6.0%    ≥20.0%    ≥33.0%     -1.8%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -2300.0bp  ≥-1070.0bp  ≥160.0bp  ≥660.0bp  -325.8bp  ◦ BASE  ██░░
+  Crypto: disintermediation of custody and payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   1.67 / 4.00  (back-solved from $37.67 + 15% hurdle)
+  SCA adjustment:    +0.20  ·  EPP-distance adj +0.20  →  Adj composite 2.40  →  Gap +0.73  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenue +0.4%; Q3 securities servicing fees -1.8%, assets under management $2,041B  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.4x FY20E vs a 12.9x 10-yr median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q3 2020 revenue growth (no Q4 2020 guide) -0.4% vs a 2.0% 9-yr median  (-0.24 × 20%  =  -0.048)
+    +  Tier 1 capital ratio 15.7% at the end of Q3 2020, dividend $1.24 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -0.4%    -25.0%  -24.6%  Markets, spreads and fee revenue fall
+  Assets under custody growth            +7.8%    -20.0%  -27.8%  Client assets shrink with markets and…
+  Expense growth less revenue           +3.9pp   +43.0pp  +39.1pp  Noninterest expense does not fall wit…
+  Securities servicing fees growth       -1.8%     -8.0%   -6.2%  Servicing fees fall with volumes and …
+  Pre-tax margin change               -325.8bp  -2300.0bp  -1974.2bp  Expenses and write-downs outrun revenue
+  Crypto: disintermediation of custody and payments    +2.0/4    +1.0/4  -1.0/4  Clients hold and move assets in crypt…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$42.87  (model)  /  $37.07 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue went from +2.2% (Q2 2020) to -0.4% YoY (Q3 2020), -4.1% on the quarter before;
+  the bear case needs assets under custody (+7.8% YoY now) shrinking further
+  and securities servicing fees (-1.8% YoY) falling with them. A market downturn shows up in client assets and asset-based fees first;
+  the bear needs it in net interest revenue and the securities book as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.02  (FY2020E: no EPS guide in numbers, FY19's $4.02 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2010 11.9x, 2011 8.8x, 2012 9.6x, 2013 11.4x, 2014 12.9x, 2015 12.5x, 2016 10.3x, 2017 12.3x, 2018 10.6x, 2019 10.2x, 2020 6.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $40.20/share
+  Current $37.67 vs Updated EPP $40.20:  -6%  ✓ BELOW panic floor — deep-value zone
+  Bear $37.07 vs Updated EPP $40.20:  -8%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -8.0       -7.6   BASE floor (vs -0 now)
+  Assets under custody growth                   -1.0       -8.8   BASE floor (vs +8 now)
+  Expense growth less revenue                   24.0      +20.1   BASE floor (vs +4 now)
+  Securities servicing fees growth               6.0       +7.8   BASE floor (vs -2 now)
+  Pre-tax margin change                      -1070.0     -744.2   BASE floor (vs -326 now)
+  Crypto: disintermediation of custody and payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.02 × (1+0.5%)² = $4.06
+  At 12x P/E (conservative):  $48.69/share
+  + Cumul. dividends (2yr):  +$2.55/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $48.69  (▲11.02 from $37.67)
+  Conservative total return:  +36% over 2yr  = +18%/yr
+
+  At 9.4x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2022E EPS of $2.93,
+  i.e. -14.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $26.40  –  $51.60  (at 45th pct of range)
+  Annual dividend:      $1.24/share  (yield 3.3%)
+  Realized vol:         46% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.09
+  1-sigma range (1yr):  $20.27  –  $55.07  ($37.67 ± 46%)
+  2-sigma range (1yr):  $2.86  –  $72.48
+  ────────────────────────────────────────────────────────────
+  Bear $37.07 requires:  ~0.0σ price move  (within normal vol range)
+  A custody bank whose earnings follow markets and client assets: the stock is +37% off its March
+  low (52 weeks) while revenue went from +2.2% (Q2 2020) to -0.4% YoY (Q3 2020), -4.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.67   10.1x  $  37.07    17.6%     39.1%   -21.5pp  EPS -4.5%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        4.22   12.9x  $  54.44    61.5%     45.4%   +16.0pp  EPS +2.5%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        4.64   14.2x  $  65.89    17.6%     13.0%    +4.6pp  EPS +7.5%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.34   15.2x  $  81.17     3.3%      2.5%    +0.9pp  EPS +15.2%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $54.29  /  Market EV: $49.80  /  Current: $37.67
+  Conservative EV (2yr, ④): $48.69 + $2.55 divs = $51.25 total value
+  Downside (→ Bear $37.07): 1.6%   Upside (→ Bull $65.89): 74.9%   Ratio B 0.02x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $37.67 the market needs $49.82 in two years —
+  at or below the BASE case. That is a market composite of 1.67 against a model
+  read of 2.40: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.02x      -6%    +0.73  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.15x      -6%    +1.05  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.18x      -6%    +0.33  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.02x      -6%    +0.81  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.07x      -6%    +0.63  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.02x      -6%    +1.03  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.02x     -28%    +0.73  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.02x      -6%    +0.98  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2020 print (the quarter ends in December) — revenue against the Q3 2020 revenue growth (no Q4 2020 guide): -0.4% YoY
+  (2) Client assets — $38.6 trillion under custody and administration at the end of Q3 2020 (+7.8% YoY): asset-based fees follow them
+  (3) A Q4 2020 revenue guide — none: the company gives no company-wide revenue, EPS or margin outlook in numbers in any filing; fees, net interest revenue and securities gains and losses are in each release
+  (4) Securities servicing fees — -1.8% in Q3 2020 against revenue -0.4%: lost clients or repricing would show here first
+  (5) Capital at 9x — dividend $0.31 a quarter: 'Authorized to repurchase $3.94 billion of common shares through 2Q20 and increased quarterly dividend 11% to $0.31 per common share in 3Q19' (Q2 2019 release); Tier 1 capital ratio 15.7% at the end of Q3 2020; 'Open market share repurchases temporarily suspended for 3Q20 and 4Q20 for CCAR banks.' (Q3 2020 release, 2020-10-16)
+  ◉ BUY  |  EPP floor $40.20  |  ADD below ~$46.27  |  TRIM above $65.89
+════════════════════════════════════════════════════════════════════════
+
