@@ -109,3 +109,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $31.95 | The Walt Disney Company, Q4 and full-year fiscal 2009 results | 2.35 | +1.08 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.7% | -1.0pp | +19.0% | ✗ |
 | 2009-12-24 | $32.29 | The Walt Disney Company, Q4 and full-year fiscal 2009 results | 2.35 | +1.06 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.9% | +3.2pp | +17.7% | ✓ |
 | 2009-12-31 | $32.25 | The Walt Disney Company, Q4 and full-year fiscal 2009 results | 2.35 | +0.86 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.4% | +2.4pp | +17.8% | ✓ |
+| 2010-01-08 | $31.88 | The Walt Disney Company, Q4 and full-year fiscal 2009 results | 2.35 | +0.88 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.3% | +12.6pp | +19.2% | ✓ |
+| 2010-01-15 | $30.60 | The Walt Disney Company, Q4 and full-year fiscal 2009 results | 2.35 | +0.94 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +28.8% | +11.1pp | +24.1% | ✓ |
+| 2010-01-22 | $29.98 | The Walt Disney Company, Q4 and full-year fiscal 2009 results | 2.35 | +0.96 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +34.5% | +9.2pp | +26.7% | ✓ |
+| 2010-01-29 | $29.55 | The Walt Disney Company, Q4 and full-year fiscal 2009 results | 2.35 | +0.98 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.2% | +9.0pp | +28.5% | ✓ |
+| 2010-02-05 | $29.54 | The Walt Disney Company, Q4 and full-year fiscal 2009 results | 2.35 | +0.98 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +38.8% | +8.1pp | +28.5% | ✓ |
+| 2010-02-11 | $30.16 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.79 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.7% | +12.0pp | +25.8% | ✓ |
+| 2010-02-19 | $31.23 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.75 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.9% | +9.8pp | +21.3% | ✓ |
+| 2010-02-26 | $31.24 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.74 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.4% | +7.4pp | +21.2% | ✓ |
+| 2010-03-05 | $33.22 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.60 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.5% | +7.6pp | +14.0% | ✓ |
+| 2010-03-12 | $33.69 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.57 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.6% | +5.3pp | +12.3% | ✓ |
+| 2010-03-19 | $33.64 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.57 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +32.1% | +6.4pp | +12.6% | ✓ |
+| 2010-03-26 | $35.31 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.46 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.5% | +2.8pp | +7.4% | ✓ |
+| 2010-04-01 | $35.55 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.42 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +26.0% | +2.2pp | +6.6% | ✓ |
+| 2010-04-09 | $36.22 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.38 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.0% | -0.8pp | +4.7% | ✗ |
+| 2010-04-16 | $35.83 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.40 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.1% | +0.1pp | +5.8% | ✓ |
+| 2010-04-23 | $36.79 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.35 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.9% | +0.5pp | +3.2% | ✓ |
+| 2010-04-30 | $36.84 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.35 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.7% | -2.2pp | +3.0% | ✗ |
+| 2010-05-07 | $33.41 | The Walt Disney Company, Q1 fiscal 2010 results | 2.30 | +0.56 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.2% | +6.5pp | +13.7% | ✓ |
+| 2010-05-13 | $34.75 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.78 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.0% | +12.8pp | +9.3% | ✓ |
+| 2010-05-21 | $32.87 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.88 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +38.1% | +12.6pp | +15.9% | ✓ |
+| 2010-05-28 | $33.42 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.85 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.1% | +10.8pp | +14.1% | ✓ |
+| 2010-06-04 | $33.69 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.83 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.8% | +10.2pp | +13.5% | ✓ |
+| 2010-06-11 | $34.24 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.79 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.7% | +12.3pp | +12.0% | ✓ |
+| 2010-06-18 | $35.15 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.72 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.8% | +12.0pp | +9.6% | ✓ |
+| 2010-06-25 | $33.48 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.83 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.5% | +16.0pp | +15.6% | ✓ |
+| 2010-07-02 | $31.38 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.97 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +58.4% | +19.9pp | +24.0% | ✓ |
+| 2010-07-09 | $33.75 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.80 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +45.2% | +15.1pp | +15.6% | ✓ |
+| 2010-07-16 | $33.03 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.84 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +47.9% | +16.1pp | +18.7% | ✓ |
+| 2010-07-23 | $34.13 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.76 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +43.5% | +16.5pp | +15.4% | ✓ |
+| 2010-07-30 | $33.69 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.77 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +50.8% | +20.4pp | +17.4% | ✓ |
+| 2010-08-06 | $35.00 | The Walt Disney Company, Q2 fiscal 2010 results | 2.45 | +0.69 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +44.7% | +15.9pp | +13.7% | ✓ |
+| 2010-08-12 | $33.99 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.65 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.0% | +14.6pp | +18.0% | ✓ |
+| 2010-08-20 | $33.05 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.70 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.7% | +18.7pp | +22.5% | ✓ |
+| 2010-08-27 | $32.78 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.71 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.5% | +17.2pp | +24.6% | ✓ |
+| 2010-09-03 | $34.67 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.61 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.6% | +13.6pp | +18.6% | ✓ |
+| 2010-09-10 | $34.15 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.64 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.8% | +20.5pp | +21.4% | ✓ |
+| 2010-09-17 | $34.56 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.61 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.8% | +19.3pp | +21.1% | ✓ |
+| 2010-09-24 | $33.58 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.64 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.6% | +29.1pp | +25.9% | ✓ |
+| 2010-10-01 | $33.34 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.66 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.2% | +28.6pp | +28.1% | ✓ |
+| 2010-10-08 | $34.51 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.59 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +54.5% | +25.0pp | +25.0% | ✓ |
+| 2010-10-15 | $34.88 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.56 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +48.5% | +21.6pp | +24.7% | ✓ |
+| 2010-10-22 | $34.97 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.56 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +51.0% | +25.3pp | +25.4% | ✓ |
+| 2010-10-29 | $36.13 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.48 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.4% | +17.6pp | +22.1% | ✓ |
+| 2010-11-05 | $37.20 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.43 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +38.0% | +18.0pp | +19.4% | ✓ |
+| 2010-11-12 | $37.75 | The Walt Disney Company, Q3 fiscal 2010 results | 3.10 | +1.39 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.3% | +8.9pp | +18.4% | ✓ |
+| 2010-11-16 | $36.92 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.32 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.1% | +11.2pp | +21.4% | ✓ |
+| 2010-11-26 | $36.70 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.31 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.3% | +13.1pp | +23.1% | ✓ |
+| 2010-12-03 | $37.59 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.37 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +33.8% | +14.4pp | +20.9% | ✓ |
+| 2010-12-10 | $36.66 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.34 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +38.2% | +19.4pp | +24.6% | ✓ |
+| 2010-12-17 | $37.05 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.36 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.7% | +17.2pp | +24.1% | ✓ |
+| 2010-12-23 | $37.70 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.41 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.2% | +18.0pp | +22.6% | ✓ |
+| 2010-12-31 | $37.51 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.40 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.6% | +18.8pp | +23.8% | ✓ |
+| 2011-01-07 | $39.45 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.49 | 0.59x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +32.6% | +13.3pp | +18.2% | ✓ |
+| 2011-01-14 | $39.29 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.49 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +32.2% | +14.1pp | +19.3% | ✓ |
+| 2011-01-21 | $39.74 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.51 | 0.62x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +35.1% | +15.1pp | +18.4% | ✗ |
+| 2011-01-28 | $38.85 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.47 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +43.4% | +21.5pp | +21.9% | ✗ |
+| 2011-02-04 | $40.71 | The Walt Disney Company, Q4 and full-year fiscal 2010 results | 1.65 | -0.55 | 0.66x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +35.7% | +17.4pp | +17.1% | ✗ |
+| 2011-02-10 | $43.31 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.97 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.3% | +10.3pp | +10.6% | ✓ |
+| 2011-02-18 | $43.56 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.84 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.8% | +13.5pp | +10.6% | ✓ |
+| 2011-02-25 | $42.95 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.96 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +27.9% | +11.0pp | +12.7% | ✓ |
+| 2011-03-04 | $43.55 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.83 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +31.2% | +11.5pp | +11.7% | ✓ |
+| 2011-03-11 | $42.93 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.95 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +37.5% | +13.9pp | +14.0% | ✓ |
+| 2011-03-18 | $41.23 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +1.00 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.1% | +15.3pp | +19.4% | ✓ |
+| 2011-03-25 | $42.97 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.92 | 0.96x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.0% | +11.5pp | +15.2% | ✓ |
+| 2011-04-01 | $42.85 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.91 | 0.99x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +35.4% | +13.9pp | +16.0% | ✓ |
+| 2011-04-08 | $41.76 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.95 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +44.1% | +22.1pp | +19.7% | ✓ |
+| 2011-04-15 | $41.52 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.95 | 0.92x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +45.1% | +23.2pp | +21.3% | ✓ |
+| 2011-04-21 | $42.27 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.92 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +48.8% | +28.3pp | +19.9% | ✓ |
+| 2011-04-29 | $43.10 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.87 | 1.05x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +49.3% | +28.3pp | +18.6% | ✓ |
+| 2011-05-06 | $43.06 | The Walt Disney Company, Q1 fiscal 2011 results | 2.95 | +0.86 | 1.09x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +54.2% | +29.3pp | +19.7% | ✓ |
+| 2011-05-12 | $41.58 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.20 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +64.9% | +39.6pp | +24.8% | ✗ |
+| 2011-05-20 | $41.50 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.19 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +62.6% | +33.3pp | +26.3% | ✗ |
+| 2011-05-27 | $41.52 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.19 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.0% | +32.8pp | +27.1% | ✗ |
+| 2011-06-03 | $39.38 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.30 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +65.4% | +35.0pp | +34.9% | ✓ |
+| 2011-06-10 | $38.50 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.34 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +69.3% | +35.6pp | +39.0% | ✓ |
+| 2011-06-17 | $38.04 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.36 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +73.1% | +39.6pp | +41.6% | ✓ |
+| 2011-06-24 | $37.58 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.39 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +69.7% | +41.1pp | +44.2% | ✓ |
+| 2011-07-01 | $39.72 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.25 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +64.4% | +39.4pp | +37.2% | ✗ |
+| 2011-07-08 | $39.91 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.23 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +65.5% | +39.0pp | +37.2% | ✗ |
+| 2011-07-15 | $39.27 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.27 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +71.3% | +39.1pp | +40.3% | ✗ |
+| 2011-07-22 | $40.65 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.20 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +61.7% | +31.3pp | +36.4% | ✗ |
+| 2011-07-29 | $38.62 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.31 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +70.8% | +35.8pp | +44.3% | ✓ |
+| 2011-08-05 | $35.18 | The Walt Disney Company, Q2 fiscal 2011 results | 2.35 | +0.53 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +91.5% | +44.3pp | +59.4% | ✓ |
+| 2011-08-11 | $32.12 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +1.12 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +105.7% | +56.3pp | +75.4% | ✓ |
+| 2011-08-19 | $31.85 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +1.14 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +98.4% | +46.7pp | +77.8% | ✓ |
+| 2011-08-26 | $32.40 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +1.09 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +93.5% | +47.7pp | +75.5% | ✓ |
+| 2011-09-02 | $32.46 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +1.09 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +91.6% | +47.6pp | +75.8% | ✓ |
+| 2011-09-09 | $31.04 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +1.39 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +102.8% | +53.0pp | +84.5% | ✓ |
+| 2011-09-16 | $32.91 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +1.06 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +107.5% | +62.9pp | +74.8% | ✓ |
+| 2011-09-23 | $29.83 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +1.23 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +121.6% | +66.4pp | +93.7% | ✓ |
+| 2011-09-30 | $30.16 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +1.22 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +118.3% | +64.3pp | +92.4% | ✓ |
+| 2011-10-07 | $31.70 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +1.13 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +108.0% | +57.9pp | +83.9% | ✓ |
+| 2011-10-14 | $34.47 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +0.90 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +97.8% | +53.2pp | +69.9% | ✓ |
+| 2011-10-21 | $35.16 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +0.84 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +96.1% | +50.4pp | +67.4% | ✓ |
+| 2011-10-28 | $36.21 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +0.77 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +94.3% | +52.4pp | +63.6% | ✓ |
+| 2011-11-04 | $34.76 | The Walt Disney Company, Q3 fiscal 2011 results | 2.65 | +0.87 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +101.8% | +55.9pp | +71.3% | ✓ |
+| 2011-11-11 | $36.70 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.24 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +89.9% | +45.0pp | +63.2% | ✓ |
+| 2011-11-18 | $35.63 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.28 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +98.8% | +46.6pp | +69.4% | ✓ |
+| 2011-11-25 | $33.51 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.56 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +112.1% | +51.5pp | +81.2% | ✓ |
+| 2011-12-02 | $36.61 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.24 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +97.4% | +47.8pp | +66.9% | ✓ |
+| 2011-12-09 | $36.56 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.24 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +98.2% | +49.3pp | +68.3% | ✓ |
+| 2011-12-16 | $35.32 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.48 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +104.2% | +52.3pp | +75.4% | ✓ |
+| 2011-12-23 | $37.70 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.14 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +98.6% | +49.1pp | +65.5% | ✓ |
+| 2011-12-30 | $37.50 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.16 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +107.6% | +56.0pp | +67.4% | ✓ |
+| 2012-01-06 | $39.91 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.00 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +94.0% | +46.2pp | +58.3% | ✓ |
+| 2012-01-13 | $38.40 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.10 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.0% | +49.0pp | +65.8% | ✓ |
+| 2012-01-20 | $39.31 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.04 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +92.3% | +48.2pp | +63.0% | ✓ |
+| 2012-01-27 | $39.25 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +1.04 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.2% | +48.2pp | +64.1% | ✓ |
+| 2012-02-03 | $40.00 | The Walt Disney Company, Q4 and full-year fiscal 2011 results | 2.65 | +0.99 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.0% | +44.7pp | +62.0% | ✓ |
+| 2012-02-09 | $41.53 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.47 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +86.1% | +48.6pp | +56.8% | ✓ |
+| 2012-02-17 | $41.75 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.45 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +93.6% | +54.0pp | +57.1% | ✓ |
+| 2012-02-24 | $41.31 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.47 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +99.3% | +59.6pp | +59.9% | ✓ |
+| 2012-03-02 | $42.36 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.41 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +94.6% | +54.2pp | +57.0% | ✓ |
+| 2012-03-09 | $42.24 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.40 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +98.4% | +56.9pp | +58.6% | ✓ |
+| 2012-03-16 | $43.19 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.36 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +89.1% | +53.3pp | +56.2% | ✓ |
+| 2012-03-23 | $43.65 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.34 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +87.8% | +49.7pp | +55.7% | ✓ |
+| 2012-03-30 | $43.78 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.32 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +84.1% | +47.6pp | +56.1% | ✓ |
+| 2012-04-05 | $43.08 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.35 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +90.4% | +52.3pp | +59.8% | ✓ |
+| 2012-04-13 | $41.85 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.42 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +87.9% | +50.6pp | +65.4% | ✓ |
+| 2012-04-20 | $42.35 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.39 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +92.7% | +52.7pp | +64.2% | ✓ |
+| 2012-04-27 | $43.35 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.34 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +84.2% | +46.7pp | +61.2% | ✓ |
+| 2012-05-04 | $42.93 | The Walt Disney Company, Q1 fiscal 2012 results | 2.50 | +0.35 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +90.8% | +48.7pp | +63.5% | ✓ |
+| 2012-05-10 | $45.28 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.56 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +84.5% | +41.5pp | +55.7% | ✓ |
+| 2012-05-18 | $43.81 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.64 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +87.2% | +37.1pp | +61.5% | ✓ |
+| 2012-05-25 | $44.50 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.60 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +90.9% | +41.7pp | +59.7% | ✓ |
+| 2012-06-01 | $44.40 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.59 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +92.8% | +37.3pp | +60.8% | ✓ |
+| 2012-06-08 | $46.24 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.49 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +86.5% | +34.7pp | +55.3% | ✓ |
+| 2012-06-15 | $47.09 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.45 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +79.3% | +30.1pp | +53.3% | ✓ |
+| 2012-06-22 | $47.47 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.44 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +77.9% | +25.9pp | +52.9% | ✓ |
+| 2012-06-29 | $48.50 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.39 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +79.2% | +30.2pp | +50.5% | ✗ |
+| 2012-07-06 | $48.04 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.40 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +84.1% | +32.7pp | +52.7% | ✗ |
+| 2012-07-13 | $48.19 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.40 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +83.6% | +33.7pp | +53.1% | ✗ |
+| 2012-07-20 | $48.59 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.37 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +79.9% | +30.0pp | +52.7% | ✗ |
+| 2012-07-27 | $49.94 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.22 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +75.9% | +28.3pp | +49.4% | ✗ |
+| 2012-08-03 | $49.77 | The Walt Disney Company, Q2 fiscal 2012 results | 2.65 | +0.33 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +74.8% | +31.7pp | +50.8% | ✗ |
+| 2012-08-09 | $49.96 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | +0.09 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +77.1% | +34.7pp | +51.0% | ✗ |
+| 2012-08-17 | $50.46 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | +0.07 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +80.1% | +37.6pp | +50.5% | ✗ |
+| 2012-08-24 | $49.56 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | +0.20 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +85.8% | +40.2pp | +54.4% | ✗ |
+| 2012-08-31 | $49.47 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | +0.20 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +84.9% | +37.9pp | +55.9% | ✗ |
+| 2012-09-07 | $51.74 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | +0.01 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +78.9% | +34.7pp | +49.9% | ✗ |
+| 2012-09-14 | $52.35 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | -0.03 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +74.4% | +34.4pp | +49.2% | ✗ |
+| 2012-09-21 | $52.74 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | -0.06 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +74.6% | +32.2pp | +49.0% | ✗ |
+| 2012-09-28 | $52.28 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | -0.04 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +72.8% | +30.4pp | +51.2% | ✗ |
+| 2012-10-05 | $52.97 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | -0.08 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +70.0% | +30.7pp | +50.1% | ✗ |
+| 2012-10-12 | $50.59 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | +0.02 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +73.7% | +35.4pp | +58.0% | ✗ |
+| 2012-10-19 | $51.90 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | -0.03 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +64.6% | +28.3pp | +54.7% | ✗ |
+| 2012-10-26 | $50.08 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | +0.03 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +80.2% | +36.2pp | +61.0% | ✗ |
+| 2012-11-02 | $49.86 | The Walt Disney Company, Q3 fiscal 2012 results | 2.60 | +0.04 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +86.5% | +39.0pp | +62.6% | ✗ |
+| 2012-11-09 | $47.06 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.39 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +94.7% | +42.4pp | +73.2% | ✓ |
+| 2012-11-16 | $47.42 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.36 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +94.9% | +39.9pp | +72.8% | ✓ |
+| 2012-11-23 | $49.26 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.27 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +83.9% | +32.6pp | +67.2% | ✓ |
+| 2012-11-30 | $49.66 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.25 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +89.5% | +38.8pp | +66.5% | ✓ |
+| 2012-12-07 | $49.24 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.27 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +92.2% | +41.1pp | +68.8% | ✓ |
+| 2012-12-14 | $48.67 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.29 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +92.1% | +45.8pp | +71.7% | ✓ |
+| 2012-12-21 | $50.00 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.22 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +89.8% | +40.1pp | +67.9% | ✓ |
+| 2012-12-28 | $49.15 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.27 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +97.4% | +43.5pp | +71.5% | ✓ |
+| 2013-01-04 | $52.19 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.11 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +83.5% | +38.2pp | +62.1% | ✓ |
+| 2013-01-11 | $50.58 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.18 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +90.3% | +46.5pp | +67.9% | ✓ |
+| 2013-01-18 | $52.34 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.10 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +85.7% | +44.9pp | +63.1% | ✓ |
+| 2013-01-25 | $54.38 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | +0.01 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +77.9% | +36.7pp | +57.5% | ✓ |
+| 2013-02-01 | $54.59 | The Walt Disney Company, Q4 and full-year fiscal 2012 results | 2.30 | -0.01 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +70.3% | +33.7pp | +57.7% | ✓ |
+| 2013-02-07 | $54.36 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.10 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +91.4% | +50.4pp | +59.3% | ✓ |
+| 2013-02-15 | $55.61 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.16 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +90.9% | +48.3pp | +56.6% | ✗ |
+| 2013-02-22 | $54.25 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.09 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +96.4% | +52.6pp | +61.2% | ✓ |
+| 2013-03-01 | $55.33 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.16 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +91.7% | +48.5pp | +59.0% | ✗ |
+| 2013-03-08 | $57.39 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.35 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +84.4% | +46.3pp | +54.1% | ✗ |
+| 2013-03-15 | $57.58 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.36 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +88.3% | +52.1pp | +54.4% | ✗ |
+| 2013-03-22 | $56.78 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.34 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +94.5% | +54.5pp | +57.5% | ✗ |
+| 2013-03-28 | $56.80 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.34 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +89.2% | +53.2pp | +58.4% | ✗ |
+| 2013-04-05 | $57.70 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.39 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +87.2% | +49.4pp | +56.7% | ✗ |
+| 2013-04-12 | $60.55 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.51 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +80.0% | +43.0pp | +50.2% | ✗ |
+| 2013-04-19 | $61.56 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.55 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +76.6% | +38.1pp | +48.6% | ✗ |
+| 2013-04-26 | $61.87 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.56 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +80.3% | +41.8pp | +48.8% | ✗ |
+| 2013-05-03 | $64.80 | The Walt Disney Company, Q1 fiscal 2013 results | 2.15 | -0.72 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +73.7% | +38.5pp | +43.0% | ✗ |
+| 2013-05-09 | $66.67 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.11 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +68.2% | +33.7pp | +39.9% | ✗ |
+| 2013-05-17 | $66.58 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.12 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +68.7% | +37.0pp | +40.9% | ✗ |
+| 2013-05-24 | $65.49 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.17 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +71.4% | +38.1pp | +44.1% | ✗ |
+| 2013-05-31 | $63.08 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.29 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +78.2% | +44.4pp | +50.3% | ✗ |
+| 2013-06-07 | $64.85 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.20 | 1.80x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +73.2% | +41.4pp | +47.0% | ✗ |
+| 2013-06-14 | $63.80 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.25 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +75.5% | +42.2pp | +50.2% | ✗ |
+| 2013-06-21 | $62.73 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.31 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +82.7% | +45.4pp | +53.7% | ✗ |
+| 2013-06-28 | $63.15 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.28 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +85.3% | +49.7pp | +53.6% | ✗ |
+| 2013-07-05 | $63.82 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.25 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +84.3% | +52.5pp | +52.7% | ✗ |
+| 2013-07-12 | $66.98 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.09 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +77.8% | +49.4pp | +46.4% | ✗ |
+| 2013-07-19 | $65.16 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.18 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +86.5% | +56.4pp | +51.4% | ✗ |
+| 2013-07-26 | $64.98 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.19 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +87.1% | +59.6pp | +52.9% | ✗ |
+| 2013-08-02 | $66.51 | The Walt Disney Company, Q2 fiscal 2013 results | 2.95 | +0.11 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +84.4% | +56.8pp | +50.3% | ✗ |
+| 2013-08-08 | $65.75 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -0.96 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +70.4% | +43.4pp | +52.9% | ✗ |
+| 2013-08-16 | $62.17 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -0.78 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +76.7% | +45.8pp | +62.4% | ✗ |
+| 2013-08-23 | $61.73 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -0.75 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +64.4% | +41.1pp | +64.0% | ✗ |
+| 2013-08-30 | $60.83 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -0.72 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +72.9% | +46.4pp | +66.7% | ✗ |
+| 2013-09-06 | $61.39 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -0.74 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +68.8% | +48.2pp | +65.4% | ✗ |
+| 2013-09-13 | $66.69 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -1.01 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.7% | +40.0pp | +52.7% | ✗ |
+| 2013-09-20 | $65.01 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -0.93 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.3% | +43.2pp | +57.0% | ✗ |
+| 2013-09-27 | $65.19 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -0.95 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.0% | +39.2pp | +57.0% | ✗ |
+| 2013-10-04 | $65.30 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -0.95 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +61.8% | +41.7pp | +57.1% | ✗ |
+| 2013-10-11 | $66.21 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -1.00 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.5% | +40.6pp | +55.5% | ✗ |
+| 2013-10-18 | $67.15 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -1.04 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.2% | +44.1pp | +54.0% | ✗ |
+| 2013-10-25 | $69.26 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -1.12 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.1% | +44.8pp | +50.0% | ✗ |
+| 2013-11-01 | $69.01 | The Walt Disney Company, Q3 fiscal 2013 results | 2.00 | -1.10 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.7% | +46.3pp | +51.3% | ✗ |
+| 2013-11-08 | $68.58 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.02 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +72.6% | +49.7pp | +52.9% | ✗ |
+| 2013-11-15 | $70.00 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.08 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.9% | +51.0pp | +50.5% | ✗ |
+| 2013-11-22 | $70.20 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.09 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +74.8% | +54.8pp | +50.9% | ✗ |
+| 2013-11-29 | $70.54 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.10 | 3.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +67.0% | +46.9pp | +50.8% | ✗ |
+| 2013-12-06 | $71.46 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.13 | 3.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.6% | +43.4pp | +49.4% | ✗ |
+| 2013-12-13 | $69.62 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.06 | 3.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.8% | +41.1pp | +53.9% | ✗ |
+| 2013-12-20 | $72.40 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.17 | 4.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.3% | +37.7pp | +48.5% | ✗ |
+| 2013-12-27 | $74.35 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.23 | 5.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.8% | +29.5pp | +44.9% | ✗ |
+| 2013-12-31 | $76.40 | The Walt Disney Company, Q4 and full-year fiscal 2013 results | 2.15 | -1.31 | 7.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.5% | +26.6pp | +41.1% | ✗ |

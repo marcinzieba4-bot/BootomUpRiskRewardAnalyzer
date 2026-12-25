@@ -402,6 +402,9 @@ for qn, sid, end in PRINTS:
                                     f"vs {'$(' + format(-op[n][i + 1], ',.0f') + 'M)' if op[n][i + 1] < 0 else '$' + format(op[n][i + 1], ',.0f') + 'M'}" for n in names),
          "diluted_shares_m": sh, "net_debt_m": nb, "net_debt_date": end, "capex_note": f"${abs(cx[0]):,.0f}M in {SPAN[q]} against ${abs(cx[1]):,.0f}M a year earlier",
          "outlook": OUTLOOK[sid], "buyback_quote": BUY.get(sid, ""), "next_print": f"Q{q % 4 + 1} {FYL(fy + (q == 4))} results (the next quarterly release)"}
+    if sid not in BUY:                           # no sentence on repurchases: the cash flow statement's row
+        rp = row(sec(sid, r"^Repurchases of common stock \|"), "Repurchases of common stock", 2)
+        p["buyback_note"] = f"${abs(rp[0]):,.0f}M of common stock repurchased in {SPAN[q]} against ${abs(rp[1]):,.0f}M a year earlier"
     ago = by.get(f"Q{q} {FYL(fy - 1)}")
     assert not ago or (ago["raw"]["rev_m"] == raw["rev_prior_m"] and ago["eps_gaap"] == ge[1]), (qn, "year-ago")
     if q == 4:
