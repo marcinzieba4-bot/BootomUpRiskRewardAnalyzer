@@ -6442,7 +6442,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   BIIB (in progress)
 <!-- BIIB notes end -->
 <!-- APA notes start -->
-  APA (in progress)
+  APA (Apache Corporation, NYSE: APA, CIK 6769), the hundred-and-ninety-third ticker, sits in `staging/retrospective/APA` (2008-01-04 to
+  2009-12-31, 105 dates, none refused), a full-data batch: `gen_apa.py`, `build_apa.py`, `apa_engine.py.tmpl`, `controls_apa.py`, `sens_apa.py`.
+  EPS is GAAP diluted before accounting changes, from FY1999 (1998 a loss); the company's adjusted earnings stay out because they also drop a
+  recurring currency item. FY2008 is excluded as distorted by its full cost write-down, so FY2007's $8.39 stands as 2009's earnings
+  (44-46 classes). BASE runs on the quarter's revenue growth (54 classes on production). Production targets and the 2008 budget are display only.
+  Signals: production, lease operating expense per Boe, revenue, EPS, pre-tax margin. Yahoo's three factors all precede the range and its series
+  matches the 10-Ks' price tables of 1999-2008. Later ranges: see the end of the README section. `FINDINGS.md` and outcomes are hindsight.
 <!-- APA notes end -->
 <!-- FDX notes start -->
   FDX (in progress)

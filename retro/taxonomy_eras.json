@@ -9432,6 +9432,30 @@
     "note": "Sanofi's efanesoctocog alfa (SNW 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1121404 (from 2001; 49 hits, all returned; searched 2026-12-22); an upper bound, so approx; no model of any ticker contains it"
    },
    {
+    "term": "Alpine High",
+    "first_seen": "2016-11-03",
+    "approx": true,
+    "note": "Apache's Delaware Basin play (APA 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 6769 (from 2001; 64 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or generator of any ticker contains it"
+   },
+   {
+    "term": "Altus Midstream",
+    "first_seen": "2018-08-08",
+    "approx": true,
+    "note": "Apache's midstream company of 2018 (APA 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 6769 (from 2001; 67 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or generator of any ticker contains it"
+   },
+   {
+    "term": "APA Corporation",
+    "first_seen": "2021-01-04",
+    "approx": true,
+    "note": "the holding company above Apache Corporation (APA 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 6769 (from 2001; 66 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or generator of any ticker contains it"
+   },
+   {
+    "term": "GranMorgu",
+    "first_seen": "2024-11-07",
+    "approx": true,
+    "note": "the Block 58 development offshore Suriname (APA 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 1841666 (from 2001; 12 hits, all returned; searched 2026-12-25); an upper bound, so approx; no fact sheet, builder, template or generator of any ticker contains it"
+   },
+   {
     "term": "Imjudo",
     "first_seen": "2022-10-24",
     "approx": true,

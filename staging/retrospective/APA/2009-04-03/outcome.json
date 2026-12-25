@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "APA",
+ "as_of": "2009-04-03",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (APA, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2009-10-02",
+   "price": 89.95,
+   "dividends": 0.3,
+   "total_return_pct": 32.7,
+   "benchmark_total_return_pct": 22.9,
+   "excess_pct": 9.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2010-04-01",
+   "price": 103.87,
+   "dividends": 0.6,
+   "total_return_pct": 53.6,
+   "benchmark_total_return_pct": 42.3,
+   "excess_pct": 11.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2011-04-01",
+   "price": 129.98,
+   "dividends": 1.2,
+   "total_return_pct": 92.9,
+   "benchmark_total_return_pct": 63.3,
+   "excess_pct": 29.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2012-04-03",
+   "price": 99.23,
+   "dividends": 1.8,
+   "total_return_pct": 48.6,
+   "benchmark_total_return_pct": 76.0,
+   "excess_pct": -27.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2011-03-31",
+   "price": 130.92
+  },
+  "low": {
+   "date": "2009-04-07",
+   "price": 62.73
+  },
+  "max_drawdown_pct": -24.7,
+  "return_to_avg_price_m12_m24_pct": 54.2
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ }
+}

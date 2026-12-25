@@ -1,0 +1,256 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "APA",
+ "company": "Apache Corporation",
+ "as_of": "2009-05-15",
+ "price_date": "2009-05-15",
+ "price": 76.61,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); oil and gas producer's signals with Apache's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Apache Corporation, a Delaware corporation formed in 1954, is an independent energy company that explores for, develops and produces natural gas, crude oil and natural gas liquids.' 'Our estimated proved reserves, revenues, profitability, operating cash flows and future rate of growth are highly dependent on the prices of crude oil, natural gas and NGLs, which are affected by numerous factors beyond our control.' (the FY2008 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Apache Corporation, a Delaware corporation formed in 1954, is an independent energy company that explores for, develops and produces natural gas, crude oil and natural gas liquids.' 'Our estimated proved reserves, revenues, profitability, operating cash flows and future rate of growth are highly dependent on the prices of crude oil, natural gas and NGLs, which are affected by numerous factors beyond our control.' (the FY2008 10-K's own words; it does not call its business or its markets cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.41x; +30% to EPP floor; model-vs-market gap -0.72; conservative 2yr +0%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.41,
+  "ratio_b_fmt": "0.41x",
+  "epp": 58.73,
+  "epp_gap_pct": 30.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.55,
+  "sca": 0.045,
+  "adj_composite": 1.595,
+  "market_composite": 2.31,
+  "adj_gap": -0.72,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 0.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.84,
+    "pe": 7.9,
+    "price": 38.24,
+    "desc": "EPS -24.1%/yr (worst year FY99-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.94,
+    "pe": 9.3,
+    "price": 18.04,
+    "desc": "EPS -52.0%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median"
+   },
+   "BULL": {
+    "eps": 15.4,
+    "pe": 11.1,
+    "price": 170.94,
+    "desc": "EPS +35.5%/yr (FY99-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 26.87,
+    "pe": 15.0,
+    "price": 403.05,
+    "desc": "EPS +79.0%/yr (best 2-yr run FY99-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 30.4,
+   "adj_gap": -0.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 30.4,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.2,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.62,
+   "epp_gap_pct": 30.4,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.37,
+   "epp_gap_pct": 30.4,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.44,
+   "epp_gap_pct": 30.4,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 30.4,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": -8.7,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 30.4,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "APA (retrospective, 2009-05-15) ◉ BUY — Ratio B 0.41x (50.1% downside to Bear $38.24 / +123.1% upside to Bull $170.94) | Adj composite 1.59 vs market 2.31: gap -0.72 [OVERVALUED] | +30% above the EPP floor $58.73 (7x FY09E $8.39) | Conservative 2-yr case: +0.2% total (+0.1%/yr) | At 9.1x FY09E the 15% hurdle price $101.32 sits between the BASE and BULL cases; revenue -48.7% YoY in Q1 2009, forward revenues -48.7% (Q1 2009 revenue growth (no revenue guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AP11",
+   "published": "2009-03-03",
+   "filed": "accepted 2009-03-02 17:15 ET, after the close: counts from 2009-03-03",
+   "title": "Apache Corporation FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095012909000708/0000950129-09-000708.txt",
+   "supports": "history vintage FY2008 (1999-2008); the dividend; the 'why'"
+  },
+  {
+   "id": "AP10",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-29 14:08 ET, during the session",
+   "title": "Apache Corporation FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095012908001358/0000950129-08-001358.txt",
+   "supports": "history vintage FY2007 (1999-2007); the 2008 budget; the dividend; the 'why'"
+  },
+  {
+   "id": "AP9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 15:27 ET, during the session",
+   "title": "Apache Corporation FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095012907001091/0000950129-07-001091.txt",
+   "supports": "history vintage FY2006 (1999-2006); rule T: 2005-2006 (income statement, production), 2003-2006 (Item 6); the dividend; the listing; the 'why'"
+  },
+  {
+   "id": "AP8",
+   "published": "2006-03-14",
+   "filed": "accepted 2006-03-14 11:43 ET, during the session",
+   "title": "Apache Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095012906002614/0000950129-06-002614.txt",
+   "supports": "rule T: 2004 against 2003 (income statement, production), 2002 against 2001 (Item 6); 2001 and 2003 EPS"
+  },
+  {
+   "id": "AP7",
+   "published": "2005-03-16",
+   "filed": "accepted 2005-03-16 15:30 ET, during the session",
+   "title": "Apache Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095012905002495/0000950129-05-002495.txt",
+   "supports": "rule T: 2003 against 2002 (income statement, production), 2001 against 2000 (Item 6); 2002 shares"
+  },
+  {
+   "id": "AP6",
+   "published": "2004-03-12",
+   "filed": "accepted 2004-03-12 14:49 ET, during the session",
+   "title": "Apache Corporation FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095012904001232/0000950129-04-001232.txt",
+   "supports": "rule T: 2002 against 2001 (income statement, production), 2000 against 1999 (Item 6); 1999 EPS, 2001 shares"
+  },
+  {
+   "id": "AP5",
+   "published": "2004-01-27",
+   "filed": "accepted 2004-01-26 16:40 ET, after the close: counts from 2004-01-27",
+   "title": "Apache Corporation FY2002 10-K/A",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095012904000264/0000950129-04-000264.txt",
+   "supports": "rule T: 2001 against 2000 (income statement, production), 1999 against 1998 (Item 6); 2000 EPS and shares"
+  },
+  {
+   "id": "AP4",
+   "published": "2002-03-22",
+   "filed": "filed 2002-03-22 (EDGAR gives the date only; counted as before the open)",
+   "title": "Apache Corporation FY2001 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095013402002442/0000950134-02-002442.txt",
+   "supports": "rule T: 2000 against 1999 (income statement, production), 1998 against 1997 (Item 6); 1999 diluted shares"
+  },
+  {
+   "id": "AP1",
+   "published": "1999-03-25",
+   "filed": "filed 1999-03-25 (EDGAR gives the date only; counted as before the open)",
+   "title": "Apache Corporation FY1998 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095012999001119/0000950129-99-001119.txt",
+   "supports": "rule T: 1997 against 1996 (income statement, production table)"
+  },
+  {
+   "id": "AP18",
+   "published": "2009-02-19",
+   "filed": "accepted 2009-02-19 09:12 ET, before the open",
+   "title": "Apache Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095013409003265/0000950134-09-003265.txt",
+   "supports": "Q4 2008: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "AP19",
+   "published": "2009-04-30",
+   "filed": "accepted 2009-04-30 09:43 ET, during the session",
+   "title": "Apache Q1 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/6769/000095012909001409/0000950129-09-001409.txt",
+   "supports": "Q1 2009: revenues, production, lease operating expenses, pre-tax income, diluted EPS, cash and debt"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-05-15",
+   "title": "Yahoo Finance daily prices, APA and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/APA/history",
+   "supports": "close $76.61 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY08 P/E distribution from 1999-05-17"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
