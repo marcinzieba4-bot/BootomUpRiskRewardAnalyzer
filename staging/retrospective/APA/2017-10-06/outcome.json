@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "APA",
+ "as_of": "2017-10-06",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (APA, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2018-04-06",
+   "price": 38.34,
+   "dividends": 0.5,
+   "total_return_pct": -14.0,
+   "benchmark_total_return_pct": 3.1,
+   "excess_pct": -17.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2018-10-05",
+   "price": 47.98,
+   "dividends": 1.0,
+   "total_return_pct": 8.4,
+   "benchmark_total_return_pct": 15.1,
+   "excess_pct": -6.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2019-10-04",
+   "price": 22.16,
+   "dividends": 2.0,
+   "total_return_pct": -46.5,
+   "benchmark_total_return_pct": 19.8,
+   "excess_pct": -66.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2020-10-06",
+   "price": 9.42,
+   "dividends": 2.55,
+   "total_return_pct": -73.5,
+   "benchmark_total_return_pct": 38.0,
+   "excess_pct": -111.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2018-10-09",
+   "price": 49.3
+  },
+  "low": {
+   "date": "2019-08-15",
+   "price": 19.93
+  },
+  "max_drawdown_pct": -59.6,
+  "return_to_avg_price_m12_m24_pct": -32.2
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ }
+}
