@@ -35,7 +35,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | DIS | 2014-2017 | session_01XUZFMhtFL1ZkViDSC3HeVu | 12-25 13:48 | merged: 208 dates, RICH 204, FAIR 4 (five-year window 42 classes, three-year 68, last four quarters 25); STREAMING in scope from the releases' own subscriber words, labels only |
 | HPQ | 2014-2017 | session_01XUZFMihLGy1ukE1VebMseC | 12-25 13:54 | merged: 208 dates, CHEAP 117, FAIR 52, RICH 39 (the 2015 separation as a distribution, the ABT and COP rule: read as a split all 113 later dates turn RICH; linked bases, the MO encoding, 55; window without HPE 83; non-GAAP EPS 83) |
 | AIG | 2014-2017 | session_01XUZFMiD5enAksP8S4gRgYt | 12-25 13:57 | running |
-| USB | 2018-2021 | session_01XUZFMjxcp3pqnSMxmd4LyW | 12-25 14:05 | running |
+| USB | 2018-2021 | session_01XUZFMjxcp3pqnSMxmd4LyW | 12-25 14:05 | merged: 209 dates, RICH 117, CHEAP 85, FAIR 7 (FY2017 EPS the company's $3.42 without notable items 2 classes; FY2020 reserve build kept 5; FY2008-09 kept 24; 2019 expectations as BASE 15) |
 | FNMA | 2018-2021 | session_01XUZFMjxkVxHfXRNZ8KTvrz | 12-25 14:10 | running |
 | MDT | 2018-2021 | session_01XUZFMm99bRpHA5iWBZZYVG | 12-25 14:13 | running |
 | DIS | 2018-2021 | session_01XUZFMn1T25LUqS8i5QN6WV | 12-25 14:15 | running |
