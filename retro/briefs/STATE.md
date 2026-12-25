@@ -19,6 +19,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | CVS | 2008-2009 | session_01XUZFMiLVQ7WwmB575rz3NB | 12-25 12:52 | running |
 | USB | 2008-2009 | session_01XUZFMhe72aKRpJD2ZJREoA | 12-25 12:52 | running |
 | FNMA | 2008-2009 | session_01XUZFMj1Myj3VXNeg8E8vAA | 12-25 12:52 | merged: 105 dates, CHEAP 105 (FY2006's 3.64 anchors every date, 69 of them in conservatorship) |
+| FNMA | 2010-2013 | session_01XUZFMn6pEPPVZrHFN3j3t2 | 12-25 13:16 | running |
 
 ## Decisions given to sessions
 
