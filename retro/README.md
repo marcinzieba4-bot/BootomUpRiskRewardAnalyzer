@@ -120846,6 +120846,8 @@ python3 retro/generators/trv/controls_trv.py; python3 retro/generators/trv/sens_
 - **Scans:** `leak_scan` 0 hits in 19,869 pairs, `forward_refs` 0, `selftext` 0 misses.
 - **Firewall:** 13 cutoffs (each print, vintage and dividend date), 0 files changed, 0 models with planted text. As a positive control a guide planted on 2008-07-01 reaches 2008-07-03, not 2008-06-27.
 - **Anachronism list:** Dominion of Canada General Insurance (2013) and Simply Business (2017). No fact sheet, builder or template of any ticker contains either name, so no generated model can. The models themselves were not searched.
+- **One text correction after the outcomes were computed:** the source titles say "results release" instead of "earnings release", because the `SERIES.md` table finds the latest print by that word.
+  All 105 models were rebuilt and re-validated. Only that wording differs. The scans, controls and all 13 firewall cutoffs were run again with the same result.
 
 ### TRV 2008-2009: what the rules give
 
@@ -120886,6 +120888,8 @@ Judgement calls that could carry hindsight:
 
 **For the next range:** the FY2009 10-K may restate earlier full-year EPS for participating securities, so take each year from the latest 10-K. Append to `SRC`, `RELEASES`, `GUIDES`,
 `TENK` and the dividends in the generator. CLOUD is live from 2012-10-30 and needs a reading (`theme_reads`), or the builder refuses. FY2005 leaves the ten years with FY2015.
+
+The hindsight results are in `staging/retrospective/TRV/FINDINGS.md`: hypotheses, never inputs.
 
 <!-- end of TRV -->
 
