@@ -92,6 +92,8 @@ NEW = {
     "ME120": ("0000937834-17-000036", "eightk", E8, "MetLife 8-K of 2017-11-20 (Item 8.01, exhibit 99.1: the FY2016 10-K revised)", "2012-2016 EPS and revenue without the separated business"),
     "ME121": ("0001193125-17-370778", "eightk", E9, XB.format("2017-12-15", "Item 8.01"), "reserves for annuitants to be strengthened"),
 }
+# filed before the range and read for its 2014 figures only: no source id of the earlier sheet moves, so this one comes last
+EARLIER = {"ME122": ("0001193125-13-470681", "eightk", E8, "MetLife outlook slides of 2013-12-12 (8-K, exhibit 99.1)", "the 2014 to 2016 outlook, by segment (display only)")}
 TENQ = {"Q1 2014": "0000937834-14-000029", "Q2 2014": "0000937834-14-000041", "Q3 2014": "0000937834-14-000066", "Q1 2015": "0000937834-15-000027",
         "Q2 2015": "0000937834-15-000046", "Q3 2015": "0000937834-15-000059", "Q1 2016": "0000937834-16-000099", "Q2 2016": "0000937834-16-000121",
         "Q3 2016": "0000937834-16-000140", "Q1 2017": "0000937834-17-000012", "Q2 2017": "0000937834-17-000024", "Q3 2017": "0000937834-17-000031"}
@@ -137,12 +139,12 @@ def main():
             if day.weekday() < 5 and day.isoformat() not in CLOSED:
                 return day.isoformat(), G.AFTER.format(stamp)
 
-    for sid, (acc, sub, pat, title, sup) in NEW.items():
+    for sid, (acc, sub, pat, title, sup) in {**NEW, **EARLIER}.items():
         G.SRC[sid] = (acc, sub, pat, *dated(acc), title, sup)
         facts["sources"][sid] = {"published": G.SRC[sid][3], "filed": G.SRC[sid][4], "title": title, "url": G.URL.format(nodash=acc.replace("-", ""), acc=acc), "supports": sup}
-    F = {sid: G.Filing(a.filings, sid) for sid in ("ME10", "ME32", "ME63", "ME69", *NEW)}
+    F = {sid: G.Filing(a.filings, sid) for sid in ("ME10", "ME32", "ME63", "ME69", *NEW, *EARLIER)}
     pub = lambda sid: G.SRC[sid][3]
-    assert [pub(s) for s in G.SRC] == sorted(pub(s) for s in G.SRC), "source ids follow publication order"
+    assert [pub(s) for s in G.SRC if s not in EARLIER] == sorted(pub(s) for s in G.SRC if s not in EARLIER), "source ids follow publication order"
     Q = lambda sid, s: "'" + F[sid].quote(s) + "'"
 
     # ── the five-year tables: T[sid][key] = {year: value} ──
@@ -317,7 +319,7 @@ def main():
     # ── the prints ──
     prints = list(base["prints"])
     BENE = "the statement prints operating lines and their adjustments (each line here is their sum) and policyholder benefits only together with policyholder dividends: the ratio counts both, in both columns"
-    BENG = "from the Q2 2016 release on, the GAAP statement is printed again: the ratio counts policyholder benefits and claims alone, in both columns"
+    BENG = "since the Q2 2016 release the statement printed is the GAAP one: the ratio counts policyholder benefits and claims alone, in both columns"
 
     def statement(f, n, t0):
         """The GAAP statement of income: {line: [n values]}, rows."""
@@ -454,7 +456,8 @@ def main():
         return {"published": pub(sid), "source": sid, "fy": fy, "eps_lo": None, "eps_hi": None,
                 "text": f"the outlook slides of {label} speak of operating earnings and of growth and margins by segment for {first} to {last}, with no figure for the year's net income or EPS: display only"}
     F["ME85"].quote("Near-term is 2015-2017"), F["ME96"].quote("Focus of This Year’s Outlook Call is 2016 to 2018")
-    guides = [outlook("ME85", 2015, "2014-12-12", 2015, 2017), outlook("ME96", 2016, "2015-12-11", 2016, 2018), outlook("ME107", 2017, "2016-12-15", 2017, 2019)]
+    F["ME122"].quote("Expect mid-single digit growth in PFOs1 in 2014, with acceleration in 2015-2016")
+    guides = [outlook("ME122", 2014, "2013-12-12", 2014, 2016), outlook("ME85", 2015, "2014-12-12", 2015, 2017), outlook("ME96", 2016, "2015-12-11", 2016, 2018), outlook("ME107", 2017, "2016-12-15", 2017, 2019)]
 
     D = lambda sid, x, text: {"published": pub(sid), "annual": x, "source": sid, "note": text}
     dq = lambda sid, x, qq, s: D(sid, round(4 * x, 4), f"${4 * x:.2f} a year, four times the quarterly ${f'{x:.3f}'.rstrip('0') if x != 0.4 else '0.40'} (" + Q(sid, s) + ")")

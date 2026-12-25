@@ -218,6 +218,14 @@
    "supports": "2008-2012 EPS and revenue, the 2010-2012 diluted share counts, the business; the first quarterly dividend"
   },
   {
+   "id": "ME122",
+   "published": "2013-12-12",
+   "filed": "accepted 2013-12-12 06:30 ET, before the open",
+   "title": "MetLife outlook slides of 2013-12-12 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312513470681/0001193125-13-470681.txt",
+   "supports": "the 2014 to 2016 outlook, by segment (display only)"
+  },
+  {
    "id": "ME76",
    "published": "2014-02-13",
    "filed": "accepted 2014-02-12 16:45 ET, after the close: the next trading day",
@@ -258,7 +266,7 @@
   }
  ],
  "warnings": [
-  "calendar year(s) 2017 after 2014 outside FY labels — make sure they are forecasts"
+  "calendar year(s) 2016, 2017 after 2014 outside FY labels — make sure they are forecasts"
  ],
  "generated": "2026-12-25"
 }

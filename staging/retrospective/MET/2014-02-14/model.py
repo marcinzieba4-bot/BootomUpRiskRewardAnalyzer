@@ -93,6 +93,14 @@ SOURCES = [
         "supports": "2007-2011 EPS and revenue on the new accounting for acquisition costs"
     },
     {
+        "id": "ME122",
+        "published": "2013-12-12",
+        "filed": "accepted 2013-12-12 06:30 ET, before the open",
+        "title": "MetLife outlook slides of 2013-12-12 (8-K, exhibit 99.1)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1099219/000119312513470681/0001193125-13-470681.txt",
+        "supports": "the 2014 to 2016 outlook, by segment (display only)"
+    },
+    {
         "id": "ME69",
         "published": "2013-02-14",
         "filed": "accepted 2013-02-13 17:19 ET, after the close: the next trading day",
@@ -203,7 +211,7 @@ EPP_TODAY_EPS   = 2.91   # FY2014E: no net income or GAAP EPS guide in any filin
 EPS_LABEL       = "FY2014E: no net income or GAAP EPS guide in any filing, FY13's $2.91 stands"
 FWD_GUIDE       = (6.5, 6.5)   # no guide of total revenues in any filing: the latest quarter's revenue growth (the UNP rule)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'Q4 2013 revenue growth (no Q1 2014 guide)', 'Q4 2013', 'Q4 revenue YoY'
-GUIDE_TEXT      = "Q1 2014: no guide of total revenues or of a margin in any filing; the latest quarter's revenue growth stands in (the UNP rule). FY14: no FY14 outlook in numbers in any filing"
+GUIDE_TEXT      = "Q1 2014: no guide of total revenues or of a margin in any filing; the latest quarter's revenue growth stands in (the UNP rule). FY14: the outlook slides of 2013-12-12 speak of operating earnings and of growth and margins by segment for 2014 to 2016, with no figure for the year's net income or EPS: display only"
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 5.94
 FY_REVENUE_B    = 72.6319
