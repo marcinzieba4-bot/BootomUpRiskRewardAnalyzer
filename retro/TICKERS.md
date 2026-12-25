@@ -6655,6 +6655,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   operating earnings, EPS, operating margin; rule T over 1997-2006. CYCLICAL on the 10-K's word for defense spending; no theme in scope; the A-12 litigation is text; nine later names join the anachronism list.
   CHEAP on all 105 dates, BUY on 104: last year's EPS as the anchor moves 11 classes, every signal at BEAR 29, all before mid-September 2008. Outcomes, SERIES.md and FINDINGS.md are hindsight. Any GD profile
   or report in the repository is a 2026 analysis, never an input (retro/README.md, "GD").
+  2010-2013 (2010-01-08 to 2013-12-31, 209 more dates, none refused; `gen_gd_2010.py`): 2012 is a loss as reported ($(0.94)) and stands at the company's $6.48 without the charges its Q4 release lists, as
+  do that quarter's EPS, operating earnings and margin; net sales stay as reported. The Q4 2011 release guides no EPS, so $6.94 stands for 13 dates. DURABLE from the FY2009 10-K, which drops the word cyclical
+  (label only); CLOUD out of scope. CHEAP on 159 dates, RICH on 49 (all from 2013-01-24, when a quarter with sales down 11.7% becomes BASE), FAIR on one; BUY 190, ACCUMULATE 16, WATCHLIST 3. Leaving 2012 out moves
+  20 classes, the growth expected by group 11, a five-year P/E window 59.
 <!-- GD notes end -->
 <!-- BAX notes start -->
   BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 105 weekly dates 2008-01-04 to 2009-12-31, none refused). Method and checks: `retro/README.md`, "BAX".

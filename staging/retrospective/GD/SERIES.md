@@ -109,3 +109,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $68.24 | General Dynamics Corporation, Q3 2009 results | 1.85 | +0.66 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.3% | -17.0pp | +1.1% | ✗ |
 | 2009-12-24 | $68.34 | General Dynamics Corporation, Q3 2009 results | 1.85 | +0.66 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.2% | -14.5pp | +0.8% | ✗ |
 | 2009-12-31 | $68.17 | General Dynamics Corporation, Q3 2009 results | 1.85 | +0.66 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.5% | -14.5pp | +0.9% | ✗ |
+| 2010-01-08 | $69.44 | General Dynamics Corporation, Q3 2009 results | 1.85 | +0.63 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.4% | -13.3pp | -1.0% | ✗ |
+| 2010-01-15 | $70.61 | General Dynamics Corporation, Q3 2009 results | 1.85 | +0.60 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.4% | -13.3pp | -2.7% | ✗ |
+| 2010-01-22 | $67.02 | General Dynamics Corporation, Q3 2009 results | 1.85 | +0.69 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.4% | -11.8pp | +2.5% | ✗ |
+| 2010-01-28 | $67.60 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.37 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.3% | -16.5pp | +1.5% | ✗ |
+| 2010-02-05 | $66.66 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.40 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.1% | -19.6pp | +2.8% | ✗ |
+| 2010-02-12 | $67.95 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.36 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.7% | -20.1pp | +0.6% | ✗ |
+| 2010-02-19 | $72.61 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.21 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.5% | -24.6pp | -6.0% | ✗ |
+| 2010-02-26 | $72.55 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.22 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.7% | -23.3pp | -6.0% | ✗ |
+| 2010-03-05 | $73.73 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.18 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.2% | -20.8pp | -7.6% | ✗ |
+| 2010-03-12 | $73.76 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.18 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.1% | -21.3pp | -7.8% | ✗ |
+| 2010-03-19 | $75.49 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.12 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.4% | -24.4pp | -9.9% | ✗ |
+| 2010-03-26 | $76.92 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.06 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.7% | -25.0pp | -11.7% | ✗ |
+| 2010-04-01 | $77.91 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.01 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.2% | -25.0pp | -12.9% | ✗ |
+| 2010-04-09 | $77.54 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.03 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.6% | -24.4pp | -12.5% | ✗ |
+| 2010-04-16 | $76.04 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | +0.09 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.2% | -23.2pp | -10.9% | ✗ |
+| 2010-04-23 | $78.60 | General Dynamics Corporation, Q4 and full-year 2009 results | 1.60 | -0.02 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -7.2% | -23.6pp | -13.8% | ✗ |
+| 2010-04-29 | $77.96 | General Dynamics Corporation, Q1 2010 results | 1.75 | -0.08 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.6% | -28.9pp | -13.2% | ✗ |
+| 2010-05-07 | $70.50 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.23 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.8% | -26.9pp | -4.2% | ✗ |
+| 2010-05-14 | $71.71 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.16 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -2.5% | -24.6pp | -6.1% | ✗ |
+| 2010-05-21 | $67.45 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.37 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.1% | -24.4pp | -0.4% | ✗ |
+| 2010-05-28 | $67.90 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.35 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.0% | -26.3pp | -1.3% | ✗ |
+| 2010-06-04 | $65.18 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.47 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.7% | -23.9pp | +2.6% | ✗ |
+| 2010-06-11 | $64.58 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.49 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.4% | -20.0pp | +3.4% | ✗ |
+| 2010-06-18 | $66.90 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.38 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.3% | -22.6pp | -0.4% | ✗ |
+| 2010-06-25 | $63.22 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.53 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.2% | -22.3pp | +5.1% | ✗ |
+| 2010-07-02 | $58.70 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.71 | -0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.0% | -20.6pp | +12.9% | ✗ |
+| 2010-07-09 | $60.84 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.62 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.1% | -17.0pp | +8.6% | ✗ |
+| 2010-07-16 | $58.90 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.68 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.1% | -16.7pp | +11.9% | ✗ |
+| 2010-07-23 | $61.29 | General Dynamics Corporation, Q1 2010 results | 1.75 | +0.58 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.4% | -16.6pp | +7.4% | ✗ |
+| 2010-07-29 | $61.73 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.71 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.5% | -20.9pp | +6.5% | ✗ |
+| 2010-08-06 | $63.78 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.65 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.6% | -24.2pp | +3.0% | ✗ |
+| 2010-08-13 | $60.67 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.74 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.6% | -24.1pp | +8.3% | ✗ |
+| 2010-08-20 | $60.23 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.74 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.0% | -21.0pp | +9.3% | ✗ |
+| 2010-08-27 | $57.37 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.84 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.9% | -16.4pp | +14.9% | ✗ |
+| 2010-09-03 | $59.72 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.76 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.0% | -16.0pp | +10.5% | ✗ |
+| 2010-09-10 | $61.13 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.70 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.6% | -18.7pp | +8.1% | ✗ |
+| 2010-09-17 | $62.69 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.65 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.2% | -22.2pp | +5.6% | ✗ |
+| 2010-09-24 | $63.68 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.63 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.1% | -21.4pp | +4.2% | ✗ |
+| 2010-10-01 | $62.46 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.66 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.9% | -16.7pp | +6.5% | ✗ |
+| 2010-10-08 | $63.37 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.63 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.9% | -18.6pp | +5.3% | ✗ |
+| 2010-10-15 | $63.93 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.62 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.5% | -17.4pp | +4.5% | ✗ |
+| 2010-10-22 | $64.50 | General Dynamics Corporation, Q2 2010 results | 1.75 | +0.60 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.0% | -15.6pp | +3.7% | ✗ |
+| 2010-10-28 | $67.78 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.94 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.0% | -18.9pp | -1.2% | ✗ |
+| 2010-11-05 | $69.66 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.90 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.6% | -16.3pp | -3.8% | ✗ |
+| 2010-11-12 | $66.50 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.98 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.3% | -17.2pp | +0.9% | ✗ |
+| 2010-11-19 | $66.60 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.97 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.7% | -18.4pp | +0.7% | ✗ |
+| 2010-11-26 | $67.12 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.96 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.6% | -20.6pp | -0.1% | ✗ |
+| 2010-12-03 | $67.58 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.95 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.9% | -16.6pp | -0.7% | ✗ |
+| 2010-12-10 | $69.56 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.90 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.6% | -15.1pp | -3.5% | ✗ |
+| 2010-12-17 | $70.28 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.88 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.9% | -16.5pp | -4.4% | ✗ |
+| 2010-12-23 | $71.02 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.86 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.2% | -13.0pp | -5.2% | ✗ |
+| 2010-12-31 | $70.96 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.85 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.8% | -14.1pp | -5.1% | ✗ |
+| 2011-01-07 | $72.01 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.83 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.8% | -13.5pp | -6.4% | ✗ |
+| 2011-01-14 | $72.18 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.82 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.9% | -15.2pp | -6.6% | ✗ |
+| 2011-01-21 | $72.97 | General Dynamics Corporation, Q3 2010 results | 2.10 | +0.80 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.2% | -17.8pp | -7.6% | ✗ |
+| 2011-01-27 | $76.20 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.71 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.7% | -21.7pp | -11.6% | ✗ |
+| 2011-02-04 | $75.62 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.72 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -9.4% | -27.8pp | -10.9% | ✗ |
+| 2011-02-11 | $77.45 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.67 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.9% | -27.2pp | -13.2% | ✗ |
+| 2011-02-18 | $78.11 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.66 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -10.0% | -27.3pp | -14.0% | ✗ |
+| 2011-02-25 | $75.94 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.72 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -7.0% | -23.9pp | -11.6% | ✗ |
+| 2011-03-04 | $76.32 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.71 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -7.0% | -26.7pp | -12.2% | ✗ |
+| 2011-03-11 | $76.13 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.71 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.0% | -27.6pp | -12.1% | ✗ |
+| 2011-03-18 | $74.38 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.75 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.0% | -26.9pp | -10.1% | ✗ |
+| 2011-03-25 | $76.51 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.69 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.0% | -26.4pp | -12.7% | ✗ |
+| 2011-04-01 | $77.42 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.68 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.9% | -28.5pp | -13.8% | ✗ |
+| 2011-04-08 | $74.51 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.75 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -2.7% | -24.6pp | -10.5% | ✗ |
+| 2011-04-15 | $71.88 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.80 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.4% | -21.4pp | -7.3% | ✗ |
+| 2011-04-21 | $72.25 | General Dynamics Corporation, Q4 and full-year 2010 results | 1.90 | +0.80 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.7% | -22.3pp | -7.8% | ✗ |
+| 2011-04-28 | $71.55 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.37 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.1% | -12.5pp | -6.9% | ✗ |
+| 2011-05-06 | $74.44 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.29 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.5% | -18.4pp | -10.3% | ✗ |
+| 2011-05-13 | $74.37 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.29 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.5% | -19.8pp | -9.9% | ✗ |
+| 2011-05-20 | $73.03 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.33 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.1% | -16.2pp | -7.9% | ✗ |
+| 2011-05-27 | $71.26 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.37 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.2% | -14.0pp | -5.3% | ✗ |
+| 2011-06-03 | $70.60 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.39 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.6% | -14.9pp | -4.1% | ✗ |
+| 2011-06-10 | $69.37 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.42 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.1% | -14.7pp | -2.0% | ✗ |
+| 2011-06-17 | $71.67 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.35 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.0% | -18.6pp | -4.7% | ✗ |
+| 2011-06-24 | $72.29 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.34 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.3% | -17.3pp | -5.2% | ✗ |
+| 2011-07-01 | $75.81 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.23 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.9% | -16.1pp | -9.2% | ✗ |
+| 2011-07-08 | $74.66 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.26 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.3% | -14.2pp | -7.5% | ✗ |
+| 2011-07-15 | $70.36 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.39 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.6% | -7.7pp | -1.4% | ✗ |
+| 2011-07-22 | $70.80 | General Dynamics Corporation, Q1 2011 results | 1.60 | +0.38 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.8% | -5.7pp | -1.4% | ✗ |
+| 2011-07-28 | $67.75 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.44 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.8% | -1.7pp | +3.6% | ✓ |
+| 2011-08-05 | $64.44 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.53 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.4% | -4.7pp | +9.7% | ✓ |
+| 2011-08-12 | $61.18 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.63 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.9% | -1.4pp | +16.3% | ✓ |
+| 2011-08-19 | $57.47 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.95 | -0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.6% | +1.9pp | +24.5% | ✓ |
+| 2011-08-26 | $61.28 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.61 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.2% | -1.7pp | +17.4% | ✓ |
+| 2011-09-02 | $60.94 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.62 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.3% | -0.6pp | +18.5% | ✓ |
+| 2011-09-09 | $59.00 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.68 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.5% | +1.7pp | +23.0% | ✓ |
+| 2011-09-16 | $60.60 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.63 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.1% | +7.5pp | +20.5% | ✓ |
+| 2011-09-23 | $55.92 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.95 | -0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.5% | +9.4pp | +31.3% | ✓ |
+| 2011-09-30 | $56.89 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.95 | -0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.0% | +7.0pp | +29.9% | ✓ |
+| 2011-10-07 | $59.55 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.66 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.8% | +0.7pp | +24.7% | ✓ |
+| 2011-10-14 | $62.04 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.58 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.3% | +3.7pp | +20.4% | ✓ |
+| 2011-10-21 | $65.32 | General Dynamics Corporation, Q2 2011 results | 1.60 | +0.49 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.1% | -4.6pp | +15.0% | ✓ |
+| 2011-10-27 | $65.61 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.83 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.9% | -0.7pp | +15.0% | ✓ |
+| 2011-11-04 | $63.45 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.88 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +43.8% | -2.1pp | +19.5% | ✓ |
+| 2011-11-11 | $65.72 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.82 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.0% | -5.9pp | +16.0% | ✓ |
+| 2011-11-18 | $63.84 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.87 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.4% | -5.8pp | +20.2% | ✓ |
+| 2011-11-25 | $61.13 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.95 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.8% | -3.8pp | +26.3% | ✓ |
+| 2011-12-02 | $65.72 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.82 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.2% | -4.4pp | +18.1% | ✓ |
+| 2011-12-09 | $65.07 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.84 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.6% | -3.3pp | +20.0% | ✓ |
+| 2011-12-16 | $63.20 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.89 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.5% | -1.4pp | +24.3% | ✓ |
+| 2011-12-23 | $66.36 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.80 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.7% | -2.8pp | +19.1% | ✓ |
+| 2011-12-30 | $66.41 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.80 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.5% | -2.1pp | +19.6% | ✓ |
+| 2012-01-06 | $67.62 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.76 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.9% | -2.0pp | +18.0% | ✓ |
+| 2012-01-13 | $70.60 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.68 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.5% | -5.5pp | +13.7% | ✓ |
+| 2012-01-20 | $72.47 | General Dynamics Corporation, Q3 2011 results | 1.95 | +0.41 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.6% | -6.4pp | +11.4% | ✓ |
+| 2012-01-26 | $71.51 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.08 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +43.5% | +2.9pp | +13.5% | ✓ |
+| 2012-02-03 | $70.51 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.11 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.7% | +11.5pp | +16.1% | ✓ |
+| 2012-02-10 | $70.30 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.12 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +51.9% | +13.1pp | +17.5% | ✓ |
+| 2012-02-17 | $70.88 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.09 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +56.1% | +16.4pp | +17.4% | ✓ |
+| 2012-02-24 | $72.40 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.05 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +56.1% | +16.4pp | +16.0% | ✓ |
+| 2012-03-02 | $72.65 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.04 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +56.7% | +16.3pp | +16.6% | ✓ |
+| 2012-03-09 | $71.78 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.06 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +61.3% | +19.7pp | +19.2% | ✓ |
+| 2012-03-16 | $72.90 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.03 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +53.5% | +17.7pp | +18.5% | ✓ |
+| 2012-03-23 | $72.78 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.04 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +53.0% | +14.9pp | +19.7% | ✓ |
+| 2012-03-30 | $73.38 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.01 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +52.6% | +16.1pp | +19.6% | ✓ |
+| 2012-04-05 | $71.80 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.06 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +56.8% | +18.7pp | +23.4% | ✓ |
+| 2012-04-13 | $68.88 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.35 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.8% | +21.6pp | +29.7% | ✓ |
+| 2012-04-20 | $69.76 | General Dynamics Corporation, Q4 and full-year 2011 results | 1.50 | +0.12 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.6% | +22.7pp | +29.1% | ✓ |
+| 2012-04-26 | $67.05 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.30 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.1% | +31.5pp | +35.5% | ✓ |
+| 2012-05-04 | $67.05 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.30 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.1% | +30.0pp | +36.5% | ✓ |
+| 2012-05-11 | $66.53 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.31 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.1% | +32.6pp | +38.7% | ✓ |
+| 2012-05-18 | $63.34 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.40 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.2% | +36.1pp | +46.9% | ✓ |
+| 2012-05-25 | $63.58 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.40 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.5% | +39.4pp | +47.5% | ✓ |
+| 2012-06-01 | $62.72 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.41 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.3% | +39.8pp | +50.5% | ✓ |
+| 2012-06-08 | $64.06 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.37 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.5% | +43.7pp | +48.6% | ✓ |
+| 2012-06-15 | $64.86 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.35 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.5% | +41.3pp | +48.1% | ✓ |
+| 2012-06-22 | $63.26 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.40 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.9% | +43.9pp | +53.2% | ✓ |
+| 2012-06-29 | $65.96 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.31 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.8% | +35.8pp | +48.1% | ✓ |
+| 2012-07-06 | $65.24 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.33 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.7% | +33.3pp | +50.6% | ✓ |
+| 2012-07-13 | $64.86 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.34 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +87.1% | +37.2pp | +52.6% | ✓ |
+| 2012-07-20 | $64.97 | General Dynamics Corporation, Q1 2012 results | 1.50 | +0.34 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.0% | +38.1pp | +53.4% | ✓ |
+| 2012-07-26 | $62.90 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.52 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +99.7% | +49.5pp | +59.5% | ✓ |
+| 2012-08-03 | $63.10 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.51 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +93.2% | +50.1pp | +60.0% | ✓ |
+| 2012-08-10 | $63.58 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.50 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +91.3% | +49.2pp | +59.7% | ✓ |
+| 2012-08-17 | $65.70 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.43 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.5% | +46.0pp | +55.6% | ✓ |
+| 2012-08-24 | $66.09 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.42 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +94.2% | +48.6pp | +55.8% | ✓ |
+| 2012-08-31 | $65.51 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.43 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.0% | +47.9pp | +58.5% | ✓ |
+| 2012-09-07 | $67.20 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.38 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +93.4% | +49.2pp | +55.4% | ✓ |
+| 2012-09-14 | $66.78 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.39 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +96.0% | +56.1pp | +57.6% | ✓ |
+| 2012-09-21 | $66.15 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.41 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +102.5% | +60.1pp | +60.3% | ✓ |
+| 2012-09-28 | $66.12 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.41 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +99.9% | +57.6pp | +61.5% | ✓ |
+| 2012-10-05 | $67.29 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.37 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +89.5% | +50.2pp | +59.8% | ✓ |
+| 2012-10-12 | $66.10 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.40 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.4% | +52.1pp | +63.8% | ✓ |
+| 2012-10-19 | $67.17 | General Dynamics Corporation, Q2 2012 results | 1.60 | +0.37 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.8% | +50.4pp | +62.1% | ✓ |
+| 2012-10-25 | $67.61 | General Dynamics Corporation, Q3 2012 results | 1.30 | +0.04 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +102.8% | +58.9pp | +62.2% | ✓ |
+| 2012-11-02 | $68.81 | General Dynamics Corporation, Q3 2012 results | 1.30 | +0.01 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +109.8% | +62.4pp | +60.8% | ✓ |
+| 2012-11-09 | $64.45 | General Dynamics Corporation, Q3 2012 results | 1.30 | +0.15 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +124.6% | +72.3pp | +73.3% | ✓ |
+| 2012-11-16 | $62.13 | General Dynamics Corporation, Q3 2012 results | 1.30 | +0.21 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +137.0% | +82.1pp | +81.5% | ✓ |
+| 2012-11-23 | $65.41 | General Dynamics Corporation, Q3 2012 results | 1.30 | +0.11 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +128.1% | +76.9pp | +74.1% | ✓ |
+| 2012-11-30 | $66.50 | General Dynamics Corporation, Q3 2012 results | 1.30 | +0.08 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +125.5% | +74.8pp | +72.5% | ✓ |
+| 2012-12-07 | $67.19 | General Dynamics Corporation, Q3 2012 results | 1.30 | +0.05 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +122.9% | +71.9pp | +72.3% | ✓ |
+| 2012-12-14 | $67.49 | General Dynamics Corporation, Q3 2012 results | 1.30 | +0.04 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +109.7% | +63.3pp | +73.1% | ✓ |
+| 2012-12-21 | $70.40 | General Dynamics Corporation, Q3 2012 results | 1.30 | -0.08 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +104.4% | +54.8pp | +67.2% | ✓ |
+| 2012-12-28 | $67.88 | General Dynamics Corporation, Q3 2012 results | 1.30 | +0.02 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +114.3% | +60.3pp | +74.5% | ✓ |
+| 2013-01-04 | $71.07 | General Dynamics Corporation, Q3 2012 results | 1.30 | -0.30 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +100.6% | +55.3pp | +67.7% | ✓ |
+| 2013-01-11 | $70.74 | General Dynamics Corporation, Q3 2012 results | 1.30 | -0.29 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +102.2% | +58.5pp | +69.6% | ✓ |
+| 2013-01-18 | $70.66 | General Dynamics Corporation, Q3 2012 results | 1.30 | -0.29 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +103.5% | +62.7pp | +71.0% | ✓ |
+| 2013-01-24 | $70.64 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.83 | 0.29x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +106.7% | +64.7pp | +72.0% | ✗ |
+| 2013-02-01 | $65.88 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.65 | 0.20x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +109.4% | +72.7pp | +85.5% | ✗ |
+| 2013-02-08 | $66.82 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.69 | 0.22x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +115.5% | +75.4pp | +84.0% | ✗ |
+| 2013-02-15 | $66.40 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.68 | 0.21x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +114.4% | +71.7pp | +86.2% | ✗ |
+| 2013-02-22 | $67.32 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.71 | 0.22x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +118.3% | +74.5pp | +84.5% | ✗ |
+| 2013-03-01 | $67.73 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.73 | 0.23x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +111.9% | +68.7pp | +84.3% | ✗ |
+| 2013-03-08 | $68.89 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.78 | 0.26x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +102.2% | +64.1pp | +81.9% | ✗ |
+| 2013-03-15 | $69.91 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.81 | 0.28x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +95.8% | +59.6pp | +79.9% | ✗ |
+| 2013-03-22 | $69.29 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.80 | 0.26x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +102.2% | +62.2pp | +82.3% | ✗ |
+| 2013-03-28 | $70.51 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.84 | 0.29x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +98.2% | +62.2pp | +80.0% | ✗ |
+| 2013-04-05 | $69.56 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.80 | 0.27x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +99.0% | +61.2pp | +83.1% | ✗ |
+| 2013-04-12 | $70.60 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.84 | 0.29x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +99.4% | +62.4pp | +81.2% | ✗ |
+| 2013-04-19 | $67.00 | General Dynamics Corporation, Q4 and full-year 2012 results | 1.30 | -0.70 | 0.22x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +103.2% | +64.6pp | +91.6% | ✗ |
+| 2013-04-25 | $73.53 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.47 | 0.36x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | +89.0% | +50.8pp | +75.2% | ✗ |
+| 2013-05-03 | $75.24 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.54 | 0.40x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +92.7% | +57.5pp | +72.0% | ✗ |
+| 2013-05-10 | $75.70 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.56 | 0.41x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +93.5% | +59.5pp | +71.6% | ✗ |
+| 2013-05-17 | $78.29 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.64 | 0.48x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +85.2% | +53.5pp | +66.6% | ✗ |
+| 2013-05-24 | $77.34 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.61 | 0.45x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +86.8% | +53.5pp | +69.3% | ✗ |
+| 2013-05-31 | $77.10 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.61 | 0.45x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +88.1% | +54.4pp | +70.3% | ✗ |
+| 2013-06-07 | $79.12 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.67 | 0.50x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +82.1% | +50.3pp | +66.5% | ✗ |
+| 2013-06-14 | $78.00 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.63 | 0.47x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +88.3% | +55.1pp | +69.4% | ✗ |
+| 2013-06-21 | $76.20 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.59 | 0.42x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +96.8% | +59.5pp | +74.0% | ✗ |
+| 2013-06-28 | $78.33 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.65 | 0.48x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +92.3% | +56.7pp | +70.0% | ✗ |
+| 2013-07-05 | $79.42 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.69 | 0.51x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +86.5% | +54.7pp | +68.2% | ✗ |
+| 2013-07-12 | $82.60 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.79 | 0.61x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +82.9% | +54.5pp | +62.4% | ✗ |
+| 2013-07-19 | $84.40 | General Dynamics Corporation, Q1 2013 results | 1.60 | -0.94 | 0.67x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.0% | +51.9pp | +59.7% | ✗ |
+| 2013-07-25 | $85.80 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.75 | 0.73x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +72.0% | +44.4pp | +57.7% | ✗ |
+| 2013-08-02 | $87.49 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.80 | 0.79x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +76.1% | +48.5pp | +55.3% | ✗ |
+| 2013-08-09 | $86.92 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.79 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +78.0% | +50.7pp | +57.1% | ✗ |
+| 2013-08-16 | $83.75 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.60 | 0.66x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +87.0% | +56.1pp | +63.8% | ✗ |
+| 2013-08-23 | $84.61 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.74 | 0.70x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +77.5% | +54.2pp | +62.8% | ✗ |
+| 2013-08-30 | $83.25 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.60 | 0.65x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +79.6% | +53.2pp | +65.9% | ✗ |
+| 2013-09-06 | $84.57 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.74 | 0.69x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +72.8% | +52.3pp | +63.6% | ✗ |
+| 2013-09-13 | $87.13 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.82 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.6% | +47.9pp | +59.2% | ✗ |
+| 2013-09-20 | $88.15 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.86 | 0.84x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.6% | +44.5pp | +57.6% | ✗ |
+| 2013-09-27 | $88.29 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.87 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.0% | +43.2pp | +57.6% | ✗ |
+| 2013-10-04 | $85.91 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.78 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +67.7% | +47.7pp | +62.3% | ✗ |
+| 2013-10-11 | $87.76 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.86 | 0.84x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.4% | +45.6pp | +59.3% | ✗ |
+| 2013-10-18 | $88.40 | General Dynamics Corporation, Q2 2013 results | 1.80 | -0.88 | 0.87x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +66.1% | +45.0pp | +58.7% | ✗ |
+| 2013-10-24 | $87.12 | General Dynamics Corporation, Q3 2013 results | 1.95 | -0.71 | 0.81x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +76.1% | +53.1pp | +61.4% | ✗ |
+| 2013-11-01 | $87.15 | General Dynamics Corporation, Q3 2013 results | 1.95 | -0.71 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +76.4% | +53.9pp | +61.6% | ✗ |
+| 2013-11-08 | $87.20 | General Dynamics Corporation, Q3 2013 results | 1.95 | -0.71 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +73.2% | +50.3pp | +61.7% | ✗ |
+| 2013-11-15 | $88.71 | General Dynamics Corporation, Q3 2013 results | 1.95 | -0.78 | 0.89x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +64.3% | +47.4pp | +58.9% | ✗ |
+| 2013-11-22 | $92.15 | General Dynamics Corporation, Q3 2013 results | 1.95 | -0.93 | 1.06x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.4% | +43.4pp | +53.0% | ✗ |
+| 2013-11-29 | $91.66 | General Dynamics Corporation, Q3 2013 results | 1.95 | -0.89 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +64.4% | +44.3pp | +53.8% | ✗ |
+| 2013-12-06 | $90.79 | General Dynamics Corporation, Q3 2013 results | 1.95 | -0.85 | 0.99x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +64.1% | +43.9pp | +55.3% | ✗ |
+| 2013-12-13 | $90.26 | General Dynamics Corporation, Q3 2013 results | 1.95 | -0.83 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.4% | +40.6pp | +56.2% | ✗ |
+| 2013-12-20 | $93.37 | General Dynamics Corporation, Q3 2013 results | 1.95 | -1.01 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.9% | +37.3pp | +51.0% | ✗ |
+| 2013-12-27 | $95.00 | General Dynamics Corporation, Q3 2013 results | 1.95 | -1.10 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.6% | +36.3pp | +48.4% | ✗ |
+| 2013-12-31 | $95.55 | General Dynamics Corporation, Q3 2013 results | 1.95 | -1.15 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.1% | +35.2pp | +47.5% | ✗ |
