@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "CVS",
+ "as_of": "2026-03-27",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (CVS, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-09-25",
+   "price": 89.13,
+   "dividends": 1.33,
+   "total_return_pct": 29.1,
+   "benchmark_total_return_pct": 22.2,
+   "excess_pct": 6.8,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-07-21",
+   "price": 110.6
+  },
+  "low": {
+   "date": "2026-03-30",
+   "price": 70.14
+  },
+  "max_drawdown_pct": -30.6,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}
