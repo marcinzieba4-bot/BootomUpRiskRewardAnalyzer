@@ -946,6 +946,307 @@
    "title": "AIG Q3 2017 10-Q",
    "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527217000044/0000005272-17-000044.txt",
    "supports": "the Q3 2017 statement of income"
+  },
+  "AG136": {
+   "published": "2018-01-22",
+   "filed": "accepted 2018-01-22 07:14 ET, before the open",
+   "title": "AIG 8-K of 2018-01-22 (Item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312518015274/0001193125-18-015274.txt",
+   "supports": "the agreement to buy Validus"
+  },
+  "AG137": {
+   "published": "2018-02-09",
+   "filed": "accepted 2018-02-08 16:33 ET, after the close: the next trading day",
+   "title": "AIG Q4 2017 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000119312518036304/0001193125-18-036304.txt",
+   "supports": "the Q4 2017 insurance figures, EPS, one-off items and book value"
+  },
+  "AG138": {
+   "published": "2018-02-20",
+   "filed": "accepted 2018-02-16 16:45 ET, after the close: the next trading day",
+   "title": "AIG FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527218000022/0000005272-18-000022.txt",
+   "supports": "2013-2017 EPS and revenue, the 2015-2017 diluted share counts, the business and the quarterly table"
+  },
+  "AG139": {
+   "published": "2018-05-03",
+   "filed": "accepted 2018-05-02 16:21 ET, after the close: the next trading day",
+   "title": "AIG Q1 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420418024779/0001144204-18-024779.txt",
+   "supports": "the Q1 2018 insurance figures and book value"
+  },
+  "AG140": {
+   "published": "2018-05-04",
+   "filed": "accepted 2018-05-03 16:08 ET, after the close: the next trading day",
+   "title": "AIG Q1 2018 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527218000031/0000005272-18-000031.txt",
+   "supports": "the Q1 2018 statement of income"
+  },
+  "AG141": {
+   "published": "2018-07-18",
+   "filed": "accepted 2018-07-18 09:19 ET, before the open",
+   "title": "AIG press release of 2018-07-18 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420418038772/0001144204-18-038772.txt",
+   "supports": "the closing of the Validus acquisition"
+  },
+  "AG142": {
+   "published": "2018-08-03",
+   "filed": "accepted 2018-08-02 16:21 ET, after the close: the next trading day",
+   "title": "AIG Q2 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420418041685/0001144204-18-041685.txt",
+   "supports": "the Q2 2018 insurance figures and book value"
+  },
+  "AG143": {
+   "published": "2018-08-03",
+   "filed": "accepted 2018-08-03 15:07 ET, during market hours",
+   "title": "AIG Q2 2018 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527218000037/0000005272-18-000037.txt",
+   "supports": "the Q2 2018 statement of income"
+  },
+  "AG144": {
+   "published": "2018-11-01",
+   "filed": "accepted 2018-10-31 16:21 ET, after the close: the next trading day",
+   "title": "AIG Q3 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420418056472/0001144204-18-056472.txt",
+   "supports": "the Q3 2018 insurance figures and book value"
+  },
+  "AG145": {
+   "published": "2018-11-02",
+   "filed": "accepted 2018-11-02 12:06 ET, during market hours",
+   "title": "AIG Q3 2018 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527218000043/0000005272-18-000043.txt",
+   "supports": "the Q3 2018 statement of income"
+  },
+  "AG146": {
+   "published": "2018-11-14",
+   "filed": "accepted 2018-11-14 12:02 ET, during market hours",
+   "title": "AIG and Carlyle press release of 2018-11-14 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420418059699/0001144204-18-059699.txt",
+   "supports": "the sale of 19.9% of Fortitude"
+  },
+  "AG147": {
+   "published": "2018-12-06",
+   "filed": "accepted 2018-12-06 08:19 ET, before the open",
+   "title": "AIG remarks at a conference on 2018-12-05 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420418063258/0001144204-18-063258.txt",
+   "supports": "the investment income expected for 2018 and 2019 (recorded, not encoded)"
+  },
+  "AG148": {
+   "published": "2019-02-14",
+   "filed": "accepted 2019-02-13 16:53 ET, after the close: the next trading day",
+   "title": "AIG Q4 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420419007284/0001144204-19-007284.txt",
+   "supports": "the Q4 2018 insurance figures, EPS, one-off items and book value; the repurchase authorization"
+  },
+  "AG149": {
+   "published": "2019-02-15",
+   "filed": "accepted 2019-02-15 13:22 ET, during market hours",
+   "title": "AIG FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527219000023/0000005272-19-000023.txt",
+   "supports": "2014-2018 EPS and revenue, the 2016-2018 diluted share counts, the business and the quarterly table"
+  },
+  "AG150": {
+   "published": "2019-03-14",
+   "filed": "accepted 2019-03-14 14:48 ET, during market hours",
+   "title": "AIG 8-K of 2019-03-14 (Item 3.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420419013931/0001144204-19-013931.txt",
+   "supports": "the Series A preferred stock"
+  },
+  "AG151": {
+   "published": "2019-05-07",
+   "filed": "accepted 2019-05-06 16:24 ET, after the close: the next trading day",
+   "title": "AIG Q1 2019 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420419023908/0001144204-19-023908.txt",
+   "supports": "the Q1 2019 insurance figures and book value"
+  },
+  "AG152": {
+   "published": "2019-05-07",
+   "filed": "accepted 2019-05-07 14:29 ET, during market hours",
+   "title": "AIG Q1 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527219000031/0000005272-19-000031.txt",
+   "supports": "the Q1 2019 statement of income"
+  },
+  "AG153": {
+   "published": "2019-08-08",
+   "filed": "accepted 2019-08-07 17:26 ET, after the close: the next trading day",
+   "title": "AIG Q2 2019 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000114420419038246/0001144204-19-038246.txt",
+   "supports": "the Q2 2019 insurance figures and book value"
+  },
+  "AG154": {
+   "published": "2019-08-08",
+   "filed": "accepted 2019-08-08 15:24 ET, during market hours",
+   "title": "AIG Q2 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527219000047/0000005272-19-000047.txt",
+   "supports": "the Q2 2019 statement of income"
+  },
+  "AG155": {
+   "published": "2019-11-01",
+   "filed": "accepted 2019-11-01 06:47 ET, before the open",
+   "title": "AIG Q3 2019 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465919058640/0001104659-19-058640.txt",
+   "supports": "the Q3 2019 insurance figures and book value"
+  },
+  "AG156": {
+   "published": "2019-11-01",
+   "filed": "accepted 2019-11-01 10:14 ET, during market hours",
+   "title": "AIG Q3 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000000527219000054/0000005272-19-000054.txt",
+   "supports": "the Q3 2019 statement of income"
+  },
+  "AG157": {
+   "published": "2019-11-26",
+   "filed": "accepted 2019-11-25 17:16 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2019-11-25 (Item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465919067099/0001104659-19-067099.txt",
+   "supports": "the agreement to sell most of Fortitude"
+  },
+  "AG158": {
+   "published": "2020-02-13",
+   "filed": "accepted 2020-02-13 06:50 ET, before the open",
+   "title": "AIG Q4 2019 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920019671/0001104659-20-019671.txt",
+   "supports": "the Q4 2019 insurance figures, EPS, one-off items and book value"
+  },
+  "AG159": {
+   "published": "2020-02-24",
+   "filed": "accepted 2020-02-21 16:26 ET, after the close: the next trading day",
+   "title": "AIG FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920023889/0001104659-20-023889.txt",
+   "supports": "2015-2019 EPS and revenue, the 2017-2019 diluted share counts, the business and the quarterly table"
+  },
+  "AG160": {
+   "published": "2020-02-25",
+   "filed": "accepted 2020-02-25 06:53 ET, before the open",
+   "title": "AIG 8-K of 2020-02-25 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920024453/0001104659-20-024453.txt",
+   "supports": "the accelerated share repurchase"
+  },
+  "AG161": {
+   "published": "2020-05-05",
+   "filed": "accepted 2020-05-04 16:26 ET, after the close: the next trading day",
+   "title": "AIG Q1 2020 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920056215/0001104659-20-056215.txt",
+   "supports": "the Q1 2020 insurance figures and book value"
+  },
+  "AG162": {
+   "published": "2020-05-05",
+   "filed": "accepted 2020-05-05 10:16 ET, during market hours",
+   "title": "AIG Q1 2020 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920056631/0001104659-20-056631.txt",
+   "supports": "the Q1 2020 statement of income"
+  },
+  "AG163": {
+   "published": "2020-06-03",
+   "filed": "accepted 2020-06-03 06:30 ET, before the open",
+   "title": "AIG 8-K of 2020-06-02 (Item 2.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920069206/0001104659-20-069206.txt",
+   "supports": "the closing of the Fortitude sale"
+  },
+  "AG164": {
+   "published": "2020-08-04",
+   "filed": "accepted 2020-08-03 17:01 ET, after the close: the next trading day",
+   "title": "AIG Q2 2020 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920089692/0001104659-20-089692.txt",
+   "supports": "the Q2 2020 insurance figures and book value"
+  },
+  "AG165": {
+   "published": "2020-08-04",
+   "filed": "accepted 2020-08-04 14:07 ET, during market hours",
+   "title": "AIG Q2 2020 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920090177/0001104659-20-090177.txt",
+   "supports": "the Q2 2020 statement of income"
+  },
+  "AG166": {
+   "published": "2020-10-27",
+   "filed": "accepted 2020-10-26 16:29 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2020-10-26 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920118179/0001104659-20-118179.txt",
+   "supports": "the intention to separate Life and Retirement"
+  },
+  "AG167": {
+   "published": "2020-11-06",
+   "filed": "accepted 2020-11-05 16:31 ET, after the close: the next trading day",
+   "title": "AIG Q3 2020 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920121833/0001104659-20-121833.txt",
+   "supports": "the Q3 2020 insurance figures and book value"
+  },
+  "AG168": {
+   "published": "2020-11-06",
+   "filed": "accepted 2020-11-06 11:29 ET, during market hours",
+   "title": "AIG Q3 2020 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465920122282/0001104659-20-122282.txt",
+   "supports": "the Q3 2020 statement of income"
+  },
+  "AG169": {
+   "published": "2021-02-17",
+   "filed": "accepted 2021-02-16 16:27 ET, after the close: the next trading day",
+   "title": "AIG Q4 2020 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921024093/0001104659-21-024093.txt",
+   "supports": "the Q4 2020 insurance figures, EPS, one-off items and book value"
+  },
+  "AG170": {
+   "published": "2021-02-22",
+   "filed": "accepted 2021-02-19 16:05 ET, after the close: the next trading day",
+   "title": "AIG FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921025742/0001104659-21-025742.txt",
+   "supports": "2018-2020 EPS, revenue and diluted share counts, and the business"
+  },
+  "AG171": {
+   "published": "2021-05-07",
+   "filed": "accepted 2021-05-06 16:30 ET, after the close: the next trading day",
+   "title": "AIG Q1 2021 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921062438/0001104659-21-062438.txt",
+   "supports": "the Q1 2021 insurance figures and book value"
+  },
+  "AG172": {
+   "published": "2021-05-07",
+   "filed": "accepted 2021-05-07 13:24 ET, during market hours",
+   "title": "AIG Q1 2021 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921062977/0001104659-21-062977.txt",
+   "supports": "the Q1 2021 statement of income"
+  },
+  "AG173": {
+   "published": "2021-07-15",
+   "filed": "accepted 2021-07-14 16:29 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2021-07-14 (Item 1.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921092125/0001104659-21-092125.txt",
+   "supports": "the agreements with Blackstone"
+  },
+  "AG174": {
+   "published": "2021-08-06",
+   "filed": "accepted 2021-08-05 16:39 ET, after the close: the next trading day",
+   "title": "AIG Q2 2021 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921100804/0001104659-21-100804.txt",
+   "supports": "the Q2 2021 insurance figures and book value; the repurchase authorization"
+  },
+  "AG175": {
+   "published": "2021-08-06",
+   "filed": "accepted 2021-08-06 12:37 ET, during market hours",
+   "title": "AIG Q2 2021 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921101301/0001104659-21-101301.txt",
+   "supports": "the Q2 2021 statement of income"
+  },
+  "AG176": {
+   "published": "2021-11-03",
+   "filed": "accepted 2021-11-02 16:39 ET, after the close: the next trading day",
+   "title": "AIG 8-K of 2021-11-02 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921133068/0001104659-21-133068.txt",
+   "supports": "the closing of the sale of 9.9% of Life and Retirement"
+  },
+  "AG177": {
+   "published": "2021-11-05",
+   "filed": "accepted 2021-11-04 17:01 ET, after the close: the next trading day",
+   "title": "AIG Q3 2021 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921134483/0001104659-21-134483.txt",
+   "supports": "the Q3 2021 insurance figures and book value"
+  },
+  "AG178": {
+   "published": "2021-11-05",
+   "filed": "accepted 2021-11-05 14:54 ET, during market hours",
+   "title": "AIG Q3 2021 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/5272/000110465921134956/0001104659-21-134956.txt",
+   "supports": "the Q3 2021 statement of income"
   }
  },
  "history_vintages": [
@@ -3703,6 +4004,773 @@
    },
    "prev_fy_pretax_margin": -0.14,
    "prev_fy_pretax_margin_note": "FY16 income (loss) from continuing operations before income taxes $(74)M / total revenues $52,367M (AIG FY2016 10-K)"
+  },
+  {
+   "published": "2018-02-20",
+   "sources": [
+    "AG138"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY17",
+   "eps_normalized": {
+    "2012": 2.04,
+    "2013": 6.08,
+    "2014": 5.24,
+    "2015": 1.65
+   },
+   "eps_sources": {
+    "2008": "AG85",
+    "2009": "AG97",
+    "2010": "AG107",
+    "2011": "AG118",
+    "2012": "AG129",
+    "2013": "AG138",
+    "2014": "AG138",
+    "2015": "AG138",
+    "2016": "AG138",
+    "2017": "AG138"
+   },
+   "eps_published": {
+    "2008": "2013-02-22",
+    "2009": "2014-02-21",
+    "2010": "2015-02-23",
+    "2011": "2016-02-22",
+    "2012": "2017-02-24",
+    "2013": "2018-02-20",
+    "2014": "2018-02-20",
+    "2015": "2018-02-20",
+    "2016": "2018-02-20",
+    "2017": "2018-02-20"
+   },
+   "eps_excluded": {
+    "2008": "a loss, $(725.89) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2009": "a loss, $(90.50) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2010": "$16.02 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit",
+    "2011": "$9.65 a share from continuing operations with the $18.3 billion deferred tax valuation allowance release in it, more than all of the year's income attributable to AIG: a year distorted by a one-off benefit",
+    "2016": "a loss, $(0.70) a share from continuing operations; the company's after-tax operating figure of $0.36 also removes realized capital losses and hedging effects, which recur, so no company figure leaves out only one-offs",
+    "2017": "$(6.54) a share from continuing operations with the $6.7 billion tax charge of the Tax Act in it, more than the year's $6.1 billion loss: a year distorted by a one-off charge; the company's adjusted after-tax figure of $2.34 also removes realized capital gains and losses and hedging effects, which recur, so no company figure leaves out only one-offs"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2008": -11.777,
+    "2009": 76.181,
+    "2010": 78.326,
+    "2011": 65.15,
+    "2012": 71.214,
+    "2013": 68.874,
+    "2014": 64.406,
+    "2015": 58.327,
+    "2016": 52.367,
+    "2017": 49.52
+   },
+   "revenue_sources": {
+    "2008": "AG85",
+    "2009": "AG97",
+    "2010": "AG107",
+    "2011": "AG118",
+    "2012": "AG129",
+    "2013": "AG138",
+    "2014": "AG138",
+    "2015": "AG138",
+    "2016": "AG138",
+    "2017": "AG138"
+   },
+   "diluted_shares_m": {
+    "2008": 131.714245,
+    "2009": 135.324896,
+    "2010": 136.64928,
+    "2011": 1799.458497,
+    "2012": 1687.226641,
+    "2013": 1481.206797,
+    "2014": 1447.553652,
+    "2015": 1334.464883,
+    "2016": 1091.085131,
+    "2017": 930.561286
+   },
+   "shares_sources": {
+    "2008": "AG61",
+    "2009": "AG75",
+    "2010": "AG85",
+    "2011": "AG97",
+    "2012": "AG107",
+    "2013": "AG118",
+    "2014": "AG129",
+    "2015": "AG138",
+    "2016": "AG138",
+    "2017": "AG138"
+   },
+   "shares_published": {
+    "2008": "2011-02-25",
+    "2009": "2012-05-04",
+    "2010": "2013-02-22",
+    "2011": "2014-02-21",
+    "2012": "2015-02-23",
+    "2013": "2016-02-22",
+    "2014": "2017-02-24",
+    "2015": "2018-02-20",
+    "2016": "2018-02-20",
+    "2017": "2018-02-20"
+   },
+   "shares_rows": {
+    "2008": "Diluted | 136,649,280 | 135,324,896 | 131,714,245",
+    "2009": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2010": "Diluted | 1,687,226,641 | 1,799,458,497 | 136,649,280",
+    "2011": "Diluted | 1,481,206,797 | 1,687,226,641 | 1,799,458,497",
+    "2012": "Diluted | 1,447,553,652 | 1,481,206,797 | 1,687,226,641",
+    "2013": "Diluted | 1,334,464,883 | 1,447,553,652 | 1,481,206,797",
+    "2014": "Diluted | 1,091,085,131 | 1,334,464,883 | 1,447,553,652",
+    "2015": "Diluted | 930,561,286 | 1,091,085,131 | 1,334,464,883",
+    "2016": "Diluted | 930,561,286 | 1,091,085,131 | 1,334,464,883",
+    "2017": "Diluted | 930,561,286 | 1,091,085,131 | 1,334,464,883"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": 2.96,
+   "prev_fy_op_margin_note": "FY17 income (loss) from continuing operations before income taxes $1,466M / total revenues $49,520M (AIG FY2017 10-K)",
+   "prev_fy_combined_ratio": 117.3,
+   "gi_name": "General Insurance",
+   "prev_fy_sales_growth": -5.4,
+   "prev_fy_npe_growth": -7.6,
+   "tax_rate": 5.1337,
+   "tax_note": "FY17 income taxes $7,526M on pre-tax $1,466M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 49,520 | 52,367 | 58,327 | 64,406 | 68,874",
+    "Premiums | 31,374 | 34,393 | 36,655 | 37,254 | 37,499",
+    "Policy fees | 2,935 | 2,732 | 2,755 | 2,615 | 2,340",
+    "Net investment income | 14,179 | 14,065 | 14,053 | 16,079 | 15,810",
+    "Income (loss) from continuing operations before income taxes | 1,466 | (74) | 3,281 | 10,501 | 9,368",
+    "Income tax expense | 7,526 | 185 | 1,059 | 2,927 | 360",
+    "Income (loss) from continuing operations | (6,060) | (259) | 2,222 | 7,574 | 9,008",
+    "Income (loss) from continuing operations | (6.54) | (0.70) | 1.65 | 5.24 | 6.08"
+   ],
+   "business_line": "insurance: General Insurance and Life and Retirement",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading global insurance organization serving customers in more than 80 countries and jurisdictions.' (FY2017 10-K, Note 1); 'In the fourth quarter of 2017, we finalized our plan to reorganize our operating model.' (Note 3); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only)",
+   "book_value_ps": 72.49,
+   "groups": [
+    [
+     "Premiums",
+     31.374,
+     -8.8
+    ],
+    [
+     "Policy fees",
+     2.935,
+     7.4
+    ],
+    [
+     "Net investment income",
+     14.179,
+     0.8
+    ],
+    [
+     "Net realized capital gains",
+     -1.38,
+     null
+    ],
+    [
+     "Other income",
+     2.412,
+     -22.7
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 31,374 | 34,393 | 36,655 | 37,254 | 37,499",
+    "Policy fees | 2,935 | 2,732 | 2,755 | 2,615 | 2,340",
+    "Net investment income | 14,179 | 14,065 | 14,053 | 16,079 | 15,810",
+    "Net realized capital gains (losses) | (1,380) | (1,944) | 776 | 739 | 1,939",
+    "Aircraft leasing revenue | - | - | - | 1,602 | 4,420",
+    "Other income | 2,412 | 3,121 | 4,088 | 6,117 | 6,866"
+   ],
+   "groups_basis": "FY17 total revenues by line (FY17 growth)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2013-2017 from the FY2017 10-K, 2012 from the FY2016 10-K, 2011 from the FY2015 10-K, 2010 from the FY2014 10-K, 2009 from the FY2013 10-K and 2008 from the FY2012 10-K); the company's 'adjusted after-tax income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY12 is kept at $2.04: the after-tax loss of $4.0 billion on businesses sold or to be sold, mostly ILFC, is above the year's $3.4 billion of income, but the year's listed one-off items net of the $1.9 billion valuation allowance release are $3.0 billion, under it; FY13 is kept at $6.08: its listed one-off items, the $3.2 billion valuation allowance release among them, add $2.4 billion net to $9.0 billion of income; FY14 is kept at $5.24: the after-tax gain on the ILFC sale ($1.5 billion) and the losses on debt repurchases ($1.5 billion) offset each other; FY15 is kept at $1.65: its listed one-off items are $1.2 billion after tax against $2.2 billion of income; the $3.6 billion pre-tax reserve charge of the fourth quarter is prior year development, which recurs and which the company leaves inside its own operating figure",
+   "cloud_note": "the FY2017 10-K does not contain the word cloud",
+   "theme_notes": {
+    "ECOMMERCE": "the FY2017 10-K does not mention e-commerce",
+    "STREAMING": "the FY2017 10-K does not mention streaming",
+    "ENERGY_TRANSITION": "the FY2017 10-K speaks of climate change as a risk 'with implications for the insurance industry in areas such as catastrophe risk perception, pricing and modeling assumptions', not of stranded reserves"
+   },
+   "prev_fy_pretax_margin": 2.96,
+   "prev_fy_pretax_margin_note": "FY17 income (loss) from continuing operations before income taxes $1,466M / total revenues $49,520M (AIG FY2017 10-K)"
+  },
+  {
+   "published": "2019-02-15",
+   "sources": [
+    "AG149"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY18",
+   "eps_normalized": {
+    "2012": 2.04,
+    "2013": 6.08,
+    "2014": 5.24,
+    "2015": 1.65
+   },
+   "eps_sources": {
+    "2009": "AG97",
+    "2010": "AG107",
+    "2011": "AG118",
+    "2012": "AG129",
+    "2013": "AG138",
+    "2014": "AG149",
+    "2015": "AG149",
+    "2016": "AG149",
+    "2017": "AG149",
+    "2018": "AG149"
+   },
+   "eps_published": {
+    "2009": "2014-02-21",
+    "2010": "2015-02-23",
+    "2011": "2016-02-22",
+    "2012": "2017-02-24",
+    "2013": "2018-02-20",
+    "2014": "2019-02-15",
+    "2015": "2019-02-15",
+    "2016": "2019-02-15",
+    "2017": "2019-02-15",
+    "2018": "2019-02-15"
+   },
+   "eps_excluded": {
+    "2009": "a loss, $(90.50) a share from continuing operations, and a loss on the company's adjusted figure too",
+    "2010": "$16.02 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit",
+    "2011": "$9.65 a share from continuing operations with the $18.3 billion deferred tax valuation allowance release in it, more than all of the year's income attributable to AIG: a year distorted by a one-off benefit",
+    "2016": "a loss, $(0.70) a share from continuing operations; the company's after-tax operating figure of $0.36 also removes realized capital losses and hedging effects, which recur, so no company figure leaves out only one-offs",
+    "2017": "$(6.54) a share from continuing operations with the $6.7 billion tax charge of the Tax Act in it, more than the year's $6.1 billion loss: a year distorted by a one-off charge; the company's adjusted after-tax figure of $2.34 also removes realized capital gains and losses and hedging effects, which recur, so no company figure leaves out only one-offs",
+    "2018": "$0.04 a share from continuing operations: the listed one-off items, mostly restructuring and integration costs, are $470M after tax against $36M of income, so the reported figure is under half of what it would be without them: a year distorted by one-off charges; the company's adjusted after-tax figure of $1.17 also removes realized capital gains and losses and hedging effects, which recur, so no company figure leaves out only one-offs"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2009": 76.181,
+    "2010": 78.326,
+    "2011": 65.15,
+    "2012": 71.214,
+    "2013": 68.874,
+    "2014": 64.406,
+    "2015": 58.327,
+    "2016": 52.367,
+    "2017": 49.52,
+    "2018": 47.389
+   },
+   "revenue_sources": {
+    "2009": "AG97",
+    "2010": "AG107",
+    "2011": "AG118",
+    "2012": "AG129",
+    "2013": "AG138",
+    "2014": "AG149",
+    "2015": "AG149",
+    "2016": "AG149",
+    "2017": "AG149",
+    "2018": "AG149"
+   },
+   "diluted_shares_m": {
+    "2009": 135.324896,
+    "2010": 136.64928,
+    "2011": 1799.458497,
+    "2012": 1687.226641,
+    "2013": 1481.206797,
+    "2014": 1447.553652,
+    "2015": 1334.464883,
+    "2016": 1091.085131,
+    "2017": 930.561286,
+    "2018": 910.141242
+   },
+   "shares_sources": {
+    "2009": "AG75",
+    "2010": "AG85",
+    "2011": "AG97",
+    "2012": "AG107",
+    "2013": "AG118",
+    "2014": "AG129",
+    "2015": "AG138",
+    "2016": "AG149",
+    "2017": "AG149",
+    "2018": "AG149"
+   },
+   "shares_published": {
+    "2009": "2012-05-04",
+    "2010": "2013-02-22",
+    "2011": "2014-02-21",
+    "2012": "2015-02-23",
+    "2013": "2016-02-22",
+    "2014": "2017-02-24",
+    "2015": "2018-02-20",
+    "2016": "2019-02-15",
+    "2017": "2019-02-15",
+    "2018": "2019-02-15"
+   },
+   "shares_rows": {
+    "2009": "Diluted | 1,799,458,497 | 136,649,280 | 135,324,896",
+    "2010": "Diluted | 1,687,226,641 | 1,799,458,497 | 136,649,280",
+    "2011": "Diluted | 1,481,206,797 | 1,687,226,641 | 1,799,458,497",
+    "2012": "Diluted | 1,447,553,652 | 1,481,206,797 | 1,687,226,641",
+    "2013": "Diluted | 1,334,464,883 | 1,447,553,652 | 1,481,206,797",
+    "2014": "Diluted | 1,091,085,131 | 1,334,464,883 | 1,447,553,652",
+    "2015": "Diluted | 930,561,286 | 1,091,085,131 | 1,334,464,883",
+    "2016": "Diluted | 910,141,242 | 930,561,286 | 1,091,085,131",
+    "2017": "Diluted | 910,141,242 | 930,561,286 | 1,091,085,131",
+    "2018": "Diluted | 910,141,242 | 930,561,286 | 1,091,085,131"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": 0.54,
+   "prev_fy_op_margin_note": "FY18 income (loss) from continuing operations before income taxes $257M / total revenues $47,389M (AIG FY2018 10-K)",
+   "prev_fy_combined_ratio": 111.4,
+   "gi_name": "General Insurance",
+   "prev_fy_sales_growth": -4.3,
+   "prev_fy_npe_growth": -2.6,
+   "tax_rate": 0.5992,
+   "tax_note": "FY18 income taxes $154M on pre-tax $257M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 47,389 | 49,520 | 52,367 | 58,327 | 64,406",
+    "Premiums | 30,614 | 31,374 | 34,393 | 36,655 | 37,254",
+    "Policy fees | 2,791 | 2,935 | 2,732 | 2,755 | 2,615",
+    "Net investment income | 12,476 | 14,179 | 14,065 | 14,053 | 16,079",
+    "Income (loss) from continuing operations before income taxes | 257 | 1,466 | (74) | 3,281 | 10,501",
+    "Income tax expense | 154 | 7,526 | 185 | 1,059 | 2,927",
+    "Income (loss) from continuing operations | 103 | (6,060) | (259) | 2,222 | 7,574",
+    "Income (loss) from continuing operations | 0.04 | (6.54) | (0.70) | 1.65 | 5.24"
+   ],
+   "business_line": "insurance: General Insurance and Life and Retirement",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading global insurance organization serving customers in more than 80 countries and jurisdictions.' (FY2018 10-K, Note 1); 'we had pre-tax catastrophe losses of $2.9 billion in 2018' (Item 1A); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only)",
+   "book_value_ps": 65.04,
+   "groups": [
+    [
+     "Premiums",
+     30.614,
+     -2.4
+    ],
+    [
+     "Policy fees",
+     2.791,
+     -4.9
+    ],
+    [
+     "Net investment income",
+     12.476,
+     -12.0
+    ],
+    [
+     "Net realized capital gains",
+     -0.13,
+     null
+    ],
+    [
+     "Other income",
+     1.638,
+     -32.1
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 30,614 | 31,374 | 34,393 | 36,655 | 37,254",
+    "Policy fees | 2,791 | 2,935 | 2,732 | 2,755 | 2,615",
+    "Net investment income | 12,476 | 14,179 | 14,065 | 14,053 | 16,079",
+    "Net realized capital gains (losses) | (130) | (1,380) | (1,944) | 776 | 739",
+    "Aircraft leasing revenue | - | - | - | - | 1,602",
+    "Other income | 1,638 | 2,412 | 3,121 | 4,088 | 6,117"
+   ],
+   "groups_basis": "FY18 total revenues by line (FY18 growth)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2014-2018 from the FY2018 10-K, 2013 from the FY2017 10-K, 2012 from the FY2016 10-K, 2011 from the FY2015 10-K, 2010 from the FY2014 10-K and 2009 from the FY2013 10-K); the company's 'adjusted after-tax income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY12 is kept at $2.04: the after-tax loss of $4.0 billion on businesses sold or to be sold, mostly ILFC, is above the year's $3.4 billion of income, but the year's listed one-off items net of the $1.9 billion valuation allowance release are $3.0 billion, under it; FY13 is kept at $6.08: its listed one-off items, the $3.2 billion valuation allowance release among them, add $2.4 billion net to $9.0 billion of income; FY14 is kept at $5.24: the after-tax gain on the ILFC sale ($1.5 billion) and the losses on debt repurchases ($1.5 billion) offset each other; FY15 is kept at $1.65: its listed one-off items are $1.2 billion after tax against $2.2 billion of income; the $3.6 billion pre-tax reserve charge of the fourth quarter is prior year development, which recurs and which the company leaves inside its own operating figure",
+   "cloud_note": "the FY2018 10-K does not contain the word cloud",
+   "theme_notes": {
+    "ECOMMERCE": "the FY2018 10-K does not mention e-commerce",
+    "STREAMING": "the FY2018 10-K does not mention streaming",
+    "ENERGY_TRANSITION": "the FY2018 10-K speaks of climate change as a risk 'with implications for the insurance industry in areas such as catastrophe risk perception, pricing and modeling assumptions', not of stranded reserves",
+    "EV": "the FY2018 10-K does not mention electric vehicles"
+   },
+   "prev_fy_pretax_margin": 0.54,
+   "prev_fy_pretax_margin_note": "FY18 income (loss) from continuing operations before income taxes $257M / total revenues $47,389M (AIG FY2018 10-K)"
+  },
+  {
+   "published": "2020-02-24",
+   "sources": [
+    "AG159"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY19",
+   "eps_normalized": {
+    "2012": 2.04,
+    "2013": 6.08,
+    "2014": 5.24,
+    "2015": 1.65,
+    "2019": 3.69
+   },
+   "eps_sources": {
+    "2010": "AG107",
+    "2011": "AG118",
+    "2012": "AG129",
+    "2013": "AG138",
+    "2014": "AG149",
+    "2015": "AG159",
+    "2016": "AG159",
+    "2017": "AG159",
+    "2018": "AG159",
+    "2019": "AG159"
+   },
+   "eps_published": {
+    "2010": "2015-02-23",
+    "2011": "2016-02-22",
+    "2012": "2017-02-24",
+    "2013": "2018-02-20",
+    "2014": "2019-02-15",
+    "2015": "2020-02-24",
+    "2016": "2020-02-24",
+    "2017": "2020-02-24",
+    "2018": "2020-02-24",
+    "2019": "2020-02-24"
+   },
+   "eps_excluded": {
+    "2010": "$16.02 a share from continuing operations with the $13.5 billion after-tax gain on sales of businesses, mostly the AIA public offering, in it, more than the year's income without it (a loss): a year distorted by a one-off benefit",
+    "2011": "$9.65 a share from continuing operations with the $18.3 billion deferred tax valuation allowance release in it, more than all of the year's income attributable to AIG: a year distorted by a one-off benefit",
+    "2016": "a loss, $(0.70) a share from continuing operations; the company's after-tax operating figure of $0.36 also removes realized capital losses and hedging effects, which recur, so no company figure leaves out only one-offs",
+    "2017": "$(6.54) a share from continuing operations with the $6.7 billion tax charge of the Tax Act in it, more than the year's $6.1 billion loss: a year distorted by a one-off charge; the company's adjusted after-tax figure of $2.34 also removes realized capital gains and losses and hedging effects, which recur, so no company figure leaves out only one-offs",
+    "2018": "$0.04 a share from continuing operations: the listed one-off items, mostly restructuring and integration costs, are $470M after tax against $36M of income, so the reported figure is under half of what it would be without them: a year distorted by one-off charges; the company's adjusted after-tax figure of $1.17 also removes realized capital gains and losses and hedging effects, which recur, so no company figure leaves out only one-offs"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2010": 78.326,
+    "2011": 65.15,
+    "2012": 71.214,
+    "2013": 68.874,
+    "2014": 64.406,
+    "2015": 58.327,
+    "2016": 52.367,
+    "2017": 49.52,
+    "2018": 47.389,
+    "2019": 49.746
+   },
+   "revenue_sources": {
+    "2010": "AG107",
+    "2011": "AG118",
+    "2012": "AG129",
+    "2013": "AG138",
+    "2014": "AG149",
+    "2015": "AG159",
+    "2016": "AG159",
+    "2017": "AG159",
+    "2018": "AG159",
+    "2019": "AG159"
+   },
+   "diluted_shares_m": {
+    "2010": 136.64928,
+    "2011": 1799.458497,
+    "2012": 1687.226641,
+    "2013": 1481.206797,
+    "2014": 1447.553652,
+    "2015": 1334.464883,
+    "2016": 1091.085131,
+    "2017": 930.561286,
+    "2018": 910.141242,
+    "2019": 889.511946
+   },
+   "shares_sources": {
+    "2010": "AG85",
+    "2011": "AG97",
+    "2012": "AG107",
+    "2013": "AG118",
+    "2014": "AG129",
+    "2015": "AG138",
+    "2016": "AG149",
+    "2017": "AG159",
+    "2018": "AG159",
+    "2019": "AG159"
+   },
+   "shares_published": {
+    "2010": "2013-02-22",
+    "2011": "2014-02-21",
+    "2012": "2015-02-23",
+    "2013": "2016-02-22",
+    "2014": "2017-02-24",
+    "2015": "2018-02-20",
+    "2016": "2019-02-15",
+    "2017": "2020-02-24",
+    "2018": "2020-02-24",
+    "2019": "2020-02-24"
+   },
+   "shares_rows": {
+    "2010": "Diluted | 1,687,226,641 | 1,799,458,497 | 136,649,280",
+    "2011": "Diluted | 1,481,206,797 | 1,687,226,641 | 1,799,458,497",
+    "2012": "Diluted | 1,447,553,652 | 1,481,206,797 | 1,687,226,641",
+    "2013": "Diluted | 1,334,464,883 | 1,447,553,652 | 1,481,206,797",
+    "2014": "Diluted | 1,091,085,131 | 1,334,464,883 | 1,447,553,652",
+    "2015": "Diluted | 930,561,286 | 1,091,085,131 | 1,334,464,883",
+    "2016": "Diluted | 910,141,242 | 930,561,286 | 1,091,085,131",
+    "2017": "Diluted | 889,511,946 | 910,141,242 | 930,561,286",
+    "2018": "Diluted | 889,511,946 | 910,141,242 | 930,561,286",
+    "2019": "Diluted | 889,511,946 | 910,141,242 | 930,561,286"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": 10.63,
+   "prev_fy_op_margin_note": "FY19 income (loss) from continuing operations before income taxes $5,287M / total revenues $49,746M (AIG FY2019 10-K)",
+   "prev_fy_combined_ratio": 99.6,
+   "gi_name": "General Insurance",
+   "prev_fy_sales_growth": 5.0,
+   "prev_fy_npe_growth": 0.5,
+   "tax_rate": 0.2205,
+   "tax_note": "FY19 income taxes $1,166M on pre-tax $5,287M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 49,746 | 47,389 | 49,520 | 52,367 | 58,327",
+    "Premiums | 30,561 | 30,614 | 31,374 | 34,393 | 36,655",
+    "Policy fees | 3,015 | 2,791 | 2,935 | 2,732 | 2,755",
+    "Net investment income | 14,619 | 12,476 | 14,179 | 14,065 | 14,053",
+    "Income (loss) from continuing operations before income tax expense | 5,287 | 257 | 1,466 | (74) | 3,281",
+    "Income tax expense | 1,166 | 154 | 7,526 | 185 | 1,059",
+    "Income (loss) from continuing operations | 4,121 | 103 | (6,060) | (259) | 2,222",
+    "Income (loss) from continuing operations | 3.69 | 0.04 | (6.54) | (0.70) | 1.65"
+   ],
+   "business_line": "insurance: General Insurance and Life and Retirement",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading global insurance organization serving customers in more than 80 countries and jurisdictions.' (FY2019 10-K, Note 1); 'we incurred pre-tax catastrophe losses of $1.3 billion in 2019' (Item 1A); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only)",
+   "book_value_ps": 74.93,
+   "groups": [
+    [
+     "Premiums",
+     30.561,
+     -0.2
+    ],
+    [
+     "Policy fees",
+     3.015,
+     8.0
+    ],
+    [
+     "Net investment income",
+     14.619,
+     17.2
+    ],
+    [
+     "Net realized capital gains",
+     0.632,
+     null
+    ],
+    [
+     "Other income",
+     0.919,
+     -43.9
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 30,561 | 30,614 | 31,374 | 34,393 | 36,655",
+    "Policy fees | 3,015 | 2,791 | 2,935 | 2,732 | 2,755",
+    "Net investment income | 14,619 | 12,476 | 14,179 | 14,065 | 14,053",
+    "Net realized capital gains (losses) | 632 | (130) | (1,380) | (1,944) | 776",
+    "Other income | 919 | 1,638 | 2,412 | 3,121 | 4,088"
+   ],
+   "groups_basis": "FY19 total revenues by line (FY19 growth)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2015-2019 from the FY2019 10-K, 2014 from the FY2018 10-K, 2013 from the FY2017 10-K, 2012 from the FY2016 10-K, 2011 from the FY2015 10-K and 2010 from the FY2014 10-K); the company's 'adjusted after-tax income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY12 is kept at $2.04: the after-tax loss of $4.0 billion on businesses sold or to be sold, mostly ILFC, is above the year's $3.4 billion of income, but the year's listed one-off items net of the $1.9 billion valuation allowance release are $3.0 billion, under it; FY13 is kept at $6.08: its listed one-off items, the $3.2 billion valuation allowance release among them, add $2.4 billion net to $9.0 billion of income; FY14 is kept at $5.24: the after-tax gain on the ILFC sale ($1.5 billion) and the losses on debt repurchases ($1.5 billion) offset each other; FY15 is kept at $1.65: its listed one-off items are $1.2 billion after tax against $2.2 billion of income; the $3.6 billion pre-tax reserve charge of the fourth quarter is prior year development, which recurs and which the company leaves inside its own operating figure; FY19 is kept at $3.69: its listed one-off items are $0.3 billion after tax against $3.3 billion of income",
+   "cloud_note": "the FY2019 10-K names cloud services only for AIG's own 'business continuity plans (including, for example, use of cloud services)'",
+   "theme_notes": {
+    "ECOMMERCE": "the FY2019 10-K does not mention e-commerce",
+    "STREAMING": "the FY2019 10-K does not mention streaming",
+    "ENERGY_TRANSITION": "the FY2019 10-K says 'climate change potentially poses serious financial implications for the insurance industry in areas such as underwriting, claims and investments', and not of stranded reserves",
+    "EV": "the FY2019 10-K does not mention electric vehicles",
+    "CRYPTO": "the FY2019 10-K does not mention cryptocurrencies"
+   },
+   "prev_fy_pretax_margin": 10.63,
+   "prev_fy_pretax_margin_note": "FY19 income (loss) from continuing operations before income taxes $5,287M / total revenues $49,746M (AIG FY2019 10-K)"
+  },
+  {
+   "published": "2021-02-22",
+   "sources": [
+    "AG170"
+   ],
+   "company": "American International Group, Inc.",
+   "exchange": "NYSE",
+   "fy_label": "FY20",
+   "eps_normalized": {
+    "2012": 2.04,
+    "2013": 6.08,
+    "2014": 5.24,
+    "2015": 1.65,
+    "2019": 3.69
+   },
+   "eps_sources": {
+    "2011": "AG118",
+    "2012": "AG129",
+    "2013": "AG138",
+    "2014": "AG149",
+    "2015": "AG159",
+    "2016": "AG159",
+    "2017": "AG159",
+    "2018": "AG170",
+    "2019": "AG170",
+    "2020": "AG170"
+   },
+   "eps_published": {
+    "2011": "2016-02-22",
+    "2012": "2017-02-24",
+    "2013": "2018-02-20",
+    "2014": "2019-02-15",
+    "2015": "2020-02-24",
+    "2016": "2020-02-24",
+    "2017": "2020-02-24",
+    "2018": "2021-02-22",
+    "2019": "2021-02-22",
+    "2020": "2021-02-22"
+   },
+   "eps_excluded": {
+    "2011": "$9.65 a share from continuing operations with the $18.3 billion deferred tax valuation allowance release in it, more than all of the year's income attributable to AIG: a year distorted by a one-off benefit",
+    "2016": "a loss, $(0.70) a share from continuing operations; the company's after-tax operating figure of $0.36 also removes realized capital losses and hedging effects, which recur, so no company figure leaves out only one-offs",
+    "2017": "$(6.54) a share from continuing operations with the $6.7 billion tax charge of the Tax Act in it, more than the year's $6.1 billion loss: a year distorted by a one-off charge; the company's adjusted after-tax figure of $2.34 also removes realized capital gains and losses and hedging effects, which recur, so no company figure leaves out only one-offs",
+    "2018": "$0.04 a share from continuing operations: the listed one-off items, mostly restructuring and integration costs, are $470M after tax against $36M of income, so the reported figure is under half of what it would be without them: a year distorted by one-off charges; the company's adjusted after-tax figure of $1.17 also removes realized capital gains and losses and hedging effects, which recur, so no company figure leaves out only one-offs",
+    "2020": "$(6.88) a share from continuing operations with a $6.9 billion after-tax loss on businesses sold, mostly Fortitude, in it, more than the year's $6.0 billion loss: a year distorted by a one-off loss; the company's adjusted after-tax figure of $2.52 also removes realized capital gains and losses and hedging effects, which recur, so no company figure leaves out only one-offs"
+   },
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "2011": 65.15,
+    "2012": 71.214,
+    "2013": 68.874,
+    "2014": 64.406,
+    "2015": 58.327,
+    "2016": 52.367,
+    "2017": 49.52,
+    "2018": 47.389,
+    "2019": 49.746,
+    "2020": 43.736
+   },
+   "revenue_sources": {
+    "2011": "AG118",
+    "2012": "AG129",
+    "2013": "AG138",
+    "2014": "AG149",
+    "2015": "AG159",
+    "2016": "AG159",
+    "2017": "AG159",
+    "2018": "AG170",
+    "2019": "AG170",
+    "2020": "AG170"
+   },
+   "diluted_shares_m": {
+    "2011": 1799.458497,
+    "2012": 1687.226641,
+    "2013": 1481.206797,
+    "2014": 1447.553652,
+    "2015": 1334.464883,
+    "2016": 1091.085131,
+    "2017": 930.561286,
+    "2018": 910.141242,
+    "2019": 889.511946,
+    "2020": 869.309458
+   },
+   "shares_sources": {
+    "2011": "AG97",
+    "2012": "AG107",
+    "2013": "AG118",
+    "2014": "AG129",
+    "2015": "AG138",
+    "2016": "AG149",
+    "2017": "AG159",
+    "2018": "AG170",
+    "2019": "AG170",
+    "2020": "AG170"
+   },
+   "shares_published": {
+    "2011": "2014-02-21",
+    "2012": "2015-02-23",
+    "2013": "2016-02-22",
+    "2014": "2017-02-24",
+    "2015": "2018-02-20",
+    "2016": "2019-02-15",
+    "2017": "2020-02-24",
+    "2018": "2021-02-22",
+    "2019": "2021-02-22",
+    "2020": "2021-02-22"
+   },
+   "shares_rows": {
+    "2011": "Diluted | 1,481,206,797 | 1,687,226,641 | 1,799,458,497",
+    "2012": "Diluted | 1,447,553,652 | 1,481,206,797 | 1,687,226,641",
+    "2013": "Diluted | 1,334,464,883 | 1,447,553,652 | 1,481,206,797",
+    "2014": "Diluted | 1,091,085,131 | 1,334,464,883 | 1,447,553,652",
+    "2015": "Diluted | 930,561,286 | 1,091,085,131 | 1,334,464,883",
+    "2016": "Diluted | 910,141,242 | 930,561,286 | 1,091,085,131",
+    "2017": "Diluted | 889,511,946 | 910,141,242 | 930,561,286",
+    "2018": "Diluted | 869,309,458 | 889,511,946 | 910,141,242",
+    "2019": "Diluted | 869,309,458 | 889,511,946 | 910,141,242",
+    "2020": "Diluted | 869,309,458 | 889,511,946 | 910,141,242"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": -16.68,
+   "prev_fy_op_margin_note": "FY20 income (loss) from continuing operations before income taxes $(7,293)M / total revenues $43,736M (AIG FY2020 10-K)",
+   "prev_fy_combined_ratio": 104.3,
+   "gi_name": "General Insurance",
+   "prev_fy_sales_growth": -12.1,
+   "prev_fy_npe_growth": -6.4,
+   "tax_rate": 0.2002,
+   "tax_note": "FY20 income taxes $(1,460)M on pre-tax $(7,293)M, as published",
+   "pe_window_start": null,
+   "fiscal_year": "years ended December 31",
+   "dividend_annual": 0.0,
+   "rows": [
+    "Total revenues | 43,736 | 49,746 | 47,389",
+    "Premiums | 28,523 | 30,561 | 30,614",
+    "Policy fees | 2,917 | 3,015 | 2,791",
+    "Total net investment income | 13,631 | 14,619 | 13,086",
+    "Income (loss) from continuing operations before income tax expense (benefit) | (7,293) | 5,287 | 257",
+    "Income tax expense (benefit) | (1,460) | 1,166 | 154",
+    "Income (loss) from continuing operations | (5,833) | 4,121 | 103",
+    "Income (loss) from continuing operations | (6.88) | 3.69 | 0.04"
+   ],
+   "business_line": "insurance: General Insurance and Life and Retirement",
+   "kind": "DURABLE",
+   "why": "AIG is 'a leading global insurance organization serving customers in approximately 80 countries and jurisdictions.' (FY2020 10-K, Note 1); 'AIG now reports the results of its businesses through three segments – General Insurance, Life and Retirement and Other Operations.' (Item 7); 'we incurred pre-tax catastrophe losses of $2.4 billion in 2020' (Item 1A); the 10-K never calls AIG or its insurance business cyclical, so DURABLE (label only)",
+   "book_value_ps": 76.46,
+   "groups": [
+    [
+     "Premiums",
+     28.523,
+     -6.7
+    ],
+    [
+     "Policy fees",
+     2.917,
+     -3.3
+    ],
+    [
+     "Net investment income",
+     13.631,
+     -6.8
+    ],
+    [
+     "Net realized capital gains",
+     -2.238,
+     null
+    ],
+    [
+     "Other income",
+     0.903,
+     -1.7
+    ]
+   ],
+   "group_rows": [
+    "Premiums | 28,523 | 30,561 | 30,614",
+    "Policy fees | 2,917 | 3,015 | 2,791",
+    "Total net investment income | 13,631 | 14,619 | 13,086",
+    "Total net realized capital gains (losses) | (2,238) | 632 | (51)",
+    "Other income | 903 | 919 | 949"
+   ],
+   "groups_basis": "FY20 total revenues by line (FY20 growth)",
+   "normalization": "diluted EPS from continuing operations before the cumulative effect of accounting changes, GAAP, each year from the latest filing that reports it (2018-2020 from the FY2020 10-K, which has no five-year table, 2015-2017 from the FY2019 10-K, 2014 from the FY2018 10-K, 2013 from the FY2017 10-K, 2012 from the FY2016 10-K and 2011 from the FY2015 10-K); the company's 'adjusted after-tax income' also removes realized capital gains and losses and hedging effects, which recur, so it is not used; FY12 is kept at $2.04: the after-tax loss of $4.0 billion on businesses sold or to be sold, mostly ILFC, is above the year's $3.4 billion of income, but the year's listed one-off items net of the $1.9 billion valuation allowance release are $3.0 billion, under it; FY13 is kept at $6.08: its listed one-off items, the $3.2 billion valuation allowance release among them, add $2.4 billion net to $9.0 billion of income; FY14 is kept at $5.24: the after-tax gain on the ILFC sale ($1.5 billion) and the losses on debt repurchases ($1.5 billion) offset each other; FY15 is kept at $1.65: its listed one-off items are $1.2 billion after tax against $2.2 billion of income; the $3.6 billion pre-tax reserve charge of the fourth quarter is prior year development, which recurs and which the company leaves inside its own operating figure; FY19 is kept at $3.69: its listed one-off items are $0.3 billion after tax against $3.3 billion of income",
+   "cloud_note": "the FY2020 10-K names cloud services only for AIG's own 'business continuity plans (including, for example, use of cloud services)' and cloud computing in an accounting standard",
+   "theme_notes": {
+    "ECOMMERCE": "the FY2020 10-K does not mention e-commerce",
+    "STREAMING": "the FY2020 10-K does not mention streaming",
+    "ENERGY_TRANSITION": "the FY2020 10-K says 'climate change potentially poses serious financial implications for the insurance industry in areas such as underwriting, claims and investments', and not of stranded reserves",
+    "EV": "the FY2020 10-K does not mention electric vehicles",
+    "CRYPTO": "the FY2020 10-K does not mention cryptocurrencies"
+   },
+   "prev_fy_pretax_margin": -16.68,
+   "prev_fy_pretax_margin_note": "FY20 income (loss) from continuing operations before income taxes $(7,293)M / total revenues $43,736M (AIG FY2020 10-K)"
   }
  ],
  "prints": [
@@ -6791,6 +7859,1228 @@
     ]
    },
    "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2017-11-02 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q4 2017",
+   "fy": 2017,
+   "q": 4,
+   "published": "2018-02-20",
+   "source": "AG137",
+   "extra_sources": [
+    "AG138"
+   ],
+   "release": "2018-02-09",
+   "release_time": "release accepted 2018-02-08 16:33 ET, after the close: the next trading day; its 10-K, the first filing with the quarter's consolidated revenues, accepted 2018-02-16 16:45 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 12635.0,
+    "revenue_prior_m": 13010.0,
+    "revenue_prev_q_m": 11751.0,
+    "npe_m": 8673.0,
+    "npe_prior_m": 8958.0,
+    "nii_m": 3464.0,
+    "nii_prior_m": 3586.0,
+    "pretax_m": 875.0,
+    "pretax_prior_m": -3455.0,
+    "gi_npw_m": 5892.0,
+    "gi_npw_prior_m": 6512.0,
+    "gi_npe_m": 6409.0,
+    "gi_npe_prior_m": 7142.0,
+    "cr": 113.3,
+    "cr_prior": 182.5,
+    "bvps": 72.49,
+    "bvps_prior": 76.66
+   },
+   "sales_b": 12.635,
+   "sales_pct": -2.9,
+   "seq_pct": 7.5,
+   "npe_pct": -3.2,
+   "cr": 113.3,
+   "cr_bp": -6920.0,
+   "nii_pct": -3.4,
+   "bvps_pct": -5.4,
+   "pretax_margin": 6.93,
+   "pretax_margin_bp": 3348.2,
+   "npw_pct": -9.5,
+   "gi_npe_pct": -10.3,
+   "bvps_now": 72.49,
+   "eps_q": -7.33,
+   "eps_q_prior": -2.93,
+   "op_eps_q": 0.57,
+   "op_eps_q_prior": -2.72,
+   "diluted_shares_m": 908.115,
+   "next_print": "Q1 2018 earnings (May)",
+   "sales_note": "total revenues $12,635M vs $13,010M a year earlier (-2.9%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,673M (-3.2%), net investment income $3,464M (-3.4%); General Insurance net premiums written $5,892M (-9.5%), combined ratio 113.3 vs 182.5",
+   "eps_note": "quarter EPS from continuing operations $(7.33) vs $(2.93) (diluted); the company's adjusted after-tax figure $0.57 vs $(2.72); pre-tax income (loss) from continuing operations $875M vs $(3,455)M",
+   "shares_note": "908.1M average diluted shares in the quarter; book value per share $72.49 vs $76.66 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 5,892 | 6,512 | (10 | )%",
+     "Combined ratio | 113.3 | 182.5 | (69.2)",
+     "Book value per common share | 72.49 | 76.66",
+     "Adjusted after-tax income (loss) attributable to AIG per diluted share (a) | 0.57 | (2.72) | NM% | 2.34 | 0.36 | NM%"
+    ],
+    "statement": [
+     "Total revenues | 12,632 | 11,779 | 12,502 | 14,724 | 11,751 | 12,854 | 12,635 | 13,010",
+     "operations before income taxes* | 1,727 | (214) | 1,667 | 2,858 | (2,803) | 737 | 875 | (3,455)",
+     "operations | 1.18 | (0.12) | 1.18 | 1.69 | (1.91) | 0.42 | (7.33) | (2.93)",
+     "Diluted | 1,005,315,030 | 1,156,548,459 | 948,248,771 | 1,140,045,973 | 908,667,044 | 1,102,400,770 | 908,115,499 | 1,023,886,592",
+     "Premiums | 8,063 | 8,581 | 23,459 | 26,138",
+     "Policy fees | 728 | 646 | 2,177 | 2,029",
+     "Net investment income | 3,416 | 3,783 | 10,715 | 10,479"
+    ],
+    "segment": [
+     "Net premiums earned | 26,026 | 29,586 | 30,922 | (12) | (4)",
+     "Net premiums earned | 2,245 | 2,610 | (14) | 6,512 | 8,170 | (20)",
+     "Net premiums earned | 1,570 | 1,865 | (16) | 4,774 | 5,738 | (17)",
+     "Net premiums earned | 2,823 | 2,918 | (3) | 8,331 | 8,536 | (2)"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2018-02-08 prints no consolidated revenues, so the quarter counts from its 10-K; the combined ratio is that of the General Insurance segment from this report on, after the reorganization of the businesses; its earned premiums (a record, not shown) are the year less the nine months of three former lines"
+  },
+  {
+   "quarter": "Q1 2018",
+   "fy": 2018,
+   "q": 1,
+   "published": "2018-05-04",
+   "source": "AG139",
+   "extra_sources": [
+    "AG140"
+   ],
+   "release": "2018-05-03",
+   "release_time": "release accepted 2018-05-02 16:21 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2018-05-03 16:08 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 11712.0,
+    "revenue_prior_m": 12632.0,
+    "revenue_prev_q_m": 12635.0,
+    "npe_m": 8039.0,
+    "npe_prior_m": 8506.0,
+    "nii_m": 3261.0,
+    "nii_prior_m": 3686.0,
+    "pretax_m": 1227.0,
+    "pretax_prior_m": 1727.0,
+    "gi_npw_m": 6171.0,
+    "gi_npw_prior_m": 6297.0,
+    "gi_npe_m": 6683.0,
+    "gi_npe_prior_m": 6489.0,
+    "cr": 103.8,
+    "cr_prior": 99.8,
+    "bvps": 69.95,
+    "bvps_prior": 78.59
+   },
+   "sales_b": 11.712,
+   "sales_pct": -7.3,
+   "seq_pct": -7.3,
+   "npe_pct": -5.5,
+   "cr": 103.8,
+   "cr_bp": 400.0,
+   "nii_pct": -11.5,
+   "bvps_pct": -11.0,
+   "pretax_margin": 10.48,
+   "pretax_margin_bp": -319.5,
+   "npw_pct": -2.0,
+   "gi_npe_pct": 3.0,
+   "bvps_now": 69.95,
+   "eps_q": 1.01,
+   "eps_q_prior": 1.18,
+   "op_eps_q": 1.04,
+   "op_eps_q_prior": 1.36,
+   "diluted_shares_m": 925.267,
+   "next_print": "Q2 2018 earnings (August)",
+   "sales_note": "total revenues $11,712M vs $12,632M a year earlier (-7.3%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,039M (-5.5%), net investment income $3,261M (-11.5%); General Insurance net premiums written $6,171M (-2.0%), combined ratio 103.8 vs 99.8",
+   "eps_note": "quarter EPS from continuing operations $1.01 vs $1.18 (diluted); the company's adjusted after-tax figure $1.04 vs $1.36; pre-tax income (loss) from continuing operations $1,227M vs $1,727M",
+   "shares_note": "925.3M average diluted shares in the quarter; book value per share $69.95 vs $78.59 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 6,171 | 6,297 | (2 | )%",
+     "Combined ratio | 103.8 | 99.8 | 4.0",
+     "Book value per common share | 69.95 | 78.59",
+     "Adjusted after-tax income attributable to AIG per diluted share | 1.04 | 1.36 | (23.5 | )%"
+    ],
+    "statement": [
+     "Premiums | 7,275 | 7,782",
+     "Policy fees | 764 | 724",
+     "Net investment income | 3,261 | 3,686",
+     "Total revenues | 11,712 | 12,632",
+     "Income from continuing operations before income tax expense | 1,227 | 1,727",
+     "Income from continuing operations | 1.01 | 1.18",
+     "Diluted | 925,266,577 | 1,005,315,030"
+    ],
+    "segment": [
+     "Net premiums earned | 6,683 | 6,489 | 3"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2018-05-02 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q2 2018",
+   "fy": 2018,
+   "q": 2,
+   "published": "2018-08-03",
+   "source": "AG142",
+   "extra_sources": [
+    "AG143"
+   ],
+   "release": "2018-08-03",
+   "release_time": "release accepted 2018-08-02 16:21 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2018-08-03 15:07 ET, during market hours",
+   "raw": {
+    "revenue_m": 11631.0,
+    "revenue_prior_m": 12502.0,
+    "revenue_prev_q_m": 11712.0,
+    "npe_m": 7970.0,
+    "npe_prior_m": 8339.0,
+    "nii_m": 3065.0,
+    "nii_prior_m": 3613.0,
+    "pretax_m": 1252.0,
+    "pretax_prior_m": 1667.0,
+    "gi_npw_m": 6977.0,
+    "gi_npw_prior_m": 6672.0,
+    "gi_npe_m": 6570.0,
+    "gi_npe_prior_m": 6524.0,
+    "cr": 101.3,
+    "cr_prior": 97.7,
+    "bvps": 68.65,
+    "bvps_prior": 81.62
+   },
+   "sales_b": 11.631,
+   "sales_pct": -7.0,
+   "seq_pct": -0.7,
+   "npe_pct": -4.4,
+   "cr": 101.3,
+   "cr_bp": 360.0,
+   "nii_pct": -15.2,
+   "bvps_pct": -15.9,
+   "pretax_margin": 10.76,
+   "pretax_margin_bp": -257.0,
+   "npw_pct": 4.6,
+   "gi_npe_pct": 0.7,
+   "bvps_now": 68.65,
+   "eps_q": 1.02,
+   "eps_q_prior": 1.18,
+   "op_eps_q": 1.05,
+   "op_eps_q_prior": 1.53,
+   "diluted_shares_m": 916.572,
+   "next_print": "Q3 2018 earnings (early November)",
+   "sales_note": "total revenues $11,631M vs $12,502M a year earlier (-7.0%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $7,970M (-4.4%), net investment income $3,065M (-15.2%); General Insurance net premiums written $6,977M (+4.6%), combined ratio 101.3 vs 97.7",
+   "eps_note": "quarter EPS from continuing operations $1.02 vs $1.18 (diluted); the company's adjusted after-tax figure $1.05 vs $1.53; pre-tax income (loss) from continuing operations $1,252M vs $1,667M",
+   "shares_note": "916.6M average diluted shares in the quarter; book value per share $68.65 vs $81.62 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 6,977 | 6,672 | 5",
+     "Combined ratio | 101.3 | 97.7 | 3.6",
+     "Book value per common share | 68.65 | 81.62",
+     "Adjusted after-tax income attributable to AIG per diluted share | 1.05 | 1.53 | (31.4 | )% | 2.09 | 2.88 | (27.4 | )%"
+    ],
+    "statement": [
+     "Premiums | 7,207 | 7,614 | 14,482 | 15,396",
+     "Policy fees | 763 | 725 | 1,527 | 1,449",
+     "Net investment income | 3,065 | 3,613 | 6,326 | 7,299",
+     "Total revenues | 11,631 | 12,502 | 23,343 | 25,134",
+     "income tax expense | 1,252 | 1,667 | 2,479 | 3,394",
+     "Income from continuing operations | 1.02 | 1.18 | 2.04 | 2.36",
+     "Diluted | 916,572,481 | 948,248,771 | 920,902,720 | 976,627,652"
+    ],
+    "segment": [
+     "Net premiums earned | 6,570 | 6,524 | 1 | 13,253 | 13,013 | 2"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2018-08-02 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q3 2018",
+   "fy": 2018,
+   "q": 3,
+   "published": "2018-11-02",
+   "source": "AG144",
+   "extra_sources": [
+    "AG145"
+   ],
+   "release": "2018-11-01",
+   "release_time": "release accepted 2018-10-31 16:21 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2018-11-02 12:06 ET, during market hours",
+   "raw": {
+    "revenue_m": 11486.0,
+    "revenue_prior_m": 11751.0,
+    "revenue_prev_q_m": 11631.0,
+    "npe_m": 8198.0,
+    "npe_prior_m": 8791.0,
+    "nii_m": 3396.0,
+    "nii_prior_m": 3416.0,
+    "pretax_m": -1527.0,
+    "pretax_prior_m": -2803.0,
+    "gi_npw_m": 6835.0,
+    "gi_npw_prior_m": 6577.0,
+    "gi_npe_m": 7081.0,
+    "gi_npe_prior_m": 6638.0,
+    "cr": 124.4,
+    "cr_prior": 157.1,
+    "bvps": 66.23,
+    "bvps_prior": 80.62
+   },
+   "sales_b": 11.486,
+   "sales_pct": -2.3,
+   "seq_pct": -1.2,
+   "npe_pct": -6.7,
+   "cr": 124.4,
+   "cr_bp": -3270.0,
+   "nii_pct": -0.6,
+   "bvps_pct": -17.8,
+   "pretax_margin": -13.29,
+   "pretax_margin_bp": 1055.9,
+   "npw_pct": 3.9,
+   "gi_npe_pct": 6.7,
+   "bvps_now": 66.23,
+   "eps_q": -1.37,
+   "eps_q_prior": -1.91,
+   "op_eps_q": -0.34,
+   "op_eps_q_prior": -1.22,
+   "diluted_shares_m": 895.237,
+   "next_print": "Q4 2018 earnings (February)",
+   "sales_note": "total revenues $11,486M vs $11,751M a year earlier (-2.3%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,198M (-6.7%), net investment income $3,396M (-0.6%); General Insurance net premiums written $6,835M (+3.9%), combined ratio 124.4 vs 157.1",
+   "eps_note": "quarter EPS from continuing operations $(1.37) vs $(1.91) (diluted); the company's adjusted after-tax figure $(0.34) vs $(1.22); pre-tax income (loss) from continuing operations $(1,527)M vs $(2,803)M",
+   "shares_note": "895.2M average diluted shares in the quarter; book value per share $66.23 vs $80.62 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 6,835 | 6,577 | 4",
+     "Combined ratio | 124.4 | 157.1 | (32.7)",
+     "Book value per common share | 66.23 | 80.62",
+     "Adjusted after-tax income (loss) attributable to AIG per diluted share | (0.34) | (1.22) | 72.1% | 1.77 | 1.77 | -%"
+    ],
+    "statement": [
+     "Premiums | 7,668 | 8,063 | 22,150 | 23,459",
+     "Policy fees | 530 | 728 | 2,057 | 2,177",
+     "Net investment income | 3,396 | 3,416 | 9,722 | 10,715",
+     "Total revenues | 11,486 | 11,751 | 34,829 | 36,885",
+     "income tax expense (benefit) | (1,527) | (2,803) | 952 | 591",
+     "Income (loss) from continuing operations | (1.37) | (1.91) | 0.71 | 0.59",
+     "Diluted | 895,237,359 | 908,667,044 | 916,818,269 | 961,295,946"
+    ],
+    "segment": [
+     "Net premiums earned | 7,081 | 6,638 | 7 | 20,334 | 19,651 | 3"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2018-10-31 prints no consolidated revenues, so the quarter counts from its 10-Q; Validus is in the figures from its purchase on July 18, 2018"
+  },
+  {
+   "quarter": "Q4 2018",
+   "fy": 2018,
+   "q": 4,
+   "published": "2019-02-15",
+   "source": "AG148",
+   "extra_sources": [
+    "AG149"
+   ],
+   "release": "2019-02-14",
+   "release_time": "release accepted 2019-02-13 16:53 ET, after the close: the next trading day; its 10-K, the first filing with the quarter's consolidated revenues, accepted 2019-02-15 13:22 ET, during market hours",
+   "raw": {
+    "revenue_m": 12560.0,
+    "revenue_prior_m": 12635.0,
+    "revenue_prev_q_m": 11486.0,
+    "npe_m": 9198.0,
+    "npe_prior_m": 8673.0,
+    "nii_m": 2754.0,
+    "nii_prior_m": 3464.0,
+    "pretax_m": -695.0,
+    "pretax_prior_m": 875.0,
+    "gi_npw_m": 6424.0,
+    "gi_npw_prior_m": 5892.0,
+    "gi_npe_m": 7171.0,
+    "gi_npe_prior_m": 6375.0,
+    "cr": 115.0,
+    "cr_prior": 113.3,
+    "bvps": 65.04,
+    "bvps_prior": 72.49
+   },
+   "sales_b": 12.56,
+   "sales_pct": -0.6,
+   "seq_pct": 9.4,
+   "npe_pct": 6.1,
+   "cr": 115.0,
+   "cr_bp": 170.0,
+   "nii_pct": -20.5,
+   "bvps_pct": -10.3,
+   "pretax_margin": -5.53,
+   "pretax_margin_bp": -1245.9,
+   "npw_pct": 9.0,
+   "gi_npe_pct": 12.5,
+   "bvps_now": 65.04,
+   "eps_q": -0.7,
+   "eps_q_prior": -7.33,
+   "op_eps_q": -0.63,
+   "op_eps_q_prior": 0.57,
+   "diluted_shares_m": 887.509,
+   "next_print": "Q1 2019 earnings (May)",
+   "sales_note": "total revenues $12,560M vs $12,635M a year earlier (-0.6%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $9,198M (+6.1%), net investment income $2,754M (-20.5%); General Insurance net premiums written $6,424M (+9.0%), combined ratio 115.0 vs 113.3",
+   "eps_note": "quarter EPS from continuing operations $(0.70) vs $(7.33) (diluted); the company's adjusted after-tax figure $(0.63) vs $0.57; pre-tax income (loss) from continuing operations $(695)M vs $875M",
+   "shares_note": "887.5M average diluted shares in the quarter; book value per share $65.04 vs $72.49 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 6,424 | 5,892 | 9",
+     "Combined ratio | 115.0 | 113.3 | 1.7",
+     "Book value per common share | 65.04 | 72.49",
+     "Adjusted after-tax income (loss) attributable to AIG per diluted share | (0.63) | 0.57 | NM% | 1.17 | 2.34 | (50.0 | )%"
+    ],
+    "statement": [
+     "Total revenues | 11,712 | 12,632 | 11,631 | 12,502 | 11,486 | 11,751 | 12,560 | 12,635",
+     "operations before income taxes* | 1,227 | 1,727 | 1,252 | 1,667 | (1,527) | (2,803) | (695) | 875",
+     "operations | 1.01 | 1.18 | 1.02 | 1.18 | (1.37) | (1.91) | (0.70) | (7.33)",
+     "Diluted | 925,266,577 | 1,005,315,030 | 916,572,481 | 948,248,771 | 895,237,359 | 908,667,044 | 887,508,718 | 908,115,499",
+     "Premiums | 7,668 | 8,063 | 22,150 | 23,459",
+     "Policy fees | 530 | 728 | 2,057 | 2,177",
+     "Net investment income | 3,396 | 3,416 | 9,722 | 10,715"
+    ],
+    "segment": [
+     "Net premiums earned | 27,505 | 26,026 | 29,586 | 6 | (12)",
+     "Net premiums earned | 7,081 | 6,638 | 7 | 20,334 | 19,651 | 3"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2019-02-13 prints no consolidated revenues, so the quarter counts from its 10-K"
+  },
+  {
+   "quarter": "Q1 2019",
+   "fy": 2019,
+   "q": 1,
+   "published": "2019-05-07",
+   "source": "AG151",
+   "extra_sources": [
+    "AG152"
+   ],
+   "release": "2019-05-07",
+   "release_time": "release accepted 2019-05-06 16:24 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2019-05-07 14:29 ET, during market hours",
+   "raw": {
+    "revenue_m": 12456.0,
+    "revenue_prior_m": 11712.0,
+    "revenue_prev_q_m": 12560.0,
+    "npe_m": 8805.0,
+    "npe_prior_m": 8039.0,
+    "nii_m": 3879.0,
+    "nii_prior_m": 3261.0,
+    "pretax_m": 1154.0,
+    "pretax_prior_m": 1227.0,
+    "gi_npw_m": 6033.0,
+    "gi_npw_prior_m": 6171.0,
+    "gi_npe_m": 6713.0,
+    "gi_npe_prior_m": 6683.0,
+    "cr": 97.4,
+    "cr_prior": 103.8,
+    "bvps": 69.33,
+    "bvps_prior": 69.95
+   },
+   "sales_b": 12.456,
+   "sales_pct": 6.4,
+   "seq_pct": -0.8,
+   "npe_pct": 9.5,
+   "cr": 97.4,
+   "cr_bp": -640.0,
+   "nii_pct": 19.0,
+   "bvps_pct": -0.9,
+   "pretax_margin": 9.26,
+   "pretax_margin_bp": -121.2,
+   "npw_pct": -2.2,
+   "gi_npe_pct": 0.4,
+   "bvps_now": 69.33,
+   "eps_q": 0.75,
+   "eps_q_prior": 1.01,
+   "op_eps_q": 1.58,
+   "op_eps_q_prior": 1.04,
+   "diluted_shares_m": 877.512,
+   "next_print": "Q2 2019 earnings (August)",
+   "sales_note": "total revenues $12,456M vs $11,712M a year earlier (+6.4%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,805M (+9.5%), net investment income $3,879M (+19.0%); General Insurance net premiums written $6,033M (-2.2%), combined ratio 97.4 vs 103.8",
+   "eps_note": "quarter EPS from continuing operations $0.75 vs $1.01 (diluted); the company's adjusted after-tax figure $1.58 vs $1.04; pre-tax income (loss) from continuing operations $1,154M vs $1,227M",
+   "shares_note": "877.5M average diluted shares in the quarter; book value per share $69.33 vs $69.95 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 6,033 | 6,171 | (2)",
+     "Combined ratio | 97.4 | 103.8 | (6.4)",
+     "Book value per common share | 69.33 | 69.95",
+     "Adjusted after-tax income attributable to AIG per diluted share | 1.58 | 1.04 | 51.9%"
+    ],
+    "statement": [
+     "Premiums | 8,070 | 7,275",
+     "Policy fees | 735 | 764",
+     "Net investment income | 3,879 | 3,261",
+     "Total revenues | 12,456 | 11,712",
+     "Income from continuing operations before income tax expense | 1,154 | 1,227",
+     "Income from continuing operations | 0.75 | 1.01",
+     "Diluted | 877,512,244 | 925,266,577"
+    ],
+    "segment": [
+     "Net premiums earned | 6,713 | 6,683 | -"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2019-05-06 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q2 2019",
+   "fy": 2019,
+   "q": 2,
+   "published": "2019-08-08",
+   "source": "AG153",
+   "extra_sources": [
+    "AG154"
+   ],
+   "release": "2019-08-08",
+   "release_time": "release accepted 2019-08-07 17:26 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2019-08-08 15:24 ET, during market hours",
+   "raw": {
+    "revenue_m": 12561.0,
+    "revenue_prior_m": 11631.0,
+    "revenue_prev_q_m": 12456.0,
+    "npe_m": 8199.0,
+    "npe_prior_m": 7970.0,
+    "nii_m": 3745.0,
+    "nii_prior_m": 3065.0,
+    "pretax_m": 1837.0,
+    "pretax_prior_m": 1252.0,
+    "gi_npw_m": 6581.0,
+    "gi_npw_prior_m": 6977.0,
+    "gi_npe_m": 6694.0,
+    "gi_npe_prior_m": 6570.0,
+    "cr": 97.8,
+    "cr_prior": 101.3,
+    "bvps": 73.63,
+    "bvps_prior": 68.65
+   },
+   "sales_b": 12.561,
+   "sales_pct": 8.0,
+   "seq_pct": 0.8,
+   "npe_pct": 2.9,
+   "cr": 97.8,
+   "cr_bp": -350.0,
+   "nii_pct": 22.2,
+   "bvps_pct": 7.3,
+   "pretax_margin": 14.62,
+   "pretax_margin_bp": 386.0,
+   "npw_pct": -5.7,
+   "gi_npe_pct": 1.9,
+   "bvps_now": 73.63,
+   "eps_q": 1.24,
+   "eps_q_prior": 1.02,
+   "op_eps_q": 1.43,
+   "op_eps_q_prior": 1.05,
+   "diluted_shares_m": 888.325,
+   "next_print": "Q3 2019 earnings (early November)",
+   "sales_note": "total revenues $12,561M vs $11,631M a year earlier (+8.0%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,199M (+2.9%), net investment income $3,745M (+22.2%); General Insurance net premiums written $6,581M (-5.7%), combined ratio 97.8 vs 101.3",
+   "eps_note": "quarter EPS from continuing operations $1.24 vs $1.02 (diluted); the company's adjusted after-tax figure $1.43 vs $1.05; pre-tax income (loss) from continuing operations $1,837M vs $1,252M",
+   "shares_note": "888.3M average diluted shares in the quarter; book value per share $73.63 vs $68.65 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 6,581 | 6,977 | (6)",
+     "Combined ratio | 97.8 | 101.3 | (3.5)",
+     "Book value per common share | 73.63 | 68.65",
+     "Adjusted after-tax income attributable to AIG common shareholders per diluted share | 1.43 | 1.05 | 36.2% | 3.01 | 2.09 | 44.0%"
+    ],
+    "statement": [
+     "Premiums | 7,430 | 7,207 | 15,500 | 14,482",
+     "Policy fees | 769 | 763 | 1,504 | 1,527",
+     "Net investment income | 3,745 | 3,065 | 7,624 | 6,326",
+     "Total revenues | 12,561 | 11,631 | 25,017 | 23,343",
+     "Income from continuing operations before income tax expense | 1,837 | 1,252 | 2,991 | 2,479",
+     "Income from continuing operations | 1.24 | 1.02 | 1.99 | 2.04",
+     "Diluted | 888,325,042 | 916,572,481 | 882,921,247 | 920,902,720"
+    ],
+    "segment": [
+     "Net premiums earned | 6,694 | 6,570 | 2 | 13,407 | 13,253 | 1"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2019-08-07 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q3 2019",
+   "fy": 2019,
+   "q": 3,
+   "published": "2019-11-01",
+   "source": "AG155",
+   "extra_sources": [
+    "AG156"
+   ],
+   "release": "2019-11-01",
+   "release_time": "release accepted 2019-11-01 06:47 ET, before the open; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2019-11-01 10:14 ET, during market hours",
+   "raw": {
+    "revenue_m": 12914.0,
+    "revenue_prior_m": 11486.0,
+    "revenue_prev_q_m": 12561.0,
+    "npe_m": 8350.0,
+    "npe_prior_m": 8198.0,
+    "nii_m": 3408.0,
+    "nii_prior_m": 3396.0,
+    "pretax_m": 1260.0,
+    "pretax_prior_m": -1527.0,
+    "gi_npw_m": 6648.0,
+    "gi_npw_prior_m": 6835.0,
+    "gi_npe_m": 6659.0,
+    "gi_npe_prior_m": 7081.0,
+    "cr": 103.7,
+    "cr_prior": 124.4,
+    "bvps": 74.85,
+    "bvps_prior": 66.23
+   },
+   "sales_b": 12.914,
+   "sales_pct": 12.4,
+   "seq_pct": 2.8,
+   "npe_pct": 1.9,
+   "cr": 103.7,
+   "cr_bp": -2070.0,
+   "nii_pct": 0.4,
+   "bvps_pct": 13.0,
+   "pretax_margin": 9.76,
+   "pretax_margin_bp": 2305.1,
+   "npw_pct": -2.7,
+   "gi_npe_pct": -6.0,
+   "bvps_now": 74.85,
+   "eps_q": 0.72,
+   "eps_q_prior": -1.37,
+   "op_eps_q": 0.56,
+   "op_eps_q_prior": -0.34,
+   "diluted_shares_m": 895.814,
+   "next_print": "Q4 2019 earnings (February)",
+   "sales_note": "total revenues $12,914M vs $11,486M a year earlier (+12.4%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,350M (+1.9%), net investment income $3,408M (+0.4%); General Insurance net premiums written $6,648M (-2.7%), combined ratio 103.7 vs 124.4",
+   "eps_note": "quarter EPS from continuing operations $0.72 vs $(1.37) (diluted); the company's adjusted after-tax figure $0.56 vs $(0.34); pre-tax income (loss) from continuing operations $1,260M vs $(1,527)M",
+   "shares_note": "895.8M average diluted shares in the quarter; book value per share $74.85 vs $66.23 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 6,648 | 6,835 | (3)",
+     "Combined ratio | 103.7 | 124.4 | (20.7)",
+     "Book value per common share | 74.85 | 66.23",
+     "Adjusted after-tax income (loss) attributable to AIG common shareholders per diluted share | 0.56 | (0.34) | NM% | 3.57 | 1.77 | 101.7%"
+    ],
+    "statement": [
+     "Premiums | 7,617 | 7,668 | 23,117 | 22,150",
+     "Policy fees | 733 | 530 | 2,237 | 2,057",
+     "Net investment income | 3,408 | 3,396 | 11,032 | 9,722",
+     "Total revenues | 12,914 | 11,486 | 37,931 | 34,829",
+     "Income (loss) from continuing operations before income tax expense (benefit) | 1,260 | (1,527) | 4,251 | 952",
+     "Income (loss) from continuing operations | 0.72 | (1.37) | 2.71 | 0.71",
+     "Diluted | 895,814,410 | 895,237,359 | 887,221,116 | 916,818,269"
+    ],
+    "segment": [
+     "Net premiums earned | 6,659 | 7,081 | (6) | 20,066 | 20,334 | (1)"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2019-11-01 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q4 2019",
+   "fy": 2019,
+   "q": 4,
+   "published": "2020-02-24",
+   "source": "AG158",
+   "extra_sources": [
+    "AG159"
+   ],
+   "release": "2020-02-13",
+   "release_time": "release accepted 2020-02-13 06:50 ET, before the open; its 10-K, the first filing with the quarter's consolidated revenues, accepted 2020-02-21 16:26 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 11815.0,
+    "revenue_prior_m": 12560.0,
+    "revenue_prev_q_m": 12914.0,
+    "npe_m": 8222.0,
+    "npe_prior_m": 9198.0,
+    "nii_m": 3587.0,
+    "nii_prior_m": 2754.0,
+    "pretax_m": 1036.0,
+    "pretax_prior_m": -695.0,
+    "gi_npw_m": 5830.0,
+    "gi_npw_prior_m": 6424.0,
+    "gi_npe_m": 6372.0,
+    "gi_npe_prior_m": 7171.0,
+    "cr": 99.8,
+    "cr_prior": 115.0,
+    "bvps": 74.93,
+    "bvps_prior": 65.04
+   },
+   "sales_b": 11.815,
+   "sales_pct": -5.9,
+   "seq_pct": -8.5,
+   "npe_pct": -10.6,
+   "cr": 99.8,
+   "cr_bp": -1520.0,
+   "nii_pct": 30.2,
+   "bvps_pct": 15.2,
+   "pretax_margin": 8.77,
+   "pretax_margin_bp": 1430.2,
+   "npw_pct": -9.2,
+   "gi_npe_pct": -11.1,
+   "bvps_now": 74.93,
+   "eps_q": 0.97,
+   "eps_q_prior": -0.7,
+   "op_eps_q": 1.03,
+   "op_eps_q_prior": -0.63,
+   "diluted_shares_m": 896.381,
+   "next_print": "Q1 2020 earnings (May)",
+   "sales_note": "total revenues $11,815M vs $12,560M a year earlier (-5.9%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,222M (-10.6%), net investment income $3,587M (+30.2%); General Insurance net premiums written $5,830M (-9.2%), combined ratio 99.8 vs 115.0",
+   "eps_note": "quarter EPS from continuing operations $0.97 vs $(0.70) (diluted); the company's adjusted after-tax figure $1.03 vs $(0.63); pre-tax income (loss) from continuing operations $1,036M vs $(695)M",
+   "shares_note": "896.4M average diluted shares in the quarter; book value per share $74.93 vs $65.04 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 5,830 | 6,424 | (9)",
+     "Combined ratio | 99.8 | 115.0 | (15.2)",
+     "Book value per common share | 74.93 | 65.04 | 74.93 | 65.04",
+     "Adjusted after-tax income (loss) attributable to AIG common shareholders per diluted share | 1.03 | (0.63) | NM% | 4.59 | 1.17 | 292.3%"
+    ],
+    "statement": [
+     "Total revenues | 12,456 | 11,712 | 12,561 | 11,631 | 12,914 | 11,486 | 11,815 | 12,560",
+     "operations before income taxes* | 1,154 | 1,227 | 1,837 | 1,252 | 1,260 | (1,527) | 1,036 | (695)",
+     "operations | 0.75 | 1.01 | 1.24 | 1.02 | 0.72 | (1.37) | 0.97 | (0.70)",
+     "Diluted | 877,512,244 | 925,266,577 | 888,325,042 | 916,572,481 | 895,814,410 | 895,237,359 | 896,380,725 | 887,508,718",
+     "Premiums | 7,617 | 7,668 | 23,117 | 22,150",
+     "Policy fees | 733 | 530 | 2,237 | 2,057",
+     "Net investment income | 3,408 | 3,396 | 11,032 | 9,722"
+    ],
+    "segment": [
+     "Net premiums earned | 26,438 | 27,505 | 26,026 | (4) | 6",
+     "Net premiums earned | 6,659 | 7,081 | (6) | 20,066 | 20,334 | (1)"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2020-02-13 prints no consolidated revenues, so the quarter counts from its 10-K"
+  },
+  {
+   "quarter": "Q1 2020",
+   "fy": 2020,
+   "q": 1,
+   "published": "2020-05-05",
+   "source": "AG161",
+   "extra_sources": [
+    "AG162"
+   ],
+   "release": "2020-05-05",
+   "release_time": "release accepted 2020-05-04 16:26 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2020-05-05 10:16 ET, during market hours",
+   "raw": {
+    "revenue_m": 14443.0,
+    "revenue_prior_m": 12456.0,
+    "revenue_prev_q_m": 11815.0,
+    "npe_m": 8198.0,
+    "npe_prior_m": 8805.0,
+    "nii_m": 2508.0,
+    "nii_prior_m": 3879.0,
+    "pretax_m": 2558.0,
+    "pretax_prior_m": 1154.0,
+    "gi_npw_m": 5921.0,
+    "gi_npw_prior_m": 6033.0,
+    "gi_npe_m": 6079.0,
+    "gi_npe_prior_m": 6713.0,
+    "cr": 101.5,
+    "cr_prior": 97.4,
+    "bvps": 69.3,
+    "bvps_prior": 69.33
+   },
+   "sales_b": 14.443,
+   "sales_pct": 16.0,
+   "seq_pct": 22.2,
+   "npe_pct": -6.9,
+   "cr": 101.5,
+   "cr_bp": 410.0,
+   "nii_pct": -35.3,
+   "bvps_pct": -0.0,
+   "pretax_margin": 17.71,
+   "pretax_margin_bp": 844.6,
+   "npw_pct": -1.9,
+   "gi_npe_pct": -9.4,
+   "bvps_now": 69.3,
+   "eps_q": 1.98,
+   "eps_q_prior": 0.75,
+   "op_eps_q": 0.11,
+   "op_eps_q_prior": 1.58,
+   "diluted_shares_m": 878.866,
+   "next_print": "Q2 2020 earnings (August)",
+   "sales_note": "total revenues $14,443M vs $12,456M a year earlier (+16.0%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,198M (-6.9%), net investment income $2,508M (-35.3%); General Insurance net premiums written $5,921M (-1.9%), combined ratio 101.5 vs 97.4",
+   "eps_note": "quarter EPS from continuing operations $1.98 vs $0.75 (diluted); the company's adjusted after-tax figure $0.11 vs $1.58; pre-tax income (loss) from continuing operations $2,558M vs $1,154M",
+   "shares_note": "878.9M average diluted shares in the quarter; book value per share $69.30 vs $69.33 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 5,921 | 6,033 | (2)",
+     "Combined ratio | 101.5 | 97.4 | 4.1",
+     "Book value per common share | 69.30 | 69.33",
+     "Adjusted after-tax income attributable to AIG common shareholders per diluted share | 0.11 | 1.58 | (93.0 | )%"
+    ],
+    "statement": [
+     "Premiums | 7,443 | 8,070",
+     "Policy fees | 755 | 735",
+     "Net investment income | 2,508 | 3,879",
+     "Total revenues | 14,443 | 12,456",
+     "Income from continuing operations before income tax expense | 2,558 | 1,154",
+     "Income from continuing operations | 1.98 | 0.75",
+     "Diluted | 878,866,213 | 877,512,244"
+    ],
+    "segment": [
+     "Net premiums earned | 6,079 | 6,713 | (9)"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2020-05-04 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q2 2020",
+   "fy": 2020,
+   "q": 2,
+   "published": "2020-08-04",
+   "source": "AG164",
+   "extra_sources": [
+    "AG165"
+   ],
+   "release": "2020-08-04",
+   "release_time": "release accepted 2020-08-03 17:01 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2020-08-04 14:07 ET, during market hours",
+   "raw": {
+    "revenue_m": 9396.0,
+    "revenue_prior_m": 12561.0,
+    "revenue_prev_q_m": 14443.0,
+    "npe_m": 8156.0,
+    "npe_prior_m": 8199.0,
+    "nii_m": 3366.0,
+    "nii_prior_m": 3745.0,
+    "pretax_m": -9661.0,
+    "pretax_prior_m": 1837.0,
+    "gi_npw_m": 5549.0,
+    "gi_npw_prior_m": 6581.0,
+    "gi_npe_m": 5737.0,
+    "gi_npe_prior_m": 6694.0,
+    "cr": 106.0,
+    "cr_prior": 97.8,
+    "bvps": 71.68,
+    "bvps_prior": 73.63
+   },
+   "sales_b": 9.396,
+   "sales_pct": -25.2,
+   "seq_pct": -34.9,
+   "npe_pct": -0.5,
+   "cr": 106.0,
+   "cr_bp": 820.0,
+   "nii_pct": -10.1,
+   "bvps_pct": -2.6,
+   "pretax_margin": -102.82,
+   "pretax_margin_bp": -11744.5,
+   "npw_pct": -15.7,
+   "gi_npe_pct": -14.3,
+   "bvps_now": 71.68,
+   "eps_q": -9.15,
+   "eps_q_prior": 1.24,
+   "op_eps_q": 0.66,
+   "op_eps_q_prior": 1.43,
+   "diluted_shares_m": 866.968,
+   "next_print": "Q3 2020 earnings (early November)",
+   "sales_note": "total revenues $9,396M vs $12,561M a year earlier (-25.2%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,156M (-0.5%), net investment income $3,366M (-10.1%); General Insurance net premiums written $5,549M (-15.7%), combined ratio 106.0 vs 97.8",
+   "eps_note": "quarter EPS from continuing operations $(9.15) vs $1.24 (diluted); the company's adjusted after-tax figure $0.66 vs $1.43; pre-tax income (loss) from continuing operations $(9,661)M vs $1,837M",
+   "shares_note": "867.0M average diluted shares in the quarter; book value per share $71.68 vs $73.63 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 5,549 | 6,581 | (16)",
+     "Combined ratio | 106.0 | 97.8 | 8.2",
+     "Book value per common share | 71.68 | 73.63",
+     "Adjusted after-tax income attributable to AIG common shareholders per diluted share (a) | 0.66 | 1.43 | (53.8 | )% | 0.77 | 3.01 | (74.4 | )%"
+    ],
+    "statement": [
+     "Premiums | 7,407 | 7,430 | 14,850 | 15,500",
+     "Policy fees | 749 | 769 | 1,504 | 1,504",
+     "Total net investment income | 3,366 | 3,745 | 5,874 | 7,624",
+     "Total revenues | 9,396 | 12,561 | 23,839 | 25,017",
+     "Income (loss) from continuing operations before income tax expense (benefit) | (9,661) | 1,837 | (7,103) | 2,991",
+     "Income (loss) from continuing operations | (9.15) | 1.24 | (7.11) | 1.99",
+     "Diluted | 866,968,305 | 888,325,042 | 870,590,968 | 882,921,247"
+    ],
+    "segment": [
+     "Net premiums earned | 5,737 | 6,694 | (14) | 11,816 | 13,407 | (12)"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2020-08-03 prints no consolidated revenues, so the quarter counts from its 10-Q; Fortitude leaves the figures with its sale on June 2, 2020; net investment income includes the income on the assets AIG holds for it"
+  },
+  {
+   "quarter": "Q3 2020",
+   "fy": 2020,
+   "q": 3,
+   "published": "2020-11-06",
+   "source": "AG167",
+   "extra_sources": [
+    "AG168"
+   ],
+   "release": "2020-11-06",
+   "release_time": "release accepted 2020-11-05 16:31 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2020-11-06 11:29 ET, during market hours",
+   "raw": {
+    "revenue_m": 10221.0,
+    "revenue_prior_m": 12914.0,
+    "revenue_prev_q_m": 9396.0,
+    "npe_m": 7325.0,
+    "npe_prior_m": 8350.0,
+    "nii_m": 3800.0,
+    "nii_prior_m": 3408.0,
+    "pretax_m": 368.0,
+    "pretax_prior_m": 1260.0,
+    "gi_npw_m": 5924.0,
+    "gi_npw_prior_m": 6648.0,
+    "gi_npe_m": 5853.0,
+    "gi_npe_prior_m": 6659.0,
+    "cr": 107.2,
+    "cr_prior": 103.7,
+    "bvps": 73.86,
+    "bvps_prior": 74.85
+   },
+   "sales_b": 10.221,
+   "sales_pct": -20.9,
+   "seq_pct": 8.8,
+   "npe_pct": -12.3,
+   "cr": 107.2,
+   "cr_bp": 350.0,
+   "nii_pct": 11.5,
+   "bvps_pct": -1.3,
+   "pretax_margin": 3.6,
+   "pretax_margin_bp": -615.6,
+   "npw_pct": -10.9,
+   "gi_npe_pct": -12.1,
+   "bvps_now": 73.86,
+   "eps_q": 0.31,
+   "eps_q_prior": 0.72,
+   "op_eps_q": 0.81,
+   "op_eps_q_prior": 0.56,
+   "diluted_shares_m": 873.131,
+   "next_print": "Q4 2020 earnings (February)",
+   "sales_note": "total revenues $10,221M vs $12,914M a year earlier (-20.9%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $7,325M (-12.3%), net investment income $3,800M (+11.5%); General Insurance net premiums written $5,924M (-10.9%), combined ratio 107.2 vs 103.7",
+   "eps_note": "quarter EPS from continuing operations $0.31 vs $0.72 (diluted); the company's adjusted after-tax figure $0.81 vs $0.56; pre-tax income (loss) from continuing operations $368M vs $1,260M",
+   "shares_note": "873.1M average diluted shares in the quarter; book value per share $73.86 vs $74.85 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 5,924 | 6,648 | (11)",
+     "Combined ratio | 107.2 | 103.7 | 3.5",
+     "Book value per common share | 73.86 | 74.85",
+     "Adjusted after-tax income attributable to AIG common shareholders per diluted share (a) | 0.81 | 0.56 | 44.6% | 1.58 | 3.57 | (55.7 | )%"
+    ],
+    "statement": [
+     "Premiums | 6,677 | 7,617 | 21,527 | 23,117",
+     "Policy fees | 648 | 733 | 2,152 | 2,237",
+     "Total net investment income | 3,800 | 3,408 | 9,674 | 11,032",
+     "Total revenues | 10,221 | 12,914 | 34,060 | 37,931",
+     "Income (loss) from continuing operations before income tax expense (benefit) | 368 | 1,260 | (6,735) | 4,251",
+     "Income (loss) from continuing operations | 0.31 | 0.72 | (6.80) | 2.71",
+     "Diluted | 873,130,950 | 895,814,410 | 869,627,926 | 887,221,116"
+    ],
+    "segment": [
+     "Net premiums earned | 5,853 | 6,659 | (12) | 17,669 | 20,066 | (12)"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2020-11-05 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q4 2020",
+   "fy": 2020,
+   "q": 4,
+   "published": "2021-02-22",
+   "source": "AG169",
+   "extra_sources": [
+    "AG170"
+   ],
+   "release": "2021-02-17",
+   "release_time": "release accepted 2021-02-16 16:27 ET, after the close: the next trading day; its 10-K, the first filing with the quarter's consolidated revenues, accepted 2021-02-19 16:05 ET, after the close: the next trading day",
+   "raw": {
+    "revenue_m": 9676.0,
+    "revenue_prior_m": 11815.0,
+    "revenue_prev_q_m": 10221.0,
+    "npe_m": 7761.0,
+    "npe_prior_m": 8222.0,
+    "nii_m": 3957.0,
+    "nii_prior_m": 3587.0,
+    "pretax_m": -558.0,
+    "pretax_prior_m": 1036.0,
+    "gi_npw_m": 5565.0,
+    "gi_npw_prior_m": 5830.0,
+    "gi_npe_m": 5993.0,
+    "gi_npe_prior_m": 6372.0,
+    "cr": 102.8,
+    "cr_prior": 99.8,
+    "bvps": 76.46,
+    "bvps_prior": 74.93
+   },
+   "sales_b": 9.676,
+   "sales_pct": -18.1,
+   "seq_pct": -5.3,
+   "npe_pct": -5.6,
+   "cr": 102.8,
+   "cr_bp": 300.0,
+   "nii_pct": 10.3,
+   "bvps_pct": 2.0,
+   "pretax_margin": -5.77,
+   "pretax_margin_bp": -1453.5,
+   "npw_pct": -4.5,
+   "gi_npe_pct": -5.9,
+   "bvps_now": 76.46,
+   "eps_q": -0.07,
+   "eps_q_prior": 0.97,
+   "op_eps_q": 0.94,
+   "op_eps_q_prior": 1.03,
+   "diluted_shares_m": 868.4,
+   "next_print": "Q1 2021 earnings (May)",
+   "sales_note": "total revenues $9,676M vs $11,815M a year earlier (-18.1%; the 10-K's year less the nine months; EPS and shares from the release), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $7,761M (-5.6%), net investment income $3,957M (+10.3%); General Insurance net premiums written $5,565M (-4.5%), combined ratio 102.8 vs 99.8",
+   "eps_note": "quarter EPS from continuing operations $(0.07) vs $0.97 (diluted); the company's adjusted after-tax figure $0.94 vs $1.03; pre-tax income (loss) from continuing operations $(558)M vs $1,036M",
+   "shares_note": "868.4M average diluted shares in the quarter; book value per share $76.46 vs $74.93 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 5,565 | 5,830 | (5 | )%",
+     "General Insurance (GI) CR | 102.8 | 99.8 | 3.0",
+     "Book value per common share | 76.46 | 74.93 | 76.46 | 74.93",
+     "Adjusted after-tax income attributable to AIG common shareholders per diluted share (a) | 0.94 | 1.03 | (8.7 | )% | 2.52 | 4.58 | (45.0 | )%",
+     "Income (loss) from continuing operations | (0.07) | 0.97 | NM | (6.88) | 3.69 | NM",
+     "Weighted average common shares outstanding - diluted (a) | 868.4 | 896.4 | 869.3 | 889.5"
+    ],
+    "statement": [
+     "Premiums | 6,677 | 7,617 | 21,527 | 23,117",
+     "Policy fees | 648 | 733 | 2,152 | 2,237",
+     "Total net investment income | 3,800 | 3,408 | 9,674 | 11,032",
+     "Total revenues | 10,221 | 12,914 | 34,060 | 37,931",
+     "Income (loss) from continuing operations before income tax expense (benefit) | 368 | 1,260 | (6,735) | 4,251"
+    ],
+    "segment": [
+     "Net premiums earned | 23,662 | 26,438 | 27,505 | (11) | (4)",
+     "Net premiums earned | 5,853 | 6,659 | (12) | 17,669 | 20,066 | (12)"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2021-02-16 prints no consolidated revenues, so the quarter counts from its 10-K"
+  },
+  {
+   "quarter": "Q1 2021",
+   "fy": 2021,
+   "q": 1,
+   "published": "2021-05-07",
+   "source": "AG171",
+   "extra_sources": [
+    "AG172"
+   ],
+   "release": "2021-05-07",
+   "release_time": "release accepted 2021-05-06 16:30 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2021-05-07 13:24 ET, during market hours",
+   "raw": {
+    "revenue_m": 14454.0,
+    "revenue_prior_m": 14443.0,
+    "revenue_prev_q_m": 9676.0,
+    "npe_m": 7291.0,
+    "npe_prior_m": 8198.0,
+    "nii_m": 3657.0,
+    "nii_prior_m": 2508.0,
+    "pretax_m": 4728.0,
+    "pretax_prior_m": 2558.0,
+    "gi_npw_m": 6479.0,
+    "gi_npw_prior_m": 5921.0,
+    "gi_npe_m": 5866.0,
+    "gi_npe_prior_m": 6079.0,
+    "cr": 98.8,
+    "cr_prior": 101.5,
+    "bvps": 72.37,
+    "bvps_prior": 69.3
+   },
+   "sales_b": 14.454,
+   "sales_pct": 0.1,
+   "seq_pct": 49.4,
+   "npe_pct": -11.1,
+   "cr": 98.8,
+   "cr_bp": -270.0,
+   "nii_pct": 45.8,
+   "bvps_pct": 4.4,
+   "pretax_margin": 32.71,
+   "pretax_margin_bp": 1500.0,
+   "npw_pct": 9.4,
+   "gi_npe_pct": -3.5,
+   "bvps_now": 72.37,
+   "eps_q": 4.41,
+   "eps_q_prior": 1.98,
+   "op_eps_q": 1.05,
+   "op_eps_q_prior": 0.12,
+   "diluted_shares_m": 876.27,
+   "next_print": "Q2 2021 earnings (August)",
+   "sales_note": "total revenues $14,454M vs $14,443M a year earlier (+0.1%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $7,291M (-11.1%), net investment income $3,657M (+45.8%); General Insurance net premiums written $6,479M (+9.4%), combined ratio 98.8 vs 101.5",
+   "eps_note": "quarter EPS from continuing operations $4.41 vs $1.98 (diluted); the company's adjusted after-tax figure $1.05 vs $0.12; pre-tax income (loss) from continuing operations $4,728M vs $2,558M",
+   "shares_note": "876.3M average diluted shares in the quarter; book value per share $72.37 vs $69.30 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 6,479 | 5,921 | 9%",
+     "General Insurance (GI) CR | 98.8 | 101.5 | (2.7)",
+     "Book value per common share | 72.37 | 69.30",
+     "Adjusted after-tax income attributable to AIG common shareholders per diluted share | 1.05 | 0.12 | NM%"
+    ],
+    "statement": [
+     "Premiums | 6,507 | 7,443",
+     "Policy fees | 784 | 755",
+     "Total net investment income | 3,657 | 2,508",
+     "Total revenues | 14,454 | 14,443",
+     "Income from continuing operations before income tax expense | 4,728 | 2,558",
+     "Income from continuing operations | 4.41 | 1.98",
+     "Diluted | 876,269,924 | 878,866,213"
+    ],
+    "segment": [
+     "Net premiums earned | 5,866 | 6,079 | (4)"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2021-05-06 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q2 2021",
+   "fy": 2021,
+   "q": 2,
+   "published": "2021-08-06",
+   "source": "AG174",
+   "extra_sources": [
+    "AG175"
+   ],
+   "release": "2021-08-06",
+   "release_time": "release accepted 2021-08-05 16:39 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2021-08-06 12:37 ET, during market hours",
+   "raw": {
+    "revenue_m": 10681.0,
+    "revenue_prior_m": 9396.0,
+    "revenue_prev_q_m": 14454.0,
+    "npe_m": 8685.0,
+    "npe_prior_m": 8156.0,
+    "nii_m": 3675.0,
+    "nii_prior_m": 3366.0,
+    "pretax_m": 147.0,
+    "pretax_prior_m": -9661.0,
+    "gi_npw_m": 6860.0,
+    "gi_npw_prior_m": 5549.0,
+    "gi_npe_m": 6215.0,
+    "gi_npe_prior_m": 5737.0,
+    "cr": 92.5,
+    "cr_prior": 106.0,
+    "bvps": 76.73,
+    "bvps_prior": 71.68
+   },
+   "sales_b": 10.681,
+   "sales_pct": 13.7,
+   "seq_pct": -26.1,
+   "npe_pct": 6.5,
+   "cr": 92.5,
+   "cr_bp": -1350.0,
+   "nii_pct": 9.2,
+   "bvps_pct": 7.0,
+   "pretax_margin": 1.38,
+   "pretax_margin_bp": 10419.7,
+   "npw_pct": 23.6,
+   "gi_npe_pct": 8.3,
+   "bvps_now": 76.73,
+   "eps_q": 0.11,
+   "eps_q_prior": -9.15,
+   "op_eps_q": 1.52,
+   "op_eps_q_prior": 0.64,
+   "diluted_shares_m": 872.877,
+   "next_print": "Q3 2021 earnings (early November)",
+   "sales_note": "total revenues $10,681M vs $9,396M a year earlier (+13.7%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,685M (+6.5%), net investment income $3,675M (+9.2%); General Insurance net premiums written $6,860M (+23.6%), combined ratio 92.5 vs 106.0",
+   "eps_note": "quarter EPS from continuing operations $0.11 vs $(9.15) (diluted); the company's adjusted after-tax figure $1.52 vs $0.64; pre-tax income (loss) from continuing operations $147M vs $(9,661)M",
+   "shares_note": "872.9M average diluted shares in the quarter; book value per share $76.73 vs $71.68 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 6,860 | 5,549 | 24%",
+     "General Insurance (GI) CR | 92.5 | 106.0 | (13.5)",
+     "Book value per common share | 76.73 | 71.68",
+     "Adjusted after-tax income attributable to AIG common shareholders per diluted share (a) | 1.52 | 0.64 | 137.5% | 2.58 | 0.76 | 239.5%"
+    ],
+    "statement": [
+     "Premiums | 7,914 | 7,407 | 14,421 | 14,850",
+     "Policy fees | 771 | 749 | 1,555 | 1,504",
+     "Total net investment income | 3,675 | 3,366 | 7,332 | 5,874",
+     "Total revenues | 10,681 | 9,396 | 25,135 | 23,839",
+     "Income (loss) from continuing operations before income tax expense (benefit) | 147 | (9,661) | 4,875 | (7,103)",
+     "Income (loss) from continuing operations | 0.11 | (9.15) | 4.53 | (7.11)",
+     "Diluted | 872,877,303 | 866,968,305 | 874,566,280 | 870,590,968"
+    ],
+    "segment": [
+     "Net premiums earned | 6,215 | 5,737 | 8 | 12,081 | 11,816 | 2"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2021-08-05 prints no consolidated revenues, so the quarter counts from its 10-Q"
+  },
+  {
+   "quarter": "Q3 2021",
+   "fy": 2021,
+   "q": 3,
+   "published": "2021-11-05",
+   "source": "AG177",
+   "extra_sources": [
+    "AG178"
+   ],
+   "release": "2021-11-05",
+   "release_time": "release accepted 2021-11-04 17:01 ET, after the close: the next trading day; its 10-Q, the first filing with the quarter's consolidated revenues, accepted 2021-11-05 14:54 ET, during market hours",
+   "raw": {
+    "revenue_m": 12835.0,
+    "revenue_prior_m": 10221.0,
+    "revenue_prev_q_m": 10681.0,
+    "npe_m": 8218.0,
+    "npe_prior_m": 7325.0,
+    "nii_m": 3715.0,
+    "nii_prior_m": 3800.0,
+    "pretax_m": 2176.0,
+    "pretax_prior_m": 368.0,
+    "gi_npw_m": 6590.0,
+    "gi_npw_prior_m": 5924.0,
+    "gi_npe_m": 6423.0,
+    "gi_npe_prior_m": 5853.0,
+    "cr": 99.7,
+    "cr_prior": 107.2,
+    "bvps": 77.03,
+    "bvps_prior": 73.86
+   },
+   "sales_b": 12.835,
+   "sales_pct": 25.6,
+   "seq_pct": 20.2,
+   "npe_pct": 12.2,
+   "cr": 99.7,
+   "cr_bp": -750.0,
+   "nii_pct": -2.2,
+   "bvps_pct": 4.3,
+   "pretax_margin": 16.95,
+   "pretax_margin_bp": 1335.3,
+   "npw_pct": 11.2,
+   "gi_npe_pct": 9.7,
+   "bvps_now": 77.03,
+   "eps_q": 1.92,
+   "eps_q_prior": 0.31,
+   "op_eps_q": 0.97,
+   "op_eps_q_prior": 0.81,
+   "diluted_shares_m": 864.019,
+   "next_print": "Q4 2021 earnings (February)",
+   "sales_note": "total revenues $12,835M vs $10,221M a year earlier (+25.6%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in",
+   "npe_note": "premiums and policy fees $8,218M (+12.2%), net investment income $3,715M (-2.2%); General Insurance net premiums written $6,590M (+11.2%), combined ratio 99.7 vs 107.2",
+   "eps_note": "quarter EPS from continuing operations $1.92 vs $0.31 (diluted); the company's adjusted after-tax figure $0.97 vs $0.81; pre-tax income (loss) from continuing operations $2,176M vs $368M",
+   "shares_note": "864.0M average diluted shares in the quarter; book value per share $77.03 vs $73.86 a year earlier",
+   "gi_name": "General Insurance",
+   "rows": {
+    "release": [
+     "Net premiums written | 5,924 | 6,590 | 11%",
+     "General Insurance (GI) CR | 107.2 | 99.7 | (7.5)",
+     "Book value per common share | 73.86 | 77.03",
+     "Adjusted after-tax income attributable to AIG common shareholders per diluted share (a) | 0.81 | 0.97 | 19.8% | 1.57 | 3.55 | 126.1%"
+    ],
+    "statement": [
+     "Premiums | 7,504 | 6,677 | 21,925 | 21,527",
+     "Policy fees | 714 | 648 | 2,269 | 2,152",
+     "Total net investment income | 3,715 | 3,800 | 11,047 | 9,674",
+     "Total revenues | 12,835 | 10,221 | 37,970 | 34,060",
+     "Income (loss) from continuing operations before income tax expense (benefit) | 2,176 | 368 | 7,051 | (6,735)",
+     "Income (loss) from continuing operations | 1.92 | 0.31 | 6.45 | (6.80)",
+     "Diluted | 864,019,494 | 873,130,950 | 871,002,018 | 869,627,926"
+    ],
+    "segment": [
+     "Net premiums earned | 6,423 | 5,853 | 10 | 18,504 | 17,669 | 5"
+    ]
+   },
+   "note": "each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2021-11-04 prints no consolidated revenues, so the quarter counts from its 10-Q"
   }
  ],
  "guides": [],
@@ -7083,6 +9373,66 @@
    "published": "2017-05-04",
    "source": "AG130",
    "text": "the Board on May 3, 2017 authorized the 'repurchase of additional shares of AIG Common Stock with an aggregate purchase price of up to $2.5 billion'"
+  },
+  {
+   "published": "2018-01-22",
+   "source": "AG136",
+   "text": "on January 21, 2018 AIG 'entered into a definitive agreement and plan of merger' to buy Validus Holdings for '$68.00 in cash' a share"
+  },
+  {
+   "published": "2018-07-18",
+   "source": "AG141",
+   "text": "on July 18, 2018 AIG 'completed its acquisition of Validus Holdings, Ltd.'"
+  },
+  {
+   "published": "2018-11-14",
+   "source": "AG146",
+   "text": "on November 14, 2018 'Carlyle completed its acquisition of a 19.9% stake in Fortitude Group Holdings, LLC'"
+  },
+  {
+   "published": "2019-02-14",
+   "source": "AG148",
+   "text": "the Board 'has approved an increase in our share repurchase authorization to $2.0 billion'"
+  },
+  {
+   "published": "2019-03-14",
+   "source": "AG150",
+   "text": "on March 14, 2019 AIG 'closed the public offering of 20,000,000 depositary shares', a preferred stock with a 'liquidation preference of $25,000 per share'"
+  },
+  {
+   "published": "2019-11-26",
+   "source": "AG157",
+   "text": "under an agreement of November 25, 2019 'Carlyle FRL will purchase from AIG a 51.6% ownership interest in Fortitude for a purchase price of $1,209,359,618', and T&D 'will purchase from AIG a 25% ownership interest in Fortitude for a purchase price of $585,930,047'"
+  },
+  {
+   "published": "2020-02-25",
+   "source": "AG160",
+   "text": "on February 25, 2020 AIG entered into an accelerated agreement 'to repurchase $500 million of the Company’s common stock'"
+  },
+  {
+   "published": "2020-06-03",
+   "source": "AG163",
+   "text": "on June 2, 2020 AIG 'completed the sale of a majority of the interests in Fortitude Group Holdings, LLC'"
+  },
+  {
+   "published": "2020-10-27",
+   "source": "AG166",
+   "text": "on October 26, 2020 'AIG announced its intention to pursue a separation of the Company’s Life & Retirement business from AIG.'"
+  },
+  {
+   "published": "2021-07-15",
+   "source": "AG173",
+   "text": "under an agreement of July 14, 2021 a Blackstone entity 'has agreed to purchase from the Company a 9.9% equity ownership interest in SAFG Retirement Services, Inc.', the Life and Retirement holding company, 'for a purchase price of $2,200,000,000'"
+  },
+  {
+   "published": "2021-08-06",
+   "source": "AG174",
+   "text": "'On August 3, 2021, AIG’s Board of Directors increased the Company’s share repurchase authorization to $6.0 billion'"
+  },
+  {
+   "published": "2021-11-03",
+   "source": "AG176",
+   "text": "on November 2, 2021 AIG 'completed its previously announced sale (the “Transaction”) of a 9.9% equity ownership interest in SAFG Retirement Services, Inc.', the Life and Retirement holding company, to a Blackstone entity"
   }
  ],
  "rule_t": {
@@ -7839,5 +10189,14 @@
    "Reducing $1.6 Billion in Expenses within Two Years"
   ],
   "use": "targets to 2017 for the return on equity, expenses and an accident year loss ratio, none for EPS or revenue: not a guide, not encoded"
+ },
+ "outlook_2018": {
+  "source": "AG147",
+  "published": "2018-12-06",
+  "quotes": [
+   "we expect to meet our prior guidance of $13 billion for the full year 2018.",
+   "For 2019, NII is expected to be flat to our 2018 forecast, that is $13 billion"
+  ],
+  "use": "an outlook for net investment income only, one line of the revenues, and none for EPS or total revenues: not a guide, not encoded; so are the releases' targets for the return on equity"
  }
 }

@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  AIG  ·  American International Group, Inc.  ·  $52.90  ·  RETROSPECTIVE as of 2020-01-17
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.53  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2020-01-17; latest print Q3 2019 (2019-11-01)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 34.41  $34.41  $30.96    +0.00    -3.45
+    -2.4% in FY18
+  Policy fees                   $  3.14  $ 3.14  $ 2.82    +0.00    -0.32
+    -4.9% in FY18
+  Net investment income         $ 14.02  $14.02  $12.62    +0.00    -1.40
+    -12.0% in FY18
+  Net realized capital gains    $ -0.15  $-0.15  $-0.13    +0.00    +0.02
+    negative in FY18 or the year before, no growth rate
+  Other income                  $  1.84  $ 1.84  $ 1.66    +0.00    -0.18
+    -32.1% in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 53.26  $53.26  $47.93    +0.00    -5.33
+  FY2019E = FY18 $47.389B × (1 + 12.4%: the Q3 2019 revenue growth (no Q4 2019 guide), YoY, applied to the year (no FY19 revenue guide)); split pro rata to FY18 total revenues by line (FY18 growth)
+  Q3 2019 (2019-11-01): total revenues $12.914B +12.4% YoY (+2.8% QoQ); premiums +1.9% (General Insurance written -2.7%); investment income +0.4%;
+  combined ratio 103.7% (-2070.0bp); pre-tax margin 9.76% (+2305.1bp); book value per share +13.0%; EPS $0.72 vs $(1.37)
+  Revenue: total revenues $12,914M vs $11,486M a year earlier (+12.4%; the 10-Q's statement of income), realized capital gains and losses and the fair value marks in; premiums and policy fees $8,350M (+1.9%), net investment income $3,408M (+0.4%); General Insurance net premiums written $6,648M (-2.7%), combined ratio 103.7 vs 124.4; quarter EPS from continuing operations $0.72 vs $(1.37) (diluted); the company's adjusted after-tax figure $0.56 vs $(0.34); pre-tax income (loss) from continuing operations $1,260M vs $(1,527)M; 895.8M average diluted shares in the quarter; book value per share $74.85 vs $66.23 a year earlier; each year-ago figure is this report's own column unless a note says otherwise; the quarter before is as its own report printed it; the release of 2019-11-01 prints no consolidated revenues, so the quarter counts from its 10-Q
+  Q4 2019: no revenue, EPS or margin guide in numbers in any filing for FY19; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2019E EPS check:  $53.260B × 0.5% pre-tax × (1−59.9%) ÷ 0.896B  =  $0.13  (FY2019E: no EPS guide in any filing, FY15's $1.65 stands, FY16 excluded, FY17 excluded, FY18 excluded)
+  FY2021E BEAR check: $53.260B × 0.5% ÷ 1.270B  =  $0.09  (scenario $0.16)
+  FY2021E BULL check: $47.930B × 0.9% ÷ 1.270B  =  $0.14  (scenario $1.44)
+  Every 1pp of pre-tax margin ≈ $0.238 EPS ≈ $3.74/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and other considerations      -1.0%     ≥5.0%    ≥11.0%    ≥24.0%     +1.9%  ⚠ BEAR  █░░░
+  Combined ratio, General Insurance   +1490.0bp  ≤760.0bp   ≤30.0bp  ≤-1560.0bp  -2070.0bp  ★ XBULL  ████
+  Net investment income growth          -10.0%     ≥2.0%    ≥14.0%    ≥24.0%     +0.4%  ⚠ BEAR  █░░░
+  Book value per share growth            +3.0%     ≥8.0%    ≥13.0%    ≥21.0%    +13.0%  ▲ BULL  ███░
+  Pre-tax margin change               -1240.0bp  ≥-590.0bp   ≥60.0bp  ≥520.0bp  +2305.1bp  ★ XBULL  ████
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.06 / 4.00  (back-solved from $52.90 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj -0.10  →  Adj composite 2.53  →  Gap -0.53  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 total revenues -4.3%, premiums -2.6%, General Insurance combined ratio 111.4%; Q3 combined ratio 103.7% (-2070bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 32.1x FY19E vs a 15.7x 8.0-yr ex-FY10 ex-FY11 ex-FY16 ex-FY17 ex-FY18 median (73rd percentile of its own range)  (-0.38 × 25%  =  -0.095)
+    +  Growth vs own history: Q3 2019 revenue growth (no Q4 2019 guide) +12.4% vs a -5.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Book value $74.85 a share (+13.0% YoY) at the end of Q3 2019 (FY18 $65.04), dividend $1.28 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and other considerations      +1.9%     -1.0%   -2.9%  Premiums shrink as clients leave
+  Combined ratio, General Insurance   -2070.0bp  +1490.0bp  +3560.0bp  Losses and expenses take more of prem…
+  Net investment income growth           +0.4%    -10.0%  -10.4%  Yields and invested assets fall
+  Book value per share growth           +13.0%     +3.0%  -10.0%  Investment marks and losses erode cap…
+  Pre-tax margin change               +2305.1bp  -1240.0bp  -3545.1bp  Realized and valuation losses outrun …
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$10.00  (model)  /  $1.20 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: revenue went from +8.0% (Q2 2019) to +12.4% YoY (Q3 2019), +2.8% on the quarter before;
+  the bear case needs the General Insurance combined ratio (-2070.0bp YoY now) rising further
+  and book value (+13.0% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment marks show up in book value before they reach earnings.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.65  (FY2019E: no EPS guide in any filing, FY15's $1.65 stands, FY16 excluded, FY17 excluded, FY18 excluded)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2012 11.5x, 2013 5.7x, 2014 8.9x, 2015 29.6x, 2019 23.5x, 2020 31.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $28.05/share
+  Current $52.90 vs Updated EPP $28.05:  +89%  ⚠ far above floor — large drawdown room
+  Bear $1.20 vs Updated EPP $28.05:  -96%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and other considerations              5.0       +3.1   BASE floor (vs +2 now)
+  Combined ratio, General Insurance            760.0    +2830.0   BASE floor (vs -2070 now)
+  Net investment income growth                   2.0       +1.6   BASE floor (vs +0 now)
+  Book value per share growth                    8.0       -5.0   BASE floor (vs +13 now)
+  Pre-tax margin change                       -590.0    -2895.1   BASE floor (vs +2305 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.65 × (1+0.0%)² = $1.65
+  At 15x P/E (conservative):  $24.75/share
+  + Cumul. dividends (2yr):  +$2.64/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $24.75  (▼28.15 from $52.90)
+  Conservative total return:  -48% over 2yr  = -24%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (32.1x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2021E EPS of $3.35,
+  i.e. 42.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $40.00  –  $58.66  (at 69th pct of range)
+  Annual dividend:      $1.28/share  (yield 2.4%)
+  Realized vol:         23% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.07
+  1-sigma range (1yr):  $40.79  –  $65.01  ($52.90 ± 23%)
+  2-sigma range (1yr):  $28.67  –  $77.13
+  ────────────────────────────────────────────────────────────
+  Bear $1.20 requires:  ~4.3σ price move  (unusual — requires fundamental break)
+  An insurer and financial services group whose earnings follow underwriting, catastrophes and markets: the stock is +32% off its February
+  low (52 weeks) while revenue went from +8.0% (Q2 2019) to +12.4% YoY (Q3 2019), +2.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.16    7.5x  $   1.20     9.3%      4.3%    +5.0pp  EPS -68.5%/yr (worst year FY12-FY15, capped at 0%); P/E to its 10th pct
+  BASE        1.44   15.7x  $  22.61    32.4%     15.1%   +17.3pp  EPS -6.7%/yr (Q3 revenue YoY + margin + buyback); P/E at its 8.0-yr ex-FY10 ex-FY11 ex-FY16 ex-FY17 ex-FY18 median
+  BULL        1.44   32.3x  $  46.51    49.1%     52.6%    -3.6pp  EPS -6.7%/yr (FY12-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.24   35.7x  $ 151.37     9.3%     27.9%   -18.7pp  EPS +60.3%/yr (best 2-yr run FY12-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $44.30  /  Market EV: $70.25  /  Current: $52.90
+  Conservative EV (2yr, ④): $24.75 + $2.64 divs = $27.39 total value
+  Downside (→ Bear $1.20): 97.7%   Upside (→ Bull $46.51): -12.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $52.90 the market needs $69.96 in two years —
+  above the BULL case. That is a market composite of 3.06 against a model
+  read of 2.53: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +89%    -0.53  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +89%    -0.38  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +89%    -0.73  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +89%    -0.50  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +89%    -0.55  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +89%    -0.23  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +60%    -0.53  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +89%    -0.44  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2019 earnings (February) — revenue against the Q3 2019 revenue growth (no Q4 2019 guide): +12.4% YoY
+  (2) Underwriting — the General Insurance combined ratio was 103.7% in Q3 2019 (-2070.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY19 outlook — none in numbers in any filing: AIG gives no company-wide revenue, EPS or margin outlook; the realized and valuation losses are in each release
+  (4) Book value — $74.85 a share at the end of Q3 2019 (+13.0% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 32x — dividend $1.28 a year, $0.32 a quarter ('Declared a 14 percent increase in the quarterly dividend to $0.32 per share on AIG Common Stock'); book value $74.85 a share at the end of Q3 2019; under an agreement of November 25, 2019 'Carlyle FRL will purchase from AIG a 51.6% ownership interest in Fortitude for a purchase price of $1,209,359,618', and T&D 'will purchase from AIG a 25% ownership interest in Fortitude for a purchase price of $585,930,047' (AG157, 2019-11-26)
+  ✕ AVOID  |  EPP floor $28.05  |  ADD below ~$19.22  |  TRIM above $46.51
+════════════════════════════════════════════════════════════════════════
+
