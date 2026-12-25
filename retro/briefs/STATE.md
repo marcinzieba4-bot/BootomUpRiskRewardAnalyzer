@@ -11,7 +11,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
-| PRU | 2008-2009 | session_01XUZFMmbWMj78qHg6uHkHP1 | 12-25 20:49 | running |
+| PRU | 2008-2009 | session_01XUZFMmbWMj78qHg6uHkHP1 | 12-25 20:49 | merged: 105 dates, CHEAP 105, BUY 105; no tested call moves more than 3 classes (GAAP diluted EPS of the Common Stock, continuing operations; adjusted operating income and all 15 guides are text; FY2001 and FY2008 out, anchors $6.36 then $7.58; quarters count from the 10-Q, the AIG rule; the 2009 dividend is not in a filing read: models keep $0.58) |
 | GD | 2008-2009 | session_01XUZFMmKUTZ1ob3dGQAaW3n | 12-25 20:49 | merged: 105 dates, CHEAP 105; BUY 104, ACCUMULATE 1 (guide midpoints as current EPS: 11 classes without them; 1999-2001 EPS before tax benefits 2; every signal at BEAR 29; kind CYCLICAL from the 10-K's word, label only) |
 | BAX | 2008-2009 | session_01XUZFMmautw5R6xiyrwEVPv | 12-25 20:49 | running |
 | GLW | 2008-2009 | session_01XUZFMjDYhvjmch6eaqpEke | 12-25 20:49 | merged: 105 dates, CHEAP 100, FAIR 2, RICH 3, BUY 105 (GAAP EPS: the company's figure also removes the asbestos-settlement change, 5 classes; FY2005 out at 44% of the one-off test, 53% on another reading, 5; FY2008 out by the mirror test, 5-10; history is 2006-2007 only, $1.34 the anchor to the end of 2009) |
