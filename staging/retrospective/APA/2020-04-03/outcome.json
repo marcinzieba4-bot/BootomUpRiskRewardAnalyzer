@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "APA",
+ "as_of": "2020-04-03",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (APA, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-10-02",
+   "price": 9.74,
+   "dividends": 0.05,
+   "total_return_pct": 82.0,
+   "benchmark_total_return_pct": 35.6,
+   "excess_pct": 46.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2021-04-01",
+   "price": 18.85,
+   "dividends": 0.1,
+   "total_return_pct": 252.2,
+   "benchmark_total_return_pct": 63.7,
+   "excess_pct": 188.6,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2022-04-01",
+   "price": 42.22,
+   "dividends": 0.34,
+   "total_return_pct": 691.0,
+   "benchmark_total_return_pct": 87.1,
+   "excess_pct": 604.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2023-04-03",
+   "price": 39.2,
+   "dividends": 1.09,
+   "total_return_pct": 648.8,
+   "benchmark_total_return_pct": 72.8,
+   "excess_pct": 576.1,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2022-04-01",
+   "price": 42.22
+  },
+  "low": {
+   "date": "2020-04-06",
+   "price": 5.87
+  },
+  "max_drawdown_pct": -56.1,
+  "return_to_avg_price_m12_m24_pct": 370.4
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}

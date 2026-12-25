@@ -526,3 +526,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $39.47 | Apache Q3 2017 results | 2.45 | +0.08 | 1.11x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -40.8% | -63.3pp | -30.0% | ✓ |
 | 2017-12-22 | $42.91 | Apache Q3 2017 results | 2.45 | -0.05 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -42.6% | -66.5pp | -35.9% | ✓ |
 | 2017-12-29 | $42.22 | Apache Q3 2017 results | 2.45 | -0.02 | 1.29x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -33.4% | -58.4pp | -34.8% | ✓ |
+| 2018-01-05 | $46.39 | Apache Q3 2017 results | 2.45 | +0.11 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -40.3% | -62.1pp | -40.7% | ✗ |
+| 2018-01-12 | $47.16 | Apache Q3 2017 results | 2.45 | +0.08 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -27.1% | -48.2pp | -41.7% | ✓ |
+| 2018-01-19 | $46.05 | Apache Q3 2017 results | 2.45 | +0.13 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -25.3% | -47.5pp | -40.2% | ✗ |
+| 2018-01-26 | $48.08 | Apache Q3 2017 results | 2.45 | +0.04 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -33.5% | -51.9pp | -42.8% | ✓ |
+| 2018-02-02 | $42.82 | Apache Q3 2017 results | 2.45 | +0.27 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -31.2% | -51.9pp | -36.0% | ✗ |
+| 2018-02-09 | $37.23 | Apache Q3 2017 results | 2.45 | +0.52 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -19.1% | -50.3pp | -26.5% | ✗ |
+| 2018-02-16 | $38.11 | Apache Q3 2017 results | 2.45 | +0.48 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -23.0% | -50.5pp | -28.4% | ✗ |
+| 2018-02-23 | $36.13 | Apache Q4 2017 results | 2.45 | +0.34 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -15.9% | -41.2pp | -24.7% | ✗ |
+| 2018-03-02 | $34.78 | Apache Q4 2017 results | 2.45 | +0.48 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -20.9% | -39.7pp | -22.3% | ✗ |
+| 2018-03-09 | $35.32 | Apache Q4 2017 results | 2.45 | +0.36 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -67.3% | -69.5pp | -24.1% | ✗ |
+| 2018-03-16 | $36.14 | Apache Q4 2017 results | 2.45 | +0.33 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -79.4% | -70.3pp | -27.3% | ✗ |
+| 2018-03-23 | $37.01 | Apache Q4 2017 results | 2.45 | +0.31 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -83.0% | -73.6pp | -30.6% | ✗ |
+| 2018-03-29 | $38.48 | Apache Q4 2017 results | 2.45 | +0.28 | 0.68x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -82.2% | -82.7pp | -34.6% | ✓ |
+| 2018-04-06 | $38.34 | Apache Q4 2017 results | 2.45 | +0.28 | 0.67x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -79.5% | -85.7pp | -36.1% | ✓ |
+| 2018-04-13 | $40.62 | Apache Q4 2017 results | 2.45 | +0.22 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -74.4% | -82.6pp | -40.9% | ✓ |
+| 2018-04-20 | $41.45 | Apache Q4 2017 results | 2.45 | +0.20 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -75.3% | -85.1pp | -43.3% | ✓ |
+| 2018-04-27 | $40.18 | Apache Q4 2017 results | 2.45 | +0.23 | 0.74x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -69.4% | -81.3pp | -42.8% | ✓ |
+| 2018-05-04 | $39.49 | Apache Q1 2018 results | 1.85 | -0.70 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -65.0% | -75.7pp | -42.8% | ✓ |
+| 2018-05-11 | $41.41 | Apache Q1 2018 results | 1.85 | -0.79 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -66.7% | -77.9pp | -46.3% | ✓ |
+| 2018-05-18 | $43.91 | Apache Q1 2018 results | 1.85 | -0.99 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -68.8% | -81.6pp | -50.3% | ✓ |
+| 2018-05-25 | $39.28 | Apache Q1 2018 results | 1.85 | -0.69 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -64.5% | -77.1pp | -45.2% | ✓ |
+| 2018-06-01 | $38.97 | Apache Q1 2018 results | 1.85 | -0.68 | 1.36x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -65.3% | -81.1pp | -45.4% | ✓ |
+| 2018-06-08 | $42.24 | Apache Q1 2018 results | 1.85 | -0.83 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -53.8% | -74.0pp | -50.3% | ✓ |
+| 2018-06-15 | $41.61 | Apache Q1 2018 results | 1.85 | -0.81 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -61.9% | -76.2pp | -50.2% | ✓ |
+| 2018-06-22 | $44.76 | Apache Q1 2018 results | 1.85 | -1.13 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -64.1% | -81.2pp | -54.4% | ✓ |
+| 2018-06-29 | $46.75 | Apache Q1 2018 results | 1.85 | -1.30 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -67.7% | -84.0pp | -57.0% | ✓ |
+| 2018-07-06 | $46.91 | Apache Q1 2018 results | 1.85 | -1.32 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -67.4% | -86.5pp | -57.6% | ✓ |
+| 2018-07-13 | $47.45 | Apache Q1 2018 results | 1.85 | -1.36 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -69.9% | -86.5pp | -58.7% | ✓ |
+| 2018-07-20 | $44.38 | Apache Q1 2018 results | 1.85 | -1.12 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -65.9% | -85.9pp | -56.3% | ✓ |
+| 2018-07-27 | $45.01 | Apache Q1 2018 results | 1.85 | -1.19 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -66.1% | -85.0pp | -57.4% | ✓ |
+| 2018-08-03 | $45.15 | Apache Q2 2018 results | 2.35 | +0.51 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -61.7% | -81.6pp | -57.9% | ✗ |
+| 2018-08-10 | $44.17 | Apache Q2 2018 results | 2.35 | +0.54 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -59.6% | -82.1pp | -57.3% | ✗ |
+| 2018-08-17 | $42.00 | Apache Q2 2018 results | 2.35 | +0.61 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -59.8% | -82.2pp | -55.3% | ✗ |
+| 2018-08-24 | $43.49 | Apache Q2 2018 results | 2.35 | +0.56 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -63.2% | -86.3pp | -57.1% | ✗ |
+| 2018-08-31 | $43.83 | Apache Q2 2018 results | 2.35 | +0.55 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -62.1% | -86.7pp | -57.7% | ✗ |
+| 2018-09-07 | $42.87 | Apache Q2 2018 results | 2.35 | +0.58 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -62.3% | -85.3pp | -57.1% | ✗ |
+| 2018-09-14 | $45.46 | Apache Q2 2018 results | 2.35 | +0.50 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -70.3% | -90.5pp | -60.1% | ✗ |
+| 2018-09-21 | $45.96 | Apache Q2 2018 results | 2.35 | +0.47 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -70.3% | -86.1pp | -61.1% | ✗ |
+| 2018-09-28 | $47.67 | Apache Q2 2018 results | 2.35 | +0.41 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -75.2% | -94.0pp | -63.1% | ✗ |
+| 2018-10-05 | $47.98 | Apache Q2 2018 results | 2.35 | +0.40 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -76.3% | -98.2pp | -63.9% | ✗ |
+| 2018-10-12 | $45.13 | Apache Q2 2018 results | 2.35 | +0.51 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -75.9% | -107.7pp | -62.1% | ✗ |
+| 2018-10-19 | $42.10 | Apache Q2 2018 results | 2.35 | +0.62 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -75.4% | -103.2pp | -60.0% | ✗ |
+| 2018-10-26 | $37.39 | Apache Q2 2018 results | 2.35 | +0.76 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -73.6% | -105.7pp | -55.7% | ✗ |
+| 2018-11-02 | $35.94 | Apache Q3 2018 results | 2.50 | +0.75 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -71.6% | -97.1pp | -54.7% | ✗ |
+| 2018-11-09 | $37.08 | Apache Q3 2018 results | 2.50 | +0.72 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -70.1% | -101.8pp | -56.9% | ✗ |
+| 2018-11-16 | $37.43 | Apache Q3 2018 results | 2.50 | +0.71 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -66.7% | -103.2pp | -58.0% | ✗ |
+| 2018-11-23 | $34.86 | Apache Q3 2018 results | 2.50 | +0.90 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -59.3% | -99.3pp | -55.6% | ✗ |
+| 2018-11-30 | $35.13 | Apache Q3 2018 results | 2.50 | +0.79 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -59.5% | -94.9pp | -56.3% | ✗ |
+| 2018-12-07 | $33.01 | Apache Q3 2018 results | 2.50 | +0.96 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -51.7% | -96.0pp | -53.8% | ✗ |
+| 2018-12-14 | $30.24 | Apache Q3 2018 results | 2.50 | +1.04 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -45.0% | -89.3pp | -50.0% | ✗ |
+| 2018-12-21 | $26.55 | Apache Q3 2018 results | 2.50 | +1.07 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -39.1% | -96.6pp | -43.5% | ✗ |
+| 2018-12-28 | $26.34 | Apache Q3 2018 results | 2.50 | +1.08 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -41.0% | -95.8pp | -43.8% | ✗ |
+| 2019-01-04 | $28.32 | Apache Q3 2018 results | 2.50 | +0.97 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -43.2% | -93.8pp | -48.4% | ✗ |
+| 2019-01-11 | $31.10 | Apache Q3 2018 results | 2.50 | +0.86 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -42.2% | -92.8pp | -53.9% | ✗ |
+| 2019-01-18 | $32.09 | Apache Q3 2018 results | 2.50 | +0.82 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -42.8% | -88.1pp | -56.3% | ✗ |
+| 2019-01-25 | $32.06 | Apache Q3 2018 results | 2.50 | +0.83 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -47.5% | -96.4pp | -56.9% | ✗ |
+| 2019-02-01 | $32.65 | Apache Q3 2018 results | 2.50 | +0.80 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -50.3% | -93.8pp | -58.5% | ✗ |
+| 2019-02-08 | $29.87 | Apache Q3 2018 results | 2.50 | +0.92 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -36.6% | -85.2pp | -55.4% | ✗ |
+| 2019-02-15 | $33.30 | Apache Q3 2018 results | 2.50 | +0.79 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -44.2% | -89.8pp | -60.7% | ✗ |
+| 2019-02-22 | $33.47 | Apache Q3 2018 results | 2.50 | +0.79 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -39.7% | -82.4pp | -61.3% | ✗ |
+| 2019-03-01 | $33.99 | Apache Q4 2018 results | 2.05 | +0.02 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -39.3% | -82.3pp | -62.2% | ✗ |
+| 2019-03-08 | $31.95 | Apache Q4 2018 results | 2.05 | +0.09 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -24.0% | -67.2pp | -60.0% | ✗ |
+| 2019-03-15 | $34.45 | Apache Q4 2018 results | 2.05 | +0.01 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -34.3% | -78.8pp | -62.2% | ✗ |
+| 2019-03-22 | $34.82 | Apache Q4 2018 results | 2.05 | -0.00 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -42.7% | -87.3pp | -61.7% | ✗ |
+| 2019-03-29 | $34.66 | Apache Q4 2018 results | 2.05 | +0.00 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -45.0% | -89.1pp | -60.8% | ✗ |
+| 2019-04-05 | $35.57 | Apache Q4 2018 results | 2.05 | -0.03 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -47.6% | -92.3pp | -61.1% | ✗ |
+| 2019-04-12 | $36.50 | Apache Q4 2018 results | 2.05 | -0.06 | 0.58x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -49.7% | -95.5pp | -61.6% | ✗ |
+| 2019-04-18 | $35.87 | Apache Q4 2018 results | 2.05 | -0.03 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -48.0% | -95.8pp | -60.4% | ✗ |
+| 2019-04-26 | $33.06 | Apache Q4 2018 results | 2.05 | +0.06 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -40.9% | -87.1pp | -56.5% | ✗ |
+| 2019-05-03 | $30.59 | Apache Q1 2019 results | 2.25 | -0.09 | 0.79x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -30.3% | -76.3pp | -52.4% | ✗ |
+| 2019-05-10 | $31.22 | Apache Q1 2019 results | 2.25 | -0.21 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -27.1% | -76.1pp | -52.8% | ✗ |
+| 2019-05-17 | $30.41 | Apache Q1 2019 results | 2.25 | -0.08 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -24.3% | -73.6pp | -50.9% | ✗ |
+| 2019-05-24 | $27.33 | Apache Q1 2019 results | 2.25 | +0.06 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.4% | -72.6pp | -44.7% | ✗ |
+| 2019-05-31 | $26.07 | Apache Q1 2019 results | 2.25 | +0.14 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -16.9% | -73.6pp | -41.5% | ✗ |
+| 2019-06-07 | $28.95 | Apache Q1 2019 results | 2.25 | -0.03 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -16.1% | -66.8pp | -46.6% | ✗ |
+| 2019-06-14 | $27.49 | Apache Q1 2019 results | 2.25 | +0.05 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -15.3% | -66.2pp | -43.2% | ✗ |
+| 2019-06-21 | $29.64 | Apache Q1 2019 results | 2.25 | -0.17 | 0.78x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -22.3% | -69.3pp | -46.8% | ✗ |
+| 2019-06-28 | $28.97 | Apache Q1 2019 results | 2.25 | -0.04 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -24.4% | -74.1pp | -45.0% | ✗ |
+| 2019-07-05 | $27.18 | Apache Q1 2019 results | 2.25 | +0.06 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.8% | -66.9pp | -40.9% | ✗ |
+| 2019-07-12 | $26.91 | Apache Q1 2019 results | 2.25 | +0.08 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.9% | -70.0pp | -39.8% | ✗ |
+| 2019-07-19 | $24.03 | Apache Q1 2019 results | 2.25 | +0.22 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -25.8% | -72.6pp | -32.1% | ✗ |
+| 2019-07-26 | $23.93 | Apache Q1 2019 results | 2.25 | +0.22 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -18.6% | -68.3pp | -31.5% | ✗ |
+| 2019-08-02 | $24.19 | Apache Q2 2019 results | 1.85 | -0.42 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -21.7% | -75.1pp | -31.9% | ✗ |
+| 2019-08-09 | $21.97 | Apache Q2 2019 results | 1.85 | -0.32 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -15.5% | -71.0pp | -24.8% | ✗ |
+| 2019-08-16 | $20.84 | Apache Q2 2019 results | 1.85 | -0.25 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -14.7% | -73.3pp | -20.5% | ✗ |
+| 2019-08-23 | $20.69 | Apache Q2 2019 results | 1.85 | -0.25 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -13.3% | -74.3pp | -19.7% | ✗ |
+| 2019-08-30 | $21.57 | Apache Q2 2019 results | 1.85 | -0.30 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -10.5% | -69.0pp | -22.7% | ✗ |
+| 2019-09-06 | $22.35 | Apache Q2 2019 results | 1.85 | -0.34 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -9.1% | -64.9pp | -25.0% | ✗ |
+| 2019-09-13 | $24.34 | Apache Q2 2019 results | 1.85 | -0.45 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -14.5% | -66.6pp | -30.6% | ✗ |
+| 2019-09-20 | $25.80 | Apache Q2 2019 results | 1.85 | -0.61 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -24.2% | -73.5pp | -34.0% | ✓ |
+| 2019-09-27 | $25.70 | Apache Q2 2019 results | 1.85 | -0.61 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -7.0% | -60.6pp | -33.0% | ✓ |
+| 2019-10-04 | $22.16 | Apache Q2 2019 results | 1.85 | -0.34 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.5% | -47.0pp | -21.2% | ✗ |
+| 2019-10-11 | $21.42 | Apache Q2 2019 results | 1.85 | -0.30 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.0% | -33.5pp | -17.2% | ✗ |
+| 2019-10-18 | $22.44 | Apache Q2 2019 results | 1.85 | -0.35 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.9% | -31.0pp | -19.5% | ✗ |
+| 2019-10-25 | $22.07 | Apache Q2 2019 results | 1.85 | -0.34 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.0% | -24.8pp | -16.5% | ✗ |
+| 2019-11-01 | $23.81 | Apache Q3 2019 results | 1.70 | -0.85 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.1% | -37.9pp | -21.1% | ✓ |
+| 2019-11-08 | $24.43 | Apache Q3 2019 results | 1.70 | -0.90 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.4% | -28.1pp | -21.4% | ✓ |
+| 2019-11-15 | $23.91 | Apache Q3 2019 results | 1.70 | -0.86 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.8% | -27.8pp | -18.1% | ✓ |
+| 2019-11-22 | $23.41 | Apache Q3 2019 results | 1.70 | -0.83 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.3% | -38.7pp | -15.0% | ✓ |
+| 2019-11-29 | $22.28 | Apache Q3 2019 results | 1.70 | -0.75 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +22.5% | -28.9pp | -9.7% | ✓ |
+| 2019-12-06 | $19.99 | Apache Q3 2019 results | 1.70 | -0.60 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +31.6% | -17.7pp | +1.9% | ✓ |
+| 2019-12-13 | $21.35 | Apache Q3 2019 results | 1.70 | -0.69 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +20.6% | -30.0pp | -3.6% | ✓ |
+| 2019-12-20 | $22.62 | Apache Q3 2019 results | 1.70 | -1.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.9% | -37.5pp | -8.2% | ✓ |
+| 2019-12-27 | $26.12 | Apache Q3 2019 results | 1.70 | -1.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.9% | -42.5pp | -19.8% | ✓ |
+| 2020-01-03 | $25.69 | Apache Q3 2019 results | 1.70 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.0% | -40.7pp | -17.6% | ✓ |
+| 2020-01-10 | $32.38 | Apache Q3 2019 results | 1.70 | -2.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.7% | -54.1pp | -33.8% | ✓ |
+| 2020-01-17 | $32.67 | Apache Q3 2019 results | 1.70 | -2.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.3% | -40.1pp | -33.6% | ✓ |
+| 2020-01-24 | $29.98 | Apache Q3 2019 results | 1.70 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.0% | -34.3pp | -26.8% | ✓ |
+| 2020-01-31 | $27.44 | Apache Q3 2019 results | 1.70 | -1.91 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | -18.8pp | -18.9% | ✓ |
+| 2020-02-07 | $28.11 | Apache Q3 2019 results | 1.70 | -1.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.5% | -15.6pp | -19.3% | ✓ |
+| 2020-02-14 | $27.36 | Apache Q3 2019 results | 1.70 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -14.7pp | -16.0% | ✓ |
+| 2020-02-21 | $28.40 | Apache Q3 2019 results | 1.70 | -1.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.4% | -19.2pp | -18.3% | ✓ |
+| 2020-02-28 | $24.92 | Apache Q4 2019 results | 1.90 | +0.11 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +44.3% | -6.9pp | -5.8% | ✓ |
+| 2020-03-06 | $20.70 | Apache Q4 2019 results | 1.90 | +0.38 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +92.4% | +43.2pp | +14.8% | ✓ |
+| 2020-03-13 | $8.07 | Apache Q4 2019 results | 1.90 | +1.28 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +388.1% | +327.9pp | +198.5% | ✓ |
+| 2020-03-20 | $4.83 | Apache Q4 2019 results | 1.90 | +1.28 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +716.7% | +617.5pp | +406.0% | ✓ |
+| 2020-03-27 | $4.86 | Apache Q4 2019 results | 1.90 | +1.45 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +761.5% | +678.4pp | +412.0% | ✓ |
+| 2020-04-03 | $5.38 | Apache Q4 2019 results | 1.90 | +1.45 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +691.0% | +604.0pp | +370.4% | ✓ |
+| 2020-04-09 | $8.20 | Apache Q4 2019 results | 1.90 | +1.45 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +428.8% | +363.8pp | +214.5% | ✓ |
+| 2020-04-17 | $8.49 | Apache Q4 2019 results | 1.90 | +1.19 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +418.5% | +361.8pp | +208.8% | ✓ |
+| 2020-04-24 | $10.69 | Apache Q4 2019 results | 1.90 | +1.08 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +284.9% | +230.3pp | +150.0% | ✓ |
+| 2020-05-01 | $11.28 | Apache Q4 2019 results | 1.90 | +1.05 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +266.7% | +217.0pp | +140.5% | ✓ |
+| 2020-05-08 | $12.45 | Apache Q1 2020 results | 1.55 | +0.15 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +257.8% | +213.3pp | +121.3% | ✓ |
+| 2020-05-15 | $10.61 | Apache Q1 2020 results | 1.55 | +0.29 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +292.0% | +247.7pp | +163.0% | ✓ |
+| 2020-05-22 | $12.17 | Apache Q1 2020 results | 1.55 | +0.18 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +245.9% | +210.2pp | +132.6% | ✓ |
+| 2020-05-29 | $10.79 | Apache Q1 2020 results | 1.55 | +0.28 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +345.4% | +305.2pp | +166.9% | ✓ |
+| 2020-06-05 | $16.07 | Apache Q1 2020 results | 1.55 | -0.37 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +203.3% | +171.2pp | +81.6% | ✓ |
+| 2020-06-12 | $13.77 | Apache Q1 2020 results | 1.55 | -0.17 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +257.6% | +225.8pp | +115.8% | ✓ |
+| 2020-06-19 | $13.98 | Apache Q1 2020 results | 1.55 | -0.19 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +183.7% | +161.4pp | +115.7% | ✓ |
+| 2020-06-26 | $13.25 | Apache Q1 2020 results | 1.55 | -0.11 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +178.4% | +144.5pp | +129.7% | ✓ |
+| 2020-07-02 | $13.26 | Apache Q1 2020 results | 1.55 | -0.11 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +169.9% | +144.1pp | +131.8% | ✓ |
+| 2020-07-10 | $12.71 | Apache Q1 2020 results | 1.55 | +0.14 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +177.6% | +151.6pp | +143.4% | ✓ |
+| 2020-07-17 | $13.29 | Apache Q1 2020 results | 1.55 | -0.12 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +144.0% | +120.7pp | +134.8% | ✓ |
+| 2020-07-24 | $14.20 | Apache Q1 2020 results | 1.55 | -0.20 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +132.0% | +105.3pp | +122.0% | ✓ |
+| 2020-07-31 | $15.35 | Apache Q2 2020 results | 1.90 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +145.7% | +115.9pp | +107.5% | ✗ |
+| 2020-08-07 | $15.54 | Apache Q2 2020 results | 1.90 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +107.8% | +80.7pp | +106.9% | ✗ |
+| 2020-08-14 | $15.62 | Apache Q2 2020 results | 1.90 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +125.6% | +95.4pp | +107.8% | ✗ |
+| 2020-08-21 | $14.26 | Apache Q2 2020 results | 1.90 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +157.3% | +129.5pp | +130.1% | ✗ |
+| 2020-08-28 | $15.05 | Apache Q2 2020 results | 1.90 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +170.6% | +151.6pp | +120.9% | ✗ |
+| 2020-09-04 | $14.60 | Apache Q2 2020 results | 1.90 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +169.4% | +151.6pp | +130.4% | ✗ |
+| 2020-09-11 | $11.89 | Apache Q2 2020 results | 1.90 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +224.9% | +199.7pp | +185.4% | ✗ |
+| 2020-09-18 | $12.65 | Apache Q2 2020 results | 1.90 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +224.1% | +203.9pp | +171.4% | ✗ |
+| 2020-09-25 | $9.85 | Apache Q2 2020 results | 1.90 | -1.52 | 10.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +239.2% | +223.6pp | +252.1% | ✗ |
+| 2020-10-02 | $9.74 | Apache Q2 2020 results | 1.90 | -1.52 | 9.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +256.6% | +246.0pp | +258.5% | ✗ |
+| 2020-10-09 | $9.67 | Apache Q2 2020 results | 1.90 | -1.52 | 8.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +345.3% | +337.3pp | +264.7% | ✗ |
+| 2020-10-16 | $9.37 | Apache Q2 2020 results | 1.90 | -1.52 | 6.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +331.9% | +325.5pp | +279.7% | ✗ |
+| 2020-10-23 | $9.28 | Apache Q2 2020 results | 1.90 | -1.52 | 5.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +373.6% | +362.0pp | +286.4% | ✗ |
+| 2020-10-30 | $8.30 | Apache Q2 2020 results | 1.90 | -1.33 | 3.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +456.7% | +433.9pp | +336.4% | ✗ |
+| 2020-11-06 | $8.54 | Apache Q3 2020 results | 2.35 | +1.21 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +482.6% | +471.7pp | +328.3% | ✓ |
+| 2020-11-13 | $10.32 | Apache Q3 2020 results | 2.35 | +1.08 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +379.9% | +365.3pp | +258.0% | ✓ |
+| 2020-11-20 | $11.44 | Apache Q3 2020 results | 2.35 | +1.00 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +311.7% | +297.0pp | +226.3% | ✓ |
+| 2020-11-27 | $13.92 | Apache Q3 2020 results | 2.35 | +0.80 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +239.0% | +225.1pp | +170.4% | ✓ |
+| 2020-12-04 | $15.18 | Apache Q3 2020 results | 2.35 | +0.46 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +215.4% | +202.1pp | +150.6% | ✓ |
+| 2020-12-11 | $16.10 | Apache Q3 2020 results | 2.35 | +0.39 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +164.7% | +154.1pp | +138.4% | ✓ |
+| 2020-12-18 | $15.33 | Apache Q3 2020 results | 2.35 | +0.45 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +190.6% | +183.5pp | +153.0% | ✓ |
+| 2020-12-24 | $14.43 | Apache Q3 2020 results | 2.35 | +0.74 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +232.7% | +225.7pp | +171.1% | ✓ |
+| 2020-12-31 | $14.19 | Apache Q3 2020 results | 2.35 | +0.77 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +234.3% | +228.8pp | +177.8% | ✓ |
+| 2021-01-08 | $16.58 | Apache Q3 2020 results | 2.35 | +0.36 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +163.3% | +158.3pp | +139.6% | ✓ |
+| 2021-01-15 | $17.27 | Apache Q3 2020 results | 2.35 | +0.33 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +167.0% | +157.7pp | +131.5% | ✓ |
+| 2021-01-22 | $16.38 | Apache Q3 2020 results | 2.35 | +0.37 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +181.3% | +174.8pp | +145.3% | ✓ |
+| 2021-01-29 | $14.28 | Apache Q3 2020 results | 2.35 | +0.75 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +227.2% | +214.3pp | +183.1% | ✓ |
+| 2021-02-05 | $16.22 | Apache Q3 2020 results | 2.35 | +0.38 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +165.3% | +155.8pp | +150.4% | ✓ |
+| 2021-02-12 | $17.48 | Apache Q3 2020 results | 2.35 | +0.29 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +154.9% | +147.9pp | +133.3% | ✓ |
+| 2021-02-19 | $18.02 | Apache Q3 2020 results | 2.35 | +0.26 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +116.9% | +109.4pp | +127.3% | ✓ |
+| 2021-02-26 | $19.73 | Apache Q4 2020 results | 2.30 | +0.18 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +103.8% | +96.4pp | +108.1% | ✓ |
+| 2021-03-05 | $23.25 | Apache Q4 2020 results | 2.30 | -0.02 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +81.2% | +72.7pp | +76.8% | ✗ |
+| 2021-03-12 | $21.23 | Apache Q4 2020 results | 2.30 | +0.11 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +74.0% | +73.0pp | +93.6% | ✓ |
+| 2021-03-19 | $19.48 | Apache Q4 2020 results | 2.30 | +0.19 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +68.0% | +64.7pp | +110.5% | ✓ |
+| 2021-03-26 | $18.79 | Apache Q4 2020 results | 2.30 | +0.22 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +88.9% | +85.9pp | +117.5% | ✓ |
+| 2021-04-01 | $18.85 | Apache Q4 2020 results | 2.30 | +0.22 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +96.5% | +91.3pp | +116.2% | ✓ |
+| 2021-04-09 | $17.26 | Apache Q4 2020 results | 2.30 | +0.31 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +126.3% | +123.9pp | +135.8% | ✓ |
+| 2021-04-16 | $17.80 | Apache Q4 2020 results | 2.30 | +0.28 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +134.7% | +132.9pp | +128.4% | ✓ |
+| 2021-04-23 | $18.18 | Apache Q4 2020 results | 2.30 | +0.25 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +111.5% | +109.6pp | +123.1% | ✓ |
+| 2021-04-30 | $20.00 | Apache Q4 2020 results | 2.30 | +0.16 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +90.3% | +87.7pp | +102.4% | ✓ |
+| 2021-05-07 | $21.59 | APA Corporation Q1 2021 results | 2.60 | +1.92 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.5% | +58.8pp | +86.7% | ✓ |
+| 2021-05-14 | $21.56 | APA Corporation Q1 2021 results | 2.60 | +1.92 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.6% | +56.8pp | +86.5% | ✓ |
+| 2021-05-21 | $20.89 | APA Corporation Q1 2021 results | 2.60 | +1.93 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +65.7% | +61.9pp | +91.6% | ✓ |
+| 2021-05-28 | $20.80 | APA Corporation Q1 2021 results | 2.60 | +1.93 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.5% | +63.5pp | +91.3% | ✓ |
+| 2021-06-04 | $23.42 | APA Corporation Q1 2021 results | 2.60 | +1.86 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.0% | +44.8pp | +68.9% | ✓ |
+| 2021-06-11 | $22.63 | APA Corporation Q1 2021 results | 2.60 | +1.88 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.0% | +48.8pp | +73.3% | ✓ |
+| 2021-06-18 | $20.65 | APA Corporation Q1 2021 results | 2.60 | +1.94 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.4% | +63.4pp | +89.0% | ✓ |
+| 2021-06-25 | $22.20 | APA Corporation Q1 2021 results | 2.60 | +1.88 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.2% | +47.7pp | +75.5% | ✓ |
+| 2021-07-02 | $21.47 | APA Corporation Q1 2021 results | 2.60 | +1.91 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.8% | +59.7pp | +81.2% | ✓ |
+| 2021-07-09 | $20.57 | APA Corporation Q1 2021 results | 2.60 | +1.94 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.6% | +72.0pp | +89.1% | ✓ |
+| 2021-07-16 | $17.98 | APA Corporation Q1 2021 results | 2.60 | +1.95 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +110.5% | +103.5pp | +116.9% | ✓ |
+| 2021-07-23 | $18.21 | APA Corporation Q1 2021 results | 2.60 | +1.95 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +120.1% | +114.5pp | +114.6% | ✓ |
+| 2021-07-30 | $18.75 | APA Corporation Q1 2021 results | 2.60 | +1.95 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +121.8% | +114.7pp | +108.9% | ✓ |
+| 2021-08-06 | $18.33 | APA Corporation Q2 2021 results | 2.35 | +1.48 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +136.3% | +132.5pp | +114.4% | ✓ |
+| 2021-08-13 | $17.88 | APA Corporation Q2 2021 results | 2.35 | +1.70 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +159.0% | +156.3pp | +121.0% | ✓ |
+| 2021-08-20 | $16.07 | APA Corporation Q2 2021 results | 2.35 | +1.90 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +184.1% | +182.8pp | +147.0% | ✓ |
+| 2021-08-27 | $18.74 | APA Corporation Q2 2021 results | 2.35 | +1.70 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +135.7% | +135.2pp | +112.2% | ✓ |
+| 2021-09-03 | $19.67 | APA Corporation Q2 2021 results | 2.35 | +1.68 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +136.5% | +134.1pp | +102.6% | ✓ |
+| 2021-09-10 | $18.69 | APA Corporation Q2 2021 results | 2.35 | +1.70 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +144.5% | +141.7pp | +113.9% | ✓ |
+| 2021-09-17 | $20.14 | APA Corporation Q2 2021 results | 2.35 | +1.66 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +118.0% | +114.6pp | +98.7% | ✓ |
+| 2021-09-24 | $21.91 | APA Corporation Q2 2021 results | 2.35 | +1.60 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.1% | +90.3pp | +83.0% | ✓ |
+| 2021-10-01 | $21.80 | APA Corporation Q2 2021 results | 2.35 | +1.61 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.1% | +93.8pp | +84.6% | ✓ |
+| 2021-10-08 | $24.36 | APA Corporation Q2 2021 results | 2.35 | +1.58 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.2% | +59.2pp | +65.1% | ✓ |
+| 2021-10-15 | $26.37 | APA Corporation Q2 2021 results | 2.35 | +1.58 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +61.9% | +62.3pp | +52.4% | ✓ |
+| 2021-10-22 | $27.68 | APA Corporation Q2 2021 results | 2.35 | +1.48 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.2% | +62.4pp | +45.3% | ✓ |
+| 2021-10-29 | $26.21 | APA Corporation Q2 2021 results | 2.35 | +1.58 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.3% | +67.1pp | +53.1% | ✓ |
+| 2021-11-05 | $29.90 | APA Corporation Q3 2021 results | 1.60 | +0.28 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.1% | +43.6pp | +33.8% | ✓ |
+| 2021-11-12 | $29.45 | APA Corporation Q3 2021 results | 1.60 | +0.30 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.9% | +33.9pp | +35.1% | ✓ |
+| 2021-11-19 | $26.00 | APA Corporation Q3 2021 results | 1.60 | +0.48 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.1% | +49.2pp | +52.2% | ✓ |
+| 2021-11-26 | $26.24 | APA Corporation Q3 2021 results | 1.60 | +0.47 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.7% | +44.8pp | +50.2% | ✓ |
+| 2021-12-03 | $25.58 | APA Corporation Q3 2021 results | 1.60 | +0.50 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.9% | +43.8pp | +53.3% | ✓ |
+| 2021-12-10 | $26.67 | APA Corporation Q3 2021 results | 1.60 | +0.37 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +35.3% | +34.9pp | +46.4% | ✓ |
+| 2021-12-17 | $24.38 | APA Corporation Q3 2021 results | 1.60 | +0.53 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.7% | +46.8pp | +59.3% | ✓ |
+| 2021-12-23 | $26.07 | APA Corporation Q3 2021 results | 1.60 | +0.49 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.2% | +40.8pp | +48.2% | ✓ |
+| 2021-12-31 | $26.89 | APA Corporation Q3 2021 results | 1.60 | +0.67 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.5% | +36.7pp | +43.1% | ✓ |

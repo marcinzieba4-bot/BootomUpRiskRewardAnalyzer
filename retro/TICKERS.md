@@ -6537,6 +6537,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2014-2017 (208 dates, none refused; `gen_apa_2014.py`, `sens_apa_2014.py`): EPS from continuing operations (Argentina, Australia out); FY2014 to FY2016 are losses, FY2013 one
   after the change to successful efforts. Two recast 8-Ks are vintages (2014-07-18, 2016-08-05). From 2016-08-05 FY2012's restated $1.00 is the anchor (74 dates, P/E 39-67x): it keeps
   its own filings' one-off verdict (the ENI 2012 rule); left out, 45 classes go to CHEAP. RICH 184, FAIR 15, CHEAP 9. ENERGY_TRANSITION is on the watch list from 2015-12-18.
+  2018-2021 (209 dates, none refused; `gen_apa_2018.py`, `sens_apa_2018.py`; two registrants, so `--filings` holds one folder per CIK): FY2017 fails the one-off test on benefits and FY2018 on charges, FY2019 and
+  FY2020 are losses, so FY2012's $1.00 is the anchor on every date (FY11's $4.48 instead: 73 classes) and two to four years are usable. The class follows the quarter's revenue growth (+199.0% in Q2 2021). CHEAP 135, RICH 53, FAIR 21; only 79
+  dates agree on all variants. The 90 percent dividend cut enters with the proxy statement (2020-04-03), Nasdaq alone on 2020-06-18, the name APA Corporation (CIK 1841666) on 2021-03-02. EV and CRYPTO are out of scope.
 <!-- APA notes end -->
 <!-- FDX notes start -->
   FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2021-12-31, 731 dates, none refused), a full-data batch on the UPS

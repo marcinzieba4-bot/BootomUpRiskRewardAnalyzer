@@ -10794,7 +10794,7 @@ try:
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"}, note_sources=[last["source"]],
                  cloud_words="PLANTED",                          # (APA 2010-2013) CLOUD's reading
-                 theme_words={"ECOMMERCE": "PLANTED", "STREAMING": "PLANTED"}, transition_quote="PLANTED",    # (APA 2014-2017) the later themes' readings
+                 theme_words={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "EV", "CRYPTO")}, transition_quote="PLANTED",    # (APA 2014-2021) the later themes' readings
                  kind="CYCLICAL" if v["kind"] == "DURABLE" else "DURABLE")
         f["company_names"] = [n for n in f["company_names"] if n["published"] < cutoff] + [
             {"published": later, "effective": later, "company": "PLANTED", "source": last["source"], "quote": "PLANTED"}]
