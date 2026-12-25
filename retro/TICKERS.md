@@ -6236,7 +6236,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   CVS (in progress)
 <!-- CVS notes end -->
 <!-- USB notes start -->
-  USB (in progress)
+  USB (U.S. Bancorp, NYSE: USB, CIK 36104), the hundred-and-eighty-sixth ticker, sits in `staging/retrospective/USB` (2008-01-04 to 2009-12-31,
+  105 dates, none refused). Yahoo's series is the Firstar line (Star Banc, Firstar, U.S. Bancorp from the merger of 2001-02-27), not the former
+  U.S. Bancorp's; 175 printed prices match it. Revenue is net interest income plus noninterest income as reported (the headline is
+  taxable-equivalent). EPS: 1997-1998 at the company's figure without merger items, 1999-2002 GAAP (its figures predate the Piper Jaffray
+  restatement), GAAP since: the largest call, 43 classes. No guide in numbers: BASE is the latest quarter's revenue growth plus the buyback term.
+  Q3 2007 is restated by the 10-Q/A of 2007-11-21; the Q4 2008 release reclassifies FY2007 revenue. The dividend falls from $0.425 to $0.05 a
+  quarter on 2009-03-04. Loans and nonperforming assets include covered assets from Q4 2008. Signals are the bank set; DURABLE, no live theme (the
+  builder refuses a theme it has no reading for: CLOUD from 2012-10-30). Extend `retro/generators/usb/gen_usb.py`; details in the README's USB section.
 <!-- USB notes end -->
 <!-- FNMA notes start -->
   FNMA (in progress)
