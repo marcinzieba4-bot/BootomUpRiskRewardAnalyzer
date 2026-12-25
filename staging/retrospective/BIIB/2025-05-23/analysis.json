@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BIIB",
+ "company": "Biogen Inc.",
+ "as_of": "2025-05-23",
+ "price_date": "2025-05-23",
+ "price": 125.81,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Biogen is a global biopharmaceutical company focused on discovering, developing and delivering innovative therapies for people living with serious and complex diseases.' (FY2024 10-K, Item 1); its risk factors: 'A significant portion of our revenue is concentrated on sales of our products in increasingly competitive markets.' and 'Sales of our products depend, to a significant extent, on adequate coverage, pricing and reimbursement from third-party payors, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': CLOUD names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2011 contains the word 'cloud'; ECOMMERCE names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2013 contains the word 'e-commerce'; STREAMING names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the word 'streaming'; ENERGY_TRANSITION names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the words 'climate change'; EV names no biotechnology business in its scope, and no Biogen 10-K of FY2009-FY2018 contains the words 'electric vehicle'; CRYPTO names no biotechnology business in its scope, and no Biogen 10-K of FY2009-FY2019 contains the words 'cryptocurrency', 'bitcoin' or 'blockchain'; GENAI names no biotechnology business in its scope, and no Biogen 10-K of FY2009-FY2021 contains the words 'generative AI'; GLP1 names no neurology business in its scope, and no Biogen 10-K of FY2009-FY2022 contains the words 'GLP-1' or 'glucagon'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Biogen is a global biopharmaceutical company focused on discovering, developing and delivering innovative therapies for people living with serious and complex diseases.' (FY2024 10-K, Item 1); its risk factors: 'A significant portion of our revenue is concentrated on sales of our products in increasingly competitive markets.' and 'Sales of our products depend, to a significant extent, on adequate coverage, pricing and reimbursement from third-party payors, which are subject to increasing and intense pressure from political, social, competitive and other sources'; the 10-K nowhere calls the business cyclical; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': CLOUD names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2011 contains the word 'cloud'; ECOMMERCE names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2013 contains the word 'e-commerce'; STREAMING names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the word 'streaming'; ENERGY_TRANSITION names no biotechnology business in its scope, and no Biogen Idec 10-K of FY2009-FY2014 contains the words 'climate change'; EV names no biotechnology business in its scope, and no Biogen 10-K of FY2009-FY2018 contains the words 'electric vehicle'; CRYPTO names no biotechnology business in its scope, and no Biogen 10-K of FY2009-FY2019 contains the words 'cryptocurrency', 'bitcoin' or 'blockchain'; GENAI names no biotechnology business in its scope, and no Biogen 10-K of FY2009-FY2021 contains the words 'generative AI'; GLP1 names no neurology business in its scope, and no Biogen 10-K of FY2009-FY2022 contains the words 'GLP-1' or 'glucagon'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.50x; -13% to EPP floor; model-vs-market gap +0.39; conservative 2yr +75%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.5,
+  "ratio_b_fmt": "0.50x",
+  "epp": 145.34,
+  "epp_gap_pct": -13.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.45,
+  "sca": 0.343,
+  "adj_composite": 1.992,
+  "market_composite": 1.6,
+  "adj_gap": 0.39,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 74.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.63,
+    "pe": 9.7,
+    "price": 16,
+    "desc": "EPS -61.8%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 14.24,
+    "pe": 16.4,
+    "price": 234,
+    "desc": "EPS +12.8%/yr (Q1 revenues ex-FX + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 14.24,
+    "pe": 24.2,
+    "price": 345,
+    "desc": "EPS +12.8%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 29.47,
+    "pe": 32.1,
+    "price": 946,
+    "desc": "EPS +62.4%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.5,
+   "epp_gap_pct": -13.4,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.32,
+   "epp_gap_pct": -13.4,
+   "adj_gap": 0.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.05,
+   "epp_gap_pct": -13.4,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 74.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.48,
+   "epp_gap_pct": -13.4,
+   "adj_gap": 0.41,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.53,
+   "epp_gap_pct": -13.4,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.5,
+   "epp_gap_pct": -13.4,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.5,
+   "epp_gap_pct": -29.7,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.5,
+   "epp_gap_pct": -13.4,
+   "adj_gap": 0.45,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BIIB (retrospective, 2025-05-23) ◉ BUY — Ratio B 0.50x (87.3% downside to Bear $16 / +174.2% upside to Bull $345) | Adj composite 1.99 vs market 1.60: gap +0.39 [MODESTLY UNDERVALUED] | -13% above the EPP floor $145 (13x FY25E $11.18) | Conservative 2-yr case: +74.7% total (+37.4%/yr) | At 11.3x FY25E the 15% hurdle price $166 sits at or below the BASE case; product revenues +0.9% in Q1 2025, forward revenues +7.6% (no FY25 revenue guide in numbers, Q1 2025 revenue growth ex-exchange); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BI99",
+   "published": "2025-02-13",
+   "filed": "2025-02-12 17:28 ET, after the close",
+   "title": "Biogen Inc. FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504525000009/biib-20241231.htm",
+   "supports": "statements of income, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI75",
+   "published": "2020-02-07",
+   "filed": "2020-02-06 16:32 ET, after the close",
+   "title": "Biogen Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504520000005/biib-20191231x10k.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI76",
+   "published": "2021-02-04",
+   "filed": "2021-02-03 16:30 ET, after the close",
+   "title": "Biogen Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504521000010/biib-20201231.htm",
+   "supports": "statements of income, selected financial data, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI96",
+   "published": "2022-02-04",
+   "filed": "2022-02-03 17:24 ET, after the close",
+   "title": "Biogen Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504522000007/biib-20211231.htm",
+   "supports": "statements of income, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI97",
+   "published": "2023-02-16",
+   "filed": "2023-02-15 16:24 ET, after the close",
+   "title": "Biogen Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504523000009/biib-20221231.htm",
+   "supports": "statements of income, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI98",
+   "published": "2024-02-14",
+   "filed": "2024-02-13 17:40 ET, after the close",
+   "title": "Biogen Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504524000009/biib-20231231.htm",
+   "supports": "statements of income, cash flows, product revenues, risk factors"
+  },
+  {
+   "id": "BI113",
+   "published": "2025-02-12",
+   "filed": "2025-02-12 07:06 ET, before the open",
+   "title": "Biogen Inc. Q4 2024 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504525000004/exhibit991-q42024pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  {
+   "id": "BI114",
+   "published": "2025-05-01",
+   "filed": "2025-05-01 06:52 ET, before the open",
+   "title": "Biogen Inc. Q1 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504525000014/exhibit991-q12025pressrele.htm",
+   "supports": "statement of income, non-GAAP reconciliation, product revenues, guidance"
+  },
+  {
+   "id": "BI72",
+   "published": "2017-02-02",
+   "filed": "2017-02-02 07:46 ET, before the open",
+   "title": "Biogen Inc. 8-K of 2017-02-02 (Items 1.01, 2.01 and 8.01: Bioverativ separated)",
+   "url": "https://www.sec.gov/Archives/edgar/data/875045/000087504517000007/a8-kbioverativspinxoff.htm",
+   "supports": "the distribution, its ratio and its date"
+  },
+  {
+   "id": "W0",
+   "published": "2025-05-23",
+   "title": "Yahoo Finance daily prices, BIIB and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BIIB/history",
+   "supports": "close $125.81 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

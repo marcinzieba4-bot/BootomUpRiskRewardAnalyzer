@@ -1,0 +1,161 @@
+
+════════════════════════════════════════════════════════════════════════
+  BIIB  ·  Biogen Inc.  ·  $221.50  ·  RETROSPECTIVE as of 2024-05-10
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.73  [OVERVALUED]
+  Point-in-time: 10 sources, latest published 2024-05-10; latest print Q1 2024 (Apr 24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  TYSABRI                   $     1.7  $   1.7  $   1.8      +0.0      +0.1
+    -7.6% revenues in FY23
+  SPINRAZA                  $     1.6  $   1.6  $   1.6      +0.0      +0.0
+    -2.9% revenues in FY23
+  Anti-CD20 programs        $     1.6  $   1.6  $   1.6      +0.0      +0.0
+    -0.6% revenues in FY23
+  TECFIDERA and VUMERITY    $     1.5  $   1.5  $   1.5      +0.0      +0.0
+    -20.5% revenues in FY23
+  AVONEX and PLEGRIDY       $     1.0  $   1.0  $   1.0      +0.0      +0.0
+    -15.3% revenues in FY23
+  Other revenues            $     0.8  $   0.8  $   0.8      +0.0      +0.0
+    +85.4% revenues in FY23
+  Biosimilars               $     0.7  $   0.7  $   0.7      +0.0      +0.0
+    +2.5% revenues in FY23
+  Other products            $     0.2  $   0.2  $   0.2      +0.0      +0.0
+    +49.7% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     9.1  $   9.1  $   9.2      +0.0      +0.1
+  FY2024E = FY23 $9.84B × (1 − 7.0%: Q1 2024 revenue growth ex-exchange, applied to the year); split pro rata to FY23 revenues by product and source (FY2023 10-K)
+  Q1 2024 (Apr 24): revenues $2.29B -7.0%; products -2.9%; anti-CD20 programs -1.4%; product gross margin 68.33% (+591.6bp);
+  pre-tax margin 20.29% (+249.7bp); EPS $2.70 vs $2.67
+  Revenues by source: product revenues $1,711.9M -2.9% (TECFIDERA and VUMERITY $381.8M -0.2%, AVONEX and PLEGRIDY $243.6M -0.8%, TYSABRI $431.3M -8.8%, SPINRAZA $341.3M -23.0%, SKYCLARYS $78.0M new, biosimilars $196.9M +2.3%), revenues from anti-CD20 therapeutic programs $394.0M -1.4% (RITUXAN, GAZYVA and LUNSUMIO $87.1M, OCREVUS royalties $302.7M); total revenues -7.0% as reported, -7.0% at constant currency (the release's own reconciliation); GAAP diluted EPS $2.70 against $2.67; the company's non-GAAP $3.67 is shown only (it removes the amortization of acquired intangible assets, which recurs); 'There were no idle capacity charges in the first quarter of 2024.' 'First quarter 2024 GAAP other expense was $94 million, primarily driven by net interest expense and net unrealized losses on strategic equity investments of $31 million.'; the end of ADUHELM (FY2023 10-K): 'In November 2023 we notified Neurimmune of our decision to terminate our collaboration and license agreement with Neurimmune and to discontinue the development and commercialization of ADUHELM'; the distribution of Bioverativ: 'In the Separation, Biogen stockholders received one share of Bioverativ common stock for every two shares of Biogen common stock held at the close of business on January 17, 2017', so the price is without it from 2017-02-02, while earlier closes and FY16's figures hold it
+  FY24 guide (Q1 2024 release): 'Biogen does not provide guidance for GAAP reported financial measures (other than revenue)' (no GAAP range is published, so FY23's $7.97 stands); 'total revenue is expected to decline by a low- to mid-single digit percentage' (words set no figure, so Q1 2024 revenue growth carries forward); the non-GAAP EPS range, '$15.00 to $16.00', is shown only; 'This financial guidance does not include any impact from potential acquisitions or large business development transactions or pending and future litigation, as all are hard to predict, or any impact of potential tax or healthcare reform.'
+
+  FY2024E EPS check:  $9.1B × 13.2% pre-tax × (1−10.4%) ÷ 0.146B  =  $7.36  (FY2024E: no GAAP EPS range in any filing (a non-GAAP range only), FY23's $7.97 stands)
+  FY2026E BEAR check: $9.1B × 13.2% ÷ 0.130B  =  $8.26  (scenario $1.16)
+  FY2026E BULL check: $9.2B × 13.6% ÷ 0.130B  =  $8.60  (scenario $7.74)
+  Every 1pp of pre-tax margin ≈ $0.56 EPS ≈ $10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Product revenue growth            -371.0%    ≥9.0%  ≥388.0%  ≥1151.0%     -2.9%  ⚠ BEAR  █░░░
+  Anti-CD20 programs growth          -14.0%   ≥14.0%   ≥42.0%  ≥481.0%     -1.4%  ⚠ BEAR  █░░░
+  Total revenue growth               -29.0%   ≥10.0%   ≥48.0%  ≥226.0%     -7.0%  ⚠ BEAR  █░░░
+  Product gross margin change       -32160.0bp  ≥-15530.0bp  ≥1090.0bp  ≥12870.0bp  +591.6bp  ◦ BASE  ██░░
+  Pre-tax margin change             -38160.0bp  ≥-18690.0bp  ≥770.0bp  ≥13260.0bp  +249.7bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   2.98 / 4.00  (back-solved from $222 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.25  →  Gap -1.73  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenues -3.3% (products -9.3%, anti-CD20 programs -0.6%), TYSABRI 19% of revenues; Q1 product gross margin 68.33% (+591.6bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 27.8x FY24E vs a 18.5x 10-yr median (84th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY24 revenue guide in numbers, Q1 2024 revenue growth ex-exchange -7% vs a 6.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY23 year-end cash and marketable securities $1.05B, FY23 free cash flow $1.27B, no cash dividend; no purchase of treasury stock in 2023 (FY2023 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Product revenue growth               -2.9%   -371.0%  -368.1%  AVONEX share and price, TYSABRI uptake
+  Anti-CD20 programs growth            -1.4%    -14.0%  -12.6%  RITUXAN profit share, royalties abroad
+  Total revenue growth                 -7.0%    -29.0%  -22.0%  Royalties, partner revenue, currency
+  Product gross margin change       +591.6bp  -32160.0bp  -32751.6bp  Inventory write-downs, product mix
+  Pre-tax margin change             +249.7bp  -38160.0bp  -38409.7bp  Acquired research charges, R&D and SG&A
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$57  (model)  /  $11 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: product revenue growth went from -3.8% (Q4 2023) to -2.9% (Q1 2024);
+  the bear case needs product losses that the anti-CD20 programs (-1.4% now)
+  and the cost base no longer absorb. Its revenues depend on its products for multiple sclerosis, SPINRAZA and its share of the
+  anti-CD20 programs, by the company's own risk factors; the bear needs one of them to lose its place in treatment.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.97  (FY2024E: no GAAP EPS range in any filing (a non-GAAP range only), FY23's $7.97 stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2014 23.4x, 2015 16.7x, 2016 13.3x, 2017 20.7x, 2018 11.9x, 2019 6.9x, 2020 9.5x, 2021 21.5x, 2022 9.0x, 2023 27.9x, 2024 23.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $128/share
+  Current $222 vs Updated EPP $128:  +74%  ⚠ far above floor — large drawdown room
+  Bear $11 vs Updated EPP $128:  -91%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Product revenue growth                       9.0      +11.9   BASE floor (vs -3 now)
+  Anti-CD20 programs growth                   14.0      +15.4   BASE floor (vs -1 now)
+  Total revenue growth                        10.0      +17.0   BASE floor (vs -7 now)
+  Product gross margin change             -15530.0   -16121.6   BASE floor (vs +592 now)
+  Pre-tax margin change                   -18690.0   -18939.7   BASE floor (vs +250 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.97 × (1+0.0%)² = $7.97
+  At 18x P/E (conservative):  $143/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $143  (▼78 from $222)
+  Conservative total return:  -35% over 2yr  = -18%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (27.8x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2026E EPS of $12.31,
+  i.e. 24.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $189.44  –  $319.76  (at 25th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   23% annualized
+  Beta vs broad market: 0.73
+  1-sigma range (1yr):  $170  –  $273  ($222 ± 23%)
+  2-sigma range (1yr):  $118  –  $325
+  ────────────────────────────────────────────────────────────
+  Bear $11 requires:  ~4.1σ price move  (unusual — requires fundamental break)
+  A biotechnology company with a 0.7 beta: the stock is +16% off its April
+  low while product revenue growth went from -3.8% (Q4 2023) to -2.9% (Q1 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.16   9.7x  $     11    57.2%      4.6%   +52.6pp  EPS -61.8%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        7.74  18.5x  $    143    31.9%     16.1%   +15.8pp  EPS -1.4%/yr (Q1 revenues ex-FX + margin + buyback); P/E at its 10-yr median
+  BULL        7.74  26.4x  $    204     9.1%     56.3%   -47.2pp  EPS -1.4%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      21.01  32.2x  $    677     1.7%     22.9%   -21.2pp  EPS +62.4%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $82  /  Market EV: $294  /  Current: $222
+  Conservative EV (2yr, ④): $143 + $0.00 divs = $143 total value
+  Downside (→ Bear $11): 95.0%   Upside (→ Bull $204): -7.9%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $222 the market needs $293 in two years —
+  above the BULL case. That is a market composite of 2.98 against a model
+  read of 1.25: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +74%    -1.73  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     7.55x     +74%    -1.44  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +74%    -1.96  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +74%    -1.70  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +74%    -1.76  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +74%    -1.43  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +46%    -1.73  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +74%    -1.63  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2024 print (late July) — the next read on product revenues (-2.9% now) and the guide
+  (2) Product gross margin — +591.6bp in Q1 2024: the cost of sales in the product mix, what must hold if product growth does not
+  (3) The FY24 guide — revenues 'total revenue is expected to decline by a low- to mid-single digit percentage' and non-GAAP EPS '$15.00 to $16.00' (Q1 2024 release); no GAAP EPS range is published
+  (4) Pre-tax margin — 20.29% in Q1 2024 (+249.7bp): where research and development, restructuring, the costs of the Reata purchase and gains or losses on equity investments land
+  (5) Capital return at 28x — no cash dividend; 'No shares of the Company’s common stock were repurchased in the first quarter of 2024.': management's own read of the multiple
+  ✕ AVOID  |  EPP floor $128  |  ADD below ~$122  |  TRIM above $204
+════════════════════════════════════════════════════════════════════════
+

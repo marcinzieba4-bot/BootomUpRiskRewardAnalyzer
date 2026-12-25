@@ -33,6 +33,10 @@ From 2018 (retro/README.md, "BIIB 2018-2021"): the same encodings. The history i
 For 2021 the company guides revenues in dollars and non-GAAP EPS only ('eps_nongaap_only', shown): no GAAP range exists, so the last full year's EPS
 stands (the rollover rule). From Q4 2020 the releases state total revenue growth at constant currency in percent ('cc_pct'). EV and CRYPTO have readings.
 
+From 2022 (retro/README.md, "BIIB 2022-2026"): the same encodings. Every guide gives a non-GAAP EPS range only, so the last full year's EPS stands in each year.
+Revenues are guided in dollars for 2022, then in words (no figure: the latest quarter's growth at constant currency carries forward) but for the
+second half of 2025 ('approximately flat' is 0%, then 0-1%). GENAI and GLP1 have readings.
+
 Output goes to staging/retrospective/BIIB until the series is added to the archive (--out archive/retrospective/BIIB).
 
 Usage
@@ -40,6 +44,7 @@ Usage
   python3 retro/build_biib.py --weekly 2010-01-04 2013-12-31      # 209 built (2010-01-08 .. 2013-12-31)
   python3 retro/build_biib.py --weekly 2014-01-06 2017-12-31      # 208 built (2014-01-10 .. 2017-12-29)
   python3 retro/build_biib.py --weekly 2018-01-01 2021-12-31      # 209 built (2018-01-05 .. 2021-12-31)
+  python3 retro/build_biib.py --weekly 2022-01-03 2026-12-18      # 259 built (2022-01-07 .. 2026-12-18)
   python3 retro/build_biib.py --gate-md                           # rewrite staging/retrospective/BIIB/GATE.md (every range)
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/BIIB/<AS_OF> --no-index
 """
@@ -65,7 +70,7 @@ ENGINE = os.path.join(HERE, "templates", "biib_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "BIIB")
 SYMBOL = "BIIB"
 RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-04", "2013-12-31"), ("2014-01-06", "2017-12-31"),
-          ("2018-01-01", "2021-12-31")]         # the ranges built, for --gate-md
+          ("2018-01-01", "2021-12-31"), ("2022-01-03", "2026-12-18")]         # the ranges built, for --gate-md
 # the engine's comment on a short history, and what is true of it once the history holds three years (every rule can then be measured)
 SHORT_NOTE = "# (retro/README.md, \"BIIB\": the history starts with FY2007, so most of these bounds are in use)."
 LONG_NOTE = "# (retro/README.md, \"BIIB\": the history starts with FY2007 and holds three years or more here, so no bound is in use)."
@@ -174,8 +179,8 @@ def build(as_of, facts, raw, spx, engine, out):
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
-    # no disruption theme in taxonomy_eras.json is live for a biotechnology company in 2008-2021 (OFFSHORE is scoped to IT services; CLOUD,
-    # ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO to other businesses: the fact sheet's theme_readings); the builder refuses events until a theme encoding is decided
+    # no disruption theme in taxonomy_eras.json is live for a biotechnology company in 2008-2026 (OFFSHORE is scoped to IT services; CLOUD,
+    # ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO, GENAI and GLP1 to other businesses: the fact sheet's theme_readings); the builder refuses events until a theme encoding is decided
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the BIIB builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")

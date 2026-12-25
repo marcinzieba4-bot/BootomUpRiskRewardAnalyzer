@@ -9,14 +9,25 @@ Each print's total revenues are raised by $10M (with every field derived from th
 joint business revenues by $10M; each Q4 print's full-year EPS by $0.10; each vintage's last year's EPS and revenue; each GAAP EPS range's ends by
 $0.10 and each revenue growth guide's by 1 point; each floor turned into a range at the floor, and each guide in words into a 1% growth figure;
 each company action's text (from 2010); each revenue guide in dollars by $0.1B, the change of name, the distribution's text, each vintage's
-margin words and each print's name for the joint business line (from 2014); a guide with a non-GAAP EPS range only has that text changed (2021).
+margin words and each print's name for the joint business line (from 2014); a guide with a non-GAAP EPS range only has that text changed (2021 on).
 --part K/N runs every N-th control from the K-th (0-based), so that parts can run side by side.
 """
 import argparse, contextlib, copy, io, json, os, re, shutil, sys, tempfile
 from concurrent.futures import ProcessPoolExecutor
 RETRO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, RETRO)
+import functools, pickle  # noqa: E402
 import build_biib as B  # noqa: E402
+import build_unp, retro_tool  # noqa: E402
+# (2022-2026) the same results in less time: the price file and the taxonomy are parsed once, and the fact sheet is copied by pickle, not by copy.deepcopy
+retro_tool.chart, retro_tool.load_taxonomy = functools.lru_cache(None)(retro_tool.chart), functools.lru_cache(None)(retro_tool.load_taxonomy)
+
+
+class _Copy:
+    deepcopy = staticmethod(lambda x: pickle.loads(pickle.dumps(x, -1)))
+
+
+B.copy = build_unp.copy = _Copy
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--from", dest="frm", default="2007-01-01")
