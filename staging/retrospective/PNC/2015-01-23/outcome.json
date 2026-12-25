@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PNC",
+ "as_of": "2015-01-23",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (PNC, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2015-07-23",
+   "price": 99.02,
+   "dividends": 1.02,
+   "total_return_pct": 15.9,
+   "benchmark_total_return_pct": 3.5,
+   "excess_pct": 12.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2016-01-22",
+   "price": 85.74,
+   "dividends": 2.04,
+   "total_return_pct": 1.7,
+   "benchmark_total_return_pct": -5.0,
+   "excess_pct": 6.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2017-01-23",
+   "price": 116.93,
+   "dividends": 4.2,
+   "total_return_pct": 40.4,
+   "benchmark_total_return_pct": 14.6,
+   "excess_pct": 25.8,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2018-01-23",
+   "price": 155.77,
+   "dividends": 7.0,
+   "total_return_pct": 88.7,
+   "benchmark_total_return_pct": 44.8,
+   "excess_pct": 43.8,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2017-01-11",
+   "price": 121.33
+  },
+  "low": {
+   "date": "2016-06-27",
+   "price": 77.88
+  },
+  "max_drawdown_pct": -22.0,
+  "return_to_avg_price_m12_m24_pct": 6.5
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": false
+ }
+}
