@@ -2,7 +2,8 @@
 """Controls for the BAX series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date, and require
 that no model dated before the fact's publication changes; say whether the first weekly date on or after it does ('inert' if none does).
 
-    python3 retro/generators/bax/controls_bax.py [START END]     # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31, 2018-01-01 2021-12-31
+    python3 retro/generators/bax/controls_bax.py [START END]     # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31, 2018-01-01 2021-12-31,
+                                                                 # 2022-01-03 2026-12-18
     python3 retro/generators/bax/controls_bax.py START END 1/3   # one part of the controls, to keep each run short
 """
 import contextlib
@@ -70,6 +71,14 @@ for i, x in enumerate(facts0.get("separation", [])):
     CS.append((f"the separation, {x['stage']}", x["published"], ("sep", i)))
 for i, x in enumerate(facts0.get("distributions", [])):      # in force from its day, not from its announcement
     CS.append(("the distribution's business line and name", x["effective"], ("dist", i)))
+for i, x in enumerate(facts0.get("sold", [])):               # (BAX 2022-2026) a business sold for cash, and what else a vintage or guide says
+    CS.append((f"the sale of {x['name']}", x["published"], ("sold", i)))
+for i, v in enumerate(facts0["history_vintages"]):
+    if "glp1_acknowledged" in v or "glp1_note" in v:
+        CS.append((f"{v['fy_label']} vintage, GLP1 reading", v["published"], ("glp1", i)))
+for i, g in enumerate(facts0["guides"]):
+    if "basis_note" in g:
+        CS.append((f"growth basis of {g['doc']}", g["published"], ("basis", i)))
 for i, d in enumerate(facts0["dividends"]):
     CS.append((f"dividend of {d['published']} at $0.99", d["published"], ("div", i)))
 
@@ -104,6 +113,13 @@ def alter(f, kind, i):
         f["guides"][i]["q_quote"] = "ALTERED"
     elif kind == "notice":
         f["notices"][i]["quote"] = "ALTERED"
+    elif kind == "sold":
+        f["sold"][i]["effective"] = "ALTERED"
+    elif kind == "glp1":
+        v = f["history_vintages"][i]
+        v.update(glp1_note="ALTERED") if "glp1_note" in v else v["glp1_acknowledged"].update(quote="ALTERED")
+    elif kind == "basis":
+        f["guides"][i]["basis_note"] = "ALTERED"
     elif kind == "sep":
         f["separation"][i]["quote"] = "ALTERED"
     elif kind == "dist":

@@ -2363,7 +2363,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <BAX guide plant>
                "BAX": dict(eps_guide_note="PLANTED", eps_quote="PLANTED", rev_guide_cc=[-50, -40], rev_quote="PLANTED", q_guide_cc=[-50, -40],
                            q_quote="PLANTED", q_side_quote="PLANTED", rev_side_quote="PLANTED", eps_unused="PLANTED", eps_guide_amort=[0.01, 0.02],
-                           eps_amort_quote="PLANTED"),
+                           eps_amort_quote="PLANTED", basis_note="PLANTED"),
                # </BAX guide plant>
                # <GLW guide plant>
                "GLW": dict(doc="PLANTED", quarter="Q2 FY99", level_stated=True, level_m=[10, 20], prior_label="PLANTED", prior_sales_m=1000, prior_source="GL1",
@@ -11107,6 +11107,11 @@ try:
         for eff in (later, "2012-01-03"):
             f.setdefault("distributions", []).append({"published": later, "source": last["source"], "effective": eff, "yahoo_factor": 10, "name": "PLANTED", "completed": later,
                                                       "business_line": "PLANTED", "business_source": last["source"], "stays": "PLANTED", "note": "PLANTED"})
+        # (BAX 2022-2026) later theme readings, the businesses a later vintage still holds, and later sales of them, one with an early effective day
+        v["theme_notes"].update(GENAI="PLANTED", GLP1="PLANTED")
+        v.update(glp1_note="PLANTED", glp1_acknowledged={"doc": "PLANTED", "quote": "PLANTED"}, holds=["PLANTED"])
+        for name_ in ("BioPharma Solutions", "Kidney Care", "PLANTED"):
+            f.setdefault("sold", []).append({"published": later, "source": last["source"], "effective": "2012-01-03", "name": name_})
         v["theme_notes"].update(EV="PLANTED", CRYPTO="PLANTED")      # (BAX 2018-2021), and later company statements, a deal's among them; a later reason for no sales range
         for t_ in ("deal", "PLANTED"):
             f.setdefault("notices", []).append({"published": later, "source": last["source"], "topic": t_, "text": "PLANTED", "quote": "PLANTED"})
