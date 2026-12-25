@@ -9975,6 +9975,12 @@
     "note": "U.S. Bancorp's agreement to buy BTIG (USB 2022-2026); the date is its announcement (press release of the 8-K of 2026-01-13)"
    },
    {
+    "term": "FirstBank Holding Company",
+    "first_seen": "2025-09-08",
+    "approx": false,
+    "note": "the bank PNC agreed to buy (PNC 2022-2026); the date is the agreement's announcement (press release of the 8-K of 2025-09-08), the first PNC filing of the range that names it"
+   },
+   {
     "term": "ChemCycling",
     "first_seen": "2019-02-26",
     "approx": true,
