@@ -6450,6 +6450,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (before the open) and a supplement (later that day; Q1 and Q2 2009 after the close). Dividend $0.63, $0.66 (2008-04-17), $0.10 (2009-03-03). Signals are the bank set;
   DURABLE, no live theme (the builder refuses one it has no reading for: CLOUD from 2012-10-30). CHEAP 67, RICH 29, FAIR 9. Extend
   `retro/generators/pnc/gen_pnc.py`; details in the README's PNC section. SERIES.md and FINDINGS.md are hindsight only.
+  **2010-2013** (209 dates to 2013-12-31, `gen_pnc_1013.py`): the servicing business is in discontinued operations from the FY2009 10-K (2010-03-11). EPS: the company's figure on net
+  income for 2008 ($3.66), 2009 ($3.45) and 2010 ($6.07), kept through that reclassification; 2011 ($5.64) and 2012 ($5.30) GAAP, because the releases stop printing one. The UNP
+  trucking reading would move 67 classes. The 8-K of 2010-01-15 is a vintage; Q2 2010 and Q1 2012 are `restated` by their 10-Qs. Revenue guides in words only. Dividend $0.35, $0.40, $0.44. CLOUD:
+  the word is in no 10-K. CHEAP 108, RICH 84, FAIR 17; the first 15 CHEAP dates rest on National City's growth.
 <!-- PNC notes end -->
 <!-- EBAY notes start -->
   EBAY (eBay Inc., Nasdaq: EBAY, CIK 1065088), the hundred-and-ninety-first ticker, sits in `staging/retrospective/EBAY` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
