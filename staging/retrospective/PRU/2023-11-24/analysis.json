@@ -1,0 +1,312 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PRU",
+ "company": "Prudential Financial, Inc.",
+ "as_of": "2023-11-24",
+ "price_date": "2023-11-24",
+ "price": 95.74,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums and policy charges, benefit ratio, investment income, book value and pre-tax margin signals with Prudential's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Prudential Financial, Inc. (“Prudential Financial” or “PFI”), a global financial services leader and premier active global investment manager with approximately $1.377 trillion of assets under management as of December 31, 2022, has operations in the United States, Asia, Europe and Latin America.' (FY2022 10-K); 'In each of our businesses, we face intense competition' (Item 1A); the filing calls neither the company nor its business as a whole cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance, retirement and asset management group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2022 10-K names cloud services only among the targets of a cyber-attack ('affecting the internet, cloud services, and/or other financial services industry infrastructure'), not as a rival to what it sells; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2022 10-K does not mention e-commerce or online retail; online buying appears as a channel of its own insurance platform ('Shoppers can price and purchase many of Assurance IQ’s offerings completely online, without the involvement of an agent.'), not as a rival to its products; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2022 10-K does not mention streaming, and television only as a marketing channel ('such as direct mail and television'); ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2022 10-K names climate change regulation as a risk to what it invests in ('climate change regulation may affect the prospects of companies and other entities whose securities we hold'), not to what it sells; EV, live from 2020-01-01, to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2022 10-K does not mention electric vehicles; CRYPTO, live from 2020-10-21, to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2022 10-K does not mention cryptocurrencies; GENAI, live from 2022-11-30, to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2022 10-K names artificial intelligence as a subject for insurance regulators and as a security risk ('including the development and use of artificial intelligence (“AI”), increase our information security risks and exposure'), not as a rival to what it sells; GLP1, live from 2023-08-08, to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2022 10-K does not mention weight-loss drugs), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Prudential Financial, Inc. (“Prudential Financial” or “PFI”), a global financial services leader and premier active global investment manager with approximately $1.377 trillion of assets under management as of December 31, 2022, has operations in the United States, Asia, Europe and Latin America.' (FY2022 10-K); 'In each of our businesses, we face intense competition' (Item 1A); the filing calls neither the company nor its business as a whole cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance, retirement and asset management group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2022 10-K names cloud services only among the targets of a cyber-attack ('affecting the internet, cloud services, and/or other financial services industry infrastructure'), not as a rival to what it sells; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2022 10-K does not mention e-commerce or online retail; online buying appears as a channel of its own insurance platform ('Shoppers can price and purchase many of Assurance IQ’s offerings completely online, without the involvement of an agent.'), not as a rival to its products; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2022 10-K does not mention streaming, and television only as a marketing channel ('such as direct mail and television'); ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2022 10-K names climate change regulation as a risk to what it invests in ('climate change regulation may affect the prospects of companies and other entities whose securities we hold'), not to what it sells; EV, live from 2020-01-01, to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', and the FY2022 10-K does not mention electric vehicles; CRYPTO, live from 2020-10-21, to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', and the FY2022 10-K does not mention cryptocurrencies; GENAI, live from 2022-11-30, to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', and the FY2022 10-K names artificial intelligence as a subject for insurance regulators and as a security risk ('including the development and use of artificial intelligence (“AI”), increase our information security risks and exposure'), not as a rival to what it sells; GLP1, live from 2023-08-08, to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices', and the FY2022 10-K does not mention weight-loss drugs), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.23x; -29% to EPP floor; model-vs-market gap +0.42; conservative 2yr +74%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.23,
+  "ratio_b_fmt": "0.23x",
+  "epp": 134.4,
+  "epp_gap_pct": -28.8,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.8,
+  "sca": 0.15,
+  "adj_composite": 2.15,
+  "market_composite": 1.73,
+  "adj_gap": 0.42,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 74.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 6.34,
+    "pe": 4.2,
+    "price": 26.63,
+    "desc": "EPS -46.8%/yr (worst year FY14-FY21 ex-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.29,
+    "pe": 7.3,
+    "price": 31.32,
+    "desc": "EPS -56.2%/yr (Q3 revenue YoY + margin + buyback); P/E at its 9.9-yr ex-FY13 ex-FY20 ex-FY22 median"
+   },
+   "BULL": {
+    "eps": 39.06,
+    "pe": 10.1,
+    "price": 394.51,
+    "desc": "EPS +32.0%/yr (FY14-FY21 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 67.97,
+    "pe": 26.1,
+    "price": 1774.02,
+    "desc": "EPS +74.2%/yr (best 2-yr run FY14-FY21 ex-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.23,
+   "epp_gap_pct": -28.8,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": -28.8,
+   "adj_gap": 0.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.37,
+   "epp_gap_pct": -28.8,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.22,
+   "epp_gap_pct": -28.8,
+   "adj_gap": 0.45,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.24,
+   "epp_gap_pct": -28.8,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": -28.8,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": -52.5,
+   "adj_gap": 0.42,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.23,
+   "epp_gap_pct": -28.8,
+   "adj_gap": 0.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 74.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PRU (retrospective, 2023-11-24) ◉ BUY — Ratio B 0.23x (72.2% downside to Bear $26.63 / +312.1% upside to Bull $394.51) | Adj composite 2.15 vs market 1.73: gap +0.42 [MODESTLY UNDERVALUED] | -29% above the EPP floor $134.40 (6x FY23E $22.40) | Conservative 2-yr case: +74.5% total (+37.3%/yr) | At 4.3x FY23E the 15% hurdle price $126.62 sits between the BASE and BULL cases; revenue -58.7% YoY in Q3 2023, forward revenues -58.7% (Q3 2023 revenue growth (no Q4 2023 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PR202",
+   "published": "2023-04-14",
+   "filed": "accepted 2023-04-13 16:18 ET, after the close: the next trading day",
+   "title": "Prudential Financial 8-K of 2023-04-13 (Item 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000056/0001137774-23-000056.txt",
+   "supports": "2021 and 2022 EPS, revenue and the end-2022 book value on the new accounting for long-duration contracts"
+  },
+  {
+   "id": "PR201",
+   "published": "2023-02-17",
+   "filed": "accepted 2023-02-16 16:29 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000040/0001137774-23-000040.txt",
+   "supports": "2020-2022 EPS, revenue and diluted share counts, the business; the Q4 2022 print"
+  },
+  {
+   "id": "PR119",
+   "published": "2016-02-22",
+   "filed": "accepted 2016-02-19 16:22 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777416000226/0001137774-16-000226.txt",
+   "supports": "2011-2015 EPS and revenue, the 2013-2015 diluted share counts, the business, the quarterly dividend of $0.70; the Q4 2015 print"
+  },
+  {
+   "id": "PR131",
+   "published": "2017-02-21",
+   "filed": "accepted 2017-02-17 16:20 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777417000084/0001137774-17-000084.txt",
+   "supports": "2012-2016 EPS and revenue, the 2014-2016 diluted share counts, the business; the Q4 2016 print"
+  },
+  {
+   "id": "PR141",
+   "published": "2018-02-20",
+   "filed": "accepted 2018-02-16 16:19 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777418000063/0001137774-18-000063.txt",
+   "supports": "2013-2017 EPS and revenue, the 2015-2017 diluted share counts, the business; the Q4 2017 print"
+  },
+  {
+   "id": "PR153",
+   "published": "2019-02-19",
+   "filed": "accepted 2019-02-15 16:21 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777419000058/0001137774-19-000058.txt",
+   "supports": "2014-2018 EPS and revenue, the 2016-2018 diluted share counts, the business; the Q4 2018 print"
+  },
+  {
+   "id": "PR165",
+   "published": "2020-02-18",
+   "filed": "accepted 2020-02-14 16:24 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777420000065/0001137774-20-000065.txt",
+   "supports": "2015-2019 EPS and revenue, the 2017-2019 diluted share counts, the business; the Q4 2019 print"
+  },
+  {
+   "id": "PR177",
+   "published": "2021-02-22",
+   "filed": "accepted 2021-02-19 16:36 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777421000049/0001137774-21-000049.txt",
+   "supports": "2016-2020 EPS and revenue, the 2018-2020 diluted share counts, the business; the Q4 2020 print"
+  },
+  {
+   "id": "PR190",
+   "published": "2022-02-18",
+   "filed": "accepted 2022-02-17 16:33 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777422000038/0001137774-22-000038.txt",
+   "supports": "2019-2021 EPS, revenue and diluted share counts, the business; the Q4 2021 print"
+  },
+  {
+   "id": "PR199",
+   "published": "2023-02-08",
+   "filed": "accepted 2023-02-07 16:25 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q4 2022 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000011/0001137774-23-000011.txt",
+   "supports": "Q4 2022 earnings and book value per share of Common Stock"
+  },
+  {
+   "id": "PR204",
+   "published": "2023-05-05",
+   "filed": "accepted 2023-05-04 16:20 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q1 2023 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000067/0001137774-23-000067.txt",
+   "supports": "the Q1 2023 print: the statement of operations"
+  },
+  {
+   "id": "PR203",
+   "published": "2023-05-03",
+   "filed": "accepted 2023-05-02 16:22 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q1 2023 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000062/0001137774-23-000062.txt",
+   "supports": "Q1 2023 earnings and book value per share of Common Stock"
+  },
+  {
+   "id": "PR206",
+   "published": "2023-08-04",
+   "filed": "accepted 2023-08-03 16:21 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q2 2023 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000094/0001137774-23-000094.txt",
+   "supports": "the Q2 2023 print: the statement of operations"
+  },
+  {
+   "id": "PR205",
+   "published": "2023-08-02",
+   "filed": "accepted 2023-08-01 16:20 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q2 2023 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000088/0001137774-23-000088.txt",
+   "supports": "Q2 2023 earnings and book value per share of Common Stock"
+  },
+  {
+   "id": "PR209",
+   "published": "2023-11-03",
+   "filed": "accepted 2023-11-02 16:22 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q3 2023 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000117/0001137774-23-000117.txt",
+   "supports": "the Q3 2023 print: the statement of operations"
+  },
+  {
+   "id": "PR208",
+   "published": "2023-11-02",
+   "filed": "accepted 2023-11-01 16:22 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q3 2023 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000114/0001137774-23-000114.txt",
+   "supports": "Q3 2023 earnings and book value per share of Common Stock"
+  },
+  {
+   "id": "PR200",
+   "published": "2023-02-08",
+   "filed": "accepted 2023-02-07 16:25 ET, after the close: the next trading day",
+   "title": "Prudential Financial 8-K of 2023-02-07 (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777423000011/0001137774-23-000011.txt",
+   "supports": "the quarterly dividend of $1.25; the share repurchase programme for 2023"
+  },
+  {
+   "id": "PR207",
+   "published": "2023-09-08",
+   "filed": "accepted 2023-09-07 16:41 ET, after the close: the next trading day",
+   "title": "Prudential Financial 8-K of 2023-09-07 (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312523230708/0001193125-23-230708.txt",
+   "supports": "a 20 percent interest in Prismic Life agreed"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-11-24",
+   "title": "Yahoo Finance daily prices, PRU and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PRU/history",
+   "supports": "close $95.74 as traded on AS_OF, 52-week range, realized vol, beta, the 9.9-yr ex-FY13 ex-FY20 ex-FY22 P/E distribution from 2014-01-02"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2083 after 2023 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}
