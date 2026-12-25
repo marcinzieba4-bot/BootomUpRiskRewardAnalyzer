@@ -1,0 +1,248 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EBAY",
+ "company": "eBay Inc.",
+ "as_of": "2010-08-13",
+ "price_date": "2010-08-13",
+ "price": 21.5,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); marketplace signals with eBay's rule-T thresholds; calendar fiscal years",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the FY2009 10-K describes its trade so: 'Our purpose is to pioneer new communities around the world built on commerce, sustained by trust and inspired by opportunity.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'The current recession could harm our business.'; the word cyclical is not in that 10-K; no disruption theme in taxonomy_eras.json is live for an online marketplace on this date (OFFSHORE, the one theme live, is scoped to IT services, which eBay does not sell), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "the FY2009 10-K describes its trade so: 'Our purpose is to pioneer new communities around the world built on commerce, sustained by trust and inspired by opportunity.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'The current recession could harm our business.'; the word cyclical is not in that 10-K; no disruption theme in taxonomy_eras.json is live for an online marketplace on this date (OFFSHORE, the one theme live, is scoped to IT services, which eBay does not sell), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.03x; -62% to EPP floor; model-vs-market gap +0.88; conservative 2yr +221%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.03,
+  "ratio_b_fmt": "0.03x",
+  "epp": 56.47,
+  "epp_gap_pct": -61.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.75,
+  "sca": 0.15,
+  "adj_composite": 2.1,
+  "market_composite": 1.22,
+  "adj_gap": 0.88,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 221.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.25,
+    "pe": 12.3,
+    "price": 15.38,
+    "desc": "EPS +0.0%/yr (worst year FY00-FY09 ex-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.12,
+    "pe": 55.7,
+    "price": 62.38,
+    "desc": "EPS -5.4%/yr (Q3 FY10 guide YoY + margin + buyback); P/E at its 10-yr ex-FY07 median"
+   },
+   "BULL": {
+    "eps": 2.94,
+    "pe": 78.8,
+    "price": 231.67,
+    "desc": "EPS +52.9%/yr (FY00-FY09 ex-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.59,
+    "pe": 170.0,
+    "price": 1120.3,
+    "desc": "EPS +129.1%/yr (best 2-yr run FY00-FY09 ex-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -61.9,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 221.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -61.9,
+   "adj_gap": 1.1,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 221.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.07,
+   "epp_gap_pct": -61.9,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 221.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -61.9,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 221.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -61.9,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 221.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -61.9,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 221.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -64.3,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 221.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.03,
+   "epp_gap_pct": -61.9,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 221.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "EBAY (retrospective, 2010-08-13) ◉ BUY — Ratio B 0.03x (28.5% downside to Bear $15.38 / +977.5% upside to Bull $231.67) | Adj composite 2.10 vs market 1.22: gap +0.88 [UNDERVALUED] | -62% above the EPP floor $56.47 (45x FY10E $1.25) | Conservative 2-yr case: +221.0% total (+110.5%/yr) | At 17.1x FY10E the 15% hurdle price $28.43 sits at or below the BASE case; revenue +5.6% YoY in Q2 FY10, forward revenues -4.8% to -2.6% (Q3 FY10 revenue guide (Q2 FY10 release, 2010-07-21)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "EB27",
+   "published": "2010-02-18",
+   "filed": "accepted 2010-02-17 17:20 ET (after the close); public before the open of 2010-02-18",
+   "title": "eBay Inc. 10-K for fiscal 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312510033324/0001193125-10-033324.txt"
+  },
+  {
+   "id": "EB11",
+   "published": "2009-02-20",
+   "filed": "accepted 2009-02-19 18:24 ET (after the close); public before the open of 2009-02-20",
+   "title": "eBay Inc. 10-K for fiscal 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013409003306/0000950134-09-003306.txt"
+  },
+  {
+   "id": "EB10",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 20:39 ET (after the close); public before the open of 2008-02-29",
+   "title": "eBay Inc. 10-K for fiscal 2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013408003741/0000950134-08-003741.txt"
+  },
+  {
+   "id": "EB9",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-28 06:02 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2006",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013407004291/0000950134-07-004291.txt"
+  },
+  {
+   "id": "EB8",
+   "published": "2006-02-24",
+   "filed": "accepted 2006-02-23 20:30 ET (after the close); public before the open of 2006-02-24",
+   "title": "eBay Inc. 10-K for fiscal 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013406003678/0000950134-06-003678.txt"
+  },
+  {
+   "id": "EB7",
+   "published": "2005-02-28",
+   "filed": "accepted 2005-02-28 06:02 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013405003827/0000950134-05-003827.txt"
+  },
+  {
+   "id": "EB26",
+   "published": "2010-01-21",
+   "filed": "accepted 2010-01-20 16:31 ET (after the close); public before the open of 2010-01-21",
+   "title": "eBay Q4 FY09 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312510008869/0001193125-10-008869.txt",
+   "supports": "the Q4 FY09 statement of income, balance sheet, operating data and guidance"
+  },
+  {
+   "id": "EB28",
+   "published": "2010-04-22",
+   "filed": "accepted 2010-04-21 16:30 ET (after the close); public before the open of 2010-04-22",
+   "title": "eBay Q1 FY10 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312510088930/0001193125-10-088930.txt",
+   "supports": "the Q1 FY10 statement of income, balance sheet, operating data and guidance"
+  },
+  {
+   "id": "EB29",
+   "published": "2010-07-22",
+   "filed": "accepted 2010-07-21 16:55 ET (after the close); public before the open of 2010-07-22",
+   "title": "eBay Q2 FY10 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312510162870/0001193125-10-162870.txt",
+   "supports": "the Q2 FY10 statement of income, balance sheet, operating data and guidance"
+  },
+  {
+   "id": "EB23",
+   "published": "2009-03-12",
+   "filed": "accepted 2009-03-11 17:56 ET (after the close); public before the open of 2009-03-12",
+   "title": "eBay press release of March 11, 2009: a financial outlook for 2011 (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000129993309001155/0001299933-09-001155.txt"
+  },
+  {
+   "id": "EB6",
+   "published": "2004-03-08",
+   "filed": "accepted 2004-03-05 19:41 ET (after the close); public before the open of 2004-03-08",
+   "title": "eBay Inc. 10-K for fiscal 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161804000676/0000891618-04-000676.txt"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-08-13",
+   "title": "Yahoo Finance daily prices, EBAY and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EBAY/history",
+   "supports": "close $21.50 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY07 P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2011 after 2010 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}

@@ -6475,6 +6475,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   January 2008 runs on $0.20 (the range with the impairment), and 2009 on FY2008's $1.36 (no yearly range). BASE takes the next quarter's revenue range; the guided operating margin
   steps like with like (impairment out). Signals: revenue, merchandise volume, gross margin, operating expenses, operating margin, by rule T over 1997-2006. No dividend,
   DURABLE, empty watch list. CHEAP 102, RICH 3 (January 2008), BUY on all 105. The sale of Skype (November 2009) is text; test its gain in FY2009. README, "EBAY".
+  2010-2013 (209 dates, none refused; `gen_ebay_2010.py`): FY2009 ($1.83) and FY2011 ($2.46) stay at GAAP with their Skype gains, because all listed one-off items, charges less
+  benefits, are under the income without them; the gain alone would exclude both (3 classes). Yearly GAAP EPS ranges return from the Q4 FY09 release; the July and October 2011 ranges
+  hold the gain, and the 8-K of 2012-07-20 updates 2012. 2010's growth is read with Skype in the year-ago quarter. GSI joins on 2011-06-17. CLOUD out of scope. CHEAP 206, FAIR 3, BUY on
+  all 209, and the first years' multiples decide it: a five-year P/E window moves 135 classes. README, "EBAY 2010-2013". SERIES.md and FINDINGS.md are hindsight only.
 <!-- EBAY notes end -->
 <!-- BIIB notes start -->
   BIIB (Biogen Idec Inc., the former IDEC Pharmaceuticals; Nasdaq; CIK 875045; staging, 100 weekly dates 2008-02-07 to 2009-12-31, 2008-01-04 to 2008-02-01 refused).

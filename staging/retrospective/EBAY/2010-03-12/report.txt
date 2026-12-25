@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  EBAY  ·  eBay Inc.  ·  $25.97  ·  RETROSPECTIVE as of 2010-03-12
+  Signal: ◉ BUY   Ratio B: 0.04x   Adj gap: +0.78  [UNDERVALUED]
+  Point-in-time: 11 sources, latest published 2010-03-12; latest print Q4 FY09 (EB26, released after the close of 2010-01-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenue, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2010E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Marketplaces                  $  5.86  $ 5.86  $11.44    +0.00    +5.58
+    -4.9% revenue in FY09
+  Payments                      $  3.09  $ 3.09  $ 6.02    +0.00    +2.93
+    +16.3% revenue in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  8.95  $ 8.95  $17.46    +0.00    +8.51
+  FY2010E = FY09 $8.727B × (1 + 2.6%: FY10 revenue guide ($8,800-9,100M, Q4 FY09 release, 2010-01-20)); split pro rata to FY09 net revenues by segment without Communications, sold on November 19, 2009 (EB27)
+  Q4 FY09 (EB26, released after the close of 2010-01-20): revenue $2.371B +16.5% YoY (+5.9% QoQ); GMV $16.330B +19.7%; S&M + product development + G&A +65.3%;
+  gross margin 71.71% (+18.1bp); operating margin 7.57% (-1470.8bp); EPS $1.02 vs $0.29
+  Revenue: $2,370.9M against $2,035.8M; Marketplaces $1,463.3M (+15%), Payments $795.6M (+28%), Communications $112.0M (-23%); 'For the three-month period ended December 31, 2009, foreign currency movements against the dollar positively impacted net revenues and operating income by approximately $109.6 million and $42.4 million, respectively'; gross merchandise volume $16,330M against $13,646M ($14,237M without vehicles and $2,093M of vehicles); net total payment volume $21,366M against $15,988M (+34%); active users 90.1M against 87.7M; GAAP diluted EPS $1.02 against $0.29; 1,322.7M diluted shares; general and administrative expense, and so operating income, holds the $343.2M settlement with Joltid; the quarter's net income also holds the gain on the sale of Skype; Skype, sold on November 19, 2009, is in the year-ago revenues; 'This includes revenue of $112.0 million from Skype for the period that we fully owned it.'; restructuring $1.2M in operating income, not in the expense signal
+  Q1 FY10 outlook: Q1 FY10 net revenues $2,100-2,200M ('eBay estimates net revenues in the range of $2.1 billion to $2.2 billion, representing growth of 12% to 18% excluding the 2009 impact of Skype') against Q1 FY09's $2,020.6M: +3.9% to +8.9% YoY; quarter EPS $0.29-0.31 GAAP, $0.39-0.41 non-GAAP (display only); FY10 guide (Q4 FY09 release, 2010-01-20): GAAP diluted EPS $1.29-1.34 (the row 'Diluted EPS | $1.29 - $1.34 | $1.63 - $ 1.68'; $1.63-1.68 non-GAAP, display only); net revenues $8,800-9,100M ('eBay estimates net revenues in the range of $8.8 billion to $9.1 billion, representing growth of 9% to 12% excluding the 2009 impact of Skype'; the segment bridge only); no guided margin step; the outlook of March 11, 2009 is for 2011 ('Total company revenues are expected to reach $10 billion to $12 billion in 2011, up from $8.5 billion in 2008, led by strong PayPal growth, Skype and other ecommerce formats.'), so it sets no field of the current year
+
+  FY2010E EPS check:  $8.950B × 21.2% pre-tax × (1−26.5%) ÷ 1.323B  =  $1.06  (FY2010E EPS, guide midpoint (GAAP $1.29-1.34, Q4 FY09 release, 2010-01-20))
+  FY2012E BEAR check: $8.950B × 21.2% ÷ 1.367B  =  $1.02  (scenario $1.31)
+  FY2012E BULL check: $17.460B × 21.6% ÷ 1.367B  =  $2.03  (scenario $3.08)
+  Every 1pp of pre-tax margin ≈ $0.050 EPS ≈ $2.98/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -10.0%    ≥29.0%    ≥68.0%   ≥161.0%    +16.5%  ⚠ BEAR  █░░░
+  Gross merchandise volume growth       -29.0%    ≥18.0%    ≥66.0%  ≥1257.0%    +19.7%  ◦ BASE  ██░░
+  Gross margin change                 -1450.0bp  ≥-690.0bp   ≥60.0bp  ≥410.0bp   +18.1bp  ◦ BASE  ██░░
+  Opex growth less revenue             +82.0pp   ≤37.0pp   ≤-7.0pp  ≤-27.0pp   +48.9pp  ⚠ BEAR  █░░░
+  Operating margin change             -3420.0bp  ≥-1630.0bp  ≥160.0bp  ≥1060.0bp  -1470.8bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $25.97 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.00  →  Gap +0.78  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 net revenues +2.2%, gross margin 71.6%; Q4 merchandise volume +19.7% YoY  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 19.7x FY10E vs a 59.9x 10-yr ex-FY07 median (19th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q1 FY10 revenue guide (Q4 FY09 release, 2010-01-20) +3.9-8.9% vs a 39.2% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and investments $6.326B (Q4 FY09), no line for borrowings on the release's balance sheet, FY09 free cash flow $2.341B (cash from operations $2,908.1M less purchases of property and equipment $567.1M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    +16.5%    -10.0%  -26.5%  Fees and payment revenue slow together
+  Gross merchandise volume growth       +19.7%    -29.0%  -48.7%  Sellers and buyers trade elsewhere
+  Gross margin change                  +18.1bp  -1450.0bp  -1468.1bp  Payments outgrow marketplaces
+  Opex growth less revenue             +48.9pp   +82.0pp  +33.1pp  Marketing, R&D and G&A outgrow revenue
+  Operating margin change             -1470.8bp  -3420.0bp  -1949.2bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$60.57  (model)  /  $16.11 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from +5.7% (Q3 FY09) to +16.5% YoY (Q4 FY09), +5.9% on the quarter before;
+  the bear case needs merchandise volume (+19.7% YoY now) and the operating
+  margin (-1470.8bp now) giving way. A slowdown shows up in the next quarter's revenue guide first, then in
+  merchandise volume and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.31  (FY2010E EPS, guide midpoint (GAAP $1.29-1.34, Q4 FY09 release, 2010-01-20))
+  Min viable P/E at panic:          45x  [median of calendar-year P/E lows: 2000 174.6x, 2001 94.3x, 2002 58.5x, 2003 51.0x, 2004 55.3x, 2005 39.9x, 2006 29.1x, 2008 8.2x, 2009 5.6x, 2010 16.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $59.17/share
+  Current $25.97 vs Updated EPP $59.17:  -56%  ✓ BELOW panic floor — deep-value zone
+  Bear $16.11 vs Updated EPP $59.17:  -73%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                            29.0      +12.5   BASE floor (vs +16 now)
+  Gross merchandise volume growth               18.0       -1.7   BASE floor (vs +20 now)
+  Gross margin change                         -690.0     -708.1   BASE floor (vs +18 now)
+  Opex growth less revenue                      37.0      -11.9   BASE floor (vs +49 now)
+  Operating margin change                    -1630.0     -159.2   BASE floor (vs -1471 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.31 × (1+2.7%)² = $1.39
+  At 59x P/E (conservative):  $81.88/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $81.88  (▲55.91 from $25.97)
+  Conservative total return:  +215% over 2yr  = +108%/yr
+
+  At 19.7x the multiple is already near its 59x median, so the conservative
+  case is a growth question: breakeven at 59x needs FY2012E EPS of $0.44,
+  i.e. -42.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $11.54  –  $26.00  (at 100th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         37% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.11
+  1-sigma range (1yr):  $16.31  –  $35.63  ($25.97 ± 37%)
+  2-sigma range (1yr):  $6.65  –  $45.29
+  ────────────────────────────────────────────────────────────
+  Bear $16.11 requires:  ~1.0σ price move  (within normal vol range)
+  An online marketplace, read year on year: the stock is +125% off its March
+  low (52 weeks) while revenue went from +5.7% (Q3 FY09) to +16.5% YoY (Q4 FY09), +5.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.31   12.3x  $  16.11    40.7%     72.2%   -31.6pp  EPS +0.0%/yr (worst year FY00-FY09 ex-FY07, capped at 0%); P/E to its 10th pct
+  BASE        1.44   59.9x  $  86.26    44.2%     20.7%   +23.5pp  EPS +4.7%/yr (Q1 FY10 guide YoY + margin + buyback); P/E at its 10-yr ex-FY07 median
+  BULL        3.08   82.4x  $ 253.79    12.7%      5.9%    +6.7pp  EPS +52.9%/yr (FY00-FY09 ex-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.90  207.3x  $1,430.37     2.4%      1.1%    +1.3pp  EPS +129.1%/yr (best 2-yr run FY00-FY09 ex-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $111.12  /  Market EV: $60.57  /  Current: $25.97
+  Conservative EV (2yr, ④): $81.88 + $0.00 divs = $81.88 total value
+  Downside (→ Bear $16.11): 38.0%   Upside (→ Bull $253.79): 877.2%   Ratio B 0.04x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $25.97 the market needs $34.35 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 2.00: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.04x     -56%    +0.78  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.02x     -56%    +0.78  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.09x     -56%    +1.00  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.04x     -56%    +0.78  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.05x     -56%    +0.78  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.04x     -56%    +1.08  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.04x     -59%    +0.78  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.04x     -56%    +0.78  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY10 release, for the quarter ending March 31, 2010 — revenue against the Q1 FY10 revenue guide (Q4 FY09 release, 2010-01-20): +3.9-8.9% YoY
+  (2) Gross merchandise volume — +19.7% YoY in Q4 FY09: what users trade on the marketplaces, the base of the fees
+  (3) The FY10 EPS guide — $1.29-1.34 GAAP (Q4 FY09 release, 2010-01-20)
+  (4) Operating expenses — marketing, product development, G&A and transaction losses +65.3% against revenue +16.5% in Q4 FY09 (+48.9pp)
+  (5) Capital structure at 20x — no stock repurchases in FY09; no dividend ('We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.', FY2009 10-K); 'In January 2008, our Board approved an additional stock repurchase program for $2.0 billion having no expiration date'
+  ◉ BUY  |  EPP floor $59.17  |  ADD below ~$73.32  |  TRIM above $253.79
+════════════════════════════════════════════════════════════════════════
+
