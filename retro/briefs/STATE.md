@@ -39,7 +39,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | APA | 2018-2021 | session_01XUZFMjGQMxLejU5LastoSQ | 12-25 19:01 | running |
 | BNY | 2018-2021 | session_01XUZFMjAinuP3DxiitFsSpB | 12-25 19:03 | merged: 209 dates, RICH 110, CHEAP 98, FAIR 1 (the company's yearly EPS from its Q4 releases kept: GAAP from FY2013 on 53 classes; the investor-day profile of 2019 as text 10; FY2017 at $3.57 from the 8-K of 2018-03-08 8; Q4 2019 revenue with $790M of gains as published 6) |
 | PNC | 2018-2021 | session_01XUZFMmevFhpksne8WiKgfA | 12-25 19:06 | running |
-| FDX | 2018-2021 | session_01XUZFMiMNjA7gXJxjtZp7dZ | 12-25 19:08 | running |
+| FDX | 2018-2021 | session_01XUZFMiMNjA7gXJxjtZp7dZ | 12-25 19:08 | merged: 209 dates, CHEAP 135, FAIR 19, RICH 55 (FY2018-21 at the company's figures: 43 classes at GAAP, 69 with every year at GAAP, 19 with TNT integration costs left in; FY2017 at $12.09 from 2018-06-20 5) |
 | TRV | 2022-2026 | session_01XUZFMhyudvjx3RkwxJZ9ks | 12-25 19:19 | running |
 | EBAY | 2018-2021 | session_01XUZFMhxLst6Mw37w936RFQ | 12-25 19:20 | running |
 | MET | 2018-2021 | session_01XUZFMketymhJ1nZZiDUdBP | 12-25 19:26 | running |
