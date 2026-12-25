@@ -1,10 +1,10 @@
-# EBAY retrospective, 2008-2017: findings (HINDSIGHT)
+# EBAY retrospective, 2008-2021: findings (HINDSIGHT)
 
 Everything below is computed from `outcome.json` (market data after each date). These are hypotheses for the live model, never inputs: no rule,
 parameter or encoding of the EBAY series (or any other ticker's) changes because of them (retro/README.md, "The one rule", point 3). The outcomes
 were computed after every model was built, validated, committed and firewall-tested.
 
-The first part covers 2008-2009, the second ("2010-2013") the 209 dates after it, the third ("2014-2017") the next 208.
+The first part covers 2008-2009, the second ("2010-2013") the 209 dates after it, the third ("2014-2017") the next 208, the fourth ("2018-2021") the next 209.
 
 ## The numbers
 
@@ -172,3 +172,74 @@ Rank correlation with the two-year return (and against SPY): adj gap -0.10 (-0.2
 
 Four years of one stock are about two independent two-year windows, and two events, the tax charge and the separation, fill most of them. The check worth making across tickers: do dates whose guided year holds a listed one-off larger than its
 income do worse as calls than the rest?
+
+# 2018-2021
+
+Hindsight again: computed after the 209 models, their README section and the firewall result were committed. Dividends from 2019 on are in the total returns. StubHub, Classifieds and eBay Korea were sold for cash and shares
+that stayed in the company, so no return needs an adjustment for them. All windows are complete.
+
+## The numbers, 2018-2021
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 113 | +20.9 | +1.8 | -9.3 | -21.5 | -2.2 | -37.2 | +7.8 | -49.0 | 47/113 |
+| FAIR | 32 | +8.5 | -4.6 | +12.4 | +0.4 | +35.2 | +0.2 | +4.6 | -36.6 | 9/32 |
+| RICH | 64 | +4.5 | -6.0 | +66.3 | +18.2 | +30.4 | -12.9 | +39.0 | -36.6 | 24/64 |
+| 2018 H1 | 26 | -8.2 | -16.1 | -8.6 | -19.4 | +53.8 | +1.0 | -6.0 | -38.1 | 22/26 |
+| 2018 H2 | 26 | +20.5 | +12.7 | +71.6 | +40.3 | +126.8 | +59.1 | +29.4 | -36.6 | 24/26 |
+| 2019 H1 | 26 | +5.8 | -3.3 | +71.9 | +23.9 | +53.8 | -5.5 | +40.8 | -36.6 | 4/26 |
+| 2019 H2 | 26 | +40.5 | +25.9 | +92.2 | +35.7 | +17.6 | -19.6 | +58.7 | -32.9 | 5/26 |
+| 2020 H1 | 26 | +57.2 | +25.7 | +53.8 | +4.5 | +28.2 | -16.6 | +78.9 | -37.9 | 15/26 |
+| 2020 H2 | 27 | +36.6 | +5.4 | -14.3 | -36.3 | -14.3 | -47.4 | +5.7 | -54.3 | 1/27 |
+| 2021 H1 | 25 | -8.9 | -19.9 | -23.5 | -27.6 | -12.9 | -46.0 | -26.1 | -54.3 | 0/25 |
+| 2021 H2 | 27 | -36.7 | -27.4 | -37.5 | -39.4 | -13.0 | -42.1 | -39.8 | -54.3 | 9/27 |
+| all | 209 | +18.5 | -2.7 | +12.8 | -13.4 | +18.0 | -20.9 | +10.8 | -37.9 | 80/209 |
+
+2-year scenario landing by class: CHEAP BASE 46, CHEAP BEAR 62, CHEAP BULL 5, FAIR BASE 19, FAIR BEAR 6, FAIR BULL 5, FAIR XBULL 2, RICH BASE 14, RICH BEAR 10, RICH BULL 36, RICH XBULL 4.
+
+| grouping | range | 2y total % | 2y vs SPY | dates ahead of SPY at 2y |
+|---|---|---|---|---|
+| adj gap, highest third (69 dates) | 0.46 to 1.45 | -15.2 | -27.1 | 15/69 |
+| adj gap, middle third (71 dates) | -0.49 to 0.38 | +48.3 | +7.1 | 41/71 |
+| adj gap, lowest third (69 dates) | -0.88 to -0.49 | +67.4 | +18.7 | 43/69 |
+| premium over the EPP floor, %, highest third (69 dates) | 36.80 to 88.20 | -8.0 | -23.7 | 26/69 |
+| premium over the EPP floor, %, middle third (71 dates) | 18.20 to 36.80 | +48.7 | +9.3 | 36/71 |
+| premium over the EPP floor, %, lowest third (69 dates) | -28.20 to 17.70 | +56.4 | +9.0 | 37/69 |
+
+Rank correlation with the two-year return (and against SPY): adj gap -0.29 (-0.17), premium over the floor -0.22 (-0.33), Ratio B +0.10 (+0.06), price -0.87 (-0.85).
+
+| class and period | dates | 2y total % | 2y vs SPY | dates ahead of SPY at 2y | call hit 2y |
+|---|---|---|---|---|---|
+| CHEAP, January to July 13, 2018 | 2 | -6.0 | -27.6 | 0/2 | 0/2 |
+| FAIR, January to July 13, 2018 | 13 | +20.2 | +3.8 | 9/13 | 9/13 |
+| RICH, January to July 13, 2018 | 13 | -12.2 | -29.8 | 0/13 | 13/13 |
+| CHEAP, July 20, 2018 to January 25, 2019 | 28 | +73.2 | +39.4 | 28/28 | 28/28 |
+| CHEAP, January 31, 2019 to January 24, 2020 | 5 | +94.7 | +40.8 | 5/5 | 5/5 |
+| FAIR, January 31, 2019 to January 24, 2020 | 7 | +113.2 | +58.2 | 7/7 | 0/7 |
+| RICH, January 31, 2019 to January 24, 2020 | 40 | +75.5 | +27.4 | 40/40 | 0/40 |
+| CHEAP, January 30 to July 24, 2020 | 16 | +56.2 | +8.1 | 10/16 | 14/16 |
+| FAIR, January 30 to July 24, 2020 | 8 | -8.4 | -37.6 | 0/8 | 0/8 |
+| RICH, January 30 to July 24, 2020 | 2 | -7.3 | -40.5 | 0/2 | 2/2 |
+| CHEAP, July 30, 2020 to August 6, 2021 | 54 | -20.3 | -30.1 | 0/54 | 0/54 |
+| CHEAP, August 13 to December 31, 2021 | 8 | -34.6 | -36.3 | 0/8 | 0/8 |
+| FAIR, August 13 to December 31, 2021 | 4 | -38.0 | -40.3 | 0/4 | 0/4 |
+| RICH, August 13 to December 31, 2021 | 9 | -43.6 | -41.2 | 0/9 | 9/9 |
+| tier BUY | 156 | -7.0 | -21.4 | 65/156 | 57/156 |
+| tier ACCUMULATE | 49 | +55.1 | +16.9 | 34/49 | 19/49 |
+| tier WATCHLIST | 4 | -14.3 | -37.4 | 0/4 | 4/4 |
+
+## What 2018-2021 suggests (hypotheses)
+
+- **The classes were worse than none again.** 80 of 209 calls met their test. CHEAP fell a median 21.5 points behind the market over two years, RICH came out 18.2 ahead; BUY was worst of the two large tiers (-21.4 against +16.9 for ACCUMULATE).
+- **One long mistake explains most of it: CHEAP on 54 dates in a row from July 30, 2020 to August 6, 2021, every one wrong.** The yearly EPS had risen on the pandemic's demand and on investment gains ($2.925 to $3.54), and the next
+  quarter's growth, carried forward, put BASE at 19 to 46% a year. A multiple of 15-21x on such a year looked low. The model has no input that says a year may be a peak.
+- **The mirror case is 2019:** RICH on 40 dates at 18-20x a flat year, and every one beat the market. A flat guide before a surge and a steep one after it both pointed the wrong way.
+- **Where the class was right, it was right for the whole stretch.** All 28 CHEAP dates from July 2018 to January 2019 beat the market (median +39.4 points), at the lowest multiples of the range (10-18x). The 13 RICH dates of early 2018 were right as well.
+- **A large adj gap was a warning, not a help.** At 0.50 or more (66 dates) the median two-year return was -16.3%, 27.9 points behind the market; 54 of these dates fall after July 2020. The same threshold worked in 2010-2012.
+- **Price alone ranked the dates** (-0.87): the higher the share, the worse the next two years. In one rise and fall that is nearly a description of the chart, not a signal.
+- **Reading the PayPal distribution as a split** would have turned 73 CHEAP dates RICH and 28 FAIR: right for many dates of 2020-2021, wrong for those of late 2018. No case for either encoding follows.
+
+## Not concluded
+
+Four years of one stock are about two independent two-year windows, and one event, the pandemic, sits in the middle of both. The check worth making across tickers: do CHEAP calls whose BASE growth is far above the company's own ten-year median do
+worse than the rest, in 2020-2021 and outside it?
