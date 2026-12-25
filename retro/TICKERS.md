@@ -6241,6 +6241,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   papers give dilution in words only. The Q4 FY10 8-K came a day after the release and counts from 2010-11-15; Q4 FY10 (-1.3%) has one week fewer and stays as published. The recast 8-K of 2010-02-18 moves nothing.
   Net debt is computed from the balance sheet from Q2 FY13. CLOUD is out of scope (the 10-Ks do not use the word); nine later names join the anachronism list. CHEAP 132, FAIR 42, RICH 35: a five-year window moves
   163, fiscal 2001 11 to 14. The 48 models from 2009-02-05 had a wrong sentence on repurchases, corrected in text only. Outcomes, SERIES.md and FINDINGS.md are hindsight.
+  DIS 2014-2017 (2014-01-10 to 2017-12-29, 208 dates, none refused; `gen_dis_2014.py`, `sens_dis_2014.py`): EPS without items 2014 $4.32, 2015 $5.15 (53 weeks, the extra one in Q4, as published), 2016 $5.72, 2017 $5.70. No guide in
+  numbers. From June 2015 a dividend for each half of the year: the rate is twice the latest. STREAMING (2015-08-04) is in scope by the releases' own "decline in subscribers": watch list from 2015-08-06, re-filed as DISRUPTION_EXPOSED
+  by the ACN rule (P/E at the 30th percentile or lower, or Media Networks revenue below -3%) from 2017-11-10; labels only. Consumer Products and Interactive are one segment from Q1 FY16. BAMTech and the Fox agreement of 2017-12-14 add
+  no input. Six later names join the anachronism list. RICH 204, FAIR 4: a five-year window moves 42 classes, the last four quarters' EPS 25, no DIS encoding more than 3. Outcomes, SERIES.md and FINDINGS.md are hindsight.
 <!-- DIS notes end -->
 <!-- AIG notes start -->
   AIG (American International Group, Inc., NYSE: AIG, CIK 5272), the hundred-and-eighty-second ticker, sits in `staging/retrospective/AIG`
