@@ -31,7 +31,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | BNY | 2014-2017 | session_01XUZFMiQobfkA2WqjNCDkd7 | 12-25 18:41 | merged: 208 dates, RICH 202, FAIR 5, CHEAP 1 (EPS from FY2013 at the company's yearly figure without named items: GAAP 5 classes; 2004-2008 without merger expense: GAAP 11; FY2008 at $2.38 11) |
 | TRV | 2014-2017 | session_01XUZFMkamvnsS2997CrbrTg | 12-25 18:41 | merged: 208 dates, RICH 176 (every date from 2014-10-22), FAIR 29, CHEAP 3 (FY2004 out 46 classes; FY2005 kept 21; FY2011 kept 11; GAAP rather than core EPS 10) |
 | PNC | 2014-2017 | session_01XUZFMmZdVn8JYANfLdcfMA | 12-25 18:43 | merged: 208 dates, RICH 135, FAIR 73, CHEAP 0 (2006-2010 EPS basis as merged: the UNP trucking reading moves 63 classes for all five years, all FAIR to RICH, and 79 for 2006-2007 alone, all cheaper; 2013-2016 at GAAP, no company figure printed) |
-| FDX | 2014-2017 | session_01XUZFMhsf6kVNo8MniSuWPC | 12-25 18:46 | running |
+| FDX | 2014-2017 | session_01XUZFMhsf6kVNo8MniSuWPC | 12-25 18:46 | merged: 208 dates, RICH 97, FAIR 63, CHEAP 48 (FY2017 revenue growth with TNT Express in it, the frozen rule: 52 classes without; FY2015-16 at the company's figures 25, every year at GAAP 85; FY2017 at GAAP $11.07 because the adjusted figure also drops recurring amortization 18) |
 | BIIB | 2014-2017 | session_01XUZFMi6T3XD1VcPDkx3GvR | 12-25 18:48 | running |
 | EBAY | 2014-2017 | session_01XUZFMk1eNMaKKwkXQ5QLoz | 12-25 18:52 | running |
 | MET | 2014-2017 | session_01XUZFMkrdvCDzfUHTMkyyBG | 12-25 18:52 | running |
