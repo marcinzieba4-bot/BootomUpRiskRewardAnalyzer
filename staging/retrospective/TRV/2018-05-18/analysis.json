@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TRV",
+ "company": "The Travelers Companies, Inc.",
+ "as_of": "2018-05-18",
+ "price_date": "2018-05-18",
+ "price": 129.85,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); net premiums earned, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with Travelers' rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the company 'is a holding company principally engaged, through its subsidiaries, in providing a wide range of commercial and personal property and casualty insurance products and services to businesses, government units, associations and individuals.' (FY2017 10-K, Item 1); 'The property and casualty insurance industry is highly competitive, and we believe that it will remain highly competitive for the foreseeable future.' (Item 1A); the 10-K never calls the company or its industry cyclical ('frequency of losses in surety generally correlates with economic cycles as the primary cause of surety loss is the inability of an insured to fulfill its contractual obligations.' is one line of business), so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names insurance), so the watch list is empty and these words stay here (the PEP obesity rule); CLOUD read on the company's own words: the FY2017 10-K names it only as something the company buys and depends on ('our information technology and telecommunications systems increasingly interface with and depend on third-party systems, including cloud-based', Item 1A), and 'We have outsourced certain technology and business process functions to third parties and may increasingly do so in the future.' (Item 1A) makes it a buyer of technology, not a seller of what the theme displaces, so out of scope; ECOMMERCE read on the company's own words: the FY2017 10-K uses the word only for skills it hires for ('underwriting, data and analytics, technology and e-commerce', Item 1A); 'The Company also markets its insurance products directly to consumers, largely through online channels.' (Item 1) is a sales channel of its own: the company sells insurance policies, not goods through stores, so out of scope; STREAMING read on the company's own words: the FY2017 10-K does not contain the word, and the company has no television business, so out of scope; ENERGY_TRANSITION read on the company's own words: the FY2017 10-K speaks of customers' costs ('insureds faced with carbon management regulatory requirements may have less available capital for investment in loss prevention and safety features', Item 7): the company insures businesses and owns no reserves or refineries of its own to strand, so out of scope",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "the company 'is a holding company principally engaged, through its subsidiaries, in providing a wide range of commercial and personal property and casualty insurance products and services to businesses, government units, associations and individuals.' (FY2017 10-K, Item 1); 'The property and casualty insurance industry is highly competitive, and we believe that it will remain highly competitive for the foreseeable future.' (Item 1A); the 10-K never calls the company or its industry cyclical ('frequency of losses in surety generally correlates with economic cycles as the primary cause of surety loss is the inability of an insured to fulfill its contractual obligations.' is one line of business), so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names insurance), so the watch list is empty and these words stay here (the PEP obesity rule); CLOUD read on the company's own words: the FY2017 10-K names it only as something the company buys and depends on ('our information technology and telecommunications systems increasingly interface with and depend on third-party systems, including cloud-based', Item 1A), and 'We have outsourced certain technology and business process functions to third parties and may increasingly do so in the future.' (Item 1A) makes it a buyer of technology, not a seller of what the theme displaces, so out of scope; ECOMMERCE read on the company's own words: the FY2017 10-K uses the word only for skills it hires for ('underwriting, data and analytics, technology and e-commerce', Item 1A); 'The Company also markets its insurance products directly to consumers, largely through online channels.' (Item 1) is a sales channel of its own: the company sells insurance policies, not goods through stores, so out of scope; STREAMING read on the company's own words: the FY2017 10-K does not contain the word, and the company has no television business, so out of scope; ENERGY_TRANSITION read on the company's own words: the FY2017 10-K speaks of customers' costs ('insureds faced with carbon management regulatory requirements may have less available capital for investment in loss prevention and safety features', Item 7): the company insures businesses and owns no reserves or refineries of its own to strand, so out of scope. durable franchise (obsolescence risk 2/5); price rich; +121% to EPP floor; model-vs-market gap -0.96; conservative 2yr -31%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 58.64,
+  "epp_gap_pct": 121.4,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.2,
+  "sca": 0.066,
+  "adj_composite": 2.066,
+  "market_composite": 3.03,
+  "adj_gap": -0.96,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -31.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.89,
+    "pe": 7.6,
+    "price": 14.36,
+    "desc": "EPS -49.2%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.52,
+    "pe": 9.5,
+    "price": 90.44,
+    "desc": "EPS +14.0%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 9.52,
+    "pe": 11.6,
+    "price": 110.43,
+    "desc": "EPS +14.0%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 21.25,
+    "pe": 17.5,
+    "price": 371.88,
+    "desc": "EPS +70.3%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 121.4,
+   "adj_gap": -0.96,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -31.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.11,
+   "epp_gap_pct": 121.4,
+   "adj_gap": -0.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -31.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 121.4,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -31.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 121.4,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -31.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 121.4,
+   "adj_gap": -0.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -31.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 121.4,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -31.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 61.0,
+   "adj_gap": -0.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -31.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 121.4,
+   "adj_gap": -0.87,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -31.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TRV (retrospective, 2018-05-18) ✕ AVOID — Ratio B infx (88.9% downside to Bear $14.36 / -15.0% upside to Bull $110.43) | Adj composite 2.07 vs market 3.03: gap -0.96 [OVERVALUED] | +121% above the EPP floor $58.64 (8x FY18E $7.33) | Conservative 2-yr case: -31.4% total (-15.7%/yr) | At 17.7x FY18E the 15% hurdle price $171.73 sits above the BULL case; revenue +5.0% YoY in Q1 2018, forward revenues +5% (Q1 2018 revenue growth (no Q2 2018 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "TV67",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-15 07:04 ET, before the open",
+   "title": "Travelers FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746918000812/0001047469-18-000812.txt",
+   "supports": "2013-2017 EPS and revenue, 2015-2017 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV33",
+   "published": "2012-02-16",
+   "filed": "accepted 2012-02-16 06:20 ET, before the open",
+   "title": "Travelers FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746912001096/0001047469-12-001096.txt",
+   "supports": "2007-2011 EPS and revenue, 2009-2011 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV27",
+   "published": "2011-02-17",
+   "filed": "accepted 2011-02-17 06:47 ET, before the open",
+   "title": "Travelers FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746911001001/0001047469-11-001001.txt",
+   "supports": "2006-2010 EPS and revenue, 2008-2010 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV38",
+   "published": "2013-02-19",
+   "filed": "accepted 2013-02-19 07:08 ET, before the open",
+   "title": "Travelers FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746913001211/0001047469-13-001211.txt",
+   "supports": "2008-2012 EPS and revenue, 2010-2012 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV44",
+   "published": "2014-02-13",
+   "filed": "accepted 2014-02-13 07:11 ET, before the open",
+   "title": "Travelers FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746914000854/0001047469-14-000854.txt",
+   "supports": "2009-2013 EPS and revenue, 2011-2013 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV50",
+   "published": "2015-02-12",
+   "filed": "accepted 2015-02-12 07:04 ET, before the open",
+   "title": "Travelers FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746915000743/0001047469-15-000743.txt",
+   "supports": "2010-2014 EPS and revenue, 2012-2014 diluted shares, the business and its segments; the Colombian purchase of the joint venture"
+  },
+  {
+   "id": "TV55",
+   "published": "2016-02-11",
+   "filed": "accepted 2016-02-11 07:00 ET, before the open",
+   "title": "Travelers FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746916010107/0001047469-16-010107.txt",
+   "supports": "2011-2015 EPS and revenue, 2013-2015 diluted shares, the business and its segments; the purchase of the Brazilian property and casualty business"
+  },
+  {
+   "id": "TV60",
+   "published": "2017-02-16",
+   "filed": "accepted 2017-02-16 07:07 ET, before the open",
+   "title": "Travelers FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746917000695/0001047469-17-000695.txt",
+   "supports": "2012-2016 EPS and revenue, 2014-2016 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV66",
+   "published": "2018-01-23",
+   "filed": "accepted 2018-01-23 07:02 ET, before the open",
+   "title": "Travelers Q4 2017 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465918003409/0001104659-18-003409.txt",
+   "supports": "the Q4 2017 print, full-year 2017, the Tax Act charge and the repurchases"
+  },
+  {
+   "id": "TV68",
+   "published": "2018-04-24",
+   "filed": "accepted 2018-04-24 07:01 ET, before the open",
+   "title": "Travelers Q1 2018 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465918025943/0001104659-18-025943.txt",
+   "supports": "the Q1 2018 print, the $0.77 dividend and the repurchases"
+  },
+  {
+   "id": "TV65",
+   "published": "2017-10-19",
+   "filed": "accepted 2017-10-19 07:09 ET, before the open",
+   "title": "Travelers Q3 2017 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465917062842/0001104659-17-062842.txt",
+   "supports": "the closing of the Simply Business purchase"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-05-18",
+   "title": "Yahoo Finance daily prices, TRV and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TRV/history",
+   "supports": "close $129.85 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2008-05-19"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

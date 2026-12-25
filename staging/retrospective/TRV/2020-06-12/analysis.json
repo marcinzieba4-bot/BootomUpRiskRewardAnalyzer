@@ -1,0 +1,264 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TRV",
+ "company": "The Travelers Companies, Inc.",
+ "as_of": "2020-06-12",
+ "price_date": "2020-06-12",
+ "price": 113.33,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); net premiums earned, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with Travelers' rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "the company 'is a holding company principally engaged, through its subsidiaries, in providing a wide range of commercial and personal property and casualty insurance products and services to businesses, government units, associations and individuals.' (FY2019 10-K, Item 1); 'The property and casualty insurance industry is highly competitive, and we believe that it will remain highly competitive for the foreseeable future.' (Item 1A); the 10-K never calls the company or its industry cyclical ('frequency of losses in surety generally correlates with economic cycles as the primary cause of surety loss is the inability of an insured to fulfill its contractual obligations.' is one line of business), so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names insurance), so the watch list is empty and these words stay here (the PEP obesity rule); CLOUD read on the company's own words: the FY2019 10-K names it only as something the company buys and depends on ('our information technology and telecommunications systems increasingly interface with and depend on third-party systems, including cloud-based', Item 1A), and 'We have outsourced certain technology and business process functions to third parties and may increasingly do so in the future.' (Item 1A) makes it a buyer of technology, not a seller of what the theme displaces, so out of scope; ECOMMERCE read on the company's own words: the FY2019 10-K uses the word only for skills it hires for ('underwriting, data and analytics, technology and e-commerce', Item 1A); 'The Company also markets its insurance products directly to consumers, largely through online channels.' (Item 1) is a sales channel of its own: the company sells insurance policies, not goods through stores, so out of scope; STREAMING read on the company's own words: the FY2019 10-K does not contain the word, and the company has no television business, so out of scope; ENERGY_TRANSITION read on the company's own words: the FY2019 10-K speaks of customers' costs ('insureds faced with carbon management regulatory requirements may have less available capital for investment in loss prevention and safety features', Item 7): the company insures businesses and owns no reserves or refineries of its own to strand, so out of scope; EV read on the company's own words: the FY2019 10-K does not name electric vehicles; of changes in cars it names 'technologies such as driverless vehicles, assisted-driving or accident prevention technologies' as a possible drag on demand for its policies (Item 1A): the company insures vehicles and makes, supplies and fuels none, so out of scope",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "the company 'is a holding company principally engaged, through its subsidiaries, in providing a wide range of commercial and personal property and casualty insurance products and services to businesses, government units, associations and individuals.' (FY2019 10-K, Item 1); 'The property and casualty insurance industry is highly competitive, and we believe that it will remain highly competitive for the foreseeable future.' (Item 1A); the 10-K never calls the company or its industry cyclical ('frequency of losses in surety generally correlates with economic cycles as the primary cause of surety loss is the inability of an insured to fulfill its contractual obligations.' is one line of business), so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names insurance), so the watch list is empty and these words stay here (the PEP obesity rule); CLOUD read on the company's own words: the FY2019 10-K names it only as something the company buys and depends on ('our information technology and telecommunications systems increasingly interface with and depend on third-party systems, including cloud-based', Item 1A), and 'We have outsourced certain technology and business process functions to third parties and may increasingly do so in the future.' (Item 1A) makes it a buyer of technology, not a seller of what the theme displaces, so out of scope; ECOMMERCE read on the company's own words: the FY2019 10-K uses the word only for skills it hires for ('underwriting, data and analytics, technology and e-commerce', Item 1A); 'The Company also markets its insurance products directly to consumers, largely through online channels.' (Item 1) is a sales channel of its own: the company sells insurance policies, not goods through stores, so out of scope; STREAMING read on the company's own words: the FY2019 10-K does not contain the word, and the company has no television business, so out of scope; ENERGY_TRANSITION read on the company's own words: the FY2019 10-K speaks of customers' costs ('insureds faced with carbon management regulatory requirements may have less available capital for investment in loss prevention and safety features', Item 7): the company insures businesses and owns no reserves or refineries of its own to strand, so out of scope; EV read on the company's own words: the FY2019 10-K does not name electric vehicles; of changes in cars it names 'technologies such as driverless vehicles, assisted-driving or accident prevention technologies' as a possible drag on demand for its policies (Item 1A): the company insures vehicles and makes, supplies and fuels none, so out of scope. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.45x; +27% to EPP floor; model-vs-market gap +0.04; conservative 2yr +19%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.45,
+  "ratio_b_fmt": "1.45x",
+  "epp": 89.28,
+  "epp_gap_pct": 26.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.107,
+  "adj_composite": 2.257,
+  "market_composite": 2.22,
+  "adj_gap": 0.04,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 18.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.56,
+    "pe": 8.3,
+    "price": 21.25,
+    "desc": "EPS -49.2%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 12.03,
+    "pe": 11.0,
+    "price": 132.33,
+    "desc": "EPS +10.1%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 12.03,
+    "pe": 14.7,
+    "price": 176.84,
+    "desc": "EPS +10.1%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 28.76,
+    "pe": 17.0,
+    "price": 488.92,
+    "desc": "EPS +70.3%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.45,
+   "epp_gap_pct": 26.9,
+   "adj_gap": 0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 18.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.99,
+   "epp_gap_pct": 26.9,
+   "adj_gap": 0.43,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 18.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 4.9,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 18.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.33,
+   "epp_gap_pct": 26.9,
+   "adj_gap": 0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 18.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.59,
+   "epp_gap_pct": 26.9,
+   "adj_gap": -0.01,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 18.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.45,
+   "epp_gap_pct": 26.9,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 18.7,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.45,
+   "epp_gap_pct": -4.8,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 18.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.45,
+   "epp_gap_pct": 26.9,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 18.7,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "TRV (retrospective, 2020-06-12) ◐ WATCHLIST — Ratio B 1.45x (81.2% downside to Bear $21.25 / +56.0% upside to Bull $176.84) | Adj composite 2.26 vs market 2.22: gap +0.04 [FAIRLY VALUED] | +27% above the EPP floor $89.28 (9x FY20E $9.92) | Conservative 2-yr case: +18.7% total (+9.4%/yr) | At 11.4x FY20E the 15% hurdle price $149.88 sits between the BASE and BULL cases; revenue +3.1% YoY in Q1 2020, forward revenues +3.1% (Q1 2020 revenue growth (no Q2 2020 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "TV77",
+   "published": "2020-02-13",
+   "filed": "accepted 2020-02-13 06:52 ET, before the open",
+   "title": "Travelers FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631220000011/0000086312-20-000011.txt",
+   "supports": "2015-2019 EPS and revenue, 2017-2019 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV33",
+   "published": "2012-02-16",
+   "filed": "accepted 2012-02-16 06:20 ET, before the open",
+   "title": "Travelers FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746912001096/0001047469-12-001096.txt",
+   "supports": "2007-2011 EPS and revenue, 2009-2011 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV67",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-15 07:04 ET, before the open",
+   "title": "Travelers FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746918000812/0001047469-18-000812.txt",
+   "supports": "2013-2017 EPS and revenue, 2015-2017 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV38",
+   "published": "2013-02-19",
+   "filed": "accepted 2013-02-19 07:08 ET, before the open",
+   "title": "Travelers FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746913001211/0001047469-13-001211.txt",
+   "supports": "2008-2012 EPS and revenue, 2010-2012 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV44",
+   "published": "2014-02-13",
+   "filed": "accepted 2014-02-13 07:11 ET, before the open",
+   "title": "Travelers FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746914000854/0001047469-14-000854.txt",
+   "supports": "2009-2013 EPS and revenue, 2011-2013 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV50",
+   "published": "2015-02-12",
+   "filed": "accepted 2015-02-12 07:04 ET, before the open",
+   "title": "Travelers FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746915000743/0001047469-15-000743.txt",
+   "supports": "2010-2014 EPS and revenue, 2012-2014 diluted shares, the business and its segments; the Colombian purchase of the joint venture"
+  },
+  {
+   "id": "TV55",
+   "published": "2016-02-11",
+   "filed": "accepted 2016-02-11 07:00 ET, before the open",
+   "title": "Travelers FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746916010107/0001047469-16-010107.txt",
+   "supports": "2011-2015 EPS and revenue, 2013-2015 diluted shares, the business and its segments; the purchase of the Brazilian property and casualty business"
+  },
+  {
+   "id": "TV60",
+   "published": "2017-02-16",
+   "filed": "accepted 2017-02-16 07:07 ET, before the open",
+   "title": "Travelers FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000104746917000695/0001047469-17-000695.txt",
+   "supports": "2012-2016 EPS and revenue, 2014-2016 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV72",
+   "published": "2019-02-14",
+   "filed": "accepted 2019-02-14 08:46 ET, before the open",
+   "title": "Travelers FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631219000009/0000086312-19-000009.txt",
+   "supports": "2014-2018 EPS and revenue, 2016-2018 diluted shares, the business and its segments"
+  },
+  {
+   "id": "TV76",
+   "published": "2020-01-23",
+   "filed": "accepted 2020-01-23 07:01 ET, before the open",
+   "title": "Travelers Q4 2019 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631220000005/0000086312-20-000005.txt",
+   "supports": "the Q4 2019 print, full-year 2019 and the repurchases"
+  },
+  {
+   "id": "TV78",
+   "published": "2020-04-21",
+   "filed": "accepted 2020-04-21 07:00 ET, before the open",
+   "title": "Travelers Q1 2020 results release and financial supplement (8-K, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000008631220000020/0000086312-20-000020.txt",
+   "supports": "the Q1 2020 print, the $0.85 dividend and the repurchases"
+  },
+  {
+   "id": "TV65",
+   "published": "2017-10-19",
+   "filed": "accepted 2017-10-19 07:09 ET, before the open",
+   "title": "Travelers Q3 2017 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/86312/000110465917062842/0001104659-17-062842.txt",
+   "supports": "the closing of the Simply Business purchase"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-06-12",
+   "title": "Yahoo Finance daily prices, TRV and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TRV/history",
+   "supports": "close $113.33 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2010-06-14"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
