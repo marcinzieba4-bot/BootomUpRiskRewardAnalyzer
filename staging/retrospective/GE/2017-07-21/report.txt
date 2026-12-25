@@ -1,0 +1,162 @@
+
+════════════════════════════════════════════════════════════════════════
+  GE  ·  General Electric Company  ·  $25.91  ·  RETROSPECTIVE as of 2017-07-21
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.75  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2017-07-21; latest print Q2 2017 (Jul 21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Power                     $    23.6  $  23.6  $  22.0      +0.0      -1.6
+    +24.8% revenues in FY16
+  Renewable Energy          $     7.9  $   7.9  $   7.4      +0.0      -0.5
+    +44.0% revenues in FY16
+  Oil & Gas                 $    11.3  $  11.3  $  10.6      +0.0      -0.7
+    -21.6% revenues in FY16
+  Aviation                  $    23.1  $  23.1  $  21.5      +0.0      -1.6
+    +6.5% revenues in FY16
+  Healthcare                $    16.1  $  16.1  $  15.0      +0.0      -1.1
+    +3.7% revenues in FY16
+  Transportation            $     4.1  $   4.1  $   3.9      +0.0      -0.2
+    -20.6% revenues in FY16
+  Energy Connections & Lig  $    13.3  $  13.3  $  12.4      +0.0      -0.9
+    -7.4% revenues in FY16
+  Capital                   $     9.6  $   9.6  $   8.9      +0.0      -0.7
+    +1.0% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   109.0  $ 109.0  $ 101.7      +0.0      -7.3
+  FY2017E = FY16 $123.69B × (1 − 11.8%: the Q2 2017 revenue growth (no FY17 guide), applied to the year); split pro rata to FY16 segment revenues (FY2016 10-K)
+  Q2 2017 (Jul 21): revenues $29.56B -11.8%; industrial sales -3.0%, GE Capital revenues -11.7%;
+  segment profit on revenues 12.77% (+225.0bp); pre-tax margin 5.13% (-629.0bp); EPS $0.15 vs $0.36
+  Activity: revenues $29,558M vs $33,494M a year earlier; industrial sales $27,293M vs $28,150M, GE Capital revenues $2,446M vs $2,771M; GE Capital earnings from continuing operations $(172)M vs $(600)M; total segment profit $3,775M vs $3,523M, earnings from continuing operations before income taxes $1,515M vs $3,824M; no figure on orders (the exhibit filed is the tables alone); cash and marketable securities $84B at June 30, 2017; EPS diluted, continuing operations, $0.15 vs $0.36
+  FY17 guide (FY2016 10-K, 8-K of March 22, 2017, Q1 2017 release, 8-K of June 12, 2017, Q2 2017 release): no range of reported EPS ($1.60-1.70 for 'Industrial operating + Verticals EPS', before non-operating pension cost and the rest of GE Capital; the company gives no equivalent GAAP range, Q2 2017 release); no revenue guide in numbers; no margin guide in numbers; Q2 2017 release: '2017 Industrial operating + Verticals EPS Target $1.60-1.70' (a target on a basis of its own, not reported EPS)
+
+  FY2017E EPS check:  $109.0B × 7.3% pre-tax × (1−-5.1%) ÷ 8.760B  =  $0.96  (FY2017E: no range of reported EPS, FY16's $1.00 stands)
+  FY2019E BEAR check: $109.0B × 7.3% ÷ 8.541B  =  $0.98  (scenario $0.33)
+  FY2019E BULL check: $101.7B × 7.7% ÷ 8.541B  =  $0.96  (scenario $0.84)
+  Every 1pp of pre-tax margin ≈ $0.13 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Industrial sales growth            -16.0%   ≥-4.0%    ≥8.0%   ≥17.0%     -3.0%  ◦ BASE  ██░░
+  GE Capital revenue growth          -36.0%  ≥-12.0%   ≥13.0%   ≥23.0%    -11.7%  ◦ BASE  ██░░
+  Revenue growth                     -17.0%   ≥-3.0%   ≥11.0%   ≥19.0%    -11.8%  ⚠ BEAR  █░░░
+  Segment margin change             -200.0bp  ≥-90.0bp  ≥30.0bp  ≥180.0bp  +225.0bp  ★ XBULL  ████
+  Pre-tax margin change             -290.0bp  ≥-130.0bp  ≥20.0bp  ≥140.0bp  -629.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $26 + 15% hurdle)
+  SCA adjustment:    +0.01  ·  EPP-distance adj +0.00  →  Adj composite 2.00  →  Gap -1.75  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 revenue +5.4%, segment profit on revenues 13.22%; Q2 segment profit on revenues 12.77% (+225bp YoY), industrial sales -3.0%, GE Capital revenues -11.7%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.9x FY17E vs a 24.4x 10-yr ex-FY15 median (55th percentile of its own range)  (-0.08 × 25%  =  -0.020)
+    -  Growth vs own history: Q2 2017 revenue growth (no FY17 guide) -11.8% vs a 0.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY16 cash from GE's operating activities $30.0B, dividend $0.96 a year, net purchases of GE shares $21,429M in 2016  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Industrial sales growth              -3.0%    -16.0%  -13.0%  Customers defer equipment and services
+  GE Capital revenue growth           -11.7%    -36.0%  -24.3%  Lending shrinks and asset gains stop
+  Revenue growth                      -11.8%    -17.0%   -5.2%  Industry and finance turn together
+  Segment margin change             +225.0bp  -200.0bp  -425.0bp  Credit losses and lower volume
+  Pre-tax margin change             -629.0bp  -290.0bp  +339.0bp  Loss provisions, restructuring, interest
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers this business
+
+  Bear composite:  1.00  →  Bear scenario price: ~$9  (model)  /  $4 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Revenue growth went from -0.7% (Q1 2017) to -11.8% (Q2 2017);
+  the bear case needs industrial sales (-3.0% now) and GE Capital revenues
+  (-11.7% now) to weaken together. Long-term service agreements and
+  the equipment backlog carry the industrial base; the financial side swings with credit
+  losses, asset sales and its access to funding.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.00  (FY2017E: no range of reported EPS, FY16's $1.00 stands)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2007 16.6x, 2008 7.3x, 2009 6.7x, 2010 11.7x, 2011 19.3x, 2012 22.1x, 2013 28.2x, 2014 25.5x, 2016 27.4x, 2017 25.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $20/share
+  Current $26 vs Updated EPP $20:  +30%  moderate distance to floor
+  Bear $4 vs Updated EPP $20:  -80%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Industrial sales growth                     -4.0       -1.0   BASE floor (vs -3 now)
+  GE Capital revenue growth                  -12.0       -0.3   BASE floor (vs -12 now)
+  Revenue growth                              -3.0       +8.8   BASE floor (vs -12 now)
+  Segment margin change                      -90.0     -315.0   BASE floor (vs +225 now)
+  Pre-tax margin change                     -130.0     +499.0   BASE floor (vs -629 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.00 × (1+0.0%)² = $1.00
+  At 24x P/E (conservative):  $24/share
+  + Cumul. dividends (2yr):  +$1.98/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $24  (▼2 from $26)
+  Conservative total return:  +0% over 2yr  = +0%/yr
+
+  At 25.9x the multiple carries no premium to its 24x median, so the conservative
+  case is a growth question: breakeven at 24x needs FY2019E EPS of $1.00,
+  i.e. -0.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $25.26  –  $32.38  (at 9th pct of range)
+  Annual dividend:      $0.96/share  (yield 3.7%)
+  Realized vol (1yr):   14% annualized
+  Beta vs broad market: 0.89
+  1-sigma range (1yr):  $22  –  $30  ($26 ± 14%)
+  2-sigma range (1yr):  $18  –  $33
+  ────────────────────────────────────────────────────────────
+  Bear $4 requires:  ~5.9σ price move  (unusual — requires fundamental break)
+  A diversified industrial and financial company with a 0.9 beta: the stock is +0% off its July
+  low while revenue growth went from -0.7% (Q1 2017) to -11.8% (Q2 2017).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.33  13.2x  $      4    17.6%      1.2%   +16.4pp  EPS -42.9%/yr (worst year FY07-FY16 ex-FY15, capped at 0%); P/E to its 10th pct
+  BASE        0.80  24.4x  $     20    61.5%      4.3%   +57.2pp  EPS -10.5%/yr (Q2 revenues YoY + margin + buyback); P/E at its 10-yr ex-FY15 median
+  BULL        0.84  28.9x  $     24    17.6%     15.0%    +2.6pp  EPS -8.3%/yr (FY07-FY16 ex-FY15 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.15  31.4x  $     36     3.3%     79.5%   -76.1pp  EPS +7.1%/yr (best 2-yr run FY07-FY16 ex-FY15, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $18  /  Market EV: $33  /  Current: $26
+  Conservative EV (2yr, ④): $24 + $1.98 divs = $26 total value
+  Downside (→ Bear $4): 84.6%   Upside (→ Bull $24): -7.4%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $26 the market needs $34 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 2.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +30%    -1.75  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)   232.33x     +30%    -1.35  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +30%    -1.77  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +30%    -1.79  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +30%    -1.75  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +30%    -1.44  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +13%    -1.75  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +30%    -1.54  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (mid-October) — the next read on industrial sales (-3.0% now) and GE Capital revenues (-11.7% now)
+  (2) Margins — segment +225.0bp and pre-tax -629.0bp in Q2 2017: volume, credit losses and restructuring charges
+  (3) A range of FY17 reported EPS — none in the filings to date; $1.60-1.70 for 'Industrial operating + Verticals EPS', before non-operating pension cost and the rest of GE Capital; the company gives no equivalent GAAP range (Q2 2017 release)
+  (4) Orders and backlog, in the Q2 2017 release's words — no figure on orders (the exhibit filed is the tables alone)
+  (5) Capital return at 26x — net purchases of GE shares $21,429M in 2016: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $20  |  ADD below ~$17  |  TRIM above $24
+════════════════════════════════════════════════════════════════════════
+

@@ -10142,7 +10142,7 @@ try:
                            # every text and figure is planted, a later EPS range, point, bound and words for every guided year, a later dividend,
                            # listing, name, split, distribution and event (GE 2008-2009)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
-        y0 = max([int(y) for y in v0["eps_normalized"]] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
+        y0 = max([int(y) for y in {**v0["eps_normalized"], **v0.get("eps_excluded", {})}] + [p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff])
         yt = dict(tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED")
         last["fy_actual"] = {"fy": y0 + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
                              "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0, "pretax_margin_note": "PLANTED",
@@ -10157,8 +10157,15 @@ try:
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             for eps_, bound_ in (([0.01, 0.02], None), ([0.01, 0.01], "PLANTED"), (None, "PLANTED")):
                 f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "more_quotes": ["PLANTED"],
-                                    "eps_guide": eps_, "eps_guide_note": "PLANTED", "eps_bound": bound_, "rev_guide_usd_b": [0.01, 0.01], "note": "PLANTED"})
+                                    "eps_guide": eps_, "eps_guide_note": "PLANTED", "eps_bound": bound_, "rev_guide_usd_b": [0.01, 0.01], "note": "PLANTED",
+                                    "eps_other": "PLANTED", "margin_words": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        # a later segment recast of every year, a later header line, later theme words and a planted reason for an excluded year (GE 2014-2017)
+        for y in range(y0 - 1, y0 + 3):
+            f["segment_recasts"].append({"published": later, "source": last["source"], "fy": y, "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED",
+                                         "op_margin": -50.0, "op_margin_note": "PLANTED", "note": "PLANTED"})
+        f["business_lines"].append({"published": later, "source": last["source"], "business_line": "PLANTED", "note": "PLANTED"})
+        v.update(cloud_words="PLANTED", theme_words={t: "PLANTED" for t in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
         f["listings"].append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED", "note": "PLANTED"})
         f["company_names"].append({"published": later, "effective": later, "source": last["source"], "company": "PLANTED", "note": "PLANTED"})
         f["splits"].append({"effective": later, "ratio": 0.01, "published": later, "source": last["source"], "note": "PLANTED"})
