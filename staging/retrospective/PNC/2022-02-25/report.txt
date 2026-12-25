@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PNC  ·  The PNC Financial Services Group, Inc.  ·  $202.67  ·  RETROSPECTIVE as of 2022-02-25
+  Signal: ◐ WATCHLIST   Ratio B: 1.35x   Adj gap: +0.04  [FAIRLY VALUED]
+  Point-in-time: 21 sources, latest published 2022-02-25; latest print Q4 2021 (Jan 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 12.32  $12.32  $13.07    +0.00    +0.75
+    -0.2% revenue in FY20
+  Noninterest income            $  8.62  $ 8.62  $ 9.14    +0.00    +0.52
+    +1.2% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 20.94  $20.94  $22.21    +0.00    +1.27
+  FY2022E = FY21 $19.211B × (1 + 9.0%: the FY22 revenue guide of 2022-01-18); split pro rata to FY20 revenue by component (net interest income, noninterest income; FY20 growth)
+  Q4 2021 (Jan 18): revenue $5.127B +21.8% YoY (-1.3% QoQ); nonperforming assets +7.2% (loans +19.2%); noninterest expense +40.0%;
+  provision -6.38% of revenue (-34.2bp); pre-tax margin 32.44% (-924.6bp); EPS $2.86 vs $3.26
+  Revenue: revenue (net interest income plus noninterest income) $5,127M vs $4,208M a year earlier, $5,197M the quarter before; provision for credit losses $(327)M vs $(254)M; nonperforming assets $2,506M vs $2,337M a year earlier; loans $288,372M vs $241,928M; diluted EPS from continuing operations $2.86 vs $3.26, GAAP (the company's figure excluding named items: $3.68); diluted shares 424M; Tier 1 risk-based capital ratio 11.5%; noninterest expense $3,791M vs $2,708M; BBVA USA, acquired on 2021-06-01, is in no line of the year-ago quarter; 'Fourth quarter 2021 net income of $1.3 billion, or $2.86 per diluted common share, included integration costs of $438 million pretax resulting from the acquisition of BBVA USA.'
+  Q1 2022 total revenue down 3% to 5% on the quarter before ($5,127M), +15.4% to +17.8% on the year-ago quarter ($4,220M), which is without BBVA USA ('Revenue $5,127 Down 3 – 5%', slides of 2022-01-18); FY22 total revenue +8.0% to +10.0% on the year before ('Revenue $19,211 Up 8 – 10%', slides of 2022-01-18); no guide of FY22 EPS or of a pre-tax margin in numbers
+
+  FY2022E EPS check:  $20.940B × 36.4% pre-tax × (1−18.1%) ÷ 0.424B  =  $14.72  (FY2022E: no EPS guide in numbers, FY21's $14.18 stands)
+  FY2024E BEAR check: $20.940B × 36.4% ÷ 0.406B  =  $15.36  (scenario $6.28)
+  FY2024E BULL check: $22.210B × 36.8% ÷ 0.406B  =  $16.48  (scenario $19.99)
+  Every 1pp of pre-tax margin ≈ $0.405 EPS ≈ $5.62/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -16.0%    ≥-4.0%     ≥8.0%    ≥35.0%    +21.8%  ▲ BULL  ███░
+  Credit cost (provision/revenue)     +3210.0bp  ≤1570.0bp  ≤-70.0bp  ≤-1260.0bp   -34.2bp  ◦ BASE  ██░░
+  Expense growth less revenue          +26.0pp   ≤14.0pp    ≤2.0pp  ≤-32.0pp   +18.2pp  ⚠ BEAR  █░░░
+  Nonperforming assets less loans      +58.0pp   ≤30.0pp    ≤2.0pp  ≤-66.0pp   -12.0pp  ▲ BULL  ███░
+  Pre-tax margin change               -4840.0bp  ≥-2450.0bp  ≥-70.0bp  ≥2230.0bp  -924.6bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   2.35 / 4.00  (back-solved from $202.67 + 15% hurdle)
+  SCA adjustment:    +0.19  ·  EPP-distance adj +0.00  →  Adj composite 2.39  →  Gap +0.04  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +13.7%, provision -4.0% of revenue; Q4 provision -6.4% of revenue (-34bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 14.3x FY22E vs a 13.9x 10-yr median (58th percentile of its own range)  (-0.13 × 25%  =  -0.033)
+    +  Growth vs own history: Q1 2022 revenue guide +15.4-17.8% vs a 3.6% 10-yr median  (+0.50 × 20%  =  +0.100)
+    +  Tier 1 risk-based capital ratio 11.5%, nonperforming assets $2.506B (+7.2% YoY) at the end of Q4 2021, dividend $5.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +21.8%    -16.0%  -37.8%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)      -34.2bp  +3210.0bp  +3244.2bp  Loan losses and reserve builds take m…
+  Expense growth less revenue          +18.2pp   +26.0pp  +7.8pp  Noninterest expense does not fall wit…
+  Nonperforming assets less loans      -12.0pp   +58.0pp  +70.0pp  Problem assets grow faster than the l…
+  Pre-tax margin change               -924.6bp  -4840.0bp  -3915.4bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$127.16  (model)  /  $65.94 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: revenue went from +21.4% (Q3 2021) to +21.8% YoY (Q4 2021), -1.3% on the quarter before;
+  the bear case needs credit costs (-34.2bp of revenue now) rising further
+  and nonperforming assets (-12.0pp against loans) outgrowing the loan book. A credit downturn shows up in nonperforming assets and the provision first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $14.18  (FY2022E: no EPS guide in numbers, FY21's $14.18 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2012 10.2x, 2013 8.1x, 2014 10.5x, 2015 12.9x, 2016 12.4x, 2017 13.4x, 2018 12.1x, 2019 12.4x, 2020 12.7x, 2021 10.1x, 2022 13.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $170.16/share
+  Current $202.67 vs Updated EPP $170.16:  +19%  moderate distance to floor
+  Bear $65.94 vs Updated EPP $170.16:  -61%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -4.0      -25.8   BASE floor (vs +22 now)
+  Credit cost (provision/revenue)             1570.0    +1604.2   BASE floor (vs -34 now)
+  Expense growth less revenue                   14.0       -4.2   BASE floor (vs +18 now)
+  Nonperforming assets less loans               30.0      +42.0   BASE floor (vs -12 now)
+  Pre-tax margin change                      -2450.0    -1525.4   BASE floor (vs -925 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $14.18 × (1+16.7%)² = $19.32
+  At 13x P/E (conservative):  $251.18/share
+  + Cumul. dividends (2yr):  +$10.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $251.18  (▲48.51 from $202.67)
+  Conservative total return:  +29% over 2yr  = +15%/yr
+
+  At 14.3x the multiple is already near its 13x median, so the conservative
+  case is a growth question: breakeven at 13x needs FY2024E EPS of $14.80,
+  i.e. 2.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $168.28  –  $228.14  (at 57th pct of range)
+  Annual dividend:      $5.00/share  (yield 2.5%)
+  Realized vol:         25% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.88
+  1-sigma range (1yr):  $151.39  –  $253.95  ($202.67 ± 25%)
+  2-sigma range (1yr):  $100.12  –  $305.22
+  ────────────────────────────────────────────────────────────
+  Bear $65.94 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +20% off its February
+  low (52 weeks) while revenue went from +21.4% (Q3 2021) to +21.8% YoY (Q4 2021), -1.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        6.28   10.5x  $  65.94    14.7%     12.0%    +2.7pp  EPS -33.4%/yr (worst year FY11-FY21, capped at 0%); P/E to its 10th pct
+  BASE       19.99   13.9x  $ 277.86    51.3%     42.0%    +9.3pp  EPS +18.7%/yr (Q1 revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL       19.99   15.2x  $ 303.85    28.6%     38.7%   -10.0pp  EPS +18.7%/yr (FY11-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      21.01   16.9x  $ 355.07     5.4%      7.3%    -1.9pp  EPS +21.7%/yr (best 2-yr run FY11-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $258.33  /  Market EV: $268.03  /  Current: $202.67
+  Conservative EV (2yr, ④): $251.18 + $10.30 divs = $261.48 total value
+  Downside (→ Bear $65.94): 67.5%   Upside (→ Bull $303.85): 49.9%   Ratio B 1.35x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $202.67 the market needs $268.03 in two years —
+  at or below the BASE case. That is a market composite of 2.35 against a model
+  read of 2.39: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.35x     +19%    +0.04  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.94x     +19%    +0.46  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     1.88x     +19%    -0.49  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.22x     +19%    +0.16  FAIRLY VALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.51x     +19%    -0.08  FAIRLY VALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.35x     +19%    +0.34  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.35x      -5%    +0.24  MODESTLY UNDERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.35x     +19%    +0.41  MODESTLY UNDERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2022 print (the quarter ends in March) — revenue against the Q1 2022 revenue guide: +15.4-17.8% YoY
+  (2) Credit costs — the provision took -6.4% of revenue in Q4 2021 (-34.2bp YoY): what must turn before earnings can
+  (3) Q1 2022 revenue against the Q1 revenue guide (+15.4% to +17.8% on the year-ago quarter); net charge-offs and the provision against them are in each release
+  (4) Nonperforming assets — +7.2% against loans +19.2% in Q4 2021 (-12.0pp): problem loans outgrowing the book would show here first
+  (5) Capital at 14x — dividend $1.25 a quarter: 'On July 1, 2021, the PNC board of directors raised the quarterly cash dividend on common stock to $1.25 cents per share, an increase of 10 cents per share, or 9%, effective with the August 5, 2021 dividend payment.' (Q2 2021 release); Tier 1 risk-based capital ratio 11.5% at the end of Q4 2021
+  ◐ WATCHLIST  |  EPP floor $170.16  |  ADD below ~$236.18  |  TRIM above $303.85
+════════════════════════════════════════════════════════════════════════
+

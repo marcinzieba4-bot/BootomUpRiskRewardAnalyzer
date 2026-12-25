@@ -38,6 +38,11 @@ same EPS rule); 2018-2020 are GAAP. The 8-K of 2020-08-04 that recasts the FY201
 of its own: 2015-2019 on continuing operations, the years before and the company's figures as they were. Three decks guide the year's total revenue in
 numbers ('guides', 2020-04-15, 2020-07-15, 2021-07-14): with no next-quarter total, the full-year guide sets the forward growth (method r2's fallback)
 until the year is reported. EV and CRYPTO, live from 2020, are read on the 10-K in force ('theme_text').
+From 2022 (PNC 2022-2026, the same rules): 2020-2023 are the company's figures without named items, each on the basis of the latest Q4 release that prints one;
+2024 and 2025 are GAAP. The decks guide total revenue for the next quarter ('q_revenue', against the quarter before) and for the year ('fy_revenue'): the next
+quarter's sets the forward growth, read over the year-ago quarter and re-derived here from its raw figures, else the year's (method r2's fallback), else the
+latest quarter's growth. The 10-Ks from FY2021 on name digital and crypto currencies, which puts CRYPTO on the watch list ('crypto_quote', the WFC, JPM and USB
+encoding: text only). GENAI and GLP1 are read on the 10-K in force ('theme_text').
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. PNC released before the open, so a print's date is its release day and the weekly date is the next
@@ -52,6 +57,7 @@ Usage
   python3 retro/build_pnc.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_pnc.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_pnc.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_pnc.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PNC/<AS_OF> [...]
 """
 import argparse
@@ -159,9 +165,14 @@ def build(as_of, facts, raw, spx, engine, out):
     assert retro_tool.split_factor(chart, as_of) == 1.0, "a split after AS_OF needs an encoding ('splits')"
     px = raw
     # no filing guides a year's EPS or margin in a form with a field, and none states a listing change, a change of company name or a
-    # distribution: the builder refuses any such fact, and any event, until its encoding is decided; so for a guide of another kind than 'fy_revenue'
-    if [g for g in facts.get("guides", []) if g["published"] <= as_of and g["kind"] != "fy_revenue"]:
-        sys.exit(f"{as_of}: the PNC builder has an encoding for the year's total revenue guide only; decide one first")
+    # distribution: the builder refuses any such fact, and any event, until its encoding is decided; so for a guide of another kind than total revenue,
+    # the year's ('fy_revenue') or the next quarter's ('q_revenue', from 2022: against the quarter before, so growth over the year-ago quarter is derived)
+    for g in [g for g in facts.get("guides", []) if g["published"] <= as_of]:
+        if g["kind"] not in ("fy_revenue", "q_revenue"):
+            sys.exit(f"{as_of}: the PNC builder has an encoding for total revenue guides only; decide one first")
+        if g["kind"] == "q_revenue":
+            r = g["raw"]
+            assert g["growth"] == [round((r["prior_m"] * (1 + x / 100) / r["base_m"] - 1) * 100 + 0.0, 1) for x in r["seq"]], (as_of, g["period"])
     for kind in ("listings", "company_names", "events", "distributions", "splits"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the PNC builder has no encoding for {kind}; decide one first")
@@ -181,6 +192,7 @@ def build(as_of, facts, raw, spx, engine, out):
     prints = [p for p in public if guide_fy(p) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
+    tenk_label = h["fy_label"]                         # the 10-K in force: a Q4 print moves h["fy_label"] on, not the words quoted from it
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
     h = {**h, "extended": ""}
     for p in prints:
@@ -234,14 +246,28 @@ def build(as_of, facts, raw, spx, engine, out):
     # (PNC 2018-2021) the year's total revenue guided in numbers: no next-quarter total, so the full-year guide (method r2's fallback, the USB encoding)
     # until that year is reported; after a guide has lapsed the texts say so instead of "in any filing"
     guides = [g for g in facts.get("guides", []) if g["published"] <= as_of]
-    fgs = [g for g in guides if g["fy"] == cur_fy]
-    if fgs:
+    fgs = [g for g in guides if g["fy"] == cur_fy and g["kind"] == "fy_revenue"]
+    # (PNC 2022-2026) the next quarter's total revenue guide comes first (method r2's own order, the USB encoding)
+    qgs = [g for g in guides if g["kind"] == "q_revenue" and g["period"] == next_q]
+    rng = lambda g: f"{g[0]:+.1f}%" if g[0] == g[1] else f"{g[0]:+.1f}% to {g[1]:+.1f}%"
+    if qgs:
+        g = qgs[-1]
+        fwd = list(g["growth"])
+        fwd_label, fwd_short, fwd_period = f"{next_q} revenue guide", f"Q{nq % 4 + 1} revenue guide", next_q
+        guide_text = (f"{g['note']} ('{g['quote']}', slides of {g['published']})"
+                      + (f"; {fgs[-1]['note']} ('{fgs[-1]['quote']}', slides of {fgs[-1]['published']})" if fgs else "")
+                      + f"; no guide of {fy_now} EPS or of a pre-tax margin in numbers")
+        cat3 = (f"(3) {next_q} revenue against the {fwd_short} ({rng(fwd)} on the year-ago quarter); net charge-offs and the provision against them are in each "
+                "release")
+    elif fgs:
         g = fgs[-1]
         fwd = list(g["growth"])
         fwd_label, fwd_short, fwd_period = f"{fy_now} revenue guide (no {next_q} total)", f"{fy_now} revenue guide", fy_now
         guide_text = (f"{next_q}: no total revenue guide for the quarter; {g['note']} ('{g['quote']}', slides of {g['published']}); the full-year guide stands "
                       f"in (method r2's fallback); no guide of {fy_now} EPS or of a pre-tax margin in numbers")
-        cat3 = (f"(3) {next_q} revenue against the {fwd_short} ({fwd[0]:+.0f}% to {fwd[1]:+.0f}% for the year); net charge-offs and the provision against them "
+        whole = fwd[0] != fwd[1] and all(x == int(x) for x in fwd)
+        yr_rng = f"{fwd[0]:+.0f}% to {fwd[1]:+.0f}%" if whole else rng(fwd)
+        cat3 = (f"(3) {next_q} revenue against the {fwd_short} ({yr_rng} for the year); net charge-offs and the provision against them "
                 "are in each release")
     elif guides:
         guide_text = (f"{next_q}: no total revenue guide in numbers for the quarter or for {fy_now}, and none of its margin or of {fy_now} EPS; the latest "
@@ -256,7 +282,13 @@ def build(as_of, facts, raw, spx, engine, out):
     guide_text += "".join(f"; {w['text']}" for w in words)
     fy_mid, fy_label = sum(fwd) / 2, f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide with a field)"
     fwd_comment = "no revenue guide with a field in any filing: the latest quarter's revenue growth (the UNP rule)"
-    if fgs:
+    if qgs:
+        fwd_comment = "the next quarter's total revenue guide, over the year-ago quarter"
+        if fgs:
+            fy_mid, fy_label = sum(fgs[-1]["growth"]) / 2, f"the {fy_now} revenue guide of {fgs[-1]['published']}"
+        else:
+            fy_label = f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide with a field)"
+    elif fgs:
         fy_label, fwd_comment = f"the {fy_now} revenue guide of {fgs[-1]['published']}", "the full-year total revenue guide (no next-quarter total)"
     elif guides:
         fwd_comment = "no revenue guide with a field in force: the latest quarter's revenue growth (the UNP rule)"
@@ -322,10 +354,31 @@ def build(as_of, facts, raw, spx, engine, out):
         for k, t in h.get("theme_text", {}).items():
             if k in live:
                 readings[k] = f"{k}, live from {themes[k]['live_from']}, is scoped to '{themes[k]['scope']}': {t}"
+        # (PNC 2022-2026) from the FY2021 10-K on the company's own words name digital and crypto currencies ('crypto_quote'): CRYPTO's scope names banks, so
+        # the 10-K in force puts it on the watch list, company-acknowledged, with no market read (the WFC, JPM and USB encoding: text only)
+        on_watch = "CRYPTO" in live and bool(h.get("crypto_quote"))
+        if on_watch:
+            readings["CRYPTO"] = f"CRYPTO, live from {themes['CRYPTO']['live_from']}, is scoped to '{themes['CRYPTO']['scope']}': on the watch list (below)"
         old_scope = "(OFFSHORE is scoped to IT services)"
         assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
         why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in live if k in readings) + ")")
-    if "CRYPTO" in live and "CRYPTO" in readings:        # (PNC 2018-2021) the first live theme whose scope names banks (the BAC reading)
+        if on_watch:
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            stage = "crypto"
+            watch = [{"theme": "CRYPTO", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: PNC's own FY20{tenk_label[2:]} 10-K says '{h['crypto_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — "
+                                 f"{val_word}. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing crypto disintermediation of "
+                                 "PNC's deposits and payments specifically.")}]
+            sig_name = "Crypto: disintermediation of deposits and payments"
+            trigger = "Payments and deposits move to digital currencies that need no bank faster than the Company adapts its products"
+            theme_summary = "crypto is live and company-acknowledged; no dated evidence ties the multiple to it"
+            empty = "no theme in taxonomy_eras.json is live for a bank holding company on these dates ("
+            tail = "), so the watch list is empty and these words stay here (the PEP obesity rule)"
+            assert why.count(empty) == 1 and why.count(tail) == 1, (as_of, "the vintage's why must hold the empty-watch-list sentence once")
+            why = why.replace(empty, "the themes live on these dates are read on its filings (").replace(
+                tail, "); CRYPTO is scoped to banks, so the digital and crypto currency words put it on the watch list, company-acknowledged, with no dated evidence "
+                      "that the market prices it for PNC")
+    if "CRYPTO" in live and "CRYPTO" in readings and not watch:        # (PNC 2018-2021) the first live theme whose scope names banks (the BAC reading)
         old_live = "no theme in taxonomy_eras.json is live for a bank holding company on these dates ("
         assert why.count(old_live) == 1, as_of
         why = why.replace(old_live, "of the themes live in taxonomy_eras.json only CRYPTO names banks, and the 10-K has no words on it (")
@@ -345,6 +398,7 @@ def build(as_of, facts, raw, spx, engine, out):
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
            + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + ([fgs[-1]["source"]] if fgs else [])
+           + ([qgs[-1]["source"], qgs[-1]["base_source"]] if qgs else [])
            + [w["source"] for w in words])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, PNC and S&P 500, truncated at AS_OF",

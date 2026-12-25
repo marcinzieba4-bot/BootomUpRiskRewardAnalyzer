@@ -10685,14 +10685,19 @@ try:
         v["why"] = "PLANTED"
         f["splits"] = [{"effective": later, "published": later, "ratio": 2, "source": p0["source"], "note": "PLANTED"}]
         # later outlook words on every period open before CUTOFF and after it, and a later company figure for a year
-        for per in [f"FY {y}" for y in range(2007, 2024)] + [f"Q{n} {y}" for n in (1, 2, 3, 4) for y in range(2007, 2024)]:
+        for per in [f"FY {y}" for y in range(2007, 2030)] + [f"Q{n} {y}" for n in (1, 2, 3, 4) for y in range(2007, 2030)]:
             f["outlook_words"].append({"published": later, "source": p0["source"], "period": per, "text": "PLANTED"})
         v["eps_company"] = {**v.get("eps_company", {}), "2098": "PLANTED"}
         v["cloud_note"] = "PLANTED"
-        v["theme_text"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}   # (PNC 2014-2017, 2018-2021)
+        v["theme_text"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}   # (PNC 2014-2017 to 2022-2026)
+        v["crypto_quote"] = "PLANTED"                       # (PNC 2022-2026) the words that put CRYPTO on the watch list
         # (PNC 2018-2021) a later total revenue guide for every year, the ones guided before CUTOFF included
         f["guides"] += [{"published": later, "source": p0["source"], "kind": "fy_revenue", "fy": y, "growth": [-99.0, -98.0], "quote": "PLANTED",
-                         "note": "PLANTED"} for y in range(2007, 2024)]
+                         "note": "PLANTED"} for y in range(2007, 2030)]
+        # (PNC 2022-2026) and a later next-quarter total revenue guide for every quarter, consistent with its raw figures so only the date can keep it out
+        f["guides"] += [{"published": later, "source": p0["source"], "base_source": p0["source"], "kind": "q_revenue", "period": f"Q{n} {y}", "fy": y,
+                         "growth": [-99.0, -98.0], "raw": {"prior_m": 100, "seq": [-99.0, -98.0], "base_m": 100}, "quote": "PLANTED", "note": "PLANTED"}
+                        for y in range(2007, 2030) for n in (1, 2, 3, 4)]
     # </PNC firewall block>
     # <EBAY firewall block>
     if TICKER == "EBAY":   # a later guide for every quarter and fiscal year guided before CUTOFF with absurd values, then a still later loss range for

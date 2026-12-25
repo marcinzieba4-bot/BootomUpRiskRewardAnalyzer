@@ -6496,6 +6496,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   vintage. First revenue guides in numbers, for the year (2020-04-15, 2020-07-15, 2021-07-14, `guides`): they set BASE until the year is reported. Dividend $0.95 (2018-07-13), $1.15, $1.25 (2021-07-14). BBVA USA is in from 2021-06-01. EV and CRYPTO
   read, watch list empty. The UNP trucking reading would move 26 classes, for 2006-2007 alone none. RICH 153, CHEAP 36 (March to July 2020), FAIR 20. The next range starts on 2022-01-03: look for a company figure for 2021; the builder refuses
   any guide but the year's total revenue; read GENAI and GLP1.
+  **2022-2026** (259 dates, 2022-01-07 to 2026-12-18, `gen_pnc_2226.py`): the company's figure for 2020-2023 ($6.37, $14.18, $13.96 then $13.85, $14.10), 2024 and 2025 GAAP ($13.74, $16.59). Fourteen decks guide the next quarter's total revenue
+  against the quarter before: read over the year-ago quarter it sets BASE, else the year's guide does (`guides`, `q_revenue`). Dividend $1.50 (2022-04-14), $1.55, $1.60, $1.70, $2.00 (2026-07-15). FirstBank is in from Q1 2026. CRYPTO is on the watch list from
+  2022-03-04 (text only); GENAI and GLP1 out of scope. GAAP for 2020-2023 would move 63 classes, 2020 left out 55. CHEAP 150 (every date from April 2022 to mid-July 2024), FAIR 57, RICH 52; the last date is CHEAP, ACCUMULATE. Decks of July and October 2022 read by eye.
+  All ranges are built (990 dates); FINDINGS.md closes with the section across all years. Hindsight only.
 <!-- PNC notes end -->
 <!-- EBAY notes start -->
   EBAY (eBay Inc., Nasdaq: EBAY, CIK 1065088), the hundred-and-ninety-first ticker, sits in `staging/retrospective/EBAY` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
