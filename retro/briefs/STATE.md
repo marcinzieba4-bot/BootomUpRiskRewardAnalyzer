@@ -11,5 +11,13 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
+| GE | 2008-2009 | session_01XUZFMmSwvATaVehvLg8xMR | 12-25 12:52 | running |
+| DIS | 2008-2009 | session_01XUZFMj1URrdBXKuzt27qjb | 12-25 12:52 | running |
+| AIG | 2008-2009 | session_01XUZFMmEHfecEvckzoJVsnk | 12-25 12:52 | running |
+| HPQ | 2008-2009 | session_01XUZFMmUCL8FCgM3omdtsW7 | 12-25 12:52 | running |
+| MDT | 2008-2009 | session_01XUZFMks1z8ZvHWRZ1EWs72 | 12-25 12:52 | running |
+| CVS | 2008-2009 | session_01XUZFMiLVQ7WwmB575rz3NB | 12-25 12:52 | running |
+| USB | 2008-2009 | session_01XUZFMhe72aKRpJD2ZJREoA | 12-25 12:52 | running |
+| FNMA | 2008-2009 | session_01XUZFMj1Myj3VXNeg8E8vAA | 12-25 12:52 | running |
 
 ## Decisions given to sessions
