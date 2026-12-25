@@ -6532,4 +6532,8 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   **2010-2013** (209 dates, none refused, 314 in all): the FY2009 10-K restates 2005-2008 EPS by one or two cents. No earnings guide after 2010. FY2011's $3.36 is kept: its catastrophe losses exceed its net income
   but recur. It anchors 2012 and its fall is BEAR in 2013. Repurchases and deals (J. Malucelli, The Dominion of Canada) are `capital` text. CYCLICAL on the FY2009 and FY2010 10-Ks only. CLOUD out of scope.
   RICH 131, CHEAP 46, FAIR 32. FY2011 excluded would move 14 classes, FY2005 excluded 75, FY2004 kept 69. Next range: last print Q3 2013, FY2013 10-K unread; the Dominion closing is in no filing yet.
+  **2014-2017** (208 dates, none refused, 522 in all): no guide in any filing, so the last full year's EPS stands ($9.74 to $10.88). FY2005 leaves with the FY2015 10-K, and with it the notes on a short history. Two 8-Ks
+  recast the segments (2014-09-10, 2017-06-20), each a vintage of its own day. The FY2016 10-K restates 2012-2015 revenues by $12-16M. "Core income" replaces "operating income" from Q1 2017 (display only). DURABLE; four
+  themes read, none in scope. RICH 176 (every date from 2014-10-22), FAIR 29, CHEAP 3. FY2004 kept would move 46 classes, FY2005 excluded 21, FY2011 excluded 11. XBULL is the run out of 2011 (+70.3% a year).
+  Next range: last print Q3 2017, anchor FY16 $10.28; the FY2017 results and the Tax Act's effect are unread. EV and CRYPTO need `theme_reads`.
 <!-- TRV notes end -->

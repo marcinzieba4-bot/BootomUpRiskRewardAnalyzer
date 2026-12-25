@@ -9780,6 +9780,18 @@
     "note": "Travelers' acquisition of Simply Business (TRV); the earliest EDGAR full-text search hit under CIK 86312 is the Q1 2017 release and 10-Q of 2017-04-20"
    },
    {
+    "term": "Cardinal Compañía de Seguros",
+    "first_seen": "2015-02-12",
+    "approx": true,
+    "note": "the Colombian surety provider bought by Travelers' Brazilian joint venture (TRV); announced in December 2014 by the FY2014 10-K, the first of the filings downloaded for that batch to name it, so approx"
+   },
+   {
+    "term": "Travelers Participações em Seguros Brasil",
+    "first_seen": "2016-02-11",
+    "approx": true,
+    "note": "Travelers' Brazilian property and casualty company (TRV), bought out in October 2015; first in the FY2015 10-K among the filings downloaded for that batch, so approx"
+   },
+   {
     "term": "KAFTRIO",
     "first_seen": "2020-07-31",
     "approx": true,

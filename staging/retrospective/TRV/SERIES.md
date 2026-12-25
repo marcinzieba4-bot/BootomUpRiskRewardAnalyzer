@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $89.18 | Travelers Q3 2013 results release and financial supplement | 1.85 | -1.32 | 5.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.6% | +14.0pp | +18.2% | ✗ |
 | 2013-12-27 | $89.85 | Travelers Q3 2013 results release and financial supplement | 1.85 | -1.33 | 6.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.1% | +14.9pp | +17.4% | ✗ |
 | 2013-12-31 | $90.54 | Travelers Q3 2013 results release and financial supplement | 1.85 | -1.35 | 6.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.2% | +15.4pp | +16.6% | ✗ |
+| 2014-01-10 | $87.49 | Travelers Q3 2013 results release and financial supplement | 1.85 | -1.19 | 4.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | +17.7pp | +20.8% | ✗ |
+| 2014-01-17 | $86.47 | Travelers Q3 2013 results release and financial supplement | 1.85 | -1.17 | 4.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.8% | +20.1pp | +22.3% | ✗ |
+| 2014-01-22 | $84.56 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.46 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +27.3% | +19.6pp | +25.0% | ✗ |
+| 2014-01-31 | $81.28 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.55 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +37.3% | +24.0pp | +30.0% | ✓ |
+| 2014-02-07 | $80.88 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.57 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +37.0% | +27.9pp | +30.7% | ✓ |
+| 2014-02-14 | $84.02 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.46 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +33.3% | +27.5pp | +25.7% | ✗ |
+| 2014-02-21 | $83.79 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.48 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +34.4% | +25.6pp | +26.1% | ✗ |
+| 2014-02-28 | $83.84 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.48 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +34.8% | +25.7pp | +26.1% | ✗ |
+| 2014-03-07 | $83.93 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.46 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +36.4% | +25.5pp | +26.0% | ✗ |
+| 2014-03-14 | $82.66 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.50 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +42.1% | +28.1pp | +28.1% | ✓ |
+| 2014-03-21 | $83.78 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.48 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +44.0% | +29.7pp | +26.5% | ✗ |
+| 2014-03-28 | $83.99 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.46 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +43.9% | +29.9pp | +26.3% | ✗ |
+| 2014-04-04 | $85.20 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.43 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +43.4% | +28.3pp | +24.8% | ✗ |
+| 2014-04-11 | $85.30 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.42 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +40.0% | +23.0pp | +24.8% | ✗ |
+| 2014-04-17 | $86.68 | Travelers Q4 2013 results release and financial supplement | 2.35 | +0.38 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.4% | +23.5pp | +22.9% | ✗ |
+| 2014-04-23 | $88.13 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.57 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +31.0% | +15.1pp | +21.1% | ✗ |
+| 2014-05-02 | $91.00 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.49 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.0% | +12.0pp | +17.5% | ✓ |
+| 2014-05-09 | $91.30 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.49 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +26.5% | +12.5pp | +17.3% | ✓ |
+| 2014-05-16 | $92.58 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.45 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +26.2% | +11.9pp | +15.9% | ✓ |
+| 2014-05-23 | $92.86 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.44 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.0% | +12.8pp | +15.7% | ✓ |
+| 2014-05-30 | $93.45 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.43 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.1% | +13.7pp | +15.2% | ✓ |
+| 2014-06-06 | $94.36 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.42 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.5% | +13.1pp | +14.4% | ✓ |
+| 2014-06-13 | $95.41 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.39 | 1.75x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.4% | +11.8pp | +13.4% | ✓ |
+| 2014-06-20 | $94.59 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.40 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +24.1% | +13.7pp | +14.7% | ✓ |
+| 2014-06-27 | $93.92 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.42 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.6% | +16.3pp | +15.8% | ✗ |
+| 2014-07-03 | $94.84 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.42 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.3% | +20.2pp | +15.0% | ✗ |
+| 2014-07-11 | $94.68 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.40 | 1.76x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.8% | +17.0pp | +15.5% | ✗ |
+| 2014-07-18 | $95.34 | Travelers Q1 2014 results release and financial supplement | 2.50 | +0.39 | 1.80x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +28.1% | +14.4pp | +15.1% | ✓ |
+| 2014-07-23 | $91.78 | Travelers Q2 2014 results release and financial supplement | 2.20 | +0.03 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +32.8% | +19.2pp | +19.7% | ✗ |
+| 2014-08-01 | $89.61 | Travelers Q2 2014 results release and financial supplement | 2.20 | +0.09 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.7% | +18.6pp | +22.9% | ✗ |
+| 2014-08-08 | $90.48 | Travelers Q2 2014 results release and financial supplement | 2.20 | +0.06 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.8% | +18.7pp | +22.0% | ✗ |
+| 2014-08-15 | $92.13 | Travelers Q2 2014 results release and financial supplement | 2.20 | +0.02 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +33.6% | +17.4pp | +20.1% | ✗ |
+| 2014-08-22 | $93.75 | Travelers Q2 2014 results release and financial supplement | 2.20 | -0.02 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +29.8% | +15.9pp | +18.2% | ✗ |
+| 2014-08-29 | $94.71 | Travelers Q2 2014 results release and financial supplement | 2.20 | -0.04 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +30.1% | +17.1pp | +17.4% | ✗ |
+| 2014-09-05 | $94.21 | Travelers Q2 2014 results release and financial supplement | 2.20 | -0.03 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +31.2% | +18.4pp | +18.4% | ✗ |
+| 2014-09-12 | $92.42 | Travelers Q2 2014 results release and financial supplement | 2.20 | +0.01 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +30.3% | +17.4pp | +21.0% | ✗ |
+| 2014-09-19 | $94.61 | Travelers Q2 2014 results release and financial supplement | 2.20 | -0.03 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +26.8% | +16.2pp | +18.5% | ✗ |
+| 2014-09-26 | $94.40 | Travelers Q2 2014 results release and financial supplement | 2.20 | -0.03 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +25.9% | +13.3pp | +19.1% | ✗ |
+| 2014-10-03 | $94.46 | Travelers Q2 2014 results release and financial supplement | 2.20 | -0.03 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +24.8% | +10.6pp | +19.4% | ✗ |
+| 2014-10-10 | $94.04 | Travelers Q2 2014 results release and financial supplement | 2.20 | -0.02 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +27.6% | +9.7pp | +20.1% | ✗ |
+| 2014-10-17 | $93.24 | Travelers Q2 2014 results release and financial supplement | 2.20 | -0.00 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +28.5% | +11.3pp | +21.4% | ✓ |
+| 2014-10-22 | $95.58 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.06 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +18.5% | +3.0pp | +18.5% | ✗ |
+| 2014-10-31 | $100.80 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.17 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.4% | +2.8pp | +12.3% | ✗ |
+| 2014-11-07 | $102.37 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.20 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.7% | -1.3pp | +10.4% | ✓ |
+| 2014-11-14 | $102.43 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.20 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.3% | +4.0pp | +10.2% | ✗ |
+| 2014-11-21 | $103.81 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.23 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.4% | +1.8pp | +8.7% | ✗ |
+| 2014-11-28 | $104.45 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.24 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.6% | +3.1pp | +8.0% | ✗ |
+| 2014-12-05 | $105.20 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.25 | 2.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.8% | +4.4pp | +7.2% | ✗ |
+| 2014-12-12 | $103.16 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.20 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.1% | +5.2pp | +9.5% | ✗ |
+| 2014-12-19 | $105.75 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.26 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.9% | +6.4pp | +7.0% | ✗ |
+| 2014-12-26 | $106.70 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.27 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.1% | +6.7pp | +6.2% | ✗ |
+| 2015-01-02 | $105.44 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.25 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.8% | +7.8pp | +7.6% | ✗ |
+| 2015-01-09 | $105.83 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.25 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.6% | +0.4pp | +7.4% | ✗ |
+| 2015-01-16 | $106.54 | Travelers Q3 2014 results release and financial supplement | 2.15 | -0.26 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.6% | -2.4pp | +6.8% | ✓ |
+| 2015-01-23 | $107.00 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.26 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.0% | +0.4pp | +6.6% | ✗ |
+| 2015-01-30 | $102.82 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.08 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +19.1% | +0.7pp | +11.2% | ✗ |
+| 2015-02-06 | $107.20 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.27 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.4% | -1.2pp | +6.9% | ✓ |
+| 2015-02-13 | $108.00 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.29 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.5% | +0.3pp | +6.3% | ✗ |
+| 2015-02-20 | $107.82 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.29 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.7% | +2.3pp | +6.7% | ✗ |
+| 2015-02-27 | $107.44 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.27 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.2% | +1.5pp | +7.3% | ✗ |
+| 2015-03-06 | $105.80 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.24 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.8% | +1.0pp | +9.2% | ✗ |
+| 2015-03-13 | $106.72 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.27 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.3% | -0.5pp | +8.5% | ✓ |
+| 2015-03-20 | $109.73 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.33 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.2% | -0.6pp | +5.7% | ✓ |
+| 2015-03-27 | $107.13 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.27 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.7% | -0.1pp | +8.3% | ✓ |
+| 2015-04-02 | $107.74 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.29 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.6% | -1.8pp | +7.8% | ✓ |
+| 2015-04-10 | $107.65 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.29 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.3% | +1.0pp | +8.0% | ✗ |
+| 2015-04-17 | $105.40 | Travelers Q4 2014 results release and financial supplement | 2.20 | -0.24 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.5% | +3.5pp | +10.4% | ✗ |
+| 2015-04-22 | $102.02 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.69 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.8% | +6.2pp | +14.1% | ✗ |
+| 2015-05-01 | $102.12 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.69 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.7% | +6.2pp | +14.3% | ✗ |
+| 2015-05-08 | $103.73 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.72 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.6% | +4.2pp | +12.7% | ✗ |
+| 2015-05-15 | $102.68 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.69 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.1% | +4.8pp | +14.0% | ✗ |
+| 2015-05-22 | $102.73 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.69 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.4% | +6.8pp | +14.1% | ✗ |
+| 2015-05-29 | $101.12 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.67 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.4% | +8.7pp | +16.1% | ✗ |
+| 2015-06-05 | $99.31 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.63 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.4% | +10.9pp | +18.4% | ✗ |
+| 2015-06-12 | $99.47 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.63 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.6% | +11.5pp | +18.4% | ✗ |
+| 2015-06-19 | $99.45 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.63 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.2% | +13.9pp | +18.8% | ✗ |
+| 2015-06-26 | $97.92 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.60 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +36.0% | +15.8pp | +20.9% | ✗ |
+| 2015-07-02 | $99.23 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.63 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.8% | +11.8pp | +19.5% | ✗ |
+| 2015-07-10 | $101.00 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.67 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.7% | +8.5pp | +17.6% | ✗ |
+| 2015-07-17 | $102.94 | Travelers Q1 2015 results release and financial supplement | 1.65 | -0.72 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.7% | +7.9pp | +15.5% | ✗ |
+| 2015-07-22 | $105.30 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.51 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.8% | +2.8pp | +13.1% | ✗ |
+| 2015-07-31 | $106.12 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.53 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.8% | +3.2pp | +12.4% | ✗ |
+| 2015-08-07 | $105.48 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.51 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.1% | +3.5pp | +13.3% | ✗ |
+| 2015-08-14 | $107.71 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.57 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.4% | +2.4pp | +11.2% | ✗ |
+| 2015-08-21 | $102.93 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.36 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.9% | +1.6pp | +16.5% | ✗ |
+| 2015-08-28 | $100.43 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.31 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +27.9% | +0.7pp | +19.6% | ✗ |
+| 2015-09-04 | $97.76 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.25 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +28.0% | -5.4pp | +22.9% | ✓ |
+| 2015-09-11 | $99.49 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.30 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +28.6% | -2.7pp | +20.8% | ✓ |
+| 2015-09-18 | $99.66 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.30 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +26.5% | -6.0pp | +20.7% | ✓ |
+| 2015-09-25 | $99.91 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.31 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +28.1% | -5.7pp | +20.5% | ✓ |
+| 2015-10-02 | $100.03 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.31 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +28.6% | -5.5pp | +20.6% | ✓ |
+| 2015-10-09 | $102.94 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.37 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.6% | -4.1pp | +17.4% | ✓ |
+| 2015-10-16 | $105.90 | Travelers Q2 2015 results release and financial supplement | 2.00 | -0.54 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.7% | -3.4pp | +14.3% | ✓ |
+| 2015-10-21 | $110.70 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.63 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.3% | -6.7pp | +9.6% | ✓ |
+| 2015-10-30 | $112.89 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.66 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.2% | -5.7pp | +8.0% | ✓ |
+| 2015-11-06 | $113.10 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.67 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.7% | -4.9pp | +8.3% | ✓ |
+| 2015-11-13 | $112.00 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.66 | 3.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.8% | -8.3pp | +9.8% | ✓ |
+| 2015-11-20 | $115.83 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.72 | 3.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.6% | -11.2pp | +6.5% | ✓ |
+| 2015-11-27 | $114.85 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.71 | 3.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.3% | -10.3pp | +7.6% | ✓ |
+| 2015-12-04 | $114.06 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.70 | 3.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.2% | -6.2pp | +8.7% | ✓ |
+| 2015-12-11 | $109.76 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.64 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.3% | -10.2pp | +13.3% | ✓ |
+| 2015-12-18 | $110.13 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.65 | 2.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.7% | -11.0pp | +13.2% | ✓ |
+| 2015-12-24 | $113.27 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.70 | 3.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.5% | -11.1pp | +10.2% | ✓ |
+| 2015-12-31 | $112.86 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.80 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.0% | -10.5pp | +10.8% | ✓ |
+| 2016-01-08 | $105.99 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.65 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.2% | -18.4pp | +18.2% | ✓ |
+| 2016-01-15 | $105.10 | Travelers Q3 2015 results release and financial supplement | 2.00 | -0.62 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.4% | -19.6pp | +19.5% | ✗ |
+| 2016-01-22 | $103.14 | Travelers Q4 2015 results release and financial supplement | 1.65 | -0.83 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.4% | -12.9pp | +22.1% | ✗ |
+| 2016-01-29 | $107.04 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.02 | 2.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.3% | -7.5pp | +18.2% | ✗ |
+| 2016-02-05 | $106.29 | Travelers Q4 2015 results release and financial supplement | 1.65 | -0.91 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.3% | -7.1pp | +19.6% | ✗ |
+| 2016-02-12 | $107.49 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.15 | 5.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.6% | -13.6pp | +18.6% | ✗ |
+| 2016-02-19 | $108.09 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.18 | 5.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.6% | -11.5pp | +18.3% | ✗ |
+| 2016-02-26 | $108.46 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.19 | 5.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.5% | -10.8pp | +18.2% | ✗ |
+| 2016-03-04 | $110.40 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.25 | 6.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.8% | -9.1pp | +16.3% | ✓ |
+| 2016-03-11 | $113.64 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.29 | 7.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.1% | -12.0pp | +13.4% | ✓ |
+| 2016-03-18 | $115.76 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.32 | 9.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | -11.9pp | +11.6% | ✓ |
+| 2016-03-24 | $115.39 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.32 | 9.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.7% | -9.9pp | +12.2% | ✓ |
+| 2016-04-01 | $117.40 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.34 | 11.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.0% | -8.7pp | +10.6% | ✓ |
+| 2016-04-08 | $115.23 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.31 | 9.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.9% | -7.7pp | +13.0% | ✓ |
+| 2016-04-15 | $116.23 | Travelers Q4 2015 results release and financial supplement | 1.65 | -1.33 | 10.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.0% | -10.1pp | +12.2% | ✓ |
+| 2016-04-22 | $110.84 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.10 | 4.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.5% | -3.6pp | +18.0% | ✓ |
+| 2016-04-29 | $109.90 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.06 | 4.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | -7.5pp | +19.2% | ✓ |
+| 2016-05-06 | $110.45 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.09 | 4.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.5% | -11.4pp | +18.8% | ✓ |
+| 2016-05-13 | $112.67 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.14 | 4.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.4% | -16.4pp | +16.6% | ✓ |
+| 2016-05-20 | $111.89 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.12 | 4.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.0% | -15.6pp | +17.6% | ✓ |
+| 2016-05-27 | $114.18 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.18 | 5.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.6% | -14.3pp | +15.4% | ✓ |
+| 2016-06-03 | $114.62 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.20 | 5.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.6% | -16.9pp | +15.0% | ✓ |
+| 2016-06-10 | $113.81 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.17 | 5.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.4% | -16.5pp | +15.9% | ✓ |
+| 2016-06-17 | $111.86 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.11 | 4.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.7% | -18.1pp | +18.0% | ✓ |
+| 2016-06-24 | $111.02 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.09 | 4.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.2% | -22.7pp | +18.8% | ✓ |
+| 2016-07-01 | $118.85 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.25 | 6.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.7% | -26.1pp | +10.9% | ✓ |
+| 2016-07-08 | $118.08 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.24 | 6.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.1% | -24.9pp | +11.6% | ✓ |
+| 2016-07-15 | $118.64 | Travelers Q1 2016 results release and financial supplement | 1.65 | -1.25 | 6.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.5% | -22.5pp | +11.1% | ✓ |
+| 2016-07-22 | $117.15 | Travelers Q2 2016 results release and financial supplement | 1.85 | -1.02 | 5.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.7% | -21.4pp | +12.5% | ✓ |
+| 2016-07-29 | $116.22 | Travelers Q2 2016 results release and financial supplement | 1.85 | -1.00 | 5.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | -16.7pp | +13.4% | ✓ |
+| 2016-08-05 | $118.58 | Travelers Q2 2016 results release and financial supplement | 1.85 | -1.03 | 6.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.2% | -20.2pp | +11.2% | ✓ |
+| 2016-08-12 | $118.51 | Travelers Q2 2016 results release and financial supplement | 1.85 | -1.03 | 6.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.5% | -20.5pp | +11.2% | ✓ |
+| 2016-08-19 | $117.47 | Travelers Q2 2016 results release and financial supplement | 1.85 | -1.02 | 6.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.8% | -19.0pp | +12.2% | ✓ |
+| 2016-08-26 | $117.14 | Travelers Q2 2016 results release and financial supplement | 1.85 | -1.01 | 5.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.2% | -20.5pp | +12.6% | ✓ |
+| 2016-09-02 | $118.84 | Travelers Q2 2016 results release and financial supplement | 1.85 | -1.03 | 6.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.5% | -21.8pp | +11.2% | ✓ |
+| 2016-09-09 | $114.44 | Travelers Q2 2016 results release and financial supplement | 1.85 | -0.93 | 4.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -20.6pp | +15.6% | ✓ |
+| 2016-09-16 | $114.67 | Travelers Q2 2016 results release and financial supplement | 1.85 | -0.94 | 4.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.4% | -21.9pp | +15.5% | ✓ |
+| 2016-09-23 | $115.31 | Travelers Q2 2016 results release and financial supplement | 1.85 | -0.96 | 4.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.6% | -18.1pp | +15.1% | ✓ |
+| 2016-09-30 | $114.55 | Travelers Q2 2016 results release and financial supplement | 1.85 | -0.94 | 4.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.3% | -20.7pp | +16.0% | ✓ |
+| 2016-10-07 | $114.53 | Travelers Q2 2016 results release and financial supplement | 1.85 | -0.94 | 4.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -19.8pp | +16.1% | ✓ |
+| 2016-10-14 | $115.08 | Travelers Q2 2016 results release and financial supplement | 1.85 | -0.95 | 4.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.5% | -21.6pp | +15.6% | ✓ |
+| 2016-10-21 | $108.35 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.55 | 2.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.7% | -12.0pp | +22.7% | ✓ |
+| 2016-10-28 | $108.43 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.55 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.2% | -12.3pp | +22.4% | ✓ |
+| 2016-11-04 | $104.67 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.33 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.8% | -10.2pp | +26.6% | ✓ |
+| 2016-11-11 | $110.28 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.60 | 3.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.0% | -8.8pp | +20.1% | ✓ |
+| 2016-11-18 | $111.82 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.64 | 3.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.3% | -9.5pp | +18.3% | ✓ |
+| 2016-11-25 | $113.45 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.69 | 3.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.7% | -6.6pp | +16.6% | ✓ |
+| 2016-12-02 | $115.65 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.72 | 4.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.7% | -12.2pp | +14.3% | ✓ |
+| 2016-12-09 | $119.19 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.82 | 4.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.6% | -12.1pp | +10.8% | ✓ |
+| 2016-12-16 | $121.60 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.86 | 5.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.0% | -15.6pp | +8.4% | ✓ |
+| 2016-12-23 | $122.12 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.87 | 5.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.2% | -11.2pp | +7.7% | ✓ |
+| 2016-12-30 | $122.42 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.87 | 6.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.4% | -13.9pp | +7.2% | ✓ |
+| 2017-01-06 | $118.27 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.79 | 4.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.3% | -10.1pp | +10.7% | ✓ |
+| 2017-01-13 | $117.05 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.76 | 4.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.9% | -10.5pp | +11.7% | ✓ |
+| 2017-01-20 | $118.02 | Travelers Q3 2016 results release and financial supplement | 2.00 | -0.78 | 4.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.0% | -11.8pp | +10.5% | ✓ |
+| 2017-01-25 | $117.67 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.48 | 3.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.2% | -8.9pp | +10.5% | ✓ |
+| 2017-02-03 | $117.78 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.49 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.4% | -9.7pp | +10.0% | ✓ |
+| 2017-02-10 | $119.73 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.53 | 3.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.0% | -11.2pp | +8.0% | ✓ |
+| 2017-02-17 | $121.95 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.56 | 3.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.4% | -11.8pp | +5.8% | ✓ |
+| 2017-02-24 | $122.27 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.57 | 3.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.9% | -10.1pp | +5.4% | ✓ |
+| 2017-03-03 | $124.13 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.60 | 4.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.9% | -9.9pp | +3.7% | ✓ |
+| 2017-03-10 | $122.83 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.56 | 3.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.5% | -8.1pp | +4.7% | ✓ |
+| 2017-03-17 | $123.14 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.57 | 4.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.8% | -9.1pp | +4.3% | ✓ |
+| 2017-03-24 | $120.77 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.51 | 3.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.6% | -7.1pp | +6.2% | ✓ |
+| 2017-03-31 | $120.54 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.50 | 3.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -5.4pp | +6.4% | ✓ |
+| 2017-04-07 | $120.15 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.48 | 3.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.5% | -8.5pp | +6.8% | ✓ |
+| 2017-04-13 | $120.53 | Travelers Q4 2016 results release and financial supplement | 2.15 | -0.49 | 3.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.2% | -9.9pp | +6.4% | ✓ |
+| 2017-04-21 | $119.10 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.65 | 4.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.7% | -6.3pp | +7.7% | ✓ |
+| 2017-04-28 | $121.66 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.69 | 5.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.2% | -7.3pp | +5.5% | ✓ |
+| 2017-05-05 | $121.30 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.68 | 5.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.1% | -3.8pp | +6.0% | ✓ |
+| 2017-05-12 | $120.59 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.67 | 5.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.3% | -0.5pp | +6.9% | ✓ |
+| 2017-05-19 | $120.79 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.66 | 4.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | +2.9pp | +6.9% | ✗ |
+| 2017-05-26 | $123.66 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.71 | 5.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.5% | +3.3pp | +4.7% | ✗ |
+| 2017-06-02 | $125.15 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.73 | 6.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.1% | +4.2pp | +3.7% | ✗ |
+| 2017-06-09 | $125.23 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.73 | 6.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.2% | +1.9pp | +3.9% | ✗ |
+| 2017-06-16 | $129.44 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.76 | 8.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.7% | -2.2pp | +0.9% | ✓ |
+| 2017-06-23 | $127.66 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.73 | 7.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | -1.8pp | +2.7% | ✓ |
+| 2017-06-30 | $126.53 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.72 | 6.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.0% | -2.5pp | +4.0% | ✓ |
+| 2017-07-07 | $127.17 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.72 | 6.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.9% | -1.6pp | +3.9% | ✓ |
+| 2017-07-14 | $125.72 | Travelers Q1 2017 results release and financial supplement | 2.15 | -0.71 | 6.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.8% | +0.2pp | +5.5% | ✗ |
+| 2017-07-21 | $125.15 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.61 | 4.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | +0.3pp | +6.4% | ✗ |
+| 2017-07-28 | $127.21 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.63 | 4.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.6% | -3.9pp | +5.0% | ✓ |
+| 2017-08-04 | $129.69 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.67 | 5.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.0% | -4.5pp | +3.3% | ✓ |
+| 2017-08-11 | $128.18 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.64 | 5.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.0% | -2.7pp | +4.8% | ✓ |
+| 2017-08-18 | $127.89 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.64 | 4.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.5% | -3.7pp | +5.3% | ✓ |
+| 2017-08-25 | $126.47 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.62 | 4.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.2% | -1.5pp | +6.7% | ✓ |
+| 2017-09-01 | $119.90 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.47 | 3.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.6% | +5.4pp | +12.8% | ✗ |
+| 2017-09-08 | $119.76 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.45 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.1% | +7.0pp | +13.2% | ✗ |
+| 2017-09-15 | $120.70 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.47 | 3.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | +1.8pp | +12.6% | ✗ |
+| 2017-09-22 | $122.04 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.50 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | +1.1pp | +11.6% | ✗ |
+| 2017-09-29 | $122.52 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.51 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.8% | +4.1pp | +11.5% | ✗ |
+| 2017-10-06 | $125.07 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.57 | 4.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.8% | +1.0pp | +9.4% | ✗ |
+| 2017-10-13 | $126.67 | Travelers Q2 2017 results release and financial supplement | 2.15 | -0.61 | 4.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | -2.9pp | +8.3% | ✓ |
+| 2017-10-20 | $133.32 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.85 | 6.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.7% | -9.3pp | +3.1% | ✓ |
+| 2017-10-27 | $131.06 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.82 | 5.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.2% | -16.9pp | +5.1% | ✓ |
+| 2017-11-03 | $133.32 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.85 | 6.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.7% | -19.8pp | +3.4% | ✓ |
+| 2017-11-10 | $135.54 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.87 | 7.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.9% | -20.9pp | +1.7% | ✓ |
+| 2017-11-17 | $129.92 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.80 | 5.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.6% | -17.4pp | +6.2% | ✓ |
+| 2017-11-24 | $129.83 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.80 | 5.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.8% | -14.6pp | +6.4% | ✓ |
+| 2017-12-01 | $136.21 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.87 | 7.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.9% | -17.9pp | +1.5% | ✓ |
+| 2017-12-08 | $133.75 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.84 | 6.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.5% | -17.0pp | +3.4% | ✓ |
+| 2017-12-15 | $134.89 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.85 | 6.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.2% | -17.3pp | +2.8% | ✓ |
+| 2017-12-22 | $134.39 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.84 | 6.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.2% | -17.7pp | +3.4% | ✓ |
+| 2017-12-29 | $135.64 | Travelers Q3 2017 results release and financial supplement | 2.00 | -0.86 | 7.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.5% | -19.5pp | +2.7% | ✓ |
