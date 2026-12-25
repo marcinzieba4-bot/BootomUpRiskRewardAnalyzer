@@ -27,7 +27,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | PRU | 2010-2013 | session_01XUZFMjYjsSgraUPNMBNWzi | 12-25 21:20 | running |
 | AMAT | 2010-2013 | session_01XUZFMkxnGSPuAjk535aBvA | 12-25 21:20 | running |
 | BAX | 2010-2013 | session_01XUZFMkPsqq8K37kmNaDZBD | 12-25 21:22 | merged: 209 dates, CHEAP 206, FAIR 1, RICH 2; BUY 208 (EPS without special items: reported EPS 11 classes; last full year's EPS as anchor 11; a 5-year P/E window 60, a 3-year one 116; the 2013 sales guides include the acquired dialysis company as published; no anachronism terms added, the acquired company's name among them) |
-| ALL | 2014-2017 | session_01XUZFMkRV5eH58hdA7Si75y | 12-25 21:29 | running |
+| ALL | 2014-2017 | session_01XUZFMkRV5eH58hdA7Si75y | 12-25 21:29 | merged: 208 dates, RICH 91, FAIR 72, CHEAP 45; AVOID 74, WATCHLIST 65, BUY 52 (the class follows the EPS year in force: FY13 $4.81 FAIR, FY14 $6.27 CHEAP, FY15 $5.05 and FY16 $4.67 RICH; GAAP rather than operating EPS 88-115 classes; catastrophe years kept as recurring 115; FY2013 kept at GAAP: 64 if its listed items are added back; FY2008 out 47; P/E window 93 at three years, 50 at five; DURABLE on 104 dates by the 10-K's word, label only) |
 | GD | 2014-2017 | session_01XUZFMmbdosgc4aR4hJZ6Nb | 12-25 21:40 | running |
 | GLW | 2014-2017 | session_01XUZFMmvrhBnqnkB72rhoTV | 12-25 21:41 | running |
 | BAX | 2014-2017 | session_01XUZFMk4dTQVWTWhc8AJ9Bz | 12-25 21:43 | running |
