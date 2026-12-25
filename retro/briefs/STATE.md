@@ -30,7 +30,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | USB | 2014-2017 | session_01XUZFMi8YoGTcK7LCjNEzjx | 12-25 13:37 | merged: 208 dates, RICH 208, all AVOID (no encoding choice moves more than 3 classes); the 2013 investor-day slide (6-8% growth, a picture) is missing from the words of the models of 2013-09-13 to 2016-09-09: text only, left as is |
 | MDT | 2014-2017 | session_01XUZFMjg4AEwtYAusS148L5 | 12-25 13:41 | merged: 208 dates, RICH 208 (reported EPS from fiscal 2015, when the company's figure starts to leave out amortization; the seam sets BEAR at -36.9% a year from 2015-06-03; no encoding call moves a class, signals at XBULL 57) |
 | FNMA | 2014-2017 | session_01XUZFMitG6jxHEXQrhKwrpa | 12-25 13:42 | merged: 208 dates, RICH 206, CHEAP 1, FAIR 1 (FY2012's 0.24 anchors to 2017-02-10, then FY2016's 0.01 at 226x-415x; FY2013-FY2015 are losses per share after Treasury's dividends; FY2012 out moves 141 classes, EPS before Treasury's dividends 116) |
-| CVS | 2014-2017 | session_01XUZFMjdUd7UfxzQfRmvQG1 | 12-25 13:46 | running |
+| CVS | 2014-2017 | session_01XUZFMjdUd7UfxzQfRmvQG1 | 12-25 13:46 | merged: 208 dates, RICH 163, CHEAP 41, FAIR 4 (Omnicare and Target kept in growth 38 classes and 34 of the 41 CHEAP dates; five-year window 44; EPS without one-offs 21, adjusted 25; share-count term 15) |
 | GE | 2014-2017 | session_01XUZFMnLUkmS4UNjpJipi1p | 12-25 13:46 | running |
 | DIS | 2014-2017 | session_01XUZFMhtFL1ZkViDSC3HeVu | 12-25 13:48 | merged: 208 dates, RICH 204, FAIR 4 (five-year window 42 classes, three-year 68, last four quarters 25); STREAMING in scope from the releases' own subscriber words, labels only |
 | HPQ | 2014-2017 | session_01XUZFMihLGy1ukE1VebMseC | 12-25 13:54 | running |
