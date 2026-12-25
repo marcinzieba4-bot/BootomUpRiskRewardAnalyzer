@@ -48,7 +48,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | FDX | 2022-2026 | session_01XUZFMmrWGPJpqGkedFEztf | 12-25 19:33 | running |
 | APA | 2022-2026 | session_01XUZFMkkvcxJHHrAXipUouc | 12-25 19:35 | merged, COMPLETE: 259 dates to 2026-12-18, CHEAP 179, RICH 72, FAIR 8; 990 in all, none refused (FY2021-25 all pass at GAAP, FY2012 the anchor on 7 dates only; FY2017 and FY2018 kept at the company's figures 77 classes; BASE on production 67; FY2023 passes the mirror test at 1.985 against 2: 10 classes and the last date if out; Callon's revenue in BASE without its shares 23). All variants agree on 215 dates. Last date RICH / ACCUMULATE at $40.28 |
 | PNC | 2022-2026 | session_01XUZFMiztxWNNM4odbc39Wr | 12-25 19:37 | merged, COMPLETE: 259 dates to 2026-12-18, CHEAP 150, FAIR 57, RICH 52; 990 in all, none refused (company EPS for 2020-2023: all four at GAAP 63 classes; 14 next-quarter revenue guides in numbers set BASE, the USB encoding: year guides only 25, no guides 31; 2026 with FirstBank in growth 37). Last date CHEAP / ACCUMULATE at $199.09 |
-| EBAY | 2022-2026 | session_01XUZFMkfuk851ADGioyN8Yr | 12-25 19:45 | running |
+| EBAY | 2022-2026 | session_01XUZFMkfuk851ADGioyN8Yr | 12-25 19:45 | merged, COMPLETE: 259 dates to 2026-12-18, CHEAP 139, RICH 107, FAIR 13; 990 in all, none refused (FY2021-23 out for investment marks; the 2022 GAAP ranges are losses, so FY2020's $3.46 stands on 121 dates to October 2024: FY2020 out too 121 classes, FY2021 kept at $0.38 150; three-year window 108; PayPal as a split 57; non-GAAP 52). Last date RICH / AVOID at $101.08 |
 | BIIB | 2022-2026 | session_01XUZFMhiREKB3SW4iA5NfAS | 12-25 20:03 | running |
 | MET | 2022-2026 | session_01XUZFMjyEGH2jQzbEXg2Viu | 12-25 20:07 | running |
 
