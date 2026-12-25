@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  ALL  ·  The Allstate Corporation  ·  $205.00  ·  RETROSPECTIVE as of 2025-12-19
+  Signal: ✕ AVOID   Ratio B: 2.27x   Adj gap: +0.58  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2025-12-19; latest print Q3 2025 (2025-11-06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2025E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Property-Liability            $ 60.56  $60.56  $68.63    +0.00    +8.07
+    +12.4% total revenues in FY24
+  Protection Services           $  3.16  $ 3.16  $ 3.58    +0.00    +0.42
+    +15.5% total revenues in FY24
+  Allstate Health and Benefits  $  2.63  $ 2.63  $ 2.99    +0.00    +0.36
+    +6.7% total revenues in FY24
+  Corporate and Other           $  0.19  $ 0.19  $ 0.21    +0.00    +0.02
+    -0.5% total revenues in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 66.54  $66.54  $75.41    +0.00    +8.87
+  FY2025E = FY24 $64.106B × (1 + 3.8%: the Q3 2025 revenue growth (no Q4 2025 guide), YoY, applied to the year (no FY25 revenue guide)); split pro rata to FY24 total revenues by segment, Protection Services without intersegment revenues (FY24 growth)
+  Q3 2025 (2025-11-06): total revenues $17.255B +3.8% YoY (+3.7% QoQ); premiums and contract charges +3.7% (property-liability written +6.3%); net investment income +21.2%;
+  combined ratio 80.1% (-1630.0bp); pre-tax margin 27.93% (+1940.0bp); book value per share +36.4%; EPS $13.95 vs $4.33
+  Revenue: total revenues $17,255M vs $16,627M a year earlier (+3.8%), net gains (losses) on investments and derivatives of $252M vs $243M in; insurance premiums and contract charges $15,363M (+3.7%), of which property and casualty premiums earned $15,253M vs $14,333M and accident and health premiums and contract charges $110M vs $487M; property-liability premiums written $15,630M (+6.3%), net investment income $949M (+21.2%); Property-Liability combined ratio 80.1% vs 96.4%, of which catastrophes +3.8 vs +12.4 points ($558M vs $1,703M pre-tax) and prior year non-catastrophe reserve reestimates -2.7 vs +0.4 points; underlying combined ratio 78.7% vs 83.2%; quarter EPS $13.95 vs $4.33 (diluted); adjusted net income per diluted share $11.17 vs $3.91, without net gains and losses on investments (display only); 266.4M average diluted shares in the quarter vs 268.0M a year earlier; book value per share $95.95 vs $70.35; rate increases: 'Auto insurance rate increases resulted in an annualized premium impact of 0.6% in the third quarter, reflecting continued moderation in loss cost trends'
+  Q4 2025: no revenue, EPS or margin guide in numbers in any filing for FY25; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2025E EPS check:  $66.540B × 9.0% pre-tax × (1−20.2%) ÷ 0.266B  =  $17.93  (FY2025E: no EPS guide in any filing, FY24's $16.99 stands)
+  FY2027E BEAR check: $66.540B × 9.0% ÷ 0.242B  =  $19.76  (scenario $6.31)
+  FY2027E BULL check: $75.410B × 9.4% ÷ 0.242B  =  $23.39  (scenario $22.05)
+  Every 1pp of pre-tax margin ≈ $1.994 EPS ≈ $19.34/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and contract charges          -2.0%     ≥1.0%     ≥4.0%    ≥11.0%     +3.7%  ◦ BASE  ██░░
+  Property-Liability combined ratio   +2000.0bp  ≤940.0bp  ≤-120.0bp  ≤-1880.0bp  -1630.0bp  ▲ BULL  ███░
+  Net investment income growth           -3.0%     ≥1.0%     ≥5.0%    ≥13.0%    +21.2%  ★ XBULL  ████
+  Book value per share growth           -15.0%    ≥-2.0%    ≥11.0%    ≥21.0%    +36.4%  ★ XBULL  ████
+  Pre-tax margin change               -1590.0bp  ≥-760.0bp   ≥70.0bp  ≥1420.0bp  +1940.0bp  ★ XBULL  ████
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.10 / 4.00
+  Market composite:   2.45 / 4.00  (back-solved from $205.00 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 3.03  →  Gap +0.58  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 total revenues +12.3%, premiums and contract charges +11.0%, Property-Liability combined ratio 94.3%; Q3 combined ratio 80.1% (-1630bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 12.1x FY25E vs a 9.7x 10-yr ex-FY22 ex-FY23 median (71st percentile of its own range)  (-0.35 × 25%  =  -0.087)
+    -  Growth vs own history: Q3 2025 revenue growth (no Q4 2025 guide) +3.8% vs a 4.3% 9-yr median  (-0.05 × 20%  =  -0.010)
+    +  Book value $95.95 a share (+36.4% YoY) at the end of Q3 2025 (FY24 $72.35), dividend $4.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and contract charges          +3.7%     -2.0%   -5.7%  Premiums shrink as policies in force …
+  Property-Liability combined ratio   -1630.0bp  +2000.0bp  +3630.0bp  Losses and expenses take more of prem…
+  Net investment income growth          +21.2%     -3.0%  -24.2%  Yields and invested assets fall
+  Book value per share growth           +36.4%    -15.0%  -51.4%  Investment marks and losses erode cap…
+  Pre-tax margin change               +1940.0bp  -1590.0bp  -3530.0bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$94.56  (model)  /  $39.75 (defined)
+  Bear probability (proxy model):  4.2%
+
+  KEY TRIGGER: revenue went from +5.8% (Q2 2025) to +3.8% YoY (Q3 2025), +3.7% on the quarter before;
+  the bear case needs the combined ratio (-1630.0bp YoY now) rising further
+  and book value (+36.4% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment losses show up in book value and, once realized, in revenues.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $16.99  (FY2025E: no EPS guide in any filing, FY24's $16.99 stands)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2015 11.7x, 2016 12.9x, 2017 7.8x, 2018 13.6x, 2019 6.4x, 2020 4.3x, 2021 6.1x, 2024 8.5x, 2025 10.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $135.92/share
+  Current $205.00 vs Updated EPP $135.92:  +51%  ⚠ far above floor — large drawdown room
+  Bear $39.75 vs Updated EPP $135.92:  -71%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and contract charges                  1.0       -2.7   BASE floor (vs +4 now)
+  Property-Liability combined ratio            940.0    +2570.0   BASE floor (vs -1630 now)
+  Net investment income growth                   1.0      -20.2   BASE floor (vs +21 now)
+  Book value per share growth                   -2.0      -38.4   BASE floor (vs +36 now)
+  Pre-tax margin change                       -760.0    -2700.0   BASE floor (vs +1940 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $16.99 × (1+6.6%)² = $19.29
+  At 9x P/E (conservative):  $173.61/share
+  + Cumul. dividends (2yr):  +$8.24/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $173.61  (▼31.39 from $205.00)
+  Conservative total return:  -11% over 2yr  = -6%/yr
+
+  6.6% EPS growth is what is left once the premium multiple (12.1x)
+  mean-reverts to 9x. Breakeven at 9x needs FY2027E EPS of $21.86,
+  i.e. 13.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $176.00  –  $215.89  (at 73th pct of range)
+  Annual dividend:      $4.00/share  (yield 2.0%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.50
+  1-sigma range (1yr):  $150.88  –  $259.12  ($205.00 ± 26%)
+  2-sigma range (1yr):  $96.76  –  $313.24
+  ────────────────────────────────────────────────────────────
+  Bear $39.75 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +14% off its April
+  low (52 weeks) while revenue went from +5.8% (Q2 2025) to +3.8% YoY (Q3 2025), +3.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        6.31    6.3x  $  39.75     4.2%     10.2%    -6.0pp  EPS -39.0%/yr (worst year FY15-FY24 ex-FY22 ex-FY23, capped at 0%); P/E to its 10th pct
+  BASE       20.02    9.7x  $ 194.19    14.5%     35.5%   -21.0pp  EPS +8.6%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY22 ex-FY23 median
+  BULL       22.05   12.6x  $ 277.83    50.6%     45.6%    +5.0pp  EPS +13.9%/yr (FY15-FY24 ex-FY22 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      50.20   16.3x  $ 818.26    30.7%      8.6%   +22.1pp  EPS +71.9%/yr (best 2-yr run FY15-FY24 ex-FY22 ex-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $421.76  /  Market EV: $270.44  /  Current: $205.00
+  Conservative EV (2yr, ④): $173.61 + $8.24 divs = $181.85 total value
+  Downside (→ Bear $39.75): 80.6%   Upside (→ Bull $277.83): 35.5%   Ratio B 2.27x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $205.00 the market needs $271.11 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.45 against a model
+  read of 3.03: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.27x     +51%    +0.58  UNDERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.01x     +51%    +0.94  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)    19.11x     +51%    +0.14  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.02x     +51%    +0.62  UNDERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.58x     +51%    +0.53  UNDERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.27x     +51%    +0.88  UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.27x     +10%    +0.68  UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.27x     +51%    +0.71  UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2025 earnings (early February) — revenue against the Q3 2025 revenue growth (no Q4 2025 guide): +3.8% YoY
+  (2) Underwriting — the combined ratio was 80.1% in Q3 2025 (-1630.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY25 outlook — none in any filing
+  (4) Book value — $95.95 a share at the end of Q3 2025 (+36.4% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 12x — dividend $4.00 a year, $1.00 a quarter ('We continue to proactively manage capital, as evidenced by our previously announced $1.5 billion share repurchase program and quarterly dividend increase to $1.00 per common share.' Q1 2025 release); book value $95.95 a share at the end of Q3 2025; 'Allstate returned $624 million to common shareholders through a combination of $360 million in share repurchases and $264 million in common shareholder dividends in the third quarter' (Q3 2025 release); 'today completed the sale of its Group Health business to Nationwide for $1.25 billion' (release of 2025-07-01); 'given improved financial market conditions and the success of Allstate’s efforts to maintain strong capital and liquidity positions, we have elected not to participate' (release of 2009-05-19); 'As a result of these actions, Allstate expects to incur a restructuring charge totaling approximately $290 million, pre-tax, with approximately $210 million to $220 million, pre-tax, to be recognized during the third quarter of 2020, $50 million to $60 million, pre-tax, to be recognized in the fourth quarter of 2020 and any remaining charges to be recognized in the first half of 2021' (release of 2020-09-30)
+  ✕ AVOID  |  EPP floor $135.92  |  ADD below ~$165.06  |  TRIM above $277.83
+════════════════════════════════════════════════════════════════════════
+

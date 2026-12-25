@@ -19,7 +19,9 @@ or scored):
     days leave the P/E window. The 8-K of 2012-05-02 restates 2007 to 2011 (acquisition costs) and the 8-K of 2019-05-16 restates 2014 to
     2018 (pension remeasurement); each is a vintage from its own day;
   - from the Q1 2021 release a print takes continuing operations (the life and annuity businesses are discontinued); no filing to the end of
-    2021 recasts a full year, so the annual history stays as reported;
+    2021 recasts a full year, so the annual history stays as reported until the Q4 2021 release and the FY2021 10-K, which give FY2021 and
+    then 2019 and 2020 on continuing operations. FY2022 and FY2023 are losses and are out from their own releases on (FY2021's EPS stands
+    until the Q4 2024 release); the FY2023 10-K restates 2021 and 2022 for the long-duration insurance guidance;
   - current-FY EPS: no EPS guide in any filing (the outlook is a combined ratio range, text only), so the last full year's EPS stands;
   - forward revenue growth: no guide, so the latest quarter's revenue growth stands in (the UNP rule); no margin guide, no step;
   - diluted shares: each year from the latest filing that reports it (the filings restate the years before the 1998 split);
@@ -37,6 +39,7 @@ Usage
   python3 retro/build_all.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_all.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_all.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_all.py --weekly 2022-01-03 2026-12-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ALL/<AS_OF>
 """
 import argparse
@@ -267,7 +270,7 @@ def build(as_of, facts, raw, spx, engine, out):
             "investment marks and reserve charges reach capital here first")
     live = sorted((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
     scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
-    why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a property and casualty and life insurer on this date ({scopes}: "
+    why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a {h.get('insurer', 'property and casualty and life insurer')} on this date ({scopes}: "
            f"{'not' if len(live) == 1 else 'none names'} insurance), so the watch list is empty and these words stay here (the PEP obesity rule)")
     for _, k, _ in live:
         if k != "OFFSHORE":     # a theme live on AS_OF is read on the vintage 10-K's own words ('theme_reads'); without a reading: refused

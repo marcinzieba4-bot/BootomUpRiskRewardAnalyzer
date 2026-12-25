@@ -11264,7 +11264,7 @@ try:
     # <ALL firewall block>
     if TICKER == "ALL":    # (the TRV block) absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print)
                            # before CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later dividend rate, a later
-                           # split, later capital notes, and a later vintage excluding a year with every text and figure planted (ALL 2008-2021)
+                           # split, later capital notes, and a later vintage excluding a year with every text and figure planted (ALL 2008-2026)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]) + 1
         fa = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
@@ -11284,7 +11284,7 @@ try:
                  prev_fy_op_margin_note="PLANTED", prev_fy_pretax_margin=-99.0, prev_fy_pretax_margin_note="PLANTED",
                  prev_fy_combined_ratio=199.0, prev_fy_sales_growth=-99.0, prev_fy_prem_growth=-99.0, tax_rate=0.99, tax_note="PLANTED",
                  book_value_ps=0.01, groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED",
-                 kind="DURABLE", margin_signal_name="PLANTED")
+                 kind="DURABLE", margin_signal_name="PLANTED", insurer="PLANTED")
         v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
         f.setdefault("capital", []).extend({"published": later, "source": last["source"], "kind": k, "text": "PLANTED"} for k in ("buyback", "deal", "treasury", "charge"))
     # </ALL firewall block>
