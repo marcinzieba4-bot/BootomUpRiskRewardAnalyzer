@@ -447,7 +447,7 @@ def first(p, label, after=None, nth=0):
 
 REL = {}
 for sid, acc, q, fy in (("CV13", "0001193125-06-160179", 2, 2006), ("CV14", "0001193125-06-220642", 3, 2006), ("CV15", "0001193125-07-105260", 1, 2007)):
-    nm = OLD if fy == 2006 else NAME
+    nm = OLD if fy == 2006 else "CVS/Caremark Corporation"
     src(sid, acc, f"{nm} Q{q} FY{fy % 100:02d} results (8-K exhibit 99.1)", f"the Q{q} FY{fy % 100:02d} quarter-end inventory, the year-ago base of Q{q} FY{(fy + 1) % 100:02d}")
     p = path(acc, "EX-99.1__*.rows.txt")
     REL[f"Q{q} FY{fy % 100:02d}"] = (first(p, "Inventories")[0], sid)
@@ -588,10 +588,13 @@ for v, r, n in ((V[0], 0.04875, "authorized in January 2007 (FY2006 10-K)"), (V[
 quote(P[F05], "On May 12, 2005, the Company’s Board of Directors authorized a two-for-one stock split")
 quote(P[F05], "These shares were distributed on June 6, 2005 to shareholders of record as of May 23, 2005.")
 SPLITS = [{"published": SOURCES[F05]["published"], "effective": SPLIT, "ratio": 2, "source": F05, "note": "two-for-one, distributed on June 6, 2005; the first post-split trading day follows it"}]
-src("CV30", "0000950103-07-000726", f"{NAME} completion of the Caremark merger (8-K)", "the merger of March 22, 2007 and the new company name")
+src("CV30", "0000950103-07-000726", "CVS/Caremark Corporation completion of the Caremark merger (8-K)", "the merger of March 22, 2007 and the new company name")
 quote(path("0000950103-07-000726", "8-K__*.rows.txt"), "Effective March 22, 2007, pursuant to the Agreement and Plan of Merger")
-quote(path("0001193125-07-168845", "EX-99.1__*.rows.txt"), "CVS CAREMARK CORPORATION")
-NAMES = [{"published": SOURCES["CV30"]["published"], "name": NAME, "source": "CV30"}]
+quote(path("0000950103-07-000726", "8-K__*.rows.txt"), "to change the name of the Corporation to “CVS/Caremark Corporation”")
+src("CV31", "0000950103-07-001178", f"{NAME} change of name (8-K)", "the company name without the slash")
+quote(path("0000950103-07-001178", "8-K__*.rows.txt"), "“FIRST: The name of the Corporation is CVS Caremark Corporation”")
+NAMES = [{"published": SOURCES["CV30"]["published"], "name": "CVS/Caremark Corporation", "source": "CV30"},
+         {"published": SOURCES["CV31"]["published"], "name": NAME, "source": "CV31"}]
 
 # ── Yahoo's prices against the 10-Ks' tables of quarterly high and low prices, FY1998-FY2008: the tables to FY2004 hold closing prices, the
 # later ones the day's extremes ──

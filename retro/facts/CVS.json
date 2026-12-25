@@ -104,7 +104,7 @@
   "CV15": {
    "published": "2007-05-08",
    "filed": "accepted 2007-05-08 08:10 ET, before the open",
-   "title": "CVS Caremark Corporation Q1 FY07 results (8-K exhibit 99.1)",
+   "title": "CVS/Caremark Corporation Q1 FY07 results (8-K exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/64803/000119312507105260/0001193125-07-105260.txt",
    "supports": "the Q1 FY07 quarter-end inventory, the year-ago base of Q1 FY08"
   },
@@ -209,9 +209,16 @@
   "CV30": {
    "published": "2007-03-23",
    "filed": "accepted 2007-03-22 21:29 ET, after the close: counts from 2007-03-23",
-   "title": "CVS Caremark Corporation completion of the Caremark merger (8-K)",
+   "title": "CVS/Caremark Corporation completion of the Caremark merger (8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/64803/000095010307000726/0000950103-07-000726.txt",
    "supports": "the merger of March 22, 2007 and the new company name"
+  },
+  "CV31": {
+   "published": "2007-05-10",
+   "filed": "accepted 2007-05-09 16:57 ET, after the close: counts from 2007-05-10",
+   "title": "CVS Caremark Corporation change of name (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/64803/000095010307001178/0000950103-07-001178.txt",
+   "supports": "the company name without the slash"
   }
  },
  "rule_t": {
@@ -2083,8 +2090,13 @@
  "company_names": [
   {
    "published": "2007-03-23",
-   "name": "CVS Caremark Corporation",
+   "name": "CVS/Caremark Corporation",
    "source": "CV30"
+  },
+  {
+   "published": "2007-05-10",
+   "name": "CVS Caremark Corporation",
+   "source": "CV31"
   }
  ],
  "price_check_usd": {

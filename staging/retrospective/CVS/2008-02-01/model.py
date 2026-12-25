@@ -110,9 +110,17 @@ SOURCES = [
         "id": "CV30",
         "published": "2007-03-23",
         "filed": "accepted 2007-03-22 21:29 ET, after the close: counts from 2007-03-23",
-        "title": "CVS Caremark Corporation completion of the Caremark merger (8-K)",
+        "title": "CVS/Caremark Corporation completion of the Caremark merger (8-K)",
         "url": "https://www.sec.gov/Archives/edgar/data/64803/000095010307000726/0000950103-07-000726.txt",
         "supports": "the merger of March 22, 2007 and the new company name"
+    },
+    {
+        "id": "CV31",
+        "published": "2007-05-10",
+        "filed": "accepted 2007-05-09 16:57 ET, after the close: counts from 2007-05-10",
+        "title": "CVS Caremark Corporation change of name (8-K)",
+        "url": "https://www.sec.gov/Archives/edgar/data/64803/000095010307001178/0000950103-07-001178.txt",
+        "supports": "the company name without the slash"
     },
     {
         "id": "CV0",
