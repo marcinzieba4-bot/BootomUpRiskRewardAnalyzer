@@ -4,9 +4,11 @@ of the range, and require that no model dated before the fact's publication chan
 after it changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/trv/controls_trv.py [--from 2007-01-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/trv/controls_trv.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31
 
 Each print's total revenues are raised 10% with every derived field re-derived (and a Q4 print's full-year revenue +0.5 and EPS +0.01),
-each vintage's last-year revenue and EPS are raised, each guide's range is raised by $1 and each dividend is set to $0.99 a quarter.
+each vintage's last-year revenue and EPS are raised, each guide's range is raised by $1 and each dividend is set to $0.99 a quarter; a repurchase or deal note gets a word more, and so does the
+reading of a theme ('theme_reads', which shows only once the theme is live). The controls run in four processes.
 """
 import argparse
 import contextlib
@@ -32,14 +34,14 @@ a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
-# the archive's own dates: 2008 and 2009 were built as two ranges (2008-12-31 is in, 2009-01-02 is not)
-dates = sorted(d for r in ((a.start, min(a.end, "2008-12-31")), (max(a.start, "2009-01-05"), a.end)) if r[0] <= r[1]
+# the archive's own dates: 2008, 2009 and 2010-2013 were built as separate ranges (2008-12-31 is in, 2009-01-02 is not)
+dates = sorted(d for r in ((a.start, min(a.end, "2008-12-31")), (max(a.start, "2009-01-05"), min(a.end, "2009-12-31")), (max(a.start, "2010-01-04"), a.end)) if r[0] <= r[1]
                for d in B.weekly_dates(*r, sorted(raw), facts0["prints"]))
 tmp = tempfile.mkdtemp()
 
 
 def build_all(f):
-    out = os.path.join(tmp, "m")
+    out = os.path.join(tmp, f"m{os.getpid()}")
     with contextlib.redirect_stdout(io.StringIO()):
         for d in dates:
             B.build(d, f, raw, spx, engine, out)
@@ -79,14 +81,29 @@ for i, d in enumerate(facts0["dividends"]):
 for i, g in enumerate(facts0["guides"]):
     if inside(g):
         cs.append((f"guide of the {g['doc']}, +$1", g["published"], lambda f, i=i: f["guides"][i].update(eps_guide_operating=[x + 1 for x in f["guides"][i]["eps_guide_operating"]])))
+for i, c in enumerate(facts0.get("capital", [])):
+    if inside(c):
+        cs.append((f"{c['kind']} note of {c['published']}", c["published"], lambda f, i=i: f["capital"][i].update(text=f["capital"][i]["text"] + " CONTROL")))
+for i, v in enumerate(facts0["history_vintages"]):
+    if inside(v) and v.get("theme_reads"):
+        for k in v["theme_reads"]:
+            cs.append((f"{v['fy_label']} vintage's {k} reading", v["published"], lambda f, i=i, k=k: f["history_vintages"][i]["theme_reads"].update({k: "CONTROL"})))
+
+
+def altered(i):
+    f = copy.deepcopy(facts0)
+    cs[i][2](f)
+    r = build_all(f)
+    return [d for d in dates if r[d] != base[d]]
+
+
+import multiprocessing  # noqa: E402
 try:
     base = build_all(facts0)
     bad = live = 0
-    for name, pub, fn in cs:
-        f = copy.deepcopy(facts0)
-        fn(f)
-        r = build_all(f)
-        ch = [d for d in dates if r[d] != base[d]]
+    with multiprocessing.get_context("fork").Pool(4) as pool:
+        moved = pool.map(altered, range(len(cs)), chunksize=1)
+    for (name, pub, fn), ch in zip(cs, moved):
         early = [d for d in ch if d < pub]
         first = min((d for d in dates if d >= pub), default=None)
         bad += bool(early)

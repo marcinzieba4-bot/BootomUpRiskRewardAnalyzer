@@ -10746,6 +10746,7 @@ try:
                  book_value_ps=0.01, groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED",
                  pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED")
         v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
+        f.setdefault("capital", []).extend({"published": later, "source": last["source"], "kind": k, "text": "PLANTED"} for k in ("buyback", "deal"))
     # </TRV firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
