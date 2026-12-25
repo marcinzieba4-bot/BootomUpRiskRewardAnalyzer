@@ -37,6 +37,12 @@ From 2010 (retro/README.md, "BNY 2010-2013"; no 2008-2009 model changes):
   - a quarter its own 10-Q restates takes the 10-Q's figures from its date ('restated', the JPM encoding);
   - deals, litigation and tax filings are text ('notices': those since the latest 10-K); CLOUD, live from 2012-10-30, is read on the 10-K in force.
 
+From 2014 (retro/README.md, "BNY 2014-2017"; no 2008-2013 model changes):
+  - from FY2013 on the company prints diluted EPS for the year without the items it names, in the Q4 release and the 10-K: those figures stand;
+  - a Q4 release the company adjusts itself (Q4 2014, for litigation expense) takes the adjusted figures, the full year's too, from that filing;
+  - growth goals over three years ('goals') guide no quarter and no year: named in the texts, never an input;
+  - ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the 10-K in force ('theme_notes'), as CLOUD is: their scopes name no bank.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings print, where it is the
 first trading day after it. The company filed each release with an 8-K one day or more after it was issued, and a print counts from
 EDGAR's acceptance time. A print dated on a week's last trading day dates its own week and meets that day's close: it was accepted during
@@ -169,6 +175,7 @@ def build(as_of, facts, raw, spx, engine, out):
     prints = [p for p in public if guide_fy(p) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
+    adj = lambda p: f' as adjusted in {p["extra_sources"][-1]}' if p.get("extra_sources") else ""     # a full year the company adjusted itself
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
     h = {**h, "extended": ""}
     for p in prints:
@@ -184,8 +191,8 @@ def build(as_of, facts, raw, spx, engine, out):
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
                      prev_fy_op_margin=a["op_margin"], prev_fy_op_margin_note=a["op_margin_note"],
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
-                     prev_fy_sales_growth=a["sales_growth"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
-                     extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+                     prev_fy_sales_growth=a["sales_growth"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]}{adj(p)})',
+                     extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]}){adj(p)}')
             if a.get("restates_revenue"):              # the year before's revenue the same release prints on a new basis
                 h.update(revenue_usd_b={**h["revenue_usd_b"], **a["restates_revenue"]},
                          extended=f'{h["extended"]}; {a["restates_revenue_note"]}')
@@ -225,6 +232,16 @@ def build(as_of, facts, raw, spx, engine, out):
                        "BASE line has no economic meaning (the MS rule: no cap)")
     cat3 = (f"(3) A {next_q} revenue guide — none: the company gives no company-wide revenue, EPS or margin outlook in numbers in any filing; "
             "fees, net interest revenue and securities " + ("gains and losses" if modern else "losses") + " are in each release")
+    goals = [x for x in facts.get("goals", []) if x["published"] <= as_of][-1:]     # growth goals over several years: text only, no input
+    no_guide = "no revenue guide in any filing"
+    if goals:
+        for a_, b_ in (("no revenue, EPS or margin guide in numbers in any filing", "no revenue, EPS or margin guide for the quarter or the year in any filing"),):
+            assert guide_text.count(a_) == 1
+            guide_text = guide_text.replace(a_, b_) + f"; {goals[0]['text']}"
+        a_ = "gives no company-wide revenue, EPS or margin outlook in numbers in any filing"
+        assert cat3.count(a_) == 1
+        cat3 = cat3.replace(a_, "gives no company-wide revenue, EPS or margin outlook for a quarter or a year, only growth goals over three years")
+        no_guide = "no revenue guide for a quarter or a year in any filing"
     margin_guided = False                              # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -283,6 +300,13 @@ def build(as_of, facts, raw, spx, engine, out):
         assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
         why = why.replace(old_scope, f"(OFFSHORE is scoped to IT services; CLOUD, live from {themes['CLOUD']['live_from']}, is scoped to '{themes['CLOUD']['scope']}', "
                                      f"which names no bank, and {h['cloud_note']})")
+    for k, note in h.get("theme_notes", {}).items():             # the other era themes, read on the 10-K in force in the same way
+        if k in themes and themes[k]["live_from"] <= as_of:
+            readings.add(k)
+            tail_ = f"and {h['cloud_note']})" if k == "ECOMMERCE" else f"and {h['theme_notes'][last_read]})"
+            assert why.count(tail_) == 1, (as_of, k)
+            why = why.replace(tail_, tail_[:-1] + f"; {k}, live from {themes[k]['live_from']}, is scoped to '{themes[k]['scope']}', which names no bank, and {note})")
+            last_read = k
     unread = [k for k, t in themes.items() if t["live_from"] <= as_of and k not in readings]
     if unread:
         sys.exit(f"{as_of}: the BNY builder has no reading of the live theme(s) {unread} on the company's filings; decide one first")
@@ -300,7 +324,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, symbol = h["company"], h["symbol"]
     ids = (list(h["sources"]) + ([h["ratio_source"]] if h.get("ratio_source") else []) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"], dividend_src] + [c["source"] for c in cap] + [x["source"] for x in notices])
+           + [public[i - 1]["source"], dividend_src] + [c["source"] for c in cap] + [x["source"] for x in notices]
+           + [x["source"] for x in goals])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {symbol}) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/BNY/history",
@@ -403,7 +428,7 @@ LATEST          = {R({**{k: latest.get(k) for k in latest_keys}, "custody_t": la
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)
+FWD_GUIDE       = {R(tuple(fwd))}   # {no_guide}: the latest quarter's revenue growth (the UNP rule)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change

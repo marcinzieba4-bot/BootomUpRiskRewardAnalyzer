@@ -6456,6 +6456,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   +132.6% stands in (13 dates CHEAP for it alone). Q1 2010 is restated by its 10-Q (`restated`). Servicing fees are the sum of three lines from Q1 2011. Lawsuits, deals and the tax ruling are text
   (`notices`). Dividend $0.13 (2011-03-23), $0.15 (2013-04-10). CLOUD read, watch list empty. CHEAP 158, RICH 34, FAIR 17. The next range starts on 2014-01-06: test FY2013's tax charge.
   Details: retro/README.md, "BNY 2010-2013".
+  *2014-2017:* 208 dates (2014-01-10 to 2017-12-29), none refused; `gen_bny_2014.py`, `sens_bny_2014.py`. From FY2013 the company prints EPS for the year without the items it names: $2.24
+  ($2.28 from the FY2014 10-K), $2.39, $2.85, $3.17. Q4 2014 is adjusted by an 8-K of 2015-02-17 (`restated`, its full year too). Q3 2014's revenue holds $836M of gains: growth +21.9%, then
+  -17.8%, as published. The 2015-2017 goals are three-year rates in two cases, so text only (`goals`). Dividend $0.17, $0.19 (2016-07-21), $0.24 (2017-07-20). Four era themes read (`theme_notes`), watch
+  list empty. RICH 202, FAIR 5, CHEAP 1; no reading tried moves more than 11. The next range starts on 2018-01-01: test FY2017, read EV and CRYPTO. Details: retro/README.md, "BNY 2014-2017".
 <!-- BNY notes end -->
 <!-- PNC notes start -->
   PNC (The PNC Financial Services Group, Inc., NYSE: PNC, CIK 713676), the hundred-and-ninetieth ticker, sits in `staging/retrospective/PNC` (2008-01-04 to

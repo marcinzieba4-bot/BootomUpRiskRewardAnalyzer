@@ -1,0 +1,287 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BNY",
+ "company": "The Bank of New York Mellon Corporation",
+ "as_of": "2014-02-28",
+ "price_date": "2014-02-28",
+ "price": 32.0,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, assets under custody, expense, securities servicing fee and pre-tax margin signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'BNY Mellon is a global investments company dedicated to helping its clients manage and service their financial assets throughout the investment lifecycle.' 'We are dependent on fee-based business for a substantial majority of our revenue and our fee-based revenues could be adversely affected by a slowing in capital market activity, weak financial markets or negative trends in savings rates or in individual investment preferences.' 'Many businesses in which we operate are intensely competitive around the world.' (FY2012 10-K, business description and risk factors): DURABLE, risk 2: the 10-K ties results to markets and names intense competition, a cycle and a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); no theme in taxonomy_eras.json is live for a custody bank and asset manager on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2012 10-K and its annual report do not contain the word cloud), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'BNY Mellon is a global investments company dedicated to helping its clients manage and service their financial assets throughout the investment lifecycle.' 'We are dependent on fee-based business for a substantial majority of our revenue and our fee-based revenues could be adversely affected by a slowing in capital market activity, weak financial markets or negative trends in savings rates or in individual investment preferences.' 'Many businesses in which we operate are intensely competitive around the world.' (FY2012 10-K, business description and risk factors): DURABLE, risk 2: the 10-K ties results to markets and names intense competition, a cycle and a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); no theme in taxonomy_eras.json is live for a custody bank and asset manager on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2012 10-K and its annual report do not contain the word cloud), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.13x; +2% to EPP floor; model-vs-market gap -0.53; conservative 2yr +16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.13,
+  "ratio_b_fmt": "2.13x",
+  "epp": 31.36,
+  "epp_gap_pct": 2.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.075,
+  "adj_composite": 2.225,
+  "market_composite": 2.76,
+  "adj_gap": -0.53,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 15.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.69,
+    "pe": 11.1,
+    "price": 7.66,
+    "desc": "EPS -44.3%/yr (worst year FY03-FY13 ex-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.01,
+    "pe": 16.0,
+    "price": 32.16,
+    "desc": "EPS -5.3%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 2.44,
+    "pe": 17.8,
+    "price": 43.43,
+    "desc": "EPS +4.4%/yr (FY03-FY13 ex-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.22,
+    "pe": 20.5,
+    "price": 66.01,
+    "desc": "EPS +19.8%/yr (best 2-yr run FY03-FY13 ex-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.13,
+   "epp_gap_pct": 2.0,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.29,
+   "epp_gap_pct": 2.0,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.55,
+   "epp_gap_pct": 2.0,
+   "adj_gap": -0.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.89,
+   "epp_gap_pct": 2.0,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.42,
+   "epp_gap_pct": 2.0,
+   "adj_gap": -0.65,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.13,
+   "epp_gap_pct": 2.0,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.13,
+   "epp_gap_pct": -16.0,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.13,
+   "epp_gap_pct": 2.0,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "BK (retrospective, 2014-02-28) ✕ AVOID — Ratio B 2.13x (76.1% downside to Bear $7.66 / +35.7% upside to Bull $43.43) | Adj composite 2.23 vs market 2.76: gap -0.53 [OVERVALUED] | +2% above the EPP floor $31.36 (14x FY14E $2.24) | Conservative 2-yr case: +15.9% total (+7.9%/yr) | At 14.3x FY14E the 15% hurdle price $42.32 sits between the BASE and BULL cases; revenue -0.6% YoY in Q4 2013, forward revenues -0.6% (Q4 2013 revenue growth (no Q1 2014 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BNY55",
+   "published": "2013-03-01",
+   "filed": "accepted 2013-02-28 16:48 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2012 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312513084562/d448545dex131.htm",
+   "supports": "the financial summary (2008-2012), the statement of income: the FY12 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY8",
+   "published": "2006-03-01",
+   "filed": "accepted 2006-02-28 21:46 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Company, Inc. FY2005 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/9626/000119312506041777/d10k.htm",
+   "supports": "the statement of income (securities servicing fees, diluted shares, 2003-2005), the selected financial data (2001-2005), assets under custody (2001-2005): rule T and the history's older years"
+  },
+  {
+   "id": "BNY9",
+   "published": "2007-02-23",
+   "filed": "accepted 2007-02-23 13:22 ET (during market hours)",
+   "title": "The Bank of New York Company, Inc. FY2006 10-K (annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/9626/000119312507038124/d10k.htm",
+   "supports": "the selected financial data (2002-2006), the statement of income, assets under custody: the FY06 history vintage; the 2002-2006 rule-T changes; the risk factors, the listing"
+  },
+  {
+   "id": "BNY13",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 17:03 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2007 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312508041952/dex131.htm",
+   "supports": "the financial summary (2003-2007), the statement of income: the FY07 history vintage; the price table; with the 10-K's risk factors and listing"
+  },
+  {
+   "id": "BNY20",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 16:35 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2008 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312509041050/dex131.htm",
+   "supports": "the financial summary (2004-2008), the statement of income: the FY08 history vintage; the price table; with the 10-K's risk factors and listing"
+  },
+  {
+   "id": "BNY30",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 16:21 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2009 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312510042948/dex131.htm",
+   "supports": "the financial summary (2005-2009), the statement of income: the FY09 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY38",
+   "published": "2011-03-01",
+   "filed": "accepted 2011-02-28 16:16 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2010 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312511049932/dex131.htm",
+   "supports": "the financial summary (2006-2010), the statement of income: the FY10 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY47",
+   "published": "2012-02-29",
+   "filed": "accepted 2012-02-28 16:30 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2011 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312512085349/d260593dex131.htm",
+   "supports": "the financial summary (2007-2011), the statement of income: the FY11 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY53",
+   "published": "2013-01-16",
+   "filed": "accepted 2013-01-16 06:43 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q4 2012 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312513013834/d466077dex991.htm",
+   "supports": "Q4 2012 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS; FY2012 actuals"
+  },
+  {
+   "id": "BNY58",
+   "published": "2013-04-17",
+   "filed": "accepted 2013-04-17 07:07 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q1 2013 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312513157750/d518353dex991.htm",
+   "supports": "Q1 2013 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "BNY59",
+   "published": "2013-07-17",
+   "filed": "accepted 2013-07-17 06:40 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q2 2013 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312513292320/d566001dex991.htm",
+   "supports": "Q2 2013 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "BNY60",
+   "published": "2013-10-16",
+   "filed": "accepted 2013-10-16 07:42 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q3 2013 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312513400533/d610927dex991.htm",
+   "supports": "Q3 2013 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "BNY61",
+   "published": "2014-01-17",
+   "filed": "accepted 2014-01-17 06:45 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q4 2013 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312514013737/d658085dex991.htm",
+   "supports": "Q4 2013 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS; FY2013 actuals"
+  },
+  {
+   "id": "BNY57",
+   "published": "2013-04-10",
+   "filed": "accepted 2013-04-09 16:22 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation 8-K (Item 8.01): dividend raised",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312513147685/d518725d8k.htm",
+   "supports": "the quarterly dividend raised to $0.15"
+  },
+  {
+   "id": "BNY56",
+   "published": "2013-03-15",
+   "filed": "accepted 2013-03-14 16:53 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation 8-K (Item 8.01): share repurchase of up to $1.35 billion",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312513107597/d502562d8k.htm",
+   "supports": "the 2013 capital plan"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-02-28",
+   "title": "Yahoo Finance daily prices, The Bank of New York Mellon Corporation common stock (NYSE: BK) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BNY/history",
+   "supports": "close $32.00 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY09 P/E distribution from 2004-03-01"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
