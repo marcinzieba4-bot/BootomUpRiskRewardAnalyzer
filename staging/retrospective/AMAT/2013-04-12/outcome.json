@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AMAT",
+ "as_of": "2013-04-12",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (AMAT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2013-10-11",
+   "price": 18.0,
+   "dividends": 0.2,
+   "total_return_pct": 33.5,
+   "benchmark_total_return_pct": 8.3,
+   "excess_pct": 25.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2014-04-11",
+   "price": 19.12,
+   "dividends": 0.4,
+   "total_return_pct": 43.2,
+   "benchmark_total_return_pct": 16.5,
+   "excess_pct": 26.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2015-04-10",
+   "price": 22.5,
+   "dividends": 0.8,
+   "total_return_pct": 70.9,
+   "benchmark_total_return_pct": 36.9,
+   "excess_pct": 34.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2016-04-12",
+   "price": 20.93,
+   "dividends": 1.2,
+   "total_return_pct": 62.4,
+   "benchmark_total_return_pct": 37.1,
+   "excess_pct": 25.3,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2015-03-02",
+   "price": 25.63
+  },
+  "low": {
+   "date": "2013-04-18",
+   "price": 12.92
+  },
+  "max_drawdown_pct": -18.7,
+  "return_to_avg_price_m12_m24_pct": 63.9
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}
