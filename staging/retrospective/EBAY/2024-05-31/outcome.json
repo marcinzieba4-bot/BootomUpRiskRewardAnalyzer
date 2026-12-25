@@ -1,0 +1,53 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "EBAY",
+ "as_of": "2024-05-31",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (EBAY, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-11-29",
+   "price": 63.29,
+   "dividends": 0.54,
+   "total_return_pct": 17.7,
+   "benchmark_total_return_pct": 14.9,
+   "excess_pct": 2.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2025-05-30",
+   "price": 73.17,
+   "dividends": 1.12,
+   "total_return_pct": 37.0,
+   "benchmark_total_return_pct": 13.1,
+   "excess_pct": 23.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2026-05-29",
+   "price": 109.27,
+   "dividends": 2.32,
+   "total_return_pct": 105.8,
+   "benchmark_total_return_pct": 46.2,
+   "excess_pct": 59.6,
+   "hurdle_pct": 32.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-05-20",
+   "price": 118.96
+  },
+  "low": {
+   "date": "2024-06-14",
+   "price": 52.13
+  },
+  "max_drawdown_pct": -21.2,
+  "return_to_avg_price_m12_m24_pct": 66.3
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}
