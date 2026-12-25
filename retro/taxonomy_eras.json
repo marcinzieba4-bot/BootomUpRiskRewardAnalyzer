@@ -3432,6 +3432,21 @@
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2018-11-06 (ex.99), EDGAR full-text search"
    },
    {
+    "term": "Centris",
+    "first_seen": "2011-12-06",
+    "note": "an Applied Materials product name; first in a filing under CIK 6951 in the 10-K of 2011-12-06, EDGAR full-text search"
+   },
+   {
+    "term": "Eteris",
+    "first_seen": "2014-08-21",
+    "note": "an Applied Materials product name; first in a filing under CIK 6951 in the 10-Q of 2014-08-21, EDGAR full-text search"
+   },
+   {
+    "term": "Selectra",
+    "first_seen": "2016-12-15",
+    "note": "an Applied Materials product name; first in a filing under CIK 6951 in the 10-K of 2016-12-15, EDGAR full-text search"
+   },
+   {
     "term": "Baqsimi",
     "first_seen": "2019-07-30",
     "note": "an Eli Lilly product name; first in a filing under CIK 59478 in the 8-K of 2019-07-30 (ex.99), EDGAR full-text search"

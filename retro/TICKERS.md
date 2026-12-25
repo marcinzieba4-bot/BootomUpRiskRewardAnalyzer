@@ -6670,7 +6670,13 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Any GLW profile or report in the repository is a 2026 analysis, never an input (retro/README.md, "GLW").
 <!-- GLW notes end -->
 <!-- AMAT notes start -->
-  AMAT (in progress)
+  AMAT (Applied Materials, Inc., Nasdaq, CIK 6951, two-hundredth ticker) **2008-2009** (105 dates from 2008-01-04, none refused; `gen_amat.py`, `build_amat.py`, own rule-T thresholds). The fiscal year ends on the last Sunday of October.
+  EPS: FY2002-FY2004 are the company's own "ongoing" figures ($0.20, $0.13, $0.85: one-off items out, stock pay and amortization in), the other years GAAP; from FY2006 its figure also leaves out stock pay and amortization, so it is not used.
+  So FY2003, a GAAP loss, is a usable year and the history holds the full ten (45 classes move if GAAP rules throughout). FY2009, a loss without its one-off items too, leaves only itself: $0.70 stands from November 2008 on.
+  The releases print no outlook. Two filings give a next quarter's net sales: the 8-K of 2009-02-02 (early figure) and the call transcript filed on 2009-11-12 (+10% to +25% on the quarter before, `seq_stated`). "More than 30 percent" for fiscal 2010 is words.
+  Signals: the MU, LRCX and TXN set, quarters as reported against the release's own year-ago column; new orders, backlog and segments display only. CYCLICAL on its own words. Dividend $0.06 a quarter.
+  Closes as traded; the reports' 176 quarterly highs and lows of closes for FY1998-FY2009 agree within 0.03%. The splits of 2000 and 2002 are in `splits`; no figure used needs a factor.
+  CHEAP and BUY on all 105: the ten-year median P/E is 25-32x. A two- or three-year window moves 77 and 76 classes, BULL and XBULL at BASE's rate 40. At least one variant is RICH on 28 dates of April to November 2009.
 <!-- AMAT notes end -->
 <!-- STT notes start -->
   STT (State Street Corporation, NYSE: STT, CIK 93751), the two-hundred-and-first ticker, sits in `staging/retrospective/STT` (2008-01-04 to 2009-12-31, 105 dates, none refused;
