@@ -1705,6 +1705,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          # <BIIB plant>
          # </BIIB plant>
          # <APA plant>
+         "APA": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                     boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
+                     eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
+                     rev_note="PLANTED", boe_note="PLANTED", loe_note="PLANTED", eps_note="PLANTED", adj_note="PLANTED", next_print="PLANTED",
+                     rows=["PLANTED"], raw=dict(rev_m=4, rev_prior_m=10, pretax_m=-2, pretax_prior_m=5, boe_d=40.0, boe_d_prior=100.0, days=100,
+                                                days_prior=100, boe_mm=4.0, boe_prior_mm=10.0, loe_m=4000, loe_prior_m=10)),
          # </APA plant>
          # <FDX plant>
          # </FDX plant>
@@ -2187,6 +2193,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <BIIB guide plant>
                # </BIIB guide plant>
                # <APA guide plant>
+               "APA": dict(display="PLANTED", unused="PLANTED"),
                # </APA guide plant>
                # <FDX guide plant>
                # </FDX guide plant>
@@ -10514,6 +10521,37 @@ try:
     # <BIIB firewall block>
     # </BIIB firewall block>
     # <APA firewall block>
+    if TICKER == "APA":    # absurd full-year actuals on two later Q4 prints, one excluding its year; a later vintage whose every text and figure
+                           # the models quote is planted, excluding a year; a later display-only outlook for every guided year and the cutoff's
+                           # year and the next; a later dividend rise and suspension; a later split, distribution, listing and name (APA 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for y in [*v0["eps_normalized"], *v0["eps_excluded"]]}
+        rep_y |= {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
+        fya = {"fy_label": "FY99", "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "margin": -50.0, "margin_note": "PLANTED", "tax_rate": 0.99,
+               "tax_note": "PLANTED", "sales_growth": -60.0, "boe": 1.0, "boe_pct": -60.0, "loe": 999.0, "loe_pct": 999.0,
+               "cash_b": 99.0, "fcf_b": 99.0, "fcf_note": "PLANTED", "note": "PLANTED"}
+        for k, extra in enumerate(({"eps": 0.01}, {"eps": -9.99, "eps_excluded": "PLANTED"})):
+            q4 = copy.deepcopy(last)
+            q4.update(quarter=f"Q4 {max(rep_y) + 1 + k}", fy=max(rep_y) + 1 + k, q=4, fy_actual={"fy": max(rep_y) + 1 + k, **fya, **extra})
+            f["prints"].append(q4)
+        v.update(business_line="PLANTED", normalization="PLANTED", prev_fy_margin=-50.0, prev_fy_margin_note="PLANTED", tax_rate=0.99,
+                 tax_note="PLANTED", prev_fy_sales_growth=-60.0, prev_fy_boe=1.0, prev_fy_boe_pct=-60.0, prev_fy_loe=999.0,
+                 prev_fy_loe_pct=999.0, franchise_source="PLANTED", cash_b=99.0, fcf_b=99.0, fcf_note="PLANTED",
+                 groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", margin_signal_name="PLANTED", pe_window_start="2099-01-01", why="PLANTED",
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"}, note_sources=[last["source"]],
+                 kind="CYCLICAL" if v["kind"] == "DURABLE" else "DURABLE")
+        f["company_names"] = [n for n in f["company_names"] if n["published"] < cutoff] + [
+            {"published": later, "effective": later, "company": "PLANTED", "source": last["source"], "quote": "PLANTED"}]
+        f["listings"] = [x for x in f["listings"] if x["published"] < cutoff] + [
+            {"published": later, "effective": later, "exchange": "PLANTED", "symbol": "PLANTED", "source": last["source"], "note": "PLANTED"}]
+        f["guides"] = [g for g in f["guides"] if g["published"] < cutoff]
+        for y in sorted({g["fy"] for g in f["guides"]} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+        f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff] + [
+            {"published": later, "source": last["source"], "quarterly": q, "note": "PLANTED", "capital": "PLANTED"} for q in (9.99, 0.0)]
+        for k in ("splits", "distributions"):
+            f[k].append({"published": later, "effective": later, "ratio": 10, "yahoo_factor": 10, "source": last["source"], "note": "PLANTED"})
     # </APA firewall block>
     # <FDX firewall block>
     # </FDX firewall block>
