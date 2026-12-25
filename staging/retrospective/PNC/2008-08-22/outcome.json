@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "PNC",
+ "as_of": "2008-08-22",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (PNC, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2009-02-20",
+   "price": 23.23,
+   "dividends": 1.32,
+   "total_return_pct": -65.9,
+   "benchmark_total_return_pct": -39.2,
+   "excess_pct": -26.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2009-08-21",
+   "price": 42.86,
+   "dividends": 1.52,
+   "total_return_pct": -38.3,
+   "benchmark_total_return_pct": -18.7,
+   "excess_pct": -19.7,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2010-08-20",
+   "price": 52.73,
+   "dividends": 1.92,
+   "total_return_pct": -24.1,
+   "benchmark_total_return_pct": -13.5,
+   "excess_pct": -10.5,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2011-08-22",
+   "price": 42.98,
+   "dividends": 2.82,
+   "total_return_pct": -36.4,
+   "benchmark_total_return_pct": -7.6,
+   "excess_pct": -28.7,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2008-09-19",
+   "price": 81.21
+  },
+  "low": {
+   "date": "2009-03-06",
+   "price": 18.51
+  },
+  "max_drawdown_pct": -77.2,
+  "return_to_avg_price_m12_m24_pct": -22.7
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": true
+ }
+}

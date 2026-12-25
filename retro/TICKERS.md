@@ -6441,7 +6441,15 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   SERIES.md and FINDINGS.md are hindsight only.
 <!-- BNY notes end -->
 <!-- PNC notes start -->
-  PNC (in progress)
+  PNC (The PNC Financial Services Group, Inc., NYSE: PNC, CIK 713676), the hundred-and-ninetieth ticker, sits in `staging/retrospective/PNC` (2008-01-04 to
+  2009-12-31, 105 dates, none refused). 144 printed prices match Yahoo. Revenue is net interest income plus noninterest income as reported. EPS: the company's
+  figure excluding named items for 1999 ($3.72), 2006 ($5.06, then $5.08), 2007 ($5.05, then $4.65) and 2008 ($3.68, without the National City provision), GAAP
+  otherwise; 2001 excluded (the AAPL FY2002 test), so windows read "ex-FY01". GAAP throughout would move 47 classes. No guide with a field: the quarter EPS range of
+  2007-12-12, "low teens", "mid-teens" and "exceed ten percent" are shown (`outlook_words`), no input. BASE is the latest quarter's revenue growth plus the buyback
+  term: from 2009-04-24 it holds National City (+94 to +143%/yr), which makes those 37 dates CHEAP and BUY (31 classes at 0%). Each quarter has a news release
+  (before the open) and a supplement (later that day; Q1 and Q2 2009 after the close). Dividend $0.63, $0.66 (2008-04-17), $0.10 (2009-03-03). Signals are the bank set;
+  DURABLE, no live theme (the builder refuses one it has no reading for: CLOUD from 2012-10-30). CHEAP 67, RICH 29, FAIR 9. Extend
+  `retro/generators/pnc/gen_pnc.py`; details in the README's PNC section. SERIES.md and FINDINGS.md are hindsight only.
 <!-- PNC notes end -->
 <!-- EBAY notes start -->
   EBAY (eBay Inc., Nasdaq: EBAY, CIK 1065088), the hundred-and-ninety-first ticker, sits in `staging/retrospective/EBAY` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
