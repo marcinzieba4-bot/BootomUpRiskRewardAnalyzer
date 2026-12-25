@@ -125,3 +125,88 @@ held. The median date returned +26.3% over two years and trailed SPY by 10.1 poi
 - **The guides with Gambro did not matter for the call.** BASE of +12.5% and +15.5% a year sits on 25 dates that all missed; they were CHEAP without it as well.
 - **Scenario landing:** BASE on 150 dates and BEAR on 59 (36 in 2010, 23 in 2013); none reached BULL.
 - One stock again: these are hypotheses to test on other tickers, not rules.
+
+# BAX 2014-2017: hindsight findings (labels, never inputs)
+
+Written the same way, after the 208 models, the README part and the firewall result were committed and pushed. Tables: `python3 retro/generators/bax/findings_tables.py 2014,2015,2016,2017`.
+All 208 dates have 1-, 2- and 3-year outcomes. A return across 2015-07-01 carries Yahoo's factor of 1841:1000, so the Baxalta shares count as put back into Baxter that day. "Call held" means for RICH that the date missed
+the hurdle and trailed SPY.
+
+**Summary.** 72 of the 88 CHEAP calls held over two years; 72 beat SPY and 42 cleared the hurdle. **Only 1 of the 102 RICH calls held** (2014-12-26, by 0.1 point): RICH returned a median of +55.9% over two years, more than CHEAP (+30.3%) and FAIR (+38.3%).
+The median date returned +44.1% and beat SPY by 21.0 points.
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2014-01-10 to 2014-10-10) | 40 | +15.0% | -2.6% to +28.6% | 0 | 24 | -1.5% | 24 |
+| class FAIR, legacy tier ACCUMULATE (2014-10-17 to 2014-10-17) | 1 | +33.7% | +33.7% to +33.7% | 1 | 1 | +15.3% | 0 |
+| class RICH, legacy tier ACCUMULATE (2014-10-24 to 2014-10-31) | 2 | +31.5% | +27.7% to +31.5% | 0 | 2 | +11.8% | 0 |
+| class RICH, legacy tier WATCHLIST (2014-11-07 to 2014-12-26) | 8 | +19.2% | +12.1% to +27.9% | 0 | 7 | +9.6% | 1 |
+| latest print Q3 FY13 (2014-01-10 to 2014-01-17) | 2 | +0.2% | -2.6% to +0.2% | 0 | 0 | -1.7% | 0 |
+| latest print Q4 FY13 (2014-01-24 to 2014-04-11) | 12 | +9.5% | +2.7% to +16.8% | 0 | 3 | +0.2% | 3 |
+| latest print Q1 FY14 (2014-04-17 to 2014-07-11) | 13 | +15.0% | +9.8% to +16.5% | 0 | 8 | -4.8% | 8 |
+| latest print Q2 FY14 (2014-07-18 to 2014-10-10) | 13 | +23.0% | +14.6% to +28.6% | 0 | 13 | -0.4% | 13 |
+| latest print Q3 FY14 (2014-10-17 to 2014-12-26) | 11 | +21.2% | +12.1% to +33.7% | 1 | 10 | +10.2% | 1 |
+
+3y (51 dates with one): 29 of 51 cleared, 47 beat SPY; range +28.7% to +80.6%
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2015-01-02 to 2015-01-23) | 4 | +22.0% | +14.6% to +22.1% | 0 | 4 | +13.2% | 0 |
+| class RICH, legacy tier AVOID (2015-01-30 to 2015-12-31) | 32 | +56.9% | +26.2% to +81.6% | 30 | 32 | +27.1% | 0 |
+| class CHEAP, legacy tier BUY (2015-07-02 to 2015-10-23) | 17 | +69.4% | +45.1% to +91.4% | 17 | 17 | +35.1% | 17 |
+| latest print Q3 FY14 (2015-01-02 to 2015-01-23) | 4 | +22.0% | +14.6% to +22.1% | 0 | 4 | +13.2% | 0 |
+| latest print Q4 FY14 (2015-01-30 to 2015-04-17) | 12 | +41.3% | +26.2% to +46.1% | 10 | 12 | +23.9% | 0 |
+| latest print Q1 FY15 (2015-04-24 to 2015-07-24) | 14 | +60.7% | +41.3% to +71.6% | 14 | 14 | +31.5% | 4 |
+| latest print Q2 FY15 (2015-07-31 to 2015-10-23) | 13 | +80.4% | +45.1% to +91.4% | 13 | 13 | +46.0% | 13 |
+| latest print Q3 FY15 (2015-10-28 to 2015-12-31) | 10 | +74.3% | +69.5% to +81.6% | 10 | 10 | +50.6% | 0 |
+
+3y (53 dates with one): 53 of 53 cleared, 53 beat SPY; range +65.9% to +135.7%
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +62.5% | +35.1% to +99.9% | 52 | 51 | +49.1% | 0 |
+| latest print Q3 FY15 (2016-01-08 to 2016-01-29) | 4 | +97.9% | +94.5% to +99.9% | 4 | 4 | +64.2% | 0 |
+| latest print Q4 FY15 (2016-02-03 to 2016-04-22) | 12 | +72.1% | +55.5% to +82.1% | 12 | 12 | +54.9% | 0 |
+| latest print Q1 FY16 (2016-04-27 to 2016-07-22) | 13 | +65.1% | +57.5% to +72.3% | 13 | 13 | +45.3% | 0 |
+| latest print Q2 FY16 (2016-07-27 to 2016-10-21) | 13 | +55.7% | +46.8% to +68.3% | 13 | 13 | +44.8% | 0 |
+| latest print Q3 FY16 (2016-10-26 to 2016-12-30) | 10 | +45.3% | +35.1% to +58.8% | 10 | 9 | +55.9% | 0 |
+
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +67.3% to +103.0%
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-01-27) | 4 | +52.2% | +46.7% to +55.7% | 4 | 4 | +51.0% | 0 |
+| class CHEAP, legacy tier BUY (2017-02-02 to 2017-08-18) | 20 | +48.7% | +35.3% to +59.5% | 20 | 20 | +35.5% | 20 |
+| class CHEAP, legacy tier ACCUMULATE (2017-05-26 to 2017-12-29) | 11 | +30.5% | +25.0% to +37.7% | 5 | 11 | +22.5% | 11 |
+| class FAIR, legacy tier ACCUMULATE (2017-06-23 to 2017-12-15) | 8 | +33.8% | +21.4% to +37.5% | 4 | 6 | +18.9% | 8 |
+| class FAIR, legacy tier BUY (2017-08-25 to 2017-10-20) | 9 | +40.6% | +38.3% to +44.3% | 9 | 9 | +20.4% | 1 |
+| latest print Q3 FY16 (2017-01-06 to 2017-01-27) | 4 | +52.2% | +46.7% to +55.7% | 4 | 4 | +51.0% | 0 |
+| latest print Q4 FY16 (2017-02-02 to 2017-04-21) | 12 | +51.6% | +43.2% to +59.5% | 12 | 12 | +37.2% | 12 |
+| latest print Q1 FY17 (2017-04-27 to 2017-07-21) | 13 | +36.6% | +25.1% to +40.7% | 11 | 13 | +23.2% | 13 |
+| latest print Q2 FY17 (2017-07-27 to 2017-10-20) | 13 | +42.6% | +38.3% to +46.1% | 13 | 13 | +20.7% | 5 |
+| latest print Q3 FY17 (2017-10-26 to 2017-12-29) | 10 | +29.9% | +21.4% to +32.5% | 2 | 8 | +21.7% | 10 |
+
+3y (52 dates with one): 20 of 52 cleared, 30 beat SPY; range +18.8% to +98.8%
+
+## What the labels suggest for 2014-2017 (hypotheses only)
+
+- **RICH failed because the anchor was a depressed year.** 66 RICH dates after the separation stood on $0.72 to $0.84 a share, one year of reported EPS full of separation and restructuring charges. All 66 cleared the hurdle; their median was +64.6%.
+  EPS then rose faster than any rule of the model allowed: the 2017 range was $1.85-1.93 by October.
+- **The CHEAP calls of July to October 2015 were right for the wrong reason.** The 17 dates returned +45.1% to +91.4%, but they were CHEAP because the EPS still held a business the price no longer did. The next date, with the EPS corrected, was RICH
+  at nearly the same price and did as well.
+- **The 31 CHEAP dates of 2017 all held, and their class was an accident of the window.** The share stood between two groups of multiples, so it sat at its own median. A window on one footing calls all of them RICH, and would have missed.
+- **2014 was the ordinary case.** 24 of 40 CHEAP dates held, all by beating SPY by a little (median +2.1 points); none cleared the hurdle. The later ones, from June 2014 on, held because their two years end after the recovery of 2016.
+- **The gap to the EPP floor ranked backwards.** Dates 50% or more above the floor returned a median of +64.6%, those between 0 and 50% +30.5%. The 17 dates below it (+69.4%) are the ones with the wrong EPS.
+- **The adjusted gap ranked backwards too:** under -1.0 a median of +55.9%, above zero +28.6%.
+- **Scenario landing:** CHEAP dates landed in BASE (74) or BEAR (14), RICH dates in BULL (69) or XBULL (33). BULL and XBULL hold multiples of 60 to 100 times the depressed EPS, which the share reached in price, not in multiple.
+- A hypothesis to test on other spin-offs, not a rule: after a separation, a class built on the first reported year of the business that stays says little, and the company's own figure for that business may say more.
+  On the company's figure 82 classes change, 50 of them to CHEAP; this comparison is made with hindsight and is no reason to change the EPS rule.
+- One stock, one separation and one change of management: hypotheses only.

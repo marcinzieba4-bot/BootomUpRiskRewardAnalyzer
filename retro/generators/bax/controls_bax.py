@@ -2,7 +2,8 @@
 """Controls for the BAX series (in memory; nothing on disk changes): alter one value of each dated fact, rebuild every weekly date, and require
 that no model dated before the fact's publication changes; say whether the first weekly date on or after it does ('inert' if none does).
 
-    python3 retro/generators/bax/controls_bax.py [START END]     # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31
+    python3 retro/generators/bax/controls_bax.py [START END]     # default 2008-01-01 2009-12-31; then 2010-01-04 2013-12-31, 2014-01-06 2017-12-31
+    python3 retro/generators/bax/controls_bax.py START END 1/3   # one part of the controls, to keep each run short
 """
 import contextlib
 import copy
@@ -43,6 +44,10 @@ for i, p in enumerate(facts0["prints"]):
     CS.append((f"{p['quarter']} print, growth at constant rates +3 points", p["published"], ("cc", i)))
     if "fy_actual" in p:
         CS.append((f"{p['quarter']} print, full-year EPS +$0.01", p["published"], ("fy", i)))
+        if "excluded" in p["fy_actual"]:                     # a year left out has no EPS in the models: its reason instead
+            CS[-1] = (f"{p['quarter']} print, the year kept in the history", p["published"], ("keep", i))
+        if "restates" in p["fy_actual"]:
+            CS.append((f"{p['quarter']} print, the restated year before, net sales +$0.5B", p["published"], ("prior", i)))
     for j, x in enumerate(p.get("restated", [])):
         CS.append((f"{p['quarter']} as its 10-Q reports it, net sales +10%", x["published"], ("rest", (i, j))))
 for i, v in enumerate(facts0["history_vintages"]):
@@ -54,6 +59,12 @@ for i, g in enumerate(facts0["guides"]):
     if "rev_guide_cc" in g:
         CS.append((f"FY{g['fy']} sales range of {g['doc']} +5 points", g["published"], ("rev", i)))
     CS.append((f"{g['q_period']} sales range of {g['doc']} +5 points", g["published"], ("qrev", i)))
+    if "eps_unused" in g:
+        CS.append((f"FY{g['fy']} reason for no EPS range of {g['doc']}", g["published"], ("words", i)))
+for i, x in enumerate(facts0.get("separation", [])):
+    CS.append((f"the separation, {x['stage']}", x["published"], ("sep", i)))
+for i, x in enumerate(facts0.get("distributions", [])):      # in force from its day, not from its announcement
+    CS.append(("the distribution's business line and name", x["effective"], ("dist", i)))
 for i, d in enumerate(facts0["dividends"]):
     CS.append((f"dividend of {d['published']} at $0.99", d["published"], ("div", i)))
 
@@ -61,6 +72,9 @@ for i, d in enumerate(facts0["dividends"]):
 # facts of the range, and those of the 220 days before it that are still in force on its first dates
 LO = (dt.date.fromisoformat(START) - dt.timedelta(days=220)).isoformat()
 CS = [c for c in CS if LO <= c[1] <= END]
+if len(sys.argv) > 3:
+    _i, _n = map(int, sys.argv[3].split("/"))
+    CS = CS[_i - 1::_n]
 B.retro_tool.load_taxonomy = functools.lru_cache(None)(B.retro_tool.load_taxonomy)   # read each file once: the controls change only `facts`
 B.retro_tool.chart = functools.lru_cache(None)(B.retro_tool.chart)
 
@@ -72,7 +86,19 @@ def alter(f, kind, i):
         bump_print(f["prints"][i[0]]["restated"][i[1]])
     elif kind == "cc":
         for k in ("cc_pct", "bio_cc_pct"):
-            f["prints"][i][k] = f["prints"][i]["raw"][k] = f["prints"][i][k] + 3
+            if f["prints"][i][k] is not None:                # BioScience is not reported once distributed
+                f["prints"][i][k] = f["prints"][i]["raw"][k] = f["prints"][i][k] + 3
+    elif kind == "keep":
+        del f["prints"][i]["fy_actual"]["excluded"]
+    elif kind == "prior":
+        for x in f["prints"][i]["fy_actual"]["restates"].values():
+            x["revenue_usd_b"] += 0.5
+    elif kind == "words":
+        f["guides"][i]["eps_unused"] = "ALTERED"
+    elif kind == "sep":
+        f["separation"][i]["quote"] = "ALTERED"
+    elif kind == "dist":
+        f["distributions"][i].update(business_line="ALTERED", name="ALTERED")
     elif kind == "fy":
         f["prints"][i]["fy_actual"]["eps_normalized"] += 0.01
     elif kind in ("vint", "vrev"):

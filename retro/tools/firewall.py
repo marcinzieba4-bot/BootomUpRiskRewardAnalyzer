@@ -2361,7 +2361,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # </GD guide plant>
                # <BAX guide plant>
                "BAX": dict(eps_guide_note="PLANTED", eps_quote="PLANTED", rev_guide_cc=[-50, -40], rev_quote="PLANTED", q_guide_cc=[-50, -40],
-                           q_quote="PLANTED", q_side_quote="PLANTED", rev_side_quote="PLANTED"),
+                           q_quote="PLANTED", q_side_quote="PLANTED", rev_side_quote="PLANTED", eps_unused="PLANTED", eps_guide_amort=[0.01, 0.02],
+                           eps_amort_quote="PLANTED"),
                # </BAX guide plant>
                # <GLW guide plant>
                "GLW": dict(doc="PLANTED", quarter="Q2 FY99", level_stated=True, level_m=[10, 20], prior_label="PLANTED", prior_sales_m=1000, prior_source="GL1",
@@ -11079,9 +11080,14 @@ try:
         last["fy_actual"] = {"fy": max(int(y) for y in v0["eps_normalized"]) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01,
                              "diluted_shares_m": 1.0, "gross_margin": 1.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED", "tax_rate": 0.99,
                              "tax_note": "PLANTED", "sales_growth": -60.0, "cc_growth": -60.0, "normalization_note": "PLANTED", "rows": ["PLANTED"],
-                             "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED PLANTED"}
+                             "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED PLANTED",
+                             # (BAX 2014-2017) the year left out, the business left out, and the year before restated
+                             "excluded": "PLANTED", "without": "PLANTED", "restates": {str(max(int(y) for y in v0["eps_normalized"])): {
+                                 "revenue_usd_b": 0.01, "eps_normalized": 0.01, "note": "PLANTED"}}}
         v.update({k_: "PLANTED" for k_, x in v.items() if isinstance(x, str) and k_ not in ("published", "source", "fy_label")})
         v.update(fy_label="FY99", prev_fy_gross_margin=1.0, prev_fy_pretax_margin=-50.0, tax_rate=0.99, prev_fy_sales_growth=-60.0, prev_fy_cc_growth=-60.0,
+                 without="PLANTED", eps_excluded={y: "PLANTED" for y in list(v["eps_normalized"])[-2:]},      # (BAX 2014-2017)
+                 theme_notes={k_: "PLANTED" for k_ in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
                  cloud_note="PLANTED",     # (BAX 2010-2013) the 10-K's CLOUD reading, and below a later 10-Q's figures for the last print before the cutoff
                  dividend_annual=9.99, ocf_b=99.0, capex_b=99.0, fcf_b=99.0, groups=[["PLANTED", 1, -99]], pe_window_start="2099-01-01",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
@@ -11095,6 +11101,11 @@ try:
                                                 "published": later, "source": last["source"]})
         f["events"].append({"published": later, "source": last["source"], "kind": "PLANTED", "text": "PLANTED"})
         f["listings"].append({"published": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED", "quote": "PLANTED"})
+        # (BAX 2014-2017) a later stage of the separation, and later distributions, one of them with an early effective day
+        f.setdefault("separation", []).append({"published": later, "source": last["source"], "stage": "PLANTED", "quote": "PLANTED"})
+        for eff in (later, "2012-01-03"):
+            f.setdefault("distributions", []).append({"published": later, "source": last["source"], "effective": eff, "yahoo_factor": 10, "name": "PLANTED", "completed": later,
+                                                      "business_line": "PLANTED", "business_source": last["source"], "stays": "PLANTED", "note": "PLANTED"})
     # </BAX firewall block>
     # <GLW firewall block>
     if TICKER == "GLW":    # absurd full-year actuals on a later Q4 print for the year after the latest one public before CUTOFF and on one that excludes its own

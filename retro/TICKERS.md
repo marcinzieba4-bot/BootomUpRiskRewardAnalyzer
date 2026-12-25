@@ -6675,7 +6675,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   the gap (17-23x on most dates against a median of 12-15x), from May 2020 to January 2021 the gap alone, with BUY tiers. A five-year P/E window moves 66 classes, a three-year one 74, the last full year's sales growth for BASE 71.
 <!-- GD notes end -->
 <!-- BAX notes start -->
-  BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 314 weekly dates 2008-01-04 to 2013-12-31, none refused). Method and checks: `retro/README.md`, "BAX".
+  BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 522 weekly dates 2008-01-04 to 2017-12-29, none refused). Method and checks: `retro/README.md`, "BAX".
   Fact sheet by `retro/generators/bax/gen_bax.py` (27 sources), builder and engine after MDT's. The fiscal year is the calendar year.
   EPS is the company's figure without the special items it lists, 1997 to 2008; the heparin recall stays in. Reported EPS moves 9 classes.
   Every release gives an EPS range for the year (its midpoint is the current EPS) and a sales range excluding currency for the next quarter (BASE).
@@ -6686,6 +6686,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   Two quarters of 2010 take their own 10-Q's figures from its date: the infusion-pump recall in sales and cost (2010-05-11) and an impairment (2010-11-04).
   The sales guides of July and October 2013 include Gambro, as published (0 classes without it). Charges stay in sales and margins. CLOUD: not named by the 10-Ks, no watch.
   A three-year window moves 116 classes, a five-year one 60, reported EPS 11, last year's EPS 11.
+  2014-2017 (`gen_bax_2014.py`, `BX52`-`BX79`): 208 dates, 88 CHEAP, 18 FAIR, 102 RICH. From 2014 the company's EPS also leaves out amortization, so EPS is as reported, with the GAAP ranges (82 classes on the company's).
+  The separation of Baxalta (2015-07-01) is a distribution: Yahoo's 1841:1000 is undone for earlier days (65 classes as a split). The history holds the business until the 8-K of 2015-10-27 (2014) and the FY2015 10-K (2011 on).
+  Fiscal 2013, once restated, and 2016 (gains on the retained shares) are out by the one-off test and its mirror; the 2016 ranges are not used, so $0.72 anchors 2016 at 50-68x.
+  Classes from July 2015 follow the accounts: in 2017 the multiple lies between two groups of window days and equals its own median. BioScience growth is n/r from the Q3 FY15 release. No later theme is in scope.
 <!-- BAX notes end -->
 <!-- GLW notes start -->
   GLW (Corning Incorporated, NYSE: GLW, CIK 24741, hundred-and-ninety-ninth ticker): 2008-2017, 522 weekly dates (2008-01-04 to 2017-12-29), none refused. `gen_glw.py`, `gen_glw_2010.py`, `gen_glw_2014.py`, `build_glw.py`, own rule-T thresholds.
