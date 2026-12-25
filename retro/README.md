@@ -120851,7 +120851,11 @@ Controls and checks (before any outcome):
   in 424 tokens, all figures the sheet rounds to millions or adds up from the filing's thousands ($9,978M for 9,977,858).
 - **By eye:** models of each vintage were read for sentences about later filings; none was found.
 - **Regression:** no shared code is changed; `firewall.py` gains APA's entries and `taxonomy_eras.json` the four terms.
-- **Firewall:** FIREWALL_RESULT
+- **Firewall** (run after the build, the validation outputs and this section were committed and pushed, before any outcome): it passes at all 14 cutoffs
+  (2008-01-04, 2008-01-05, 2008-02-07, 2008-02-29, 2008-05-01, 2008-05-12, 2008-07-31, 2008-10-30, 2009-02-19, 2009-03-03, 2009-04-30, 2009-07-30,
+  2009-10-29 and 2010-01-01: 0 to 105 dates each), 0 files changed and no planted text. The plants are DVN's: absurd prints, full-year
+  actuals, a later vintage with every text and figure planted, later outlooks, dividends, split, distribution, name and listing, and prices from the cutoff
+  multiplied by 10. Positive controls: a planted print dated 2008-06-03 reaches 2008-06-06 and not 2008-05-30, and a print whose source is published after AS_OF is refused.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH on 50 dates, CHEAP on 37, FAIR on 18;** tiers BUY 72, ACCUMULATE 30, WATCHLIST 3. All eight robustness variants agree on 66 dates.
