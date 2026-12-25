@@ -6443,7 +6443,11 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   passes the one-off test by a small margin ($636M of one-offs against $697M; 13 classes hang on it). The distribution of 2017-08-04 is a `distributions` record, Yahoo's 1122:1000 undone (0 classes as a split);
   2016 is restated by the supplement of 2017-11-01, 2012-2016 by the 8-K of 2017-11-20, which brings FY2012 back at $1.36. No EPS guide in numbers; ECOMMERCE, STREAMING, ENERGY_TRANSITION read, watch list
   empty. RICH 144, CHEAP 56, FAIR 8. Next range: from 2018-01-01, test FY2017 on its Q4 release (separation losses, Tax Act); a new vintage needs `theme_notes`, `cloud_note` and `without`.
-  *Status 2026-12-25:* 522 weekly dates, 2008-01-04 to 2017-12-29.
+  2018-2021 (209 dates, none refused; `gen_met_2018.py`): anchors FY16's $3.04 (6 dates), FY17's $4.29, then $4.53 (51), FY18's $4.91 (52), FY19's $6.06 (52), FY20's $5.68 (48). Two reserve errors: the Q4 2017
+  release revises 2016, the FY2017 10-K 2013-2017 (a vintage each), and Q4 2017 is `restated` from 2018-03-02 and 2018-04-02. FY2017 is kept with its tax benefits (37 classes hang on it). Book value growth is n/r to
+  Q2 2018. No EPS guide; the property and casualty sale of 2021 restates nothing. EV and CRYPTO read, watch list empty. CHEAP 176, RICH 24, FAIR 9; read as a split, the distribution of 2017 would move 55.
+  Next range: from 2022-01-03, test FY2021 on its Q4 release (a $1.4 billion sale gain); a 10-K now gives three years of figures.
+  *Status 2026-12-25:* 731 weekly dates, 2008-01-04 to 2021-12-31.
 <!-- MET notes end -->
 <!-- BNY notes start -->
   BNY (The Bank of New York Mellon Corporation, NYSE: BK on these dates, CIK 1390777; The Bank of New York Company, CIK 9626, to 2007-07-01), the hundred-and-eighty-ninth
