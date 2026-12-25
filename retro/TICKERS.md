@@ -6217,3 +6217,27 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   GENAI is a demand driver in the 20-Fs, GLP1 is not in them. Mistral AI enters with the release of 2025-10-15. gen_asml_2022.py, sens_asml_2022.py.
   *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 223, FAIR 131, RICH 636.
 <!-- ASML notes end -->
+<!-- GE notes start -->
+  GE (in progress)
+<!-- GE notes end -->
+<!-- DIS notes start -->
+  DIS (in progress)
+<!-- DIS notes end -->
+<!-- AIG notes start -->
+  AIG (in progress)
+<!-- AIG notes end -->
+<!-- HPQ notes start -->
+  HPQ (in progress)
+<!-- HPQ notes end -->
+<!-- MDT notes start -->
+  MDT (in progress)
+<!-- MDT notes end -->
+<!-- CVS notes start -->
+  CVS (in progress)
+<!-- CVS notes end -->
+<!-- USB notes start -->
+  USB (in progress)
+<!-- USB notes end -->
+<!-- FNMA notes start -->
+  FNMA (in progress)
+<!-- FNMA notes end -->

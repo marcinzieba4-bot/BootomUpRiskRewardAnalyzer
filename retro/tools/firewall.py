@@ -223,6 +223,14 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-12-19 PLTR         # the PLTR series (Palantir Technologies Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MRVL         # the MRVL series (Marvell Technology Group Ltd.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 ASML         # the ASML series (ASML Holding N.V.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 GE           # the GE series (General Electric Company) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 DIS          # the DIS series (The Walt Disney Company) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 AIG          # the AIG series (American International Group, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 HPQ          # the HPQ series (Hewlett-Packard Company) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 MDT          # the MDT series (Medtronic, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 CVS          # the CVS series (CVS Caremark Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 USB          # the USB series (U.S. Bancorp) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 FNMA         # the FNMA series (Federal National Mortgage Association (Fannie Mae)) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 KHC          # the KHC series (The Kraft Heinz Company) in staging/retrospective (from its 2015 listing)
     python3 retro/tools/firewall.py 2022-01-01 KHC          # KHC 2018-2021: also a planted excluded year, outlook words, a recast vintage and a replacing note
     python3 retro/tools/firewall.py 2026-12-19 KHC          # KHC 2022-2026: also a planted organic guide, repurchase program and move of the listing
@@ -762,6 +770,14 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "PLTR": "staging/retrospective/PLTR",
           "MRVL": "staging/retrospective/MRVL",
           "ASML": "staging/retrospective/ASML",
+          "GE": "staging/retrospective/GE",
+          "DIS": "staging/retrospective/DIS",
+          "AIG": "staging/retrospective/AIG",
+          "HPQ": "staging/retrospective/HPQ",
+          "MDT": "staging/retrospective/MDT",
+          "CVS": "staging/retrospective/CVS",
+          "USB": "staging/retrospective/USB",
+          "FNMA": "staging/retrospective/FNMA",
           "DHR": "staging/retrospective/DHR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
@@ -1585,6 +1601,22 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       raw=dict(sales_k=10, sales_prior_k=1000, sales_m=1.0, sales_prev_q_m=100.0, gross_profit_k=1, gross_profit_prior_k=500, op_income_k=-9, op_income_prior_k=200,
                                rd_k=100, rd_prior_k=100, sga_k=100, sga_prior_k=100, inventory_m=0.9, inventory_prior_m=0.1)),   # (ASML 2008-2009)
          # </ASML plant>
+         # <GE plant>
+         # </GE plant>
+         # <DIS plant>
+         # </DIS plant>
+         # <AIG plant>
+         # </AIG plant>
+         # <HPQ plant>
+         # </HPQ plant>
+         # <MDT plant>
+         # </MDT plant>
+         # <CVS plant>
+         # </CVS plant>
+         # <USB plant>
+         # </USB plant>
+         # <FNMA plant>
+         # </FNMA plant>
          "DVN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      boe_pct=-60.0, loe_boe=1000.0, loe_pct=99999.9, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0,
                      eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, shares_label="PLANTED", cash_b=99.0, debt_note="PLANTED",
@@ -2028,6 +2060,22 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                # <ASML guide plant>
                "ASML": dict(quarter="Q1 FY99", quote="PLANTED", display="PLANTED"),   # (ASML 2008-2009)
                # </ASML guide plant>
+               # <GE guide plant>
+               # </GE guide plant>
+               # <DIS guide plant>
+               # </DIS guide plant>
+               # <AIG guide plant>
+               # </AIG guide plant>
+               # <HPQ guide plant>
+               # </HPQ guide plant>
+               # <MDT guide plant>
+               # </MDT guide plant>
+               # <CVS guide plant>
+               # </CVS guide plant>
+               # <USB guide plant>
+               # </USB guide plant>
+               # <FNMA guide plant>
+               # </FNMA guide plant>
                "DVN": dict(display="PLANTED", unused="PLANTED"),
                "COP": dict(display="PLANTED", unused="PLANTED", q=None),
                "ETR": dict(eps_lo=0.01, eps_hi=0.02, display="PLANTED", basis="PLANTED"),
@@ -10030,6 +10078,22 @@ try:
                  groups=[["PLANTED", 1, -99]], pe_window_start="1990-01-02", eps_excluded={**v["eps_excluded"], "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
                  revenue_eur_b={y: 0.01 for y in v["revenue_eur_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
     # </ASML firewall block>
+    # <GE firewall block>
+    # </GE firewall block>
+    # <DIS firewall block>
+    # </DIS firewall block>
+    # <AIG firewall block>
+    # </AIG firewall block>
+    # <HPQ firewall block>
+    # </HPQ firewall block>
+    # <MDT firewall block>
+    # </MDT firewall block>
+    # <CVS firewall block>
+    # </CVS firewall block>
+    # <USB firewall block>
+    # </USB firewall block>
+    # <FNMA firewall block>
+    # </FNMA firewall block>
     f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"]})
     with open(FACTS, "w", encoding="utf-8") as fh:
         json.dump(f, fh, indent=1)

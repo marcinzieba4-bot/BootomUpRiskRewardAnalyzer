@@ -116077,6 +116077,54 @@ The hindsight results are in `staging/retrospective/ASML/FINDINGS.md`: hypothese
 
 <!-- end of ASML -->
 
+## GE (General Electric Company): the hundred-and-eightieth ticker, in staging
+
+<!-- GE section: in progress -->
+
+<!-- end of GE -->
+
+## DIS (The Walt Disney Company): the hundred-and-eighty-first ticker, in staging
+
+<!-- DIS section: in progress -->
+
+<!-- end of DIS -->
+
+## AIG (American International Group, Inc.): the hundred-and-eighty-second ticker, in staging
+
+<!-- AIG section: in progress -->
+
+<!-- end of AIG -->
+
+## HPQ (Hewlett-Packard Company, later HP Inc.): the hundred-and-eighty-third ticker, in staging
+
+<!-- HPQ section: in progress -->
+
+<!-- end of HPQ -->
+
+## MDT (Medtronic, Inc., later Medtronic plc): the hundred-and-eighty-fourth ticker, in staging
+
+<!-- MDT section: in progress -->
+
+<!-- end of MDT -->
+
+## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging
+
+<!-- CVS section: in progress -->
+
+<!-- end of CVS -->
+
+## USB (U.S. Bancorp): the hundred-and-eighty-sixth ticker, in staging
+
+<!-- USB section: in progress -->
+
+<!-- end of USB -->
+
+## FNMA (Federal National Mortgage Association (Fannie Mae)): the hundred-and-eighty-seventh ticker, in staging
+
+<!-- FNMA section: in progress -->
+
+<!-- end of FNMA -->
+
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
 The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
