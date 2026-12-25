@@ -12,7 +12,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | Ticker | Range | Session | Started (UTC) | State |
 |---|---|---|---|---|
 | MET | 2008-2009 | session_01XUZFMj2rXDAVMwSQ7FyQgj | 12-25 17:53 | running |
-| BNY | 2008-2009 | session_01XUZFMiaT2kY8Uk8hizJDHJ | 12-25 17:53 | running |
+| BNY | 2008-2009 | session_01XUZFMiaT2kY8Uk8hizJDHJ | 12-25 17:53 | merged: 105 dates, CHEAP 55, RICH 49, FAIR 1 (FY2008 EPS $2.38 in the Q4 release, $1.47 from the 10-K of 2009-03-02: keeping $2.38 moves 14 classes; 199 of 200 printed prices match Yahoo across the 0.9434 exchange ratio) |
 | PNC | 2008-2009 | session_01XUZFMmugFf4zX9F2Y3t78Y | 12-25 17:53 | running |
 | EBAY | 2008-2009 | session_01XUZFMnBsbMdmabRPoStVcq | 12-25 17:53 | running |
 | BIIB | 2008-2009 | session_01XUZFMjNu2QhRnxUY2Mu6rr | 12-25 17:53 | running |
