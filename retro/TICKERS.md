@@ -6662,6 +6662,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   do that quarter's EPS, operating earnings and margin; net sales stay as reported. The Q4 2011 release guides no EPS, so $6.94 stands for 13 dates. DURABLE from the FY2009 10-K, which drops the word cyclical
   (label only); CLOUD out of scope. CHEAP on 159 dates, RICH on 49 (all from 2013-01-24, when a quarter with sales down 11.7% becomes BASE), FAIR on one; BUY 190, ACCUMULATE 16, WATCHLIST 3. Leaving 2012 out moves
   20 classes, the growth expected by group 11, a five-year P/E window 59.
+  2014-2017 (2014-01-10 to 2017-12-29, 208 more dates, none refused; `gen_gd_2014.py`): the Q4 2013 release compares with the Q4 2012 loss on the company's figures ($1.39), 2012 stays at $6.48, and the FY2014 10-K
+  restates 2010-2013 for the axle business. Only the July releases of 2015-2017 state an EPS figure, so the last full year's EPS stands on 131 dates. The revenue standard of 2017 restates the year-ago quarters; the history
+  keeps $9.08 and $9.87 until a 10-K restates them ($9.29 and $8.64 move no class). ECOMMERCE, STREAMING, ENERGY_TRANSITION and CLOUD are out of scope. RICH on all 208 dates, AVOID on 197 and WATCHLIST on 11: the P/E
+  runs from 14x to 22x against a ten-year median near 12.3x. No reading tried moves a class except every signal at its best level (14, to FAIR); a three-year P/E window moves 46 tiers. The Tax Act is in no filing of the range.
 <!-- GD notes end -->
 <!-- BAX notes start -->
   BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 314 weekly dates 2008-01-04 to 2013-12-31, none refused). Method and checks: `retro/README.md`, "BAX".

@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  GD  ·  General Dynamics Corporation  ·  $151.61  ·  RETROSPECTIVE as of 2015-08-14
+  Signal: ✕ AVOID   Ratio B: 8.37x   Adj gap: -1.67  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2015-08-14; latest print Q2 2015 (Jul 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E net sales, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Business group               FY2015E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace                 $     9.1  $   9.1  $   9.9      +0.0      +0.8
+    +6.5% net sales in FY14
+  Combat Systems            $     6.0  $   6.0  $   6.6      +0.0      +0.6
+    -1.7% net sales in FY14
+  Marine Systems            $     7.7  $   7.7  $   8.4      +0.0      +0.7
+    +8.9% net sales in FY14
+  Information Systems and   $     9.7  $   9.7  $  10.5      +0.0      +0.8
+    -10.8% net sales in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    32.5  $  32.5  $  35.4      +0.0      +2.9
+  FY2015E = FY14 $30.85B × (1 + 5.5%: no FY15 revenue guide in numbers, Q2 2015 growth, applied to the year); split pro rata to FY14 net sales by group (FY2014 10-K)
+  Q2 2015 (Jul 29): net sales $7.88B +5.5%; backlog -1.5%; operating earnings +13.9%;
+  operating margin 13.71% (+101.7bp); diluted EPS $2.27 vs $1.88 (+20.7%)
+  Total backlog $70.0B at the quarter's end against $71.1B a year earlier (-1.5%), aerospace $14.0B against $12.7B; 36 green aircraft delivered against 33; operating earnings $1,081M against $949M
+  FY15 EPS guide $8.70-8.80 (Q2 2015 release); no company-wide revenue guide; sales growth expected by group (Q2 2015 10-Q, display only): Aerospace about 6%, Combat Systems about flat, Marine Systems about 7%, Information Systems and Technology about flat
+
+  FY2015E EPS check:  $32.5B × 12.3% pre-tax × (1−29.7%) ÷ 0.331B  =  $8.49  (FY2015E EPS, guide midpoint (Q2 2015 release))
+  FY2017E BEAR check: $32.5B × 12.3% ÷ 0.319B  =  $8.83  (scenario $7.95)
+  FY2017E BULL check: $35.4B × 12.7% ÷ 0.319B  =  $9.93  (scenario $10.41)
+  Every 1pp of pre-tax margin ≈ $0.69 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Total backlog growth               -18.0%   ≥-7.0%    ≥3.0%   ≥44.0%     -1.5%  ◦ BASE  ██░░
+  Net sales growth                    +5.0%   ≥11.0%   ≥17.0%   ≥28.0%     +5.5%  ⚠ BEAR  █░░░
+  Operating earnings growth          -30.0%   ≥-7.0%   ≥17.0%   ≥67.0%    +13.9%  ◦ BASE  ██░░
+  Diluted EPS growth                 -19.0%   ≥-3.0%   ≥14.0%   ≥23.0%    +20.7%  ▲ BULL  ███░
+  Operating margin change           -540.0bp  ≥-260.0bp  ≥30.0bp  ≥260.0bp  +101.7bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $152 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.10  →  Gap -1.67  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 net sales -0.3%, total backlog +57.8%, operating earnings +5.4%; Q2 operating margin 13.71% (+101.7bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.3x FY15E vs a 12.3x 10-yr median (95th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY15 revenue guide in numbers, Q2 2015 growth +5.5% vs a 0.5% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY14 year-end cash and equivalents $4.388B, FY14 operating cash flow $3.728B, dividend $2.76 a year, common stock purchased $3,382M in 2014 (FY2014 10-K)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Total backlog growth                 -1.5%    -18.0%  -16.5%  Orders stop replacing sales
+  Net sales growth                     +5.5%     +5.0%   -0.5%  Program volume and deliveries slow
+  Operating earnings growth           +13.9%    -30.0%  -43.9%  Business-jet profits fall
+  Diluted EPS growth                  +20.7%    -19.0%  -39.7%  Interest and tax lines take the gains
+  Operating margin change           +101.7bp  -540.0bp  -641.7bp  Program margins slip, mix turns
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live theme covers defense or aircraft
+
+  Bear composite:  1.00  →  Bear scenario price: ~$90  (model)  /  $73 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: Backlog growth went from +26.3% (Q1 2015) to -1.5% (Q2 2015);
+  the bear case needs orders to stop replacing sales (net sales +5.5% now) while
+  program margins slip. The 10-K ties defense spending
+  to threats to national security; a $146M loss after tax on the
+  sale of the axle business is in discontinued
+  operations, outside the EPS used here (FY2014 10-K).
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.75  (FY2015E EPS, guide midpoint (Q2 2015 release))
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2005 15.5x, 2006 13.5x, 2007 14.5x, 2008 7.8x, 2009 5.9x, 2010 8.4x, 2011 8.2x, 2012 9.6x, 2013 9.2x, 2014 12.1x, 2015 15.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $79/share
+  Current $152 vs Updated EPP $79:  +93%  ⚠ far above floor — large drawdown room
+  Bear $73 vs Updated EPP $79:  -7%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Total backlog growth                        -7.0       -5.5   BASE floor (vs -2 now)
+  Net sales growth                            11.0       +5.5   BASE floor (vs +6 now)
+  Operating earnings growth                   -7.0      -20.9   BASE floor (vs +14 now)
+  Diluted EPS growth                          -3.0      -23.7   BASE floor (vs +21 now)
+  Operating margin change                   -260.0     -361.7   BASE floor (vs +102 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.75 × (1+5.4%)² = $9.72
+  At 12x P/E (conservative):  $117/share
+  + Cumul. dividends (2yr):  +$5.69/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $117  (▼35 from $152)
+  Conservative total return:  -19% over 2yr  = -10%/yr
+
+  5.4% EPS growth is what is left once the premium multiple (17.3x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2017E EPS of $12.16,
+  i.e. 17.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $114.73  –  $153.40  (at 95th pct of range)
+  Annual dividend:      $2.76/share  (yield 1.8%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 1.07
+  1-sigma range (1yr):  $125  –  $178  ($152 ± 18%)
+  2-sigma range (1yr):  $99  –  $205
+  ────────────────────────────────────────────────────────────
+  Bear $73 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  A defense and business-jet maker with a 1.1 beta: the stock is +29% off its October
+  low while Backlog growth went from +26.3% (Q1 2015) to -1.5% (Q2 2015).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        7.95   9.2x  $     73    16.3%      1.2%   +15.0pp  EPS -4.7%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE       10.10  12.3x  $    124    56.8%      4.3%   +52.5pp  EPS +7.4%/yr (Q2 net sales + margin + buyback); P/E at its 10-yr median
+  BULL       10.41  15.5x  $    161    22.7%     15.0%    +7.7pp  EPS +9.1%/yr (FY05-FY14 CAGR); P/E holds its 75th pct
+  XBULL      12.96  16.4x  $    213     4.3%     79.5%   -75.2pp  EPS +21.7%/yr (best 2-yr run FY05-FY14); P/E at its 90th pct
+
+  Proxy EV (2yr): $128  /  Market EV: $200  /  Current: $152
+  Conservative EV (2yr, ④): $117 + $5.69 divs = $122 total value
+  Downside (→ Bear $73): 51.9%   Upside (→ Bull $161): 6.2%   Ratio B 8.37x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $152 the market needs $201 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.10: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       8.37x     +93%    -1.67  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.64x     +93%    -1.22  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +93%    -1.65  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.32x     +93%    -1.53  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         14.96x     +93%    -1.83  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             8.37x     +93%    -1.37  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 8.37x     +44%    -1.67  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    8.37x     +93%    -1.30  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2015 print (late October) — the next read on backlog (-1.5% now) and the outlook
+  (2) Operating margin — +101.7bp in Q2 2015: program execution and the business-jet mix, what must hold if volume does not
+  (3) FY15 EPS guide $8.70-8.80 (Q2 2015 release): the company's own read of the year
+  (4) Gulfstream orders and deliveries — aerospace backlog $14.0B at the end of Q2 2015
+  (5) Capital return at 17x — common stock purchased $1,565M and dividends $432M in the first half (Q2 2015 release): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $79  |  ADD below ~$105  |  TRIM above $161
+════════════════════════════════════════════════════════════════════════
+

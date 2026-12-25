@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "GD",
+ "as_of": "2016-03-04",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (GD, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2016-09-02",
+   "price": 153.81,
+   "dividends": 1.52,
+   "total_return_pct": 14.8,
+   "benchmark_total_return_pct": 10.0,
+   "excess_pct": 4.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2017-03-03",
+   "price": 189.65,
+   "dividends": 3.04,
+   "total_return_pct": 42.4,
+   "benchmark_total_return_pct": 21.2,
+   "excess_pct": 21.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2018-03-02",
+   "price": 223.34,
+   "dividends": 6.4,
+   "total_return_pct": 69.8,
+   "benchmark_total_return_pct": 38.9,
+   "excess_pct": 30.9,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2019-03-04",
+   "price": 166.75,
+   "dividends": 10.12,
+   "total_return_pct": 30.7,
+   "benchmark_total_return_pct": 46.6,
+   "excess_pct": -15.9,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2018-02-26",
+   "price": 226.78
+  },
+  "low": {
+   "date": "2016-03-24",
+   "price": 129.08
+  },
+  "max_drawdown_pct": -9.0,
+  "return_to_avg_price_m12_m24_pct": 49.2
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ }
+}
