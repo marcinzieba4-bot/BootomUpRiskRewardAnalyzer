@@ -1,0 +1,313 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PRU",
+ "company": "Prudential Financial, Inc.",
+ "as_of": "2019-12-27",
+ "price_date": "2019-12-27",
+ "price": 93.22,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); premiums and policy charges, benefit ratio, investment income, book value and pre-tax margin signals with Prudential's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Prudential Financial, Inc., a financial services leader with approximately $1.377 trillion of assets under management as of December 31, 2018, has operations in the United States, Asia, Europe and Latin America.' (FY2018 10-K); 'In each of our businesses we face intense competition' (Item 1A); the filing calls neither the company nor its business as a whole cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance, retirement and asset management group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2018 10-K does not mention cloud computing; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2018 10-K does not mention e-commerce or online retail; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2018 10-K does not mention streaming or television; ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2018 10-K names climate change regulation as a risk to what it invests in ('climate change regulation may affect the prospects of companies and other entities whose securities we hold'), not to what it sells), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Prudential Financial, Inc., a financial services leader with approximately $1.377 trillion of assets under management as of December 31, 2018, has operations in the United States, Asia, Europe and Latin America.' (FY2018 10-K); 'In each of our businesses we face intense competition' (Item 1A); the filing calls neither the company nor its business as a whole cyclical, so DURABLE (label only); no disruption theme in taxonomy_eras.json is live for a life insurance, retirement and asset management group on this date (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', and the FY2018 10-K does not mention cloud computing; ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', and the FY2018 10-K does not mention e-commerce or online retail; STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', and the FY2018 10-K does not mention streaming or television; ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining', and the FY2018 10-K names climate change regulation as a risk to what it invests in ('climate change regulation may affect the prospects of companies and other entities whose securities we hold'), not to what it sells), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.73x; +23% to EPP floor; model-vs-market gap +0.10; conservative 2yr +1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.73,
+  "ratio_b_fmt": "2.73x",
+  "epp": 76.0,
+  "epp_gap_pct": 22.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.1,
+  "sca": 0.02,
+  "adj_composite": 2.12,
+  "market_composite": 2.02,
+  "adj_gap": 0.1,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 0.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.19,
+    "pe": 6.3,
+    "price": 1.2,
+    "desc": "EPS -85.7%/yr (worst year FY10-FY18 ex-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.41,
+    "pe": 9.8,
+    "price": 82.42,
+    "desc": "EPS -5.9%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY13 median"
+   },
+   "BULL": {
+    "eps": 11.04,
+    "pe": 11.5,
+    "price": 126.96,
+    "desc": "EPS +7.8%/yr (FY10-FY18 ex-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 30.1,
+    "pe": 46.6,
+    "price": 1402.66,
+    "desc": "EPS +78.0%/yr (best 2-yr run FY10-FY18 ex-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.73,
+   "epp_gap_pct": 22.7,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 22.7,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 6.15,
+   "epp_gap_pct": 22.7,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.45,
+   "epp_gap_pct": 22.7,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 3.07,
+   "epp_gap_pct": 22.7,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.73,
+   "epp_gap_pct": 22.7,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.73,
+   "epp_gap_pct": -10.8,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.73,
+   "epp_gap_pct": 22.7,
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 0.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "PRU (retrospective, 2019-12-27) ✕ AVOID — Ratio B 2.73x (98.7% downside to Bear $1.20 / +36.2% upside to Bull $126.96) | Adj composite 2.12 vs market 2.02: gap +0.10 [FAIRLY VALUED] | +23% above the EPP floor $76.00 (8x FY19E $9.50) | Conservative 2-yr case: +0.6% total (+0.3%/yr) | At 9.8x FY19E the 15% hurdle price $123.28 sits between the BASE and BULL cases; revenue -6.5% YoY in Q3 2019, forward revenues -6.5% (Q3 2019 revenue growth (no Q4 2019 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PR153",
+   "published": "2019-02-19",
+   "filed": "accepted 2019-02-15 16:21 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777419000058/0001137774-19-000058.txt",
+   "supports": "2014-2018 EPS and revenue, the 2016-2018 diluted share counts, the business; the Q4 2018 print"
+  },
+  {
+   "id": "PR70",
+   "published": "2012-02-27",
+   "filed": "accepted 2012-02-24 16:12 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312512078116/0001193125-12-078116.txt",
+   "supports": "2007-2011 EPS, 2010-2011 revenue, the 2009-2011 diluted share counts, the business; the Q4 2011 print"
+  },
+  {
+   "id": "PR84",
+   "published": "2013-02-25",
+   "filed": "accepted 2013-02-22 16:36 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312513071582/0001193125-13-071582.txt",
+   "supports": "2008-2012 EPS, 2011-2012 revenue, the 2010-2012 diluted share counts, the business, the quarterly dividend; the Q4 2012 print"
+  },
+  {
+   "id": "PR96",
+   "published": "2014-02-28",
+   "filed": "accepted 2014-02-27 16:24 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312514073074/0001193125-14-073074.txt",
+   "supports": "2009-2013 EPS, 2012-2013 revenue, the 2011-2013 diluted share counts, the business, the quarterly dividend of $0.53; the Q4 2013 print"
+  },
+  {
+   "id": "PR109",
+   "published": "2015-02-23",
+   "filed": "accepted 2015-02-20 16:28 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312515056366/0001193125-15-056366.txt",
+   "supports": "2010-2014 EPS, 2013-2014 revenue, the 2012-2014 diluted share counts, the business, the quarterly dividend of $0.58; the Q4 2014 print"
+  },
+  {
+   "id": "PR119",
+   "published": "2016-02-22",
+   "filed": "accepted 2016-02-19 16:22 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777416000226/0001137774-16-000226.txt",
+   "supports": "2011-2015 EPS and revenue, the 2013-2015 diluted share counts, the business, the quarterly dividend of $0.70; the Q4 2015 print"
+  },
+  {
+   "id": "PR131",
+   "published": "2017-02-21",
+   "filed": "accepted 2017-02-17 16:20 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777417000084/0001137774-17-000084.txt",
+   "supports": "2012-2016 EPS and revenue, the 2014-2016 diluted share counts, the business; the Q4 2016 print"
+  },
+  {
+   "id": "PR141",
+   "published": "2018-02-20",
+   "filed": "accepted 2018-02-16 16:19 ET, after the close: the next trading day",
+   "title": "Prudential Financial FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777418000063/0001137774-18-000063.txt",
+   "supports": "2013-2017 EPS and revenue, the 2015-2017 diluted share counts, the business; the Q4 2017 print"
+  },
+  {
+   "id": "PR149",
+   "published": "2018-12-06",
+   "filed": "accepted 2018-12-06 07:01 ET, before the open",
+   "title": "Prudential Financial slides of 2018-12-06 (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312518342947/0001193125-18-342947.txt",
+   "supports": "the 2019 outlook (display only)"
+  },
+  {
+   "id": "PR151",
+   "published": "2019-02-07",
+   "filed": "accepted 2019-02-06 16:18 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q4 2018 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312519029574/0001193125-19-029574.txt",
+   "supports": "Q4 2018 earnings and book value per share of Common Stock"
+  },
+  {
+   "id": "PR155",
+   "published": "2019-05-06",
+   "filed": "accepted 2019-05-03 16:21 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q1 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777419000070/0001137774-19-000070.txt",
+   "supports": "the Q1 2019 print: the statement of operations"
+  },
+  {
+   "id": "PR154",
+   "published": "2019-05-02",
+   "filed": "accepted 2019-05-01 16:19 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q1 2019 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312519133046/0001193125-19-133046.txt",
+   "supports": "Q1 2019 earnings and book value per share of Common Stock"
+  },
+  {
+   "id": "PR157",
+   "published": "2019-08-05",
+   "filed": "accepted 2019-08-02 16:21 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q2 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777419000086/0001137774-19-000086.txt",
+   "supports": "the Q2 2019 print: the statement of operations"
+  },
+  {
+   "id": "PR156",
+   "published": "2019-08-01",
+   "filed": "accepted 2019-07-31 16:19 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q2 2019 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312519208715/0001193125-19-208715.txt",
+   "supports": "Q2 2019 earnings and book value per share of Common Stock"
+  },
+  {
+   "id": "PR161",
+   "published": "2019-11-06",
+   "filed": "accepted 2019-11-05 16:20 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q3 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777419000099/0001137774-19-000099.txt",
+   "supports": "the Q3 2019 print: the statement of operations"
+  },
+  {
+   "id": "PR160",
+   "published": "2019-11-05",
+   "filed": "accepted 2019-11-04 16:27 ET, after the close: the next trading day",
+   "title": "Prudential Financial Q3 2019 results release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000113777419000095/0001137774-19-000095.txt",
+   "supports": "Q3 2019 earnings and book value per share of Common Stock"
+  },
+  {
+   "id": "PR152",
+   "published": "2019-02-07",
+   "filed": "accepted 2019-02-06 16:18 ET, after the close: the next trading day",
+   "title": "Prudential Financial 8-K of 2019-02-06 (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312519029574/0001193125-19-029574.txt",
+   "supports": "the quarterly dividend of $1.00"
+  },
+  {
+   "id": "PR162",
+   "published": "2019-12-19",
+   "filed": "accepted 2019-12-19 07:09 ET, before the open",
+   "title": "Prudential Financial 8-K of 2019-12-19 (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312519318238/0001193125-19-318238.txt",
+   "supports": "the share repurchase programme for 2020"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-12-27",
+   "title": "Yahoo Finance daily prices, PRU and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PRU/history",
+   "supports": "close $93.22 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY09 ex-FY13 P/E distribution from 2010-01-04"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2020 after 2019 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-25"
+}
