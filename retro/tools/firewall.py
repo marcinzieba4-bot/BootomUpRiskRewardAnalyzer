@@ -10099,7 +10099,7 @@ try:
     # <CVS firewall block>
     if TICKER == "CVS":    # absurd full-year actuals on the planted print and on later Q4 prints for the years after the history public before
                            # CUTOFF; a later vintage whose every text and figure the models quote is planted; a later guide for the cutoff's
-                           # fiscal years; a later theme event, which the builder would refuse (CVS 2008-2009)
+                           # fiscal years; a later theme event, which the builder would refuse, and a later split (CVS 2008-2009)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         rep_y = {int(y) for y in v0["eps_normalized"]} | {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
         fya = {"fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED",
@@ -10119,6 +10119,7 @@ try:
                  groups_basis="PLANTED", exchange="PLANTED", revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01},
                  diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
         f["events"].append({"id": last["source"], "published": later, "theme": "ECOMMERCE", "kind": "PLANTED", "doc": "PLANTED"})
+        f["splits"].append({"published": later, "effective": later, "ratio": 99, "source": last["source"], "note": "PLANTED"})
     # </CVS firewall block>
     # <USB firewall block>
     # </USB firewall block>
