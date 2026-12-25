@@ -9438,6 +9438,114 @@
     "note": "an AstraZeneca product name (AZN 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 901832 (from 2001; every hit returned; searched 2026-12-22), 0001654954-19-014166; the monthly 6-K can follow the announcement it carries, so an upper bound and approx; no model of any ticker contains it before that date"
    },
    {
+    "term": "Fampyra",
+    "first_seen": "2011-01-21",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000950123-11-004307; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Tecfidera",
+    "first_seen": "2013-01-28",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-13-000003; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Plegridy",
+    "first_seen": "2013-04-02",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-13-000014; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Alprolix",
+    "first_seen": "2013-05-30",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-13-000020; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Eloctate",
+    "first_seen": "2013-05-30",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-13-000020; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Zinbryta",
+    "first_seen": "2014-10-22",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-14-000022; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Benepali",
+    "first_seen": "2015-07-24",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-15-000024; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Flixabi",
+    "first_seen": "2015-10-21",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-15-000034; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Bioverativ",
+    "first_seen": "2016-10-26",
+    "approx": true,
+    "note": "a business name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-16-000069; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Spinraza",
+    "first_seen": "2016-12-19",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-16-000076; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Imraldi",
+    "first_seen": "2017-07-25",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-17-000022; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Vumerity",
+    "first_seen": "2019-01-29",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-19-000002; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Aduhelm",
+    "first_seen": "2021-07-22",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-21-000041; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Byooviz",
+    "first_seen": "2021-07-22",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-21-000041; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Leqembi",
+    "first_seen": "2023-02-15",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-23-000009; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Qalsody",
+    "first_seen": "2023-04-25",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-23-000016; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Tofidence",
+    "first_seen": "2023-11-08",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-23-000038; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
+    "term": "Zurzuvae",
+    "first_seen": "2023-11-08",
+    "approx": true,
+    "note": "a product name of this biotechnology company (BIIB 2008-2009); the earliest file date in EDGAR full-text search results for filings under CIK 875045 (from 2001; every hit returned; searched 2026-12-25), 0000875045-23-000038; the announcement can precede it, so an upper bound and approx; no model of any ticker contains it before that date"
+   },
+   {
     "term": "Koselugo",
     "first_seen": "2020-04-14",
     "approx": true,

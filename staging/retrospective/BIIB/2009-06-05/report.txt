@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  BIIB  ·  Biogen Idec Inc.  ·  $52.12  ·  RETROSPECTIVE as of 2009-06-05
+  Signal: ◉ BUY   Ratio B: 0.07x   Adj gap: +0.43  [MODESTLY UNDERVALUED]
+  Point-in-time: 7 sources, latest published 2009-06-05; latest print Q1 2009 (Apr 17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenues, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2009E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  AVONEX                    $     2.4  $   2.4  $   4.0      +0.0      +1.6
+    +17.9% revenues in FY08
+  RITUXAN joint business    $     1.2  $   1.2  $   2.1      +0.0      +0.9
+    +21.8% revenues in FY08
+  TYSABRI                   $     0.6  $   0.6  $   1.1      +0.0      +0.5
+    +156.0% revenues in FY08
+  Royalties, corporate par  $     0.1  $   0.1  $   0.2      +0.0      +0.1
+    +19.2% revenues in FY08
+  FUMADERM and other        $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    +24.0% revenues in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     4.4  $   4.4  $   7.5      +0.0      +3.1
+  FY2009E = FY08 $4.10B × (1 + 10.1%: Q1 2009 revenue growth as reported, applied to the year); split pro rata to FY08 revenues by product and source (FY2008 10-K)
+  Q1 2009 (Apr 17): revenues $1.04B +10.0%; products +10.3%; RITUXAN joint business +12.8%; product gross margin 86.61% (+178.7bp);
+  pre-tax margin 30.08% (+364.6bp); EPS $0.84 vs $0.54
+  Revenues by source: product revenues $733.4M +10.3% (AVONEX $555.3M +3.6%, TYSABRI $165.2M +44.1%), revenues from the unconsolidated joint business on RITUXAN $278.8M +12.8%; total revenues +10.0% as reported (the release states no currency effect in figures); GAAP diluted EPS $0.84 against $0.54; the company's non-GAAP $1.05 is shown only (it removes the amortization of acquired intangible assets and stock option expense, which recur); 'As of the end of March 2009, approximately 40,000 patients were on commercial and clinical TYSABRI therapy worldwide.'; the year-ago pre-tax income is this release's own column, $249.1M before noncontrolling interests (the Q1 2008 release printed $246.4M after them)
+  FY09 guide (Q1 2009 release): 'GAAP diluted EPS is expected to be above $2.80.' (a floor sets no EPS, so FY08's $2.65 stands); 'Revenue growth is expected to be in the high single digits.' (words set no figure, so Q1 2009 revenue growth carries forward); 'Non-GAAP diluted EPS is expected to be above $4.00' is shown only
+
+  FY2009E EPS check:  $4.4B × 28.0% pre-tax × (1−31.8%) ÷ 0.290B  =  $2.90  (FY2009E: no EPS range in any filing, a floor only, FY08's $2.65 stands)
+  FY2011E BEAR check: $4.4B × 28.0% ÷ 0.242B  =  $3.47  (scenario $2.65)
+  FY2011E BULL check: $7.5B × 28.4% ÷ 0.242B  =  $6.00  (scenario $4.70)
+  Every 1pp of pre-tax margin ≈ $0.10 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Product revenue growth            -371.0%    ≥9.0%  ≥388.0%  ≥1151.0%    +10.3%  ◦ BASE  ██░░
+  RITUXAN joint business growth      -14.0%   ≥14.0%   ≥42.0%  ≥481.0%    +12.8%  ⚠ BEAR  █░░░
+  Total revenue growth               -29.0%   ≥10.0%   ≥48.0%  ≥226.0%    +10.0%  ◦ BASE  ██░░
+  Product gross margin change       -32160.0bp  ≥-15530.0bp  ≥1090.0bp  ≥12870.0bp  +178.7bp  ◦ BASE  ██░░
+  Pre-tax margin change             -38160.0bp  ≥-18690.0bp  ≥770.0bp  ≥13260.0bp  +364.6bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   1.48 / 4.00  (back-solved from $52 + 15% hurdle)
+  SCA adjustment:    +0.11  ·  EPP-distance adj +0.00  →  Adj composite 1.91  →  Gap +0.43  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenues +29.2% (products +32.9%, RITUXAN joint business +21.8%), AVONEX 54% of revenues; Q1 product gross margin 86.61% (+178.7bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 19.7x FY09E vs a 22.9x 2.4-yr median (30th percentile of its own range)  (+0.33 × 25%  =  +0.083)
+    -  Growth vs own history: no FY09 revenue guide in numbers, Q1 2009 revenue growth as reported +10% vs a 29.2% 1-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY08 year-end cash and marketable securities $2.26B, FY08 free cash flow $1.29B, no cash dividend; purchases of treasury stock $738.9M in 2008 (FY2008 10-K, statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Product revenue growth              +10.3%   -371.0%  -381.3%  AVONEX share and price, TYSABRI uptake
+  RITUXAN joint business growth       +12.8%    -14.0%  -26.8%  RITUXAN profit share, royalties abroad
+  Total revenue growth                +10.0%    -29.0%  -39.0%  Royalties, partner revenue, currency
+  Product gross margin change       +178.7bp  -32160.0bp  -32338.7bp  Inventory write-downs, product mix
+  Pre-tax margin change             +364.6bp  -38160.0bp  -38524.6bp  Acquired research charges, R&D and SG&A
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$61  (model)  /  $47 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: product revenue growth went from +21.1% (Q4 2008) to +10.3% (Q1 2009);
+  the bear case needs product losses that the RITUXAN joint business (+12.8% now)
+  and the cost base no longer absorb. Its revenues depend substantially on two principal products, AVONEX and RITUXAN, by the
+  company's own risk factors; the bear needs one of them to lose its place in treatment.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.65  (FY2009E: no EPS range in any filing, a floor only, FY08's $2.65 stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2007 21.7x, 2008 14.7x, 2009 16.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $42/share
+  Current $52 vs Updated EPP $42:  +23%  moderate distance to floor
+  Bear $47 vs Updated EPP $42:  +11%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Product revenue growth                       9.0       -1.3   BASE floor (vs +10 now)
+  RITUXAN joint business growth               14.0       +1.2   BASE floor (vs +13 now)
+  Total revenue growth                        10.0       +0.0   BASE floor (vs +10 now)
+  Product gross margin change             -15530.0   -15708.7   BASE floor (vs +179 now)
+  Pre-tax margin change                   -18690.0   -19054.6   BASE floor (vs +365 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.65 × (1+16.5%)² = $3.60
+  At 22x P/E (conservative):  $79/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $79  (▲27 from $52)
+  Conservative total return:  +52% over 2yr  = +26%/yr
+
+  At 19.7x the multiple is already near its 22x median, so the conservative
+  case is a growth question: breakeven at 22x needs FY2011E EPS of $2.37,
+  i.e. -5.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $37.21  –  $73.59  (at 41th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   57% annualized
+  Beta vs broad market: 0.68
+  1-sigma range (1yr):  $22  –  $82  ($52 ± 57%)
+  2-sigma range (1yr):  $-8  –  $112
+  ────────────────────────────────────────────────────────────
+  Bear $47 requires:  ~0.2σ price move  (within normal vol range)
+  A biotechnology company with a 0.7 beta: the stock is +34% off its December
+  low while product revenue growth went from +21.1% (Q4 2008) to +10.3% (Q1 2009).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.65  17.6x  $     47    29.4%     54.7%   -25.3pp  EPS +0.0%/yr (worst year FY07-FY08, capped at 0%); P/E to its 10th pct
+  BASE        3.72  22.9x  $     85    52.7%     33.8%   +18.9pp  EPS +18.5%/yr (Q1 revenues + margin + buyback); P/E at its 2.4-yr median
+  BULL        4.70  25.9x  $    122    15.1%      9.7%    +5.4pp  EPS +33.2%/yr (FY07-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.70  33.0x  $    155     2.9%      1.8%    +1.0pp  EPS +33.2%/yr (no 2-yr run in FY07-FY08: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $81  /  Market EV: $69  /  Current: $52
+  Conservative EV (2yr, ④): $79 + $0.00 divs = $79 total value
+  Downside (→ Bear $47): 9.8%   Upside (→ Bull $122): 134.1%   Ratio B 0.07x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $52 the market needs $69 in two years —
+  at or below the BASE case. That is a market composite of 1.48 against a model
+  read of 1.91: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.07x     +23%    +0.43  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.01x     +23%    +0.64  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.15x     +23%    +0.15  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.06x     +23%    +0.48  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.11x     +23%    +0.38  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.07x     +23%    +0.73  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.07x      +4%    +0.43  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.07x     +23%    +0.59  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2009 print (late July) — the next read on product revenues (+10.3% now) and the guide
+  (2) Product gross margin — +178.7bp in Q1 2009: the cost of sales in the product mix, what must hold if product growth does not
+  (3) The FY09 guide — GAAP diluted EPS is expected to be above $2.80 (Q1 2009 release)
+  (4) Pre-tax margin — 30.08% in Q1 2009 (+364.6bp): where acquired research charges, amortization and the TYSABRI profit share land
+  (5) Capital return at 20x — no cash dividend; 'We repurchased 1.2 million shares under our share repurchase program during the three months ended March 31, 2009.': management's own read of the multiple
+  ◉ BUY  |  EPP floor $42  |  ADD below ~$72  |  TRIM above $122
+════════════════════════════════════════════════════════════════════════
+
