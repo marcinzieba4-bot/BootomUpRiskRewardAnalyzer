@@ -10688,7 +10688,7 @@ try:
                                 "prior_label": "PLANTED", "quarter_note": "PLANTED", "eps_q_gaap": [-2.0, -1.0], "eps_q_non_gaap": [-2.0, -1.0],
                                 "rev_guide_m": [1.0, 2.0], "rev_quote": "PLANTED", "op_margin_guide_pct": -99.0, "margin_row": "PLANTED",
                                 "margin_like_pct": -99.0, "eps_guide": [0.01, 0.02], "eps_row": "PLANTED", "eps_guide_note": "PLANTED",
-                                "eps_non_gaap": [-2.0, -1.0], "fwd_label": "PLANTED", "fwd_short": "PLANTED", "fwd_period": "PLANTED", "rev_growth_pct": [-99.0, -98.0]})
+                                "eps_non_gaap": [-2.0, -1.0], "fwd_label": "PLANTED", "fwd_short": "PLANTED", "fwd_period": "PLANTED", "rev_growth_pct": [-99.0, -98.0], "basis_note": "PLANTED"})
         for p in [p for p in f["prints"] if p["published"] < cutoff]:
             f.setdefault("print_recasts", []).append({"quarter": p["quarter"], "published": later, "source": last["source"], "prev_sales_pct": -99.0, "fields": {
                 k: "PLANTED" if isinstance(x, str) else -99.0 for k, x in p.items() if k not in ("quarter", "q", "fy", "published", "source", "raw", "fy_actual")}})
@@ -10702,7 +10702,9 @@ try:
             f["notices"].append({"id": n["id"], "published": later, "source": last["source"], "until": "end", "text": "PLANTED"})
         for n in [n for n in f["notices"] if n["published"] < cutoff]:
             f.setdefault("notice_ends", []).append({"id": n["id"], "published": later, "source": last["source"], "reason": "PLANTED"})
-        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}
+        v["gm_trigger"] = last["dividend_note"] = "PLANTED"        # (2018-2021: a later trigger, declared dividend and basis note)
+        last["dividend_annual"] = 9.99
         f["events"].append({"published": later, "source": last["source"], "theme": "PLANTED", "kind": "PLANTED", "doc": "PLANTED"})
         f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"]})
         f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 7, "label": "PLANTED"})
