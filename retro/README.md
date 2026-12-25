@@ -123018,7 +123018,8 @@ Controls and checks (before any outcome):
 - **Controls:** 160, none changes an earlier date; 155 change the first weekly date on or after their publication, five are inert (the five Q4 releases' full-year EPS: the 10-K's own figure is public by the first weekly date). The script now copies the sheet
   by pickle and parses the price file once: same results, less time.
 - **Leak scan:** 0 hits in 108,347 pairs, positive control 259 of 259. **Forward references:** 0 in 100 facts. **Self-text scan:** 1 miss in 1,430 tokens, the computed $1,102.7M of the table above.
-- **Firewall** @@FIREWALL@@
+- **Firewall** (after the build and validation outputs were committed and pushed): 0 files changed and no planted text at all 39 cutoffs (every source date, 2022-01-03, 2022-01-07, 2022-11-30, 2023-08-08 and 2026-12-19: 726 to 985 dates each). The
+  BIIB plants now include the GENAI and GLP1 readings before their dates and a later growth guide beside a non-GAAP EPS range. Run in four copies of the checkout, one cutoff at a time in each.
 - **Regression:** the shared code is untouched but for the firewall tool's BIIB entries. No anachronism term was added: the list holds this company's own later names, and Skyclarys, Syfovre and Empaveli were first named by other companies.
 
 Seen in the build (method behaviour, not tuned):
