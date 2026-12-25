@@ -161,6 +161,172 @@
    "filed": "accepted 2009-11-19 19:29 ET (after the close); public before the open of 2009-11-20",
    "title": "eBay 8-K of November 19, 2009: the sale of Skype completed",
    "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312509238625/0001193125-09-238625.txt"
+  },
+  "EB26": {
+   "published": "2010-01-21",
+   "filed": "accepted 2010-01-20 16:31 ET (after the close); public before the open of 2010-01-21",
+   "title": "eBay Q4 FY09 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312510008869/0001193125-10-008869.txt",
+   "supports": "the Q4 FY09 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB27": {
+   "published": "2010-02-18",
+   "filed": "accepted 2010-02-17 17:20 ET (after the close); public before the open of 2010-02-18",
+   "title": "eBay Inc. 10-K for fiscal 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312510033324/0001193125-10-033324.txt"
+  },
+  "EB28": {
+   "published": "2010-04-22",
+   "filed": "accepted 2010-04-21 16:30 ET (after the close); public before the open of 2010-04-22",
+   "title": "eBay Q1 FY10 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312510088930/0001193125-10-088930.txt",
+   "supports": "the Q1 FY10 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB29": {
+   "published": "2010-07-22",
+   "filed": "accepted 2010-07-21 16:55 ET (after the close); public before the open of 2010-07-22",
+   "title": "eBay Q2 FY10 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312510162870/0001193125-10-162870.txt",
+   "supports": "the Q2 FY10 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB30": {
+   "published": "2010-09-22",
+   "filed": "accepted 2010-09-21 16:48 ET (after the close); public before the open of 2010-09-22",
+   "title": "eBay 8-K of September 21, 2010: words on the third quarter's results (item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000118143110047482/0001181431-10-047482.txt"
+  },
+  "EB31": {
+   "published": "2010-10-21",
+   "filed": "accepted 2010-10-20 16:57 ET (after the close); public before the open of 2010-10-21",
+   "title": "eBay Q3 FY10 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312510232699/0001193125-10-232699.txt",
+   "supports": "the Q3 FY10 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB32": {
+   "published": "2011-01-20",
+   "filed": "accepted 2011-01-19 16:25 ET (after the close); public before the open of 2011-01-20",
+   "title": "eBay Q4 FY10 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312511010136/0001193125-11-010136.txt",
+   "supports": "the Q4 FY10 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB33": {
+   "published": "2011-01-31",
+   "filed": "accepted 2011-01-28 17:31 ET (after the close); public before the open of 2011-01-31",
+   "title": "eBay Inc. 10-K for fiscal 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508811000003/0001065088-11-000003.txt"
+  },
+  "EB34": {
+   "published": "2011-02-11",
+   "filed": "accepted 2011-02-10 17:17 ET (after the close); public before the open of 2011-02-11",
+   "title": "eBay press release of February 10, 2011: a financial outlook for 2011-2013 (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312511030809/0001193125-11-030809.txt"
+  },
+  "EB35": {
+   "published": "2011-03-28",
+   "filed": "accepted 2011-03-28 11:04 ET (during the session)",
+   "title": "eBay press release of March 28, 2011: the agreement to acquire GSI Commerce (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312511079090/0001193125-11-079090.txt"
+  },
+  "EB36": {
+   "published": "2011-04-28",
+   "filed": "accepted 2011-04-27 16:36 ET (after the close); public before the open of 2011-04-28",
+   "title": "eBay Q1 FY11 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312511112032/0001193125-11-112032.txt",
+   "supports": "the Q1 FY11 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB37": {
+   "published": "2011-06-20",
+   "filed": "accepted 2011-06-20 09:14 ET (before the open)",
+   "title": "eBay 8-K of June 20, 2011: the acquisition of GSI Commerce completed",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312511168404/0001193125-11-168404.txt"
+  },
+  "EB38": {
+   "published": "2011-07-21",
+   "filed": "accepted 2011-07-20 16:26 ET (after the close); public before the open of 2011-07-21",
+   "title": "eBay Q2 FY11 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508811000017/0001065088-11-000017.txt",
+   "supports": "the Q2 FY11 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB39": {
+   "published": "2011-10-20",
+   "filed": "accepted 2011-10-19 16:35 ET (after the close); public before the open of 2011-10-20",
+   "title": "eBay Q3 FY11 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508811000025/0001065088-11-000025.txt",
+   "supports": "the Q3 FY11 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB40": {
+   "published": "2012-01-19",
+   "filed": "accepted 2012-01-18 16:21 ET (after the close); public before the open of 2012-01-19",
+   "title": "eBay Q4 FY11 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508812000003/0001065088-12-000003.txt",
+   "supports": "the Q4 FY11 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB41": {
+   "published": "2012-01-31",
+   "filed": "accepted 2012-01-30 20:50 ET (after the close); public before the open of 2012-01-31",
+   "title": "eBay Inc. 10-K for fiscal 2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508812000006/0001065088-12-000006.txt"
+  },
+  "EB42": {
+   "published": "2012-04-19",
+   "filed": "accepted 2012-04-18 16:30 ET (after the close); public before the open of 2012-04-19",
+   "title": "eBay Q1 FY12 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508812000035/0001065088-12-000035.txt",
+   "supports": "the Q1 FY12 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB43": {
+   "published": "2012-07-19",
+   "filed": "accepted 2012-07-18 16:34 ET (after the close); public before the open of 2012-07-19",
+   "title": "eBay Q2 FY12 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508812000083/0001065088-12-000083.txt",
+   "supports": "the Q2 FY12 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB44": {
+   "published": "2012-07-23",
+   "filed": "accepted 2012-07-20 16:28 ET (after the close); public before the open of 2012-07-23",
+   "title": "eBay press release of July 19, 2012: the EPS ranges updated for a debt offering (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508812000087/0001065088-12-000087.txt"
+  },
+  "EB45": {
+   "published": "2012-10-18",
+   "filed": "accepted 2012-10-17 16:21 ET (after the close); public before the open of 2012-10-18",
+   "title": "eBay Q3 FY12 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508812000141/0001065088-12-000141.txt",
+   "supports": "the Q3 FY12 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB46": {
+   "published": "2013-01-17",
+   "filed": "accepted 2013-01-16 16:18 ET (after the close); public before the open of 2013-01-17",
+   "title": "eBay Q4 FY12 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508813000002/0001065088-13-000002.txt",
+   "supports": "the Q4 FY12 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB47": {
+   "published": "2013-02-01",
+   "filed": "accepted 2013-01-31 20:09 ET (after the close); public before the open of 2013-02-01",
+   "title": "eBay Inc. 10-K for fiscal 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508813000004/0001065088-13-000004.txt"
+  },
+  "EB48": {
+   "published": "2013-04-18",
+   "filed": "accepted 2013-04-17 16:21 ET (after the close); public before the open of 2013-04-18",
+   "title": "eBay Q1 FY13 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508813000056/0001065088-13-000056.txt",
+   "supports": "the Q1 FY13 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB49": {
+   "published": "2013-07-18",
+   "filed": "accepted 2013-07-17 16:18 ET (after the close); public before the open of 2013-07-18",
+   "title": "eBay Q2 FY13 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508813000114/0001065088-13-000114.txt",
+   "supports": "the Q2 FY13 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB50": {
+   "published": "2013-10-17",
+   "filed": "accepted 2013-10-16 16:29 ET (after the close); public before the open of 2013-10-17",
+   "title": "eBay Q3 FY13 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000106508813000156/0001065088-13-000156.txt",
+   "supports": "the Q3 FY13 statement of income, balance sheet, operating data and guidance"
   }
  },
  "splits": [
@@ -542,6 +708,498 @@
      "impairment_k": 1390938.0,
      "net_income_k": 348251.0
     }
+   }
+  },
+  {
+   "published": "2010-02-18",
+   "published_note": "FY2009 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY09",
+   "business_line": "online marketplaces and payments (PayPal); communications (Skype) to November 2009",
+   "sources": [
+    "EB27",
+    "EB11",
+    "EB10",
+    "EB9",
+    "EB8",
+    "EB7"
+   ],
+   "eps_normalized": {
+    "2000": 0.04,
+    "2001": 0.08,
+    "2002": 0.21,
+    "2003": 0.34,
+    "2004": 0.57,
+    "2005": 0.78,
+    "2006": 0.79,
+    "2008": 1.36,
+    "2009": 1.83
+   },
+   "eps_published": {
+    "2000": "2005-02-28",
+    "2001": "2006-02-24",
+    "2002": "2007-02-28",
+    "2003": "2008-02-29",
+    "2004": "2009-02-20",
+    "2005": "2010-02-18",
+    "2006": "2010-02-18",
+    "2008": "2010-02-18",
+    "2009": "2010-02-18"
+   },
+   "revenue_usd_b": {
+    "2000": 0.431424,
+    "2001": 0.748821,
+    "2002": 1.2141,
+    "2003": 2.165096,
+    "2004": 3.271309,
+    "2005": 4.552401,
+    "2006": 5.969741,
+    "2007": 7.672329,
+    "2008": 8.541261,
+    "2009": 8.727362
+   },
+   "diluted_shares_m": {
+    "2000": 1121.384,
+    "2001": 1122.38,
+    "2002": 1171.28,
+    "2003": 1313.314,
+    "2004": 1367.72,
+    "2005": 1393.875,
+    "2006": 1425.472,
+    "2007": 1376.174,
+    "2008": 1312.608,
+    "2009": 1304.981
+   },
+   "shares_published": {
+    "2000": "2005-02-28",
+    "2001": "2006-02-24",
+    "2002": "2007-02-28",
+    "2003": "2008-02-29",
+    "2004": "2009-02-20",
+    "2005": "2010-02-18",
+    "2006": "2010-02-18",
+    "2007": "2010-02-18",
+    "2008": "2010-02-18",
+    "2009": "2010-02-18"
+   },
+   "normalization": "GAAP diluted EPS before the cumulative effect of accounting changes, to the cent as printed, each year from the latest 10-K that reports it; FY2007 is left out: GAAP $0.25 after a $1,390.9M impairment of the goodwill of Skype, more than the year's $348.3M of net income (the one-off test); FY09 $1.83 holds the gain on the sale of Skype and related items ($1,407.5M of gains), the settlement with Joltid ($343.2M of charges): all listed one-off items net to $1,026.1M of gains before tax against $1,363.0M of net income without them, so the one-off test keeps the year",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 16.69,
+   "prev_fy_op_margin_note": "$1,456.8M of $8,727.4M (FY2009 10-K)",
+   "prev_fy_op_margin_like": 16.69,
+   "prev_fy_pretax_margin": 21.23,
+   "prev_fy_pretax_margin_note": "income before income taxes $2,879.2M without the $1,026.1M of net gains among the listed one-off items",
+   "prev_fy_gross_margin": 71.59,
+   "prev_fy_sales_growth": 2.2,
+   "tax_rate": 0.2645,
+   "tax_note": "provision $490.1M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplaces",
+     5.311014,
+     -4.9
+    ],
+    [
+     "Payments",
+     2.795945,
+     16.3
+    ]
+   ],
+   "groups_basis": "FY09 net revenues by segment without Communications, sold on November 19, 2009 (EB27)",
+   "fcf_label": "FY09",
+   "fcf_b": 2.341,
+   "fcf_note": "cash from operations $2,908.1M less purchases of property and equipment $567.1M",
+   "cash_return_text": "no stock repurchases in FY09; no dividend ('We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.', FY2009 10-K); 'In January 2008, our Board approved an additional stock repurchase program for $2.0 billion having no expiration date'",
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.' (FY2009 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2009 10-K describes its trade so: 'Our purpose is to pioneer new communities around the world built on commerce, sustained by trust and inspired by opportunity.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'The current recession could harm our business.'; the word cyclical is not in that 10-K",
+   "eps_excluded": {
+    "2007": {
+     "gaap": 0.25,
+     "reason": "the one-off test",
+     "impairment_k": 1390938.0,
+     "net_income_k": 348251.0
+    }
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2009 10-K does not use the word cloud"
+   }
+  },
+  {
+   "published": "2011-01-31",
+   "published_note": "FY2010 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY10",
+   "business_line": "online marketplaces and payments (PayPal)",
+   "sources": [
+    "EB33",
+    "EB27",
+    "EB11",
+    "EB10",
+    "EB9",
+    "EB8"
+   ],
+   "eps_normalized": {
+    "2001": 0.08,
+    "2002": 0.21,
+    "2003": 0.34,
+    "2004": 0.57,
+    "2005": 0.78,
+    "2006": 0.79,
+    "2008": 1.36,
+    "2009": 1.83,
+    "2010": 1.36
+   },
+   "eps_published": {
+    "2001": "2006-02-24",
+    "2002": "2007-02-28",
+    "2003": "2008-02-29",
+    "2004": "2009-02-20",
+    "2005": "2010-02-18",
+    "2006": "2011-01-31",
+    "2008": "2011-01-31",
+    "2009": "2011-01-31",
+    "2010": "2011-01-31"
+   },
+   "revenue_usd_b": {
+    "2001": 0.748821,
+    "2002": 1.2141,
+    "2003": 2.165096,
+    "2004": 3.271309,
+    "2005": 4.552401,
+    "2006": 5.969741,
+    "2007": 7.672329,
+    "2008": 8.541261,
+    "2009": 8.727362,
+    "2010": 9.156274
+   },
+   "diluted_shares_m": {
+    "2001": 1122.38,
+    "2002": 1171.28,
+    "2003": 1313.314,
+    "2004": 1367.72,
+    "2005": 1393.875,
+    "2006": 1425.472,
+    "2007": 1376.174,
+    "2008": 1312.608,
+    "2009": 1304.981,
+    "2010": 1327.417
+   },
+   "shares_published": {
+    "2001": "2006-02-24",
+    "2002": "2007-02-28",
+    "2003": "2008-02-29",
+    "2004": "2009-02-20",
+    "2005": "2010-02-18",
+    "2006": "2011-01-31",
+    "2007": "2011-01-31",
+    "2008": "2011-01-31",
+    "2009": "2011-01-31",
+    "2010": "2011-01-31"
+   },
+   "normalization": "GAAP diluted EPS before the cumulative effect of accounting changes, to the cent as printed, each year from the latest 10-K that reports it; FY2007 is left out: GAAP $0.25 after a $1,390.9M impairment of the goodwill of Skype, more than the year's $348.3M of net income (the one-off test); FY09 $1.83 holds the gain on the sale of Skype and related items ($1,407.5M of gains), the settlement with Joltid ($343.2M of charges): all listed one-off items net to $1,026.1M of gains before tax against $1,363.0M of net income without them, so the one-off test keeps the year",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 22.43,
+   "prev_fy_op_margin_note": "$2,053.6M of $9,156.3M (FY2010 10-K)",
+   "prev_fy_op_margin_like": 22.43,
+   "prev_fy_pretax_margin": 22.92,
+   "prev_fy_pretax_margin_note": "income before income taxes $2,098.4M",
+   "prev_fy_gross_margin": 71.99,
+   "prev_fy_sales_growth": 4.9,
+   "tax_rate": 0.1418,
+   "tax_note": "provision $297.5M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplaces",
+     5.720627,
+     7.7
+    ],
+    [
+     "Payments",
+     3.435647,
+     22.9
+    ]
+   ],
+   "groups_basis": "FY10 net revenues by segment (EB33)",
+   "fcf_label": "FY10",
+   "fcf_b": 2.0218,
+   "fcf_note": "cash from operations $2,745.8M less purchases of property and equipment $723.9M",
+   "cash_return_text": "FY10 stock repurchases $711.1M; no dividend ('We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.', FY2010 10-K); 'As of December 31, 2010, $1.9 billion remained for further repurchases of our common stock under our $2.0 billion stock repurchase program approved in September 2010.'",
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.' (FY2010 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2010 10-K describes its trade so: 'Our purpose is to pioneer new communities around the world built on commerce, sustained by trust and inspired by opportunity.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'The economic downturn has resulted in reduced buyer demand and reduced selling prices and may reduce the volume of purchases on our Marketplaces platforms'; the word cyclical is not in that 10-K",
+   "eps_excluded": {
+    "2007": {
+     "gaap": 0.25,
+     "reason": "the one-off test",
+     "impairment_k": 1390938.0,
+     "net_income_k": 348251.0
+    }
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2010 10-K does not use the word cloud"
+   }
+  },
+  {
+   "published": "2012-01-31",
+   "published_note": "FY2011 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY11",
+   "business_line": "online marketplaces, payments (PayPal) and commerce services (GSI)",
+   "sources": [
+    "EB41",
+    "EB33",
+    "EB27",
+    "EB11",
+    "EB10",
+    "EB9"
+   ],
+   "eps_normalized": {
+    "2002": 0.21,
+    "2003": 0.34,
+    "2004": 0.57,
+    "2005": 0.78,
+    "2006": 0.79,
+    "2008": 1.36,
+    "2009": 1.83,
+    "2010": 1.36,
+    "2011": 2.46
+   },
+   "eps_published": {
+    "2002": "2007-02-28",
+    "2003": "2008-02-29",
+    "2004": "2009-02-20",
+    "2005": "2010-02-18",
+    "2006": "2011-01-31",
+    "2008": "2012-01-31",
+    "2009": "2012-01-31",
+    "2010": "2012-01-31",
+    "2011": "2012-01-31"
+   },
+   "revenue_usd_b": {
+    "2002": 1.2141,
+    "2003": 2.165096,
+    "2004": 3.271309,
+    "2005": 4.552401,
+    "2006": 5.969741,
+    "2007": 7.672329,
+    "2008": 8.541261,
+    "2009": 8.727362,
+    "2010": 9.156274,
+    "2011": 11.651654
+   },
+   "diluted_shares_m": {
+    "2002": 1171.28,
+    "2003": 1313.314,
+    "2004": 1367.72,
+    "2005": 1393.875,
+    "2006": 1425.472,
+    "2007": 1376.174,
+    "2008": 1312.608,
+    "2009": 1304.981,
+    "2010": 1327.417,
+    "2011": 1312.95
+   },
+   "shares_published": {
+    "2002": "2007-02-28",
+    "2003": "2008-02-29",
+    "2004": "2009-02-20",
+    "2005": "2010-02-18",
+    "2006": "2011-01-31",
+    "2007": "2012-01-31",
+    "2008": "2012-01-31",
+    "2009": "2012-01-31",
+    "2010": "2012-01-31",
+    "2011": "2012-01-31"
+   },
+   "normalization": "GAAP diluted EPS before the cumulative effect of accounting changes, to the cent as printed, each year from the latest 10-K that reports it; FY2007 is left out: GAAP $0.25 after a $1,390.9M impairment of the goodwill of Skype, more than the year's $348.3M of net income (the one-off test); FY09 $1.83 holds the gain on the sale of Skype and related items ($1,407.5M of gains), the settlement with Joltid ($343.2M of charges): all listed one-off items net to $1,026.1M of gains before tax against $1,363.0M of net income without them, so the one-off test keeps the year; FY11 $2.46 holds the gain on the sale of the Skype stake ($1,664.1M of gains), the loss on a divested business ($256.5M of charges), the gain from the acquisition of a business ($73.4M of gains), acquisition related expense ($58.1M of charges): all listed one-off items net to $1,423.4M of gains before tax against $1,806.0M of net income without them, so the one-off test keeps the year",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 20.37,
+   "prev_fy_op_margin_note": "$2,373.5M of $11,651.7M (FY2011 10-K)",
+   "prev_fy_op_margin_like": 20.37,
+   "prev_fy_pretax_margin": 21.34,
+   "prev_fy_pretax_margin_note": "income before income taxes $3,910.0M without the $1,423.4M of net gains among the listed one-off items",
+   "prev_fy_gross_margin": 70.3,
+   "prev_fy_sales_growth": 27.3,
+   "tax_rate": 0.2737,
+   "tax_note": "provision $680.7M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplaces",
+     6.64177,
+     16.1
+    ],
+    [
+     "Payments",
+     4.412135,
+     28.4
+    ],
+    [
+     "GSI",
+     0.590064,
+     null
+    ],
+    [
+     "Corporate and other",
+     0.007685,
+     null
+    ]
+   ],
+   "groups_basis": "FY11 net revenues by segment (EB41)",
+   "fcf_label": "FY11",
+   "fcf_b": 2.3102,
+   "fcf_note": "cash from operations $3,273.7M less purchases of property and equipment $963.5M",
+   "cash_return_text": "FY11 stock repurchases $1,064.0M; no dividend ('We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.', FY2011 10-K); 'In September 2010, our Board authorized a stock repurchase program that provides for the repurchase of up to $2.0 billion of our common stock'",
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.' (FY2011 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2011 10-K describes its trade so: 'We are a global commerce platform and payments leader.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'The economic downturn resulted in reduced buyer demand and reduced selling prices and the slow recovery may reduce the volume of purchases on our Marketplaces platforms'; the word cyclical is not in that 10-K",
+   "eps_excluded": {
+    "2007": {
+     "gaap": 0.25,
+     "reason": "the one-off test",
+     "impairment_k": 1390938.0,
+     "net_income_k": 348251.0
+    }
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2011 10-K uses the word cloud once, for a tool eBay itself offers ('In addition to our reportable segments, in 2011, we launched a business initiative of cloud-based commerce tools called X.commerce.')"
+   }
+  },
+  {
+   "published": "2013-02-01",
+   "published_note": "FY2012 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY12",
+   "business_line": "online marketplaces, payments (PayPal) and commerce services (GSI)",
+   "sources": [
+    "EB47",
+    "EB41",
+    "EB33",
+    "EB27",
+    "EB11",
+    "EB10"
+   ],
+   "eps_normalized": {
+    "2003": 0.34,
+    "2004": 0.57,
+    "2005": 0.78,
+    "2006": 0.79,
+    "2008": 1.36,
+    "2009": 1.83,
+    "2010": 1.36,
+    "2011": 2.46,
+    "2012": 1.99
+   },
+   "eps_published": {
+    "2003": "2008-02-29",
+    "2004": "2009-02-20",
+    "2005": "2010-02-18",
+    "2006": "2011-01-31",
+    "2008": "2013-02-01",
+    "2009": "2013-02-01",
+    "2010": "2013-02-01",
+    "2011": "2013-02-01",
+    "2012": "2013-02-01"
+   },
+   "revenue_usd_b": {
+    "2003": 2.165096,
+    "2004": 3.271309,
+    "2005": 4.552401,
+    "2006": 5.969741,
+    "2007": 7.672329,
+    "2008": 8.541,
+    "2009": 8.727,
+    "2010": 9.156,
+    "2011": 11.652,
+    "2012": 14.072
+   },
+   "diluted_shares_m": {
+    "2003": 1313.314,
+    "2004": 1367.72,
+    "2005": 1393.875,
+    "2006": 1425.472,
+    "2007": 1376.174,
+    "2008": 1313.0,
+    "2009": 1305.0,
+    "2010": 1327.0,
+    "2011": 1313.0,
+    "2012": 1313.0
+   },
+   "shares_published": {
+    "2003": "2008-02-29",
+    "2004": "2009-02-20",
+    "2005": "2010-02-18",
+    "2006": "2011-01-31",
+    "2007": "2012-01-31",
+    "2008": "2013-02-01",
+    "2009": "2013-02-01",
+    "2010": "2013-02-01",
+    "2011": "2013-02-01",
+    "2012": "2013-02-01"
+   },
+   "normalization": "GAAP diluted EPS before the cumulative effect of accounting changes, to the cent as printed, each year from the latest 10-K that reports it; FY2007 is left out: GAAP $0.25 after a $1,390.9M impairment of the goodwill of Skype, more than the year's $348.3M of net income (the one-off test); FY09 $1.83 holds the gain on the sale of Skype and related items ($1,407.5M of gains), the settlement with Joltid ($343.2M of charges): all listed one-off items net to $1,026.1M of gains before tax against $1,363.0M of net income without them, so the one-off test keeps the year; FY11 $2.46 holds the gain on the sale of the Skype stake ($1,664.1M of gains), the loss on a divested business ($256.5M of charges), the gain from the acquisition of a business ($73.4M of gains), acquisition related expense ($58.1M of charges): all listed one-off items net to $1,423.4M of gains before tax against $1,806.0M of net income without them, so the one-off test keeps the year",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 20.52,
+   "prev_fy_op_margin_note": "$2,888.0M of $14,072.0M (FY2012 10-K)",
+   "prev_fy_op_margin_like": 20.52,
+   "prev_fy_pretax_margin": 21.92,
+   "prev_fy_pretax_margin_note": "income before income taxes $3,084.0M",
+   "prev_fy_gross_margin": 70.04,
+   "prev_fy_sales_growth": 20.8,
+   "tax_rate": 0.154,
+   "tax_note": "provision $475.0M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplaces",
+     7.398,
+     11.4
+    ],
+    [
+     "Payments",
+     5.574,
+     26.3
+    ],
+    [
+     "GSI",
+     1.083,
+     83.6
+    ],
+    [
+     "Corporate and other",
+     0.039,
+     387.5
+    ]
+   ],
+   "groups_basis": "FY12 net revenues by segment (EB47)",
+   "fcf_label": "FY12",
+   "fcf_b": 2.581,
+   "fcf_note": "cash from operations $3,838.0M less purchases of property and equipment $1,257.0M",
+   "cash_return_text": "FY12 stock repurchases $898.0M; no dividend ('We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.', FY2012 10-K); 'In June 2012, our Board of Directors authorized an additional stock repurchase program that provides for the repurchase of up to an additional $2 billion of our common stock'",
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.' (FY2012 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2012 10-K describes its trade so: 'We are a global technology company that enables commerce through three reportable segments: Marketplaces, Payments, and GSI.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'The economic downturn resulted in reduced buyer demand and reduced selling prices'; the word cyclical is not in that 10-K",
+   "eps_excluded": {
+    "2007": {
+     "gaap": 0.25,
+     "reason": "the one-off test",
+     "impairment_k": 1390938.0,
+     "net_income_k": 348251.0
+    }
+   },
+   "theme_reads": {
+    "CLOUD": "the FY2012 10-K does not use the word cloud"
    }
   }
  ],
@@ -1011,6 +1669,762 @@
    "shares_note": "1,311.3M diluted shares",
    "note": "restructuring $12.7M in operating income, not in the expense signal",
    "next_print": "Q4 FY09 release, for the quarter ending December 31, 2009"
+  },
+  {
+   "quarter": "Q4 FY09",
+   "q": 4,
+   "fy": 2009,
+   "published": "2010-01-21",
+   "source": "EB26",
+   "release": "EB26, released after the close of 2010-01-20",
+   "raw": {
+    "sales_k": 2370932.0,
+    "sales_prior_k": 2035846.0,
+    "sales_prev_q_k": 2237852.0,
+    "gross_profit_k": 1700237.0,
+    "gross_profit_prior_k": 1456255.0,
+    "op_income_k": 179372.0,
+    "op_income_prior_k": 453463.0,
+    "opex_k": 1456995.0,
+    "opex_prior_k": 881229.0,
+    "gmv_m": 16330.0,
+    "gmv_prior_m": 13646.0
+   },
+   "sales_b": 2.3709,
+   "sales_pct": 16.5,
+   "seq_pct": 5.9,
+   "gmv_b": 16.33,
+   "gmv_pct": 19.7,
+   "gross_margin": 71.71,
+   "gross_margin_bp": 18.1,
+   "op_margin": 7.57,
+   "op_margin_bp": -1470.8,
+   "opex_pct": 65.3,
+   "opex_gap_pp": 48.9,
+   "eps_q": 1.02,
+   "eps_q_prior": 0.29,
+   "diluted_shares_m": 1322.686,
+   "cash_b": 6.326,
+   "debt_note": "no line for borrowings on the release's balance sheet",
+   "sales_note": "$2,370.9M against $2,035.8M; Marketplaces $1,463.3M (+15%), Payments $795.6M (+28%), Communications $112.0M (-23%); 'For the three-month period ended December 31, 2009, foreign currency movements against the dollar positively impacted net revenues and operating income by approximately $109.6 million and $42.4 million, respectively'",
+   "gmv_note": "gross merchandise volume $16,330M against $13,646M ($14,237M without vehicles and $2,093M of vehicles); net total payment volume $21,366M against $15,988M (+34%); active users 90.1M against 87.7M",
+   "eps_note": "GAAP diluted EPS $1.02 against $0.29",
+   "shares_note": "1,322.7M diluted shares",
+   "note": "general and administrative expense, and so operating income, holds the $343.2M settlement with Joltid; the quarter's net income also holds the gain on the sale of Skype; Skype, sold on November 19, 2009, is in the year-ago revenues; 'This includes revenue of $112.0 million from Skype for the period that we fully owned it.'; restructuring $1.2M in operating income, not in the expense signal",
+   "next_print": "Q1 FY10 release, for the quarter ending March 31, 2010",
+   "fy_actual": {
+    "fy": 2009,
+    "fy_label": "FY09",
+    "eps_normalized": 1.83,
+    "revenue_usd_b": 8.727362,
+    "diluted_shares_m": 1304.981,
+    "normalization_note": "FY09 $1.83 holds the gain on the sale of Skype and related items ($1,407.5M of gains), the settlement with Joltid ($343.2M of charges): all listed one-off items net to $1,026.1M of gains before tax against $1,363.0M of net income without them, so the one-off test keeps the year (as reported in the Q4 FY09 release)",
+    "op_margin": 16.69,
+    "op_margin_note": "$1,456.8M of $8,727.4M (Q4 FY09 release)",
+    "op_margin_like": 16.69,
+    "pretax_margin": 21.23,
+    "pretax_margin_note": "income before income taxes $2,879.2M without the $1,026.1M of net gains among the listed one-off items",
+    "gross_margin": 71.59,
+    "sales_growth": 2.2,
+    "tax_rate": 0.2645,
+    "tax_note": "provision $490.1M over the same pre-tax income"
+   }
+  },
+  {
+   "quarter": "Q1 FY10",
+   "q": 1,
+   "fy": 2010,
+   "published": "2010-04-22",
+   "source": "EB28",
+   "release": "EB28, released after the close of 2010-04-21",
+   "raw": {
+    "sales_k": 2196057.0,
+    "sales_prior_k": 2020586.0,
+    "sales_prev_q_k": 2370932.0,
+    "gross_profit_k": 1589502.0,
+    "gross_profit_prior_k": 1447200.0,
+    "op_income_k": 488609.0,
+    "op_income_prior_k": 422764.0,
+    "opex_k": 1039072.0,
+    "opex_prior_k": 954357.0,
+    "gmv_m": 15392.0,
+    "gmv_prior_m": 12871.0
+   },
+   "sales_b": 2.1961,
+   "sales_pct": 8.7,
+   "seq_pct": -7.4,
+   "gmv_b": 15.392,
+   "gmv_pct": 19.6,
+   "gross_margin": 72.38,
+   "gross_margin_bp": 75.7,
+   "op_margin": 22.25,
+   "op_margin_bp": 132.7,
+   "opex_pct": 8.9,
+   "opex_gap_pp": 0.2,
+   "eps_q": 0.3,
+   "eps_q_prior": 0.28,
+   "diluted_shares_m": 1326.021,
+   "cash_b": 6.505,
+   "debt_note": "no line for borrowings on the release's balance sheet",
+   "sales_note": "$2,196.1M against $2,020.6M; Marketplaces $1,386.8M (+13%), Payments $809.3M (+26%), Communications none (against $153.2M); 'For the three-month period ended March 31, 2010, foreign currency movements against the dollar positively impacted net revenues and operating income by approximately $88.2 million and $37.4 million, respectively'",
+   "gmv_note": "gross merchandise volume $15,392M against $12,871M ($13,371M without vehicles and $2,021M of vehicles); net total payment volume $21,348M against $15,859M (+35%); active users 89.5M against 88.3M",
+   "eps_note": "GAAP diluted EPS $0.30 against $0.28",
+   "shares_note": "1,326.0M diluted shares",
+   "note": "Skype, sold on November 19, 2009, is in the year-ago revenues; 'up 9% year over year, or up 18% excluding Skype'; restructuring $8.6M in operating income, not in the expense signal",
+   "next_print": "Q2 FY10 release, for the quarter ending June 30, 2010"
+  },
+  {
+   "quarter": "Q2 FY10",
+   "q": 2,
+   "fy": 2010,
+   "published": "2010-07-22",
+   "source": "EB29",
+   "release": "EB29, released after the close of 2010-07-21",
+   "raw": {
+    "sales_k": 2215379.0,
+    "sales_prior_k": 2097992.0,
+    "sales_prev_q_k": 2196057.0,
+    "gross_profit_k": 1600008.0,
+    "gross_profit_prior_k": 1506219.0,
+    "op_income_k": 484565.0,
+    "op_income_prior_k": 411689.0,
+    "opex_k": 1057685.0,
+    "opex_prior_k": 1013082.0,
+    "gmv_m": 14720.0,
+    "gmv_prior_m": 13427.0
+   },
+   "sales_b": 2.2154,
+   "sales_pct": 5.6,
+   "seq_pct": 0.9,
+   "gmv_b": 14.72,
+   "gmv_pct": 9.6,
+   "gross_margin": 72.22,
+   "gross_margin_bp": 42.9,
+   "op_margin": 21.87,
+   "op_margin_bp": 225.0,
+   "opex_pct": 4.4,
+   "opex_gap_pp": -1.2,
+   "eps_q": 0.31,
+   "eps_q_prior": 0.25,
+   "diluted_shares_m": 1329.618,
+   "cash_b": 6.726,
+   "debt_note": "no line for borrowings on the release's balance sheet",
+   "sales_note": "$2,215.4M against $2,098.0M; Marketplaces $1,398.3M (+11%), Payments $817.0M (+22%), Communications none (against $170.0M); 'For the three-month period ended June 30, 2010, foreign currency movements relative to the U.S. dollar, including the impact of any effective hedging activities, negatively impacted net revenues by approximately $7.7 million'",
+   "gmv_note": "gross merchandise volume $14,720M against $13,427M ($12,531M without vehicles and $2,189M of vehicles); net total payment volume $21,394M against $16,705M (+28%); active users 91.8M against 88.4M",
+   "eps_note": "GAAP diluted EPS $0.31 against $0.25",
+   "shares_note": "1,329.6M diluted shares",
+   "note": "Skype, sold on November 19, 2009, is in the year-ago revenues; 'increased 6% to $2.2 billion, or 15% excluding Skype'; restructuring $8.9M in operating income, not in the expense signal",
+   "next_print": "Q3 FY10 release, for the quarter ending September 30, 2010"
+  },
+  {
+   "quarter": "Q3 FY10",
+   "q": 3,
+   "fy": 2010,
+   "published": "2010-10-21",
+   "source": "EB31",
+   "release": "EB31, released after the close of 2010-10-20",
+   "raw": {
+    "sales_k": 2249488.0,
+    "sales_prior_k": 2237852.0,
+    "sales_prev_q_k": 2215379.0,
+    "gross_profit_k": 1609220.0,
+    "gross_profit_prior_k": 1593944.0,
+    "op_income_k": 490176.0,
+    "op_income_prior_k": 442941.0,
+    "opex_k": 1070082.0,
+    "opex_prior_k": 1065527.0,
+    "gmv_m": 14748.0,
+    "gmv_prior_m": 14579.0
+   },
+   "sales_b": 2.2495,
+   "sales_pct": 0.5,
+   "seq_pct": 1.5,
+   "gmv_b": 14.748,
+   "gmv_pct": 1.2,
+   "gross_margin": 71.54,
+   "gross_margin_bp": 31.1,
+   "op_margin": 21.79,
+   "op_margin_bp": 199.7,
+   "opex_pct": 0.4,
+   "opex_gap_pp": -0.1,
+   "eps_q": 0.33,
+   "eps_q_prior": 0.27,
+   "diluted_shares_m": 1328.415,
+   "cash_b": 7.464,
+   "debt_note": "no line for borrowings on the release's balance sheet",
+   "sales_note": "$2,249.5M against $2,237.9M; Marketplaces $1,411.3M (+3%), Payments $838.2M (+22%), Communications none (against $185.2M); 'For the three-month period ended September 30, 2010, foreign currency movements relative to the US dollar, including the impact of any effective hedging activities, negatively impacted net revenues by approximately $42.9 million'",
+   "gmv_note": "gross merchandise volume $14,748M against $14,579M ($12,591M without vehicles and $2,157M of vehicles); net total payment volume $22,365M against $17,682M (+26%); active users 93.2M against 89.2M",
+   "eps_note": "GAAP diluted EPS $0.33 against $0.27",
+   "shares_note": "1,328.4M diluted shares",
+   "note": "Skype, sold on November 19, 2009, is in the year-ago revenues; 'increased 1% to $2.2 billion, or up 10% excluding Skype'; restructuring $3.0M in operating income, not in the expense signal",
+   "next_print": "Q4 FY10 release, for the quarter ending December 31, 2010"
+  },
+  {
+   "quarter": "Q4 FY10",
+   "q": 4,
+   "fy": 2010,
+   "published": "2011-01-20",
+   "source": "EB32",
+   "release": "EB32, released after the close of 2011-01-19",
+   "raw": {
+    "sales_k": 2495350.0,
+    "sales_prior_k": 2370932.0,
+    "sales_prev_q_k": 2249488.0,
+    "gross_profit_k": 1792877.0,
+    "gross_profit_prior_k": 1700237.0,
+    "op_income_k": 590221.0,
+    "op_income_prior_k": 179372.0,
+    "opex_k": 1160033.0,
+    "opex_prior_k": 1456995.0,
+    "gmv_m": 16959.0,
+    "gmv_prior_m": 16330.0
+   },
+   "sales_b": 2.4954,
+   "sales_pct": 5.2,
+   "seq_pct": 10.9,
+   "gmv_b": 16.959,
+   "gmv_pct": 3.9,
+   "gross_margin": 71.85,
+   "gross_margin_bp": 13.7,
+   "op_margin": 23.65,
+   "op_margin_bp": 1608.7,
+   "opex_pct": -20.4,
+   "opex_gap_pp": -25.6,
+   "eps_q": 0.42,
+   "eps_q_prior": 1.02,
+   "diluted_shares_m": 1325.659,
+   "cash_b": 9.115,
+   "debt_note": "short-term debt $300.0M and long-term debt $1,494.2M",
+   "sales_note": "$2,495.3M against $2,370.9M; Marketplaces $1,524.2M (+4%), Payments $971.2M (+22%), Communications none (against $112.0M); 'For the three-month period ended December 31, 2010, foreign currency movements relative to the US dollar, including the impact of any effective hedging activities, negatively impacted net revenues by approximately $47.3 million'",
+   "gmv_note": "gross merchandise volume $16,959M against $16,330M ($15,039M without vehicles and $1,920M of vehicles); net total payment volume $26,866M against $21,361M (+26%); active users 94.5M against 90.1M",
+   "eps_note": "GAAP diluted EPS $0.42 against $1.02",
+   "shares_note": "1,325.7M diluted shares",
+   "note": "the year-ago quarter holds the $343.2M settlement with Joltid in general and administrative expense, and the gain on the sale of Skype in net income; Skype, sold on November 19, 2009, is in the year-ago revenues; 'increased 5% to $2.5 billion, or 10% excluding Skype'; restructuring $1.0M in operating income, not in the expense signal",
+   "next_print": "Q1 FY11 release, for the quarter ending March 31, 2011",
+   "fy_actual": {
+    "fy": 2010,
+    "fy_label": "FY10",
+    "eps_normalized": 1.36,
+    "revenue_usd_b": 9.156274,
+    "diluted_shares_m": 1327.417,
+    "normalization_note": "FY10 $1.36 (as reported in the Q4 FY10 release)",
+    "op_margin": 22.43,
+    "op_margin_note": "$2,053.6M of $9,156.3M (Q4 FY10 release)",
+    "op_margin_like": 22.43,
+    "pretax_margin": 22.92,
+    "pretax_margin_note": "income before income taxes $2,098.4M",
+    "gross_margin": 71.99,
+    "sales_growth": 4.9,
+    "tax_rate": 0.1418,
+    "tax_note": "provision $297.5M over the same pre-tax income"
+   }
+  },
+  {
+   "quarter": "Q1 FY11",
+   "q": 1,
+   "fy": 2011,
+   "published": "2011-04-28",
+   "source": "EB36",
+   "release": "EB36, released after the close of 2011-04-27",
+   "raw": {
+    "sales_k": 2545609.0,
+    "sales_prior_k": 2196057.0,
+    "sales_prev_q_k": 2495350.0,
+    "gross_profit_k": 1816631.0,
+    "gross_profit_prior_k": 1589502.0,
+    "op_income_k": 564654.0,
+    "op_income_prior_k": 488609.0,
+    "opex_k": 1208030.0,
+    "opex_prior_k": 1039072.0,
+    "gmv_m": 16546.0,
+    "gmv_prior_m": 15392.0
+   },
+   "sales_b": 2.5456,
+   "sales_pct": 15.9,
+   "seq_pct": 2.0,
+   "gmv_b": 16.546,
+   "gmv_pct": 7.5,
+   "gross_margin": 71.36,
+   "gross_margin_bp": -101.6,
+   "op_margin": 22.18,
+   "op_margin_bp": -6.8,
+   "opex_pct": 16.3,
+   "opex_gap_pp": 0.3,
+   "eps_q": 0.36,
+   "eps_q_prior": 0.3,
+   "diluted_shares_m": 1320.151,
+   "cash_b": 9.48,
+   "debt_note": "short-term debt $300.0M and long-term debt $1,494.5M",
+   "sales_note": "$2,545.6M against $2,196.1M; Marketplaces $1,553.3M (+12%), Payments $992.3M (+23%); 'For the three-month period ended March 31, 2011, foreign currency movements relative to the U.S. dollar, including the impact of revenue hedging activities, positively impacted net revenues by approximately $12.5 million'",
+   "gmv_note": "gross merchandise volume $16,546M against $15,392M ($14,496M without vehicles and $2,050M of vehicles); net total payment volume $27,362M against $21,342M (+28%); active users 95.9M against 91.3M",
+   "eps_note": "GAAP diluted EPS $0.36 against $0.30",
+   "shares_note": "1,320.2M diluted shares",
+   "note": "",
+   "next_print": "Q2 FY11 release, for the quarter ending June 30, 2011"
+  },
+  {
+   "quarter": "Q2 FY11",
+   "q": 2,
+   "fy": 2011,
+   "published": "2011-07-21",
+   "source": "EB38",
+   "release": "EB38, released after the close of 2011-07-20",
+   "raw": {
+    "sales_k": 2760274.0,
+    "sales_prior_k": 2215379.0,
+    "sales_prev_q_k": 2545609.0,
+    "gross_profit_k": 1986812.0,
+    "gross_profit_prior_k": 1600008.0,
+    "op_income_k": 518899.0,
+    "op_income_prior_k": 484565.0,
+    "opex_k": 1414737.0,
+    "opex_prior_k": 1057685.0,
+    "gmv_m": 16918.0,
+    "gmv_prior_m": 14720.0
+   },
+   "sales_b": 2.7603,
+   "sales_pct": 24.6,
+   "seq_pct": 8.4,
+   "gmv_b": 16.918,
+   "gmv_pct": 14.9,
+   "gross_margin": 71.98,
+   "gross_margin_bp": -24.4,
+   "op_margin": 18.8,
+   "op_margin_bp": -307.4,
+   "opex_pct": 33.8,
+   "opex_gap_pp": 9.2,
+   "eps_q": 0.22,
+   "eps_q_prior": 0.31,
+   "diluted_shares_m": 1314.718,
+   "cash_b": 7.475,
+   "debt_note": "short-term debt $1,015.5M and long-term debt $1,530.2M",
+   "sales_note": "$2,760.3M against $2,215.4M; Marketplaces $1,663.4M (+19%), Payments $1,073.0M (+31%), GSI $23.8M (none a year before); 'For the three-month period ended June 30, 2011, foreign currency movements relative to the U.S. dollar, including the impact of any effective hedging activities, positively impacted net revenues by approximately $116.7 million'",
+   "gmv_note": "gross merchandise volume $16,918M against $14,720M ($14,680M without vehicles and $2,238M of vehicles); net total payment volume $28,742M against $21,382M (+34%); active users 97.2M against 91.8M",
+   "eps_note": "GAAP diluted EPS $0.22 against $0.31",
+   "shares_note": "1,314.7M diluted shares",
+   "note": "net income holds the $256.5M loss on a divested business; GSI Commerce is in the figures from June 17, 2011",
+   "next_print": "Q3 FY11 release, for the quarter ending September 30, 2011"
+  },
+  {
+   "quarter": "Q3 FY11",
+   "q": 3,
+   "fy": 2011,
+   "published": "2011-10-20",
+   "source": "EB39",
+   "release": "EB39, released after the close of 2011-10-19",
+   "raw": {
+    "sales_k": 2965761.0,
+    "sales_prior_k": 2249488.0,
+    "sales_prev_q_k": 2760274.0,
+    "gross_profit_k": 2046064.0,
+    "gross_profit_prior_k": 1609220.0,
+    "op_income_k": 536821.0,
+    "op_income_prior_k": 490176.0,
+    "opex_k": 1424871.0,
+    "opex_prior_k": 1070082.0,
+    "gmv_m": 16815.0,
+    "gmv_prior_m": 14748.0
+   },
+   "sales_b": 2.9658,
+   "sales_pct": 31.8,
+   "seq_pct": 7.4,
+   "gmv_b": 16.815,
+   "gmv_pct": 14.0,
+   "gross_margin": 68.99,
+   "gross_margin_bp": -254.8,
+   "op_margin": 18.1,
+   "op_margin_bp": -369.0,
+   "opex_pct": 33.2,
+   "opex_gap_pp": 1.3,
+   "eps_q": 0.37,
+   "eps_q_prior": 0.33,
+   "diluted_shares_m": 1309.334,
+   "cash_b": 7.031,
+   "debt_note": "short-term debt $1,015.8M and long-term debt $1,528.2M",
+   "sales_note": "$2,965.8M against $2,249.5M; Marketplaces $1,652.9M (+17%), Payments $1,107.2M (+32%), GSI $202.6M (none a year before), Corporate and other $3.0M (none a year before); 'For the three-month period ended September 30, 2011, foreign currency movements relative to the U.S. dollar, including the impact of any effective hedging activities, positively impacted net revenues by approximately $84.7 million'",
+   "gmv_note": "gross merchandise volume $16,815M against $14,748M ($14,666M without vehicles and $2,149M of vehicles); net total payment volume $29,282M against $22,365M (+31%); active users 98.7M against 93.2M",
+   "eps_note": "GAAP diluted EPS $0.37 against $0.33",
+   "shares_note": "1,309.3M diluted shares",
+   "note": "GSI Commerce is in the figures from June 17, 2011",
+   "next_print": "Q4 FY11 release, for the quarter ending December 31, 2011"
+  },
+  {
+   "quarter": "Q4 FY11",
+   "q": 4,
+   "fy": 2011,
+   "published": "2012-01-19",
+   "source": "EB40",
+   "release": "EB40, released after the close of 2012-01-18",
+   "raw": {
+    "sales_k": 3380010.0,
+    "sales_prior_k": 2495350.0,
+    "sales_prev_q_k": 2965761.0,
+    "gross_profit_k": 2345578.0,
+    "gross_profit_prior_k": 1792877.0,
+    "op_income_k": 753115.0,
+    "op_income_prior_k": 590221.0,
+    "opex_k": 1507074.0,
+    "opex_prior_k": 1160033.0,
+    "gmv_m": 18354.0,
+    "gmv_prior_m": 16959.0
+   },
+   "sales_b": 3.38,
+   "sales_pct": 35.5,
+   "seq_pct": 14.0,
+   "gmv_b": 18.354,
+   "gmv_pct": 8.2,
+   "gross_margin": 69.4,
+   "gross_margin_bp": -245.3,
+   "op_margin": 22.28,
+   "op_margin_bp": -137.1,
+   "opex_pct": 29.9,
+   "opex_gap_pp": -5.5,
+   "eps_q": 1.51,
+   "eps_q_prior": 0.42,
+   "diluted_shares_m": 1308.467,
+   "cash_b": 8.382,
+   "debt_note": "short-term debt $564.6M and long-term debt $1,525.0M",
+   "sales_note": "$3,380.0M against $2,495.3M; Marketplaces $1,772.2M (+16%), Payments $1,239.6M (+28%), GSI $363.6M (none a year before), Corporate and other $4.7M (none a year before); 'For the three-month period ended December 31, 2011, foreign currency movements relative to the U.S. dollar, including the impact of any effective hedging activities, negatively impacted net revenues by approximately $11.7 million'",
+   "gmv_note": "gross merchandise volume $18,354M against $16,959M ($16,490M without vehicles and $1,864M of vehicles); net total payment volume $33,372M against $26,866M (+24%); active users 100.4M against 94.5M",
+   "eps_note": "GAAP diluted EPS $1.51 against $0.42",
+   "shares_note": "1,308.5M diluted shares",
+   "note": "net income holds the $1,664.1M gain on the sale of the remaining Skype stake",
+   "next_print": "Q1 FY12 release, for the quarter ending March 31, 2012",
+   "fy_actual": {
+    "fy": 2011,
+    "fy_label": "FY11",
+    "eps_normalized": 2.46,
+    "revenue_usd_b": 11.651654,
+    "diluted_shares_m": 1312.95,
+    "normalization_note": "FY11 $2.46 holds the gain on the sale of the Skype stake ($1,664.1M of gains), the loss on a divested business ($256.5M of charges), the gain from the acquisition of a business ($73.4M of gains), acquisition related expense ($58.1M of charges): all listed one-off items net to $1,423.4M of gains before tax against $1,806.0M of net income without them, so the one-off test keeps the year (as reported in the Q4 FY11 release)",
+    "op_margin": 20.37,
+    "op_margin_note": "$2,373.5M of $11,651.7M (Q4 FY11 release)",
+    "op_margin_like": 20.37,
+    "pretax_margin": 21.34,
+    "pretax_margin_note": "income before income taxes $3,910.0M without the $1,423.4M of net gains among the listed one-off items",
+    "gross_margin": 70.3,
+    "sales_growth": 27.3,
+    "tax_rate": 0.2737,
+    "tax_note": "provision $680.7M over the same pre-tax income"
+   }
+  },
+  {
+   "quarter": "Q1 FY12",
+   "q": 1,
+   "fy": 2012,
+   "published": "2012-04-19",
+   "source": "EB42",
+   "release": "EB42, released after the close of 2012-04-18",
+   "raw": {
+    "sales_k": 3277000.0,
+    "sales_prior_k": 2546000.0,
+    "sales_prev_q_k": 3380000.0,
+    "gross_profit_k": 2294000.0,
+    "gross_profit_prior_k": 1817000.0,
+    "op_income_k": 653000.0,
+    "op_income_prior_k": 565000.0,
+    "opex_k": 1557000.0,
+    "opex_prior_k": 1208000.0,
+    "gmv_m": 18077.0,
+    "gmv_prior_m": 16546.0
+   },
+   "sales_b": 3.277,
+   "sales_pct": 28.7,
+   "seq_pct": -3.0,
+   "gmv_b": 18.077,
+   "gmv_pct": 9.3,
+   "gross_margin": 70.0,
+   "gross_margin_bp": -136.4,
+   "op_margin": 19.93,
+   "op_margin_bp": -226.5,
+   "opex_pct": 28.9,
+   "opex_gap_pp": 0.2,
+   "eps_q": 0.44,
+   "eps_q_prior": 0.36,
+   "diluted_shares_m": 1308.0,
+   "cash_b": 8.732,
+   "debt_note": "short-term debt $564.0M and long-term debt $1,521.0M",
+   "sales_note": "$3,277.0M against $2,546.0M; Marketplaces $1,728.0M (+11%), Payments $1,309.0M (+32%), GSI $237.0M (none a year before), Corporate and other $6.0M (none a year before)",
+   "gmv_note": "gross merchandise volume $18,077M against $16,546M ($16,206M without vehicles and $1,871M of vehicles); net total payment volume $33,857M against $27,362M (+24%); active users 102.4M against 95.9M",
+   "eps_note": "GAAP diluted EPS $0.44 against $0.36",
+   "shares_note": "1,308.0M diluted shares",
+   "note": "",
+   "next_print": "Q2 FY12 release, for the quarter ending June 30, 2012"
+  },
+  {
+   "quarter": "Q2 FY12",
+   "q": 2,
+   "fy": 2012,
+   "published": "2012-07-19",
+   "source": "EB43",
+   "release": "EB43, released after the close of 2012-07-18",
+   "raw": {
+    "sales_k": 3398000.0,
+    "sales_prior_k": 2760000.0,
+    "sales_prev_q_k": 3277000.0,
+    "gross_profit_k": 2411000.0,
+    "gross_profit_prior_k": 1987000.0,
+    "op_income_k": 695000.0,
+    "op_income_prior_k": 519000.0,
+    "opex_k": 1632000.0,
+    "opex_prior_k": 1415000.0,
+    "gmv_m": 18192.0,
+    "gmv_prior_m": 16918.0
+   },
+   "sales_b": 3.398,
+   "sales_pct": 23.1,
+   "seq_pct": 3.7,
+   "gmv_b": 18.192,
+   "gmv_pct": 7.5,
+   "gross_margin": 70.95,
+   "gross_margin_bp": -103.9,
+   "op_margin": 20.45,
+   "op_margin_bp": 164.9,
+   "opex_pct": 15.3,
+   "opex_gap_pp": -7.8,
+   "eps_q": 0.53,
+   "eps_q_prior": 0.22,
+   "diluted_shares_m": 1309.0,
+   "cash_b": 8.384,
+   "debt_note": "short-term debt $564.0M and long-term debt $1,518.0M",
+   "sales_note": "$3,398.0M against $2,760.0M; Marketplaces $1,814.0M (+9%), Payments $1,357.0M (+26%), GSI $221.0M (+821%), Corporate and other $10.0M (none a year before)",
+   "gmv_note": "gross merchandise volume $18,192M against $16,918M ($16,171M without vehicles and $2,021M of vehicles); net total payment volume $34,451M against $28,742M (+20%); active users 104.8M against 97.2M",
+   "eps_note": "GAAP diluted EPS $0.53 against $0.22",
+   "shares_note": "1,309.0M diluted shares",
+   "note": "net income holds the $118.0M gain on a divested business",
+   "next_print": "Q3 FY12 release, for the quarter ending September 30, 2012"
+  },
+  {
+   "quarter": "Q3 FY12",
+   "q": 3,
+   "fy": 2012,
+   "published": "2012-10-18",
+   "source": "EB45",
+   "release": "EB45, released after the close of 2012-10-17",
+   "raw": {
+    "sales_k": 3404000.0,
+    "sales_prior_k": 2966000.0,
+    "sales_prev_q_k": 3398000.0,
+    "gross_profit_k": 2382000.0,
+    "gross_profit_prior_k": 2046000.0,
+    "op_income_k": 667000.0,
+    "op_income_prior_k": 537000.0,
+    "opex_k": 1632000.0,
+    "opex_prior_k": 1424000.0,
+    "gmv_m": 18275.0,
+    "gmv_prior_m": 16815.0
+   },
+   "sales_b": 3.404,
+   "sales_pct": 14.8,
+   "seq_pct": 0.2,
+   "gmv_b": 18.275,
+   "gmv_pct": 8.7,
+   "gross_margin": 69.98,
+   "gross_margin_bp": 99.5,
+   "op_margin": 19.59,
+   "op_margin_bp": 148.9,
+   "opex_pct": 14.6,
+   "opex_gap_pp": -0.2,
+   "eps_q": 0.45,
+   "eps_q_prior": 0.37,
+   "diluted_shares_m": 1314.0,
+   "cash_b": 11.635,
+   "debt_note": "short-term debt $12.0M and long-term debt $4,506.0M",
+   "sales_note": "$3,404.0M against $2,966.0M; Marketplaces $1,806.0M (+9%), Payments $1,366.0M (+24%), GSI $227.0M (+12%), Corporate and other $11.0M (+267%)",
+   "gmv_note": "gross merchandise volume $18,275M against $16,815M ($16,281M without vehicles and $1,994M of vehicles); net total payment volume $35,159M against $29,282M (+20%); active users 108.3M against 98.7M",
+   "eps_note": "GAAP diluted EPS $0.45 against $0.37",
+   "shares_note": "1,314.0M diluted shares",
+   "note": "",
+   "next_print": "Q4 FY12 release, for the quarter ending December 31, 2012"
+  },
+  {
+   "quarter": "Q4 FY12",
+   "q": 4,
+   "fy": 2012,
+   "published": "2013-01-17",
+   "source": "EB46",
+   "release": "EB46, released after the close of 2013-01-16",
+   "raw": {
+    "sales_k": 3992000.0,
+    "sales_prior_k": 3380000.0,
+    "sales_prev_q_k": 3404000.0,
+    "gross_profit_k": 2769000.0,
+    "gross_profit_prior_k": 2346000.0,
+    "op_income_k": 874000.0,
+    "op_income_prior_k": 754000.0,
+    "opex_k": 1812000.0,
+    "opex_prior_k": 1507000.0,
+    "gmv_m": 20832.0,
+    "gmv_prior_m": 18354.0
+   },
+   "sales_b": 3.992,
+   "sales_pct": 18.1,
+   "seq_pct": 17.3,
+   "gmv_b": 20.832,
+   "gmv_pct": 13.5,
+   "gross_margin": 69.36,
+   "gross_margin_bp": -4.5,
+   "op_margin": 21.89,
+   "op_margin_bp": -41.4,
+   "opex_pct": 20.2,
+   "opex_gap_pp": 2.1,
+   "eps_q": 0.57,
+   "eps_q_prior": 1.51,
+   "diluted_shares_m": 1318.0,
+   "cash_b": 12.452,
+   "debt_note": "short-term debt $413.0M and long-term debt $4,106.0M",
+   "sales_note": "$3,992.0M against $3,380.0M; Marketplaces $2,050.0M (+16%), Payments $1,541.0M (+24%), GSI $398.0M (+10%), Corporate and other $12.0M (+140%)",
+   "gmv_note": "gross merchandise volume $20,832M against $18,354M ($19,105M without vehicles and $1,727M of vehicles); net total payment volume $41,471M against $33,372M (+24%); active users 112.3M against 100.4M",
+   "eps_note": "GAAP diluted EPS $0.57 against $1.51",
+   "shares_note": "1,318.0M diluted shares",
+   "note": "the year-ago net income holds the gain on the sale of the remaining Skype stake",
+   "next_print": "Q1 FY13 release, for the quarter ending March 31, 2013",
+   "fy_actual": {
+    "fy": 2012,
+    "fy_label": "FY12",
+    "eps_normalized": 1.99,
+    "revenue_usd_b": 14.072,
+    "diluted_shares_m": 1313.0,
+    "normalization_note": "FY12 $1.99 (as reported in the Q4 FY12 release)",
+    "op_margin": 20.52,
+    "op_margin_note": "$2,888.0M of $14,072.0M (Q4 FY12 release)",
+    "op_margin_like": 20.52,
+    "pretax_margin": 21.92,
+    "pretax_margin_note": "income before income taxes $3,084.0M",
+    "gross_margin": 70.04,
+    "sales_growth": 20.8,
+    "tax_rate": 0.154,
+    "tax_note": "provision $475.0M over the same pre-tax income"
+   }
+  },
+  {
+   "quarter": "Q1 FY13",
+   "q": 1,
+   "fy": 2013,
+   "published": "2013-04-18",
+   "source": "EB48",
+   "release": "EB48, released after the close of 2013-04-17",
+   "raw": {
+    "sales_k": 3748000.0,
+    "sales_prior_k": 3277000.0,
+    "sales_prev_q_k": 3992000.0,
+    "gross_profit_k": 2596000.0,
+    "gross_profit_prior_k": 2294000.0,
+    "op_income_k": 800000.0,
+    "op_income_prior_k": 653000.0,
+    "opex_k": 1714000.0,
+    "opex_prior_k": 1557000.0,
+    "gmv_m": 20012.0,
+    "gmv_prior_m": 18077.0
+   },
+   "sales_b": 3.748,
+   "sales_pct": 14.4,
+   "seq_pct": -6.1,
+   "gmv_b": 20.012,
+   "gmv_pct": 10.7,
+   "gross_margin": 69.26,
+   "gross_margin_bp": -73.9,
+   "op_margin": 21.34,
+   "op_margin_bp": 141.8,
+   "opex_pct": 10.1,
+   "opex_gap_pp": -4.3,
+   "eps_q": 0.51,
+   "eps_q_prior": 0.44,
+   "diluted_shares_m": 1319.0,
+   "cash_b": 12.574,
+   "debt_note": "short-term debt $411.0M and long-term debt $4,105.0M",
+   "sales_note": "$3,748.0M against $3,277.0M; Marketplaces $1,957.0M (+13%), Payments $1,548.0M (+18%), GSI $236.0M (-0%), Corporate and other $12.0M (+100%)",
+   "gmv_note": "gross merchandise volume $20,012M against $18,077M ($18,326M without vehicles and $1,686M of vehicles); net total payment volume $41,040M against $33,857M (+21%); active users 116.2M against 102.4M",
+   "eps_note": "GAAP diluted EPS $0.51 against $0.44",
+   "shares_note": "1,319.0M diluted shares",
+   "note": "",
+   "next_print": "Q2 FY13 release, for the quarter ending June 30, 2013"
+  },
+  {
+   "quarter": "Q2 FY13",
+   "q": 2,
+   "fy": 2013,
+   "published": "2013-07-18",
+   "source": "EB49",
+   "release": "EB49, released after the close of 2013-07-17",
+   "raw": {
+    "sales_k": 3877000.0,
+    "sales_prior_k": 3398000.0,
+    "sales_prev_q_k": 3748000.0,
+    "gross_profit_k": 2666000.0,
+    "gross_profit_prior_k": 2411000.0,
+    "op_income_k": 750000.0,
+    "op_income_prior_k": 695000.0,
+    "opex_k": 1834000.0,
+    "opex_prior_k": 1632000.0,
+    "gmv_m": 20097.0,
+    "gmv_prior_m": 18192.0
+   },
+   "sales_b": 3.877,
+   "sales_pct": 14.1,
+   "seq_pct": 3.4,
+   "gmv_b": 20.097,
+   "gmv_pct": 10.5,
+   "gross_margin": 68.76,
+   "gross_margin_bp": -218.9,
+   "op_margin": 19.34,
+   "op_margin_bp": -110.8,
+   "opex_pct": 12.4,
+   "opex_gap_pp": -1.7,
+   "eps_q": 0.49,
+   "eps_q_prior": 0.53,
+   "diluted_shares_m": 1313.0,
+   "cash_b": 12.942,
+   "debt_note": "short-term debt $410.0M and long-term debt $4,123.0M",
+   "sales_note": "$3,877.0M against $3,398.0M; Marketplaces $2,001.0M (+10%), Payments $1,624.0M (+20%), Enterprise $246.0M (+11%), Corporate and other $14.0M (+40%)",
+   "gmv_note": "gross merchandise volume $20,097M against $18,192M ($18,292M without vehicles and $1,805M of vehicles); net total payment volume $42,813M against $34,451M (+24%); active users 119.7M against 104.8M",
+   "eps_note": "GAAP diluted EPS $0.49 against $0.53",
+   "shares_note": "1,313.0M diluted shares",
+   "note": "",
+   "next_print": "Q3 FY13 release, for the quarter ending September 30, 2013"
+  },
+  {
+   "quarter": "Q3 FY13",
+   "q": 3,
+   "fy": 2013,
+   "published": "2013-10-17",
+   "source": "EB50",
+   "release": "EB50, released after the close of 2013-10-16",
+   "raw": {
+    "sales_k": 3892000.0,
+    "sales_prior_k": 3404000.0,
+    "sales_prev_q_k": 3877000.0,
+    "gross_profit_k": 2668000.0,
+    "gross_profit_prior_k": 2382000.0,
+    "op_income_k": 799000.0,
+    "op_income_prior_k": 667000.0,
+    "opex_k": 1788000.0,
+    "opex_prior_k": 1632000.0,
+    "gmv_m": 20125.0,
+    "gmv_prior_m": 18275.0
+   },
+   "sales_b": 3.892,
+   "sales_pct": 14.3,
+   "seq_pct": 0.4,
+   "gmv_b": 20.125,
+   "gmv_pct": 10.1,
+   "gross_margin": 68.55,
+   "gross_margin_bp": -142.6,
+   "op_margin": 20.53,
+   "op_margin_bp": 93.5,
+   "opex_pct": 9.6,
+   "opex_gap_pp": -4.8,
+   "eps_q": 0.53,
+   "eps_q_prior": 0.45,
+   "diluted_shares_m": 1310.0,
+   "cash_b": 14.409,
+   "debt_note": "short-term debt $408.0M and long-term debt $4,123.0M",
+   "sales_note": "$3,892.0M against $3,404.0M; Marketplaces $2,027.0M (+12%), Payments $1,620.0M (+19%), Enterprise $238.0M (+5%), Corporate and other $14.0M (+27%)",
+   "gmv_note": "gross merchandise volume $20,125M against $18,275M ($18,360M without vehicles and $1,765M of vehicles); net total payment volume $43,837M against $35,159M (+25%); active users 123.6M against 108.3M",
+   "eps_note": "GAAP diluted EPS $0.53 against $0.45",
+   "shares_note": "1,310.0M diluted shares",
+   "note": "",
+   "next_print": "Q4 FY13 release, for the quarter ending December 31, 2013"
   }
  ],
  "guides": [
@@ -1373,6 +2787,678 @@
     0.4
    ],
    "quarter_note": "These amounts assume a mid-quarter close date for the pending sale of Skype and do not reflect the gain on the pending sale of Skype of approximately $1.0 billion."
+  },
+  {
+   "fy": 2010,
+   "published": "2010-01-21",
+   "source": "EB26",
+   "doc": "Q4 FY09 release, 2010-01-20",
+   "quarter": "Q1 FY10",
+   "level_m": [
+    2100.0,
+    2200.0
+   ],
+   "prior_label": "Q1 FY09",
+   "prior_sales_m": 2020.586,
+   "yoy_pct": [
+    3.9,
+    8.9
+   ],
+   "quote": "eBay estimates net revenues in the range of $2.1 billion to $2.2 billion, representing growth of 12% to 18% excluding the 2009 impact of Skype",
+   "eps_q_gaap": [
+    0.29,
+    0.31
+   ],
+   "eps_q_non_gaap": [
+    0.39,
+    0.41
+   ],
+   "rev_guide_m": [
+    8800.0,
+    9100.0
+   ],
+   "rev_quote": "eBay estimates net revenues in the range of $8.8 billion to $9.1 billion, representing growth of 9% to 12% excluding the 2009 impact of Skype",
+   "eps_guide": [
+    1.29,
+    1.34
+   ],
+   "eps_row": "Diluted EPS | $1.29 - $1.34 | $1.63 - $ 1.68",
+   "eps_non_gaap": [
+    1.63,
+    1.68
+   ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-04-22",
+   "source": "EB28",
+   "doc": "Q1 FY10 release, 2010-04-21",
+   "quarter": "Q2 FY10",
+   "level_m": [
+    2150.0,
+    2200.0
+   ],
+   "prior_label": "Q2 FY09",
+   "prior_sales_m": 2097.992,
+   "yoy_pct": [
+    2.5,
+    4.9
+   ],
+   "quote": "eBay estimates net revenues in the range of $2.15 billion to $2.20 billion, representing growth of 11% to 14% excluding the 2009 impact of Skype",
+   "eps_q_gaap": [
+    0.27,
+    0.29
+   ],
+   "eps_q_non_gaap": [
+    0.37,
+    0.39
+   ],
+   "rev_guide_m": [
+    8800.0,
+    9100.0
+   ],
+   "rev_quote": "eBay estimates net revenues in the range of $8.8 billion to $9.1 billion, representing growth of 9% to 12% excluding the 2009 impact of Skype",
+   "eps_guide": [
+    1.29,
+    1.34
+   ],
+   "eps_row": "Diluted EPS | $1.29 - $1.34 | $1.63 - $1.68",
+   "eps_non_gaap": [
+    1.63,
+    1.68
+   ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-07-22",
+   "source": "EB29",
+   "doc": "Q2 FY10 release, 2010-07-21",
+   "quarter": "Q3 FY10",
+   "level_m": [
+    2130.0,
+    2180.0
+   ],
+   "prior_label": "Q3 FY09",
+   "prior_sales_m": 2237.852,
+   "yoy_pct": [
+    -4.8,
+    -2.6
+   ],
+   "quote": "eBay estimates net revenues in the range of $2.13 billion to $2.18 billion representing growth of 4% to 6% compared to third quarter 2009, excluding Skype",
+   "eps_q_gaap": [
+    0.26,
+    0.28
+   ],
+   "eps_q_non_gaap": [
+    0.35,
+    0.37
+   ],
+   "rev_guide_m": [
+    8800.0,
+    9000.0
+   ],
+   "rev_quote": "The company now estimates full year 2010 net revenues in the range of $8.8 billion to $9.0 billion, representing growth of 9% to 11% compared to 2009, excluding Skype",
+   "eps_guide": [
+    1.23,
+    1.28
+   ],
+   "eps_row": "Diluted EPS | $1.23 - $1.28 | $1.60 - $1.65",
+   "eps_non_gaap": [
+    1.6,
+    1.65
+   ]
+  },
+  {
+   "fy": 2010,
+   "published": "2010-10-21",
+   "source": "EB31",
+   "doc": "Q3 FY10 release, 2010-10-20",
+   "quarter": "Q4 FY10",
+   "level_m": [
+    2389.0,
+    2489.0
+   ],
+   "prior_label": "Q4 FY09",
+   "prior_sales_m": 2370.932,
+   "yoy_pct": [
+    0.8,
+    5.0
+   ],
+   "quote": "eBay expects net revenues in the range of $2.39 to $2.49 billion",
+   "eps_q_gaap": [
+    0.37,
+    0.4
+   ],
+   "eps_q_non_gaap": [
+    0.45,
+    0.48
+   ],
+   "rev_guide_m": [
+    9050.0,
+    9150.0
+   ],
+   "rev_quote": "eBay now expects net revenues in the range of $9.05 to $9.15 billion",
+   "eps_guide": [
+    1.3,
+    1.33
+   ],
+   "eps_row": "Diluted EPS | $1.30 - $1.33 | $1.67 - $1.70",
+   "eps_non_gaap": [
+    1.67,
+    1.7
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2011-01-20",
+   "source": "EB32",
+   "doc": "Q4 FY10 release, 2011-01-19",
+   "quarter": "Q1 FY11",
+   "level_m": [
+    2400.0,
+    2500.0
+   ],
+   "prior_label": "Q1 FY10",
+   "prior_sales_m": 2196.057,
+   "yoy_pct": [
+    9.3,
+    13.8
+   ],
+   "quote": "eBay expects net revenues in the range of $2.4 to $2.5 billion",
+   "eps_q_gaap": [
+    0.34,
+    0.36
+   ],
+   "eps_q_non_gaap": [
+    0.44,
+    0.46
+   ],
+   "rev_guide_m": [
+    10300.0,
+    10600.0
+   ],
+   "rev_quote": "eBay expects net revenues in the range of $10.3 to $10.6 billion",
+   "eps_guide": [
+    1.56,
+    1.61
+   ],
+   "eps_row": "Diluted EPS | $1.56 - $1.61 | $1.90 - $1.95",
+   "eps_non_gaap": [
+    1.9,
+    1.95
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2011-04-28",
+   "source": "EB36",
+   "doc": "Q1 FY11 release, 2011-04-27",
+   "quarter": "Q2 FY11",
+   "level_m": [
+    2550.0,
+    2650.0
+   ],
+   "prior_label": "Q2 FY10",
+   "prior_sales_m": 2215.379,
+   "yoy_pct": [
+    15.1,
+    19.6
+   ],
+   "quote": "eBay expects net revenues in the range of $2.550 to $2.650 billion",
+   "eps_q_gaap": [
+    0.36,
+    0.37
+   ],
+   "eps_q_non_gaap": [
+    0.45,
+    0.46
+   ],
+   "rev_guide_m": [
+    10600.0,
+    10900.0
+   ],
+   "rev_quote": "eBay now expects net revenues in the range of $10.600 to $10.900 billion",
+   "eps_guide": [
+    1.53,
+    1.58
+   ],
+   "eps_row": "Diluted EPS | $1.53 - $1.58 | $1.93 - $1.97",
+   "eps_non_gaap": [
+    1.93,
+    1.97
+   ]
+  },
+  {
+   "fy": 2011,
+   "published": "2011-07-21",
+   "source": "EB38",
+   "doc": "Q2 FY11 release, 2011-07-20",
+   "quarter": "Q3 FY11",
+   "level_m": [
+    2850.0,
+    2950.0
+   ],
+   "prior_label": "Q3 FY10",
+   "prior_sales_m": 2249.488,
+   "yoy_pct": [
+    26.7,
+    31.1
+   ],
+   "quote": "eBay expects net revenues in the range of $2.850 to $2.950 billion",
+   "eps_q_gaap": [
+    0.37,
+    0.38
+   ],
+   "eps_q_non_gaap": [
+    0.46,
+    0.47
+   ],
+   "rev_guide_m": [
+    11300.0,
+    11600.0
+   ],
+   "rev_quote": "eBay now expects net revenues in the range of $11.300 to $11.600 billion",
+   "eps_guide": [
+    2.41,
+    2.44
+   ],
+   "eps_row": "Diluted EPS | $2.41 - $2.44 | $1.97 - $2.00",
+   "eps_non_gaap": [
+    1.97,
+    2.0
+   ],
+   "eps_guide_note": "the range holds 'a gain on the sale of our investment in Skype of approximately $1.7 billion'; the April range, before it, was $1.53-1.58"
+  },
+  {
+   "fy": 2011,
+   "published": "2011-10-20",
+   "source": "EB39",
+   "doc": "Q3 FY11 release, 2011-10-19",
+   "quarter": "Q4 FY11",
+   "level_m": [
+    3200.0,
+    3350.0
+   ],
+   "prior_label": "Q4 FY10",
+   "prior_sales_m": 2495.35,
+   "yoy_pct": [
+    28.2,
+    34.2
+   ],
+   "quote": "eBay expects net revenues in the range of $3,200 - $3,350 million",
+   "eps_q_gaap": [
+    1.47,
+    1.53
+   ],
+   "eps_q_non_gaap": [
+    0.55,
+    0.58
+   ],
+   "quarter_note": "GAAP earnings per diluted share includes the gain from the sale of our remaining equity interest in Skype.",
+   "rev_guide_m": [
+    11500.0,
+    11600.0
+   ],
+   "rev_quote": "eBay now expects net revenues in the range of $11,500 - $11,600 million",
+   "eps_guide": [
+    2.42,
+    2.48
+   ],
+   "eps_row": "Diluted EPS | $2.42 - $2.48 | $1.98 - $2.01",
+   "eps_non_gaap": [
+    1.98,
+    2.01
+   ],
+   "eps_guide_note": "the range holds 'a gain on the sale of our remaining equity interest in Skype of approximately $1.7 billion'; the April range, before it, was $1.53-1.58"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-01-19",
+   "source": "EB40",
+   "doc": "Q4 FY11 release, 2012-01-18",
+   "quarter": "Q1 FY12",
+   "level_m": [
+    3050.0,
+    3150.0
+   ],
+   "prior_label": "Q1 FY11",
+   "prior_sales_m": 2545.609,
+   "yoy_pct": [
+    19.8,
+    23.7
+   ],
+   "quote": "eBay expects net revenues in the range of $3,050 - $3,150 million",
+   "eps_q_gaap": [
+    0.37,
+    0.38
+   ],
+   "eps_q_non_gaap": [
+    0.5,
+    0.51
+   ],
+   "rev_guide_m": [
+    13700.0,
+    14000.0
+   ],
+   "rev_quote": "eBay expects net revenues in the range of $13,700 - $14,000 million",
+   "eps_guide": [
+    1.76,
+    1.81
+   ],
+   "eps_row": "Diluted EPS | $1.76 - $1.81 | $2.25 - $2.30",
+   "eps_non_gaap": [
+    2.25,
+    2.3
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-04-19",
+   "source": "EB42",
+   "doc": "Q1 FY12 release, 2012-04-18",
+   "quarter": "Q2 FY12",
+   "level_m": [
+    3250.0,
+    3350.0
+   ],
+   "prior_label": "Q2 FY11",
+   "prior_sales_m": 2760.0,
+   "yoy_pct": [
+    17.8,
+    21.4
+   ],
+   "quote": "eBay expects net revenues in the range of $3,250 - $3,350 million",
+   "eps_q_gaap": [
+    0.49,
+    0.51
+   ],
+   "eps_q_non_gaap": [
+    0.53,
+    0.55
+   ],
+   "rev_guide_m": [
+    13800.0,
+    14100.0
+   ],
+   "rev_quote": "eBay now expects net revenues in the range of $13,800 - $14,100 million",
+   "eps_guide": [
+    1.91,
+    1.96
+   ],
+   "eps_row": "Diluted EPS | $1.91 - $1.96 | $2.30 - $2.35",
+   "eps_non_gaap": [
+    2.3,
+    2.35
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-07-19",
+   "source": "EB43",
+   "doc": "Q2 FY12 release, 2012-07-18",
+   "quarter": "Q3 FY12",
+   "level_m": [
+    3300.0,
+    3400.0
+   ],
+   "prior_label": "Q3 FY11",
+   "prior_sales_m": 2966.0,
+   "yoy_pct": [
+    11.3,
+    14.6
+   ],
+   "quote": "eBay expects net revenues in the range of $3,300 - $3,400 million",
+   "eps_q_gaap": [
+    0.42,
+    0.44
+   ],
+   "eps_q_non_gaap": [
+    0.53,
+    0.55
+   ],
+   "rev_guide_m": [
+    13800.0,
+    14100.0
+   ],
+   "rev_quote": "eBay expects net revenues in the range of $13,800 - $14,100 million",
+   "eps_guide": [
+    1.91,
+    1.96
+   ],
+   "eps_row": "Diluted EPS | $1.91 - $1.96 | $2.30 - $2.35",
+   "eps_non_gaap": [
+    2.3,
+    2.35
+   ]
+  },
+  {
+   "fy": 2012,
+   "published": "2012-07-23",
+   "source": "EB44",
+   "doc": "8-K of 2012-07-20",
+   "quarter": "Q3 FY12",
+   "level_m": [
+    3300.0,
+    3400.0
+   ],
+   "prior_label": "Q3 FY11",
+   "prior_sales_m": 2966.0,
+   "yoy_pct": [
+    11.3,
+    14.6
+   ],
+   "quote": "eBay expects net revenues in the range of $3,300 - $3,400 million, which is unchanged from the amounts in the company’s July 18, 2012 earnings release.",
+   "eps_q_gaap": [
+    0.41,
+    0.43
+   ],
+   "eps_q_non_gaap": [
+    0.52,
+    0.54
+   ],
+   "rev_guide_m": [
+    13800.0,
+    14100.0
+   ],
+   "rev_quote": "eBay expects net revenues in the range of $13,800 - $14,100 million, which is unchanged from the amounts in the company’s July 18, 2012 earnings release.",
+   "eps_guide": [
+    1.89,
+    1.94
+   ],
+   "eps_row": "eBay now expects GAAP earnings per diluted share in the range of $1.89 - $1.94 and non-GAAP earnings per diluted share in the range of $2.28 - $2.33.",
+   "eps_non_gaap": [
+    2.28,
+    2.33
+   ],
+   "updates": "EB43",
+   "eps_guide_note": "updated for the interest on a $3 billion debt offering; the range of July 18 was $1.91-1.96"
+  },
+  {
+   "fy": 2012,
+   "published": "2012-10-18",
+   "source": "EB45",
+   "doc": "Q3 FY12 release, 2012-10-17",
+   "quarter": "Q4 FY12",
+   "level_m": [
+    3850.0,
+    4000.0
+   ],
+   "prior_label": "Q4 FY11",
+   "prior_sales_m": 3380.0,
+   "yoy_pct": [
+    13.9,
+    18.3
+   ],
+   "quote": "eBay expects net revenues in the range of $3,850 - $4,000 million",
+   "eps_q_gaap": [
+    0.55,
+    0.58
+   ],
+   "eps_q_non_gaap": [
+    0.66,
+    0.69
+   ],
+   "rev_guide_m": [
+    13950.0,
+    14100.0
+   ],
+   "rev_quote": "eBay now expects net revenues in the range of $13,950 - $14,100 million",
+   "eps_guide": [
+    1.95,
+    1.99
+   ],
+   "eps_row": "Diluted EPS | $1.95 - $1.99 | $2.32 - $2.35",
+   "eps_non_gaap": [
+    2.32,
+    2.35
+   ]
+  },
+  {
+   "fy": 2013,
+   "published": "2013-01-17",
+   "source": "EB46",
+   "doc": "Q4 FY12 release, 2013-01-16",
+   "quarter": "Q1 FY13",
+   "level_m": [
+    3650.0,
+    3750.0
+   ],
+   "prior_label": "Q1 FY12",
+   "prior_sales_m": 3277.0,
+   "yoy_pct": [
+    11.4,
+    14.4
+   ],
+   "quote": "eBay expects net revenues in the range of $3,650 - $3,750 million",
+   "eps_q_gaap": [
+    0.48,
+    0.5
+   ],
+   "eps_q_non_gaap": [
+    0.6,
+    0.62
+   ],
+   "rev_guide_m": [
+    16000.0,
+    16500.0
+   ],
+   "rev_quote": "eBay expects net revenues in the range of $16,000 - $16,500 million",
+   "eps_guide": [
+    2.23,
+    2.29
+   ],
+   "eps_row": "Diluted EPS | $2.23 - $2.29 | $2.70 - $2.75",
+   "eps_non_gaap": [
+    2.7,
+    2.75
+   ]
+  },
+  {
+   "fy": 2013,
+   "published": "2013-04-18",
+   "source": "EB48",
+   "doc": "Q1 FY13 release, 2013-04-17",
+   "quarter": "Q2 FY13",
+   "level_m": [
+    3800.0,
+    3900.0
+   ],
+   "prior_label": "Q2 FY12",
+   "prior_sales_m": 3398.0,
+   "yoy_pct": [
+    11.8,
+    14.8
+   ],
+   "quote": "eBay expects net revenues in the range of $3,800 - $3,900 million",
+   "eps_q_gaap": [
+    0.46,
+    0.48
+   ],
+   "eps_q_non_gaap": [
+    0.61,
+    0.63
+   ],
+   "rev_guide_m": [
+    16000.0,
+    16500.0
+   ],
+   "rev_quote": "eBay expects net revenues in the range of $16,000- $16,500 million",
+   "eps_guide": [
+    2.23,
+    2.29
+   ],
+   "eps_row": "Diluted EPS | $2.23 - $2.29 | $2.70 - $2.75",
+   "eps_non_gaap": [
+    2.7,
+    2.75
+   ]
+  },
+  {
+   "fy": 2013,
+   "published": "2013-07-18",
+   "source": "EB49",
+   "doc": "Q2 FY13 release, 2013-07-17",
+   "quarter": "Q3 FY13",
+   "level_m": [
+    3850.0,
+    3950.0
+   ],
+   "prior_label": "Q3 FY12",
+   "prior_sales_m": 3404.0,
+   "yoy_pct": [
+    13.1,
+    16.0
+   ],
+   "quote": "the company expects net revenues in the range of $3,850 - $3,950 million",
+   "eps_q_gaap": [
+    0.49,
+    0.51
+   ],
+   "eps_q_non_gaap": [
+    0.61,
+    0.63
+   ],
+   "rev_guide_m": [
+    16000.0,
+    16500.0
+   ],
+   "rev_quote": "the company expects net revenues in the range of $16,000 - $16,500 million",
+   "eps_guide": [
+    2.21,
+    2.26
+   ],
+   "eps_row": "Diluted EPS | $2.21 - $2.26 | $2.70 - $2.75",
+   "eps_non_gaap": [
+    2.7,
+    2.75
+   ]
+  },
+  {
+   "fy": 2013,
+   "published": "2013-10-17",
+   "source": "EB50",
+   "doc": "Q3 FY13 release, 2013-10-16",
+   "quarter": "Q4 FY13",
+   "level_m": [
+    4500.0,
+    4600.0
+   ],
+   "prior_label": "Q4 FY12",
+   "prior_sales_m": 3992.0,
+   "yoy_pct": [
+    12.7,
+    15.2
+   ],
+   "quote": "the company expects net revenues in the range of $4,500 - $4,600 million",
+   "eps_q_gaap": [
+    0.67,
+    0.69
+   ],
+   "eps_q_non_gaap": [
+    0.79,
+    0.81
+   ],
+   "quarter_note": "fourth quarter outlook assumes that the pending acquisition of Braintree will close late in the fourth quarter of 2013."
   }
  ],
  "notices": [
@@ -1403,6 +3489,34 @@
    "source": "EB25",
    "until": "end",
    "text": "the sale of Skype closed on November 19, 2009 ('completed the previously announced sale of the share capital of Skype Luxembourg Holdings S.à.r.l.'); the figures up to the latest release include it"
+  },
+  {
+   "id": "q3_2010_words",
+   "published": "2010-09-22",
+   "source": "EB30",
+   "until": "next print",
+   "text": "on September 21, 2010 the company said 'it expects its third quarter 2010 results to be near the high end of the net revenues and earnings per share guidance ranges previously announced on July 21, 2010': words, so the numeric ranges stand"
+  },
+  {
+   "id": "plan_2013",
+   "published": "2011-02-11",
+   "source": "EB34",
+   "until": "end",
+   "text": "the outlook of February 10, 2011 is for 2013 ('Total company revenues are expected to reach $13 billion to $15 billion in 2013, up from $9.2 billion in 2010, led by continued innovation in both of the company’s core businesses.'), so it sets no field of the current year"
+  },
+  {
+   "id": "gsi_deal",
+   "published": "2011-03-28",
+   "source": "EB35",
+   "until": "gsi_close",
+   "text": "on March 28, 2011 the company agreed to buy GSI Commerce, which it expects to 'have a negative impact of $0.30 - $0.34 to its 2011 GAAP EPS guidance, including a GAAP charge primarily related to the divested GSIC businesses': an effect that assumes the closing, not a range, so it sets no field"
+  },
+  {
+   "id": "gsi_close",
+   "published": "2011-06-20",
+   "source": "EB37",
+   "until": "next print",
+   "text": "the purchase of GSI Commerce closed ('On June 17, 2011, eBay Inc., a Delaware corporation (the “Company”), completed its acquisition of GSI Commerce, Inc.'); the latest release does not include it"
   }
  ],
  "events": [],
@@ -2105,6 +4219,79 @@
    "net_income_k": 1779474.0,
    "kept": true,
    "verdict": "kept"
+  },
+  "2009": {
+   "source": "EB26",
+   "published": "2010-01-21",
+   "items_k": {
+    "restructuring": 38187.0,
+    "the settlement with Joltid": 343199.0,
+    "the gain on the sale of Skype and related items": -1407477.0
+   },
+   "net_items_k": -1026091.0,
+   "net_income_k": 2389097.0,
+   "net_income_without_k": 1363006.0,
+   "kept": true,
+   "largest_benefit_alone": {
+    "benefit_k": 1407477.0,
+    "net_income_without_k": 981620.0,
+    "more_than_double": true
+   },
+   "verdict": "kept: every listed one-off item, charges less benefits, before tax"
+  },
+  "2010": {
+   "source": "EB32",
+   "published": "2011-01-20",
+   "items_k": {
+    "restructuring": 21437.0,
+    "Skype related items": 18048.0
+   },
+   "net_items_k": 39485.0,
+   "net_income_k": 1800961.0,
+   "net_income_without_k": 1840446.0,
+   "kept": true,
+   "largest_benefit_alone": null,
+   "verdict": "kept: every listed one-off item, charges less benefits, before tax"
+  },
+  "2011": {
+   "source": "EB40",
+   "published": "2012-01-19",
+   "items_k": {
+    "restructuring": -489.0,
+    "acquisition related expense": 58070.0,
+    "the gain from the acquisition of a business": -73400.0,
+    "the gain on the sale of the Skype stake": -1664079.0,
+    "the loss on a divested business": 256501.0
+   },
+   "net_items_k": -1423397.0,
+   "net_income_k": 3229387.0,
+   "net_income_without_k": 1805990.0,
+   "kept": true,
+   "largest_benefit_alone": {
+    "benefit_k": 1664079.0,
+    "net_income_without_k": 1565308.0,
+    "more_than_double": true
+   },
+   "verdict": "kept: every listed one-off item, charges less benefits, before tax"
+  },
+  "2012": {
+   "source": "EB46",
+   "published": "2013-01-17",
+   "items_k": {
+    "acquisition related items": 2000.0,
+    "Skype related items": -2000.0,
+    "the gain on a divested business": -118000.0
+   },
+   "net_items_k": -118000.0,
+   "net_income_k": 2609000.0,
+   "net_income_without_k": 2491000.0,
+   "kept": true,
+   "largest_benefit_alone": {
+    "benefit_k": 118000.0,
+    "net_income_without_k": 2491000.0,
+    "more_than_double": false
+   },
+   "verdict": "kept: every listed one-off item, charges less benefits, before tax"
   }
  },
  "printed_prices": {
@@ -2482,6 +4669,174 @@
      10.91
     ]
    }
+  },
+  "EB27": {
+   "filed": "2010-02-18",
+   "quarters": {
+    "2008Q1": [
+     33.53,
+     25.1
+    ],
+    "2008Q2": [
+     33.47,
+     26.89
+    ],
+    "2008Q3": [
+     29.13,
+     19.95
+    ],
+    "2008Q4": [
+     22.23,
+     10.91
+    ],
+    "2009Q1": [
+     15.48,
+     9.91
+    ],
+    "2009Q2": [
+     18.39,
+     12.28
+    ],
+    "2009Q3": [
+     24.74,
+     15.77
+    ],
+    "2009Q4": [
+     25.8,
+     21.51
+    ]
+   }
+  },
+  "EB33": {
+   "filed": "2011-01-31",
+   "quarters": {
+    "2009Q1": [
+     15.48,
+     9.91
+    ],
+    "2009Q2": [
+     18.39,
+     12.28
+    ],
+    "2009Q3": [
+     24.74,
+     15.77
+    ],
+    "2009Q4": [
+     25.8,
+     21.51
+    ],
+    "2010Q1": [
+     28.37,
+     21.51
+    ],
+    "2010Q2": [
+     27.67,
+     19.54
+    ],
+    "2010Q3": [
+     25.16,
+     19.06
+    ],
+    "2010Q4": [
+     31.64,
+     23.93
+    ]
+   }
+  },
+  "EB41": {
+   "filed": "2012-01-31",
+   "quarters": {
+    "2011Q1": [
+     34.69,
+     27.7
+    ],
+    "2011Q2": [
+     34.39,
+     28.35
+    ],
+    "2011Q3": [
+     34.42,
+     26.95
+    ],
+    "2011Q4": [
+     33.87,
+     28.11
+    ],
+    "2010Q1": [
+     28.37,
+     21.51
+    ],
+    "2010Q2": [
+     27.67,
+     19.54
+    ],
+    "2010Q3": [
+     25.16,
+     19.06
+    ],
+    "2010Q4": [
+     31.64,
+     23.93
+    ]
+   }
+  },
+  "EB47": {
+   "filed": "2013-02-01",
+   "quarters": {
+    "2012Q1": [
+     38.08,
+     30.16
+    ],
+    "2012Q2": [
+     43.5,
+     35.47
+    ],
+    "2012Q3": [
+     50.83,
+     38.6
+    ],
+    "2012Q4": [
+     52.82,
+     46.22
+    ],
+    "2011Q1": [
+     34.69,
+     27.7
+    ],
+    "2011Q2": [
+     34.39,
+     28.35
+    ],
+    "2011Q3": [
+     34.42,
+     26.95
+    ],
+    "2011Q4": [
+     33.87,
+     28.11
+    ]
+   }
   }
- }
+ },
+ "notice_ends": [
+  {
+   "id": "skype_close",
+   "published": "2010-01-21",
+   "source": "EB26",
+   "reason": "the release reports the quarter of the closing"
+  },
+  {
+   "id": "plan_2011",
+   "published": "2011-01-20",
+   "source": "EB32",
+   "reason": "the release guides 2011 itself"
+  },
+  {
+   "id": "plan_2013",
+   "published": "2013-01-17",
+   "source": "EB46",
+   "reason": "the release guides 2013 itself"
+  }
+ ]
 }

@@ -25,6 +25,11 @@ The method r2 inputs map as follows (retro/README.md, "EBAY"; decided before any
   - dividend: none ('We have never paid cash dividends on our stock ...').
 The kind is DURABLE. OFFSHORE, the one theme live to 2012, is scoped to IT services. The builder refuses any other live theme, events, a
 dividend, a change of company name and a distribution until an encoding is decided.
+Added for 2010-2013 (facts by retro/generators/ebay/gen_ebay_2010.py; no earlier model changes): CLOUD (live from 2012-10-30) is read on the
+vintage 10-K's own words and out of scope (theme_reads); a guide of a later 8-K that updates a release's ranges (updates: the release's
+source id) counts from its own date; an open notice ends when a later release overtakes it (notice_ends); the gross margin signal's trigger stops
+naming Skype's calls from the release that reports the sale. FY2009 and FY2011 stay in the history: their listed one-off items, charges
+less benefits, are under the income without them (the mirror test).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it. eBay released on Wednesdays after the close, so a print counts from the Thursday and meets the Friday close.
@@ -33,6 +38,7 @@ Output goes to staging/retrospective/EBAY until the series is added to the archi
 
 Usage
   python3 retro/build_ebay.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_ebay.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EBAY/<AS_OF>
 """
 import argparse
@@ -63,7 +69,8 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_m", "prior_l
               "eps_q_gaap", "eps_q_non_gaap",                            # the next quarter's EPS ranges (display)
               "rev_guide_m", "rev_quote",                                # the fiscal-year revenue range (the segment bridge)
               "op_margin_guide_pct", "margin_row", "margin_charge_k", "margin_like_pct",      # the fiscal-year GAAP operating margin row
-              "eps_guide", "eps_row", "eps_guide_note", "eps_non_gaap"}  # the fiscal-year GAAP EPS range
+              "eps_guide", "eps_row", "eps_guide_note", "eps_non_gaap",  # the fiscal-year GAAP EPS range
+              "updates"}                                                 # the source id of the release whose ranges a later 8-K updates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"rev": (-10, 29, 68, 161), "gmv": (-29, 18, 66, 1257), "gross_margin": (-1450, -690, 60, 410),
                      "opex_gap": (82, 37, -7, -27), "op_margin": (-3420, -1630, 160, 1060)}
@@ -256,7 +263,7 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_long = eps_label = f"{fy_e}: no {fy_now} EPS range in a filing to date, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     # ── forward revenue growth: the range for the quarter after the latest print, as growth on the same quarter a year before ──
     g = [g for g in facts["guides"] if g["published"] <= as_of][-1]
-    assert g["quarter"] == next_q and g["source"] == latest["source"], (as_of, "the latest release has no next-quarter range: decide the encoding first")
+    assert g["quarter"] == next_q and latest["source"] in (g["source"], g.get("updates")), (as_of, "the latest release has no next-quarter range: decide the encoding first")
     fwd = list(g["yoy_pct"])
     fwd_label, fwd_short, fwd_period = f"{next_q} revenue guide ({g['doc']})", f"{next_q} guide YoY", next_q
     q_text = (f"{next_q} net revenues ${g['level_m'][0]:,.0f}-{g['level_m'][1]:,.0f}M ('{g['quote']}') against {g['prior_label']}'s "
@@ -268,7 +275,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if gr:      # the fiscal-year revenue range: the segment bridge only (display)
         fy_rev_b = sum(gr["rev_guide_m"]) / 2 / 1000
         fy_rev_label = f"{fy_now} revenue guide (${gr['rev_guide_m'][0]:,.0f}-{gr['rev_guide_m'][1]:,.0f}M, {gr['doc']})"
-        year_text = (f"{fy_now} guide ({ge['doc']}): GAAP diluted EPS ${_eps_rng(ge['eps_guide'])} (the row '{ge['eps_row']}'; ${_eps_rng(ge['eps_non_gaap'])} non-GAAP, display only)"
+        year_text = (f"{fy_now} guide ({ge['doc']}): GAAP diluted EPS ${_eps_rng(ge['eps_guide'])} ({'the row' if ' | ' in ge['eps_row'] else 'the words'} '{ge['eps_row']}'; ${_eps_rng(ge['eps_non_gaap'])} non-GAAP, display only)"
                      + (f"; {ge['eps_guide_note']}" if ge.get("eps_guide_note") else "")
                      + f"; net revenues ${gr['rev_guide_m'][0]:,.0f}-{gr['rev_guide_m'][1]:,.0f}M ('{gr['rev_quote']}'; the segment bridge only)")
     else:
@@ -290,8 +297,12 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         margin_bit = "; no guided margin step"
     # notices: words that set no field (text only), each until the next print, until the notice that overtakes it, or open
+    ended = {x["id"] for x in facts.get("notice_ends", []) if x["published"] <= as_of}      # overtaken by a later release
     pub_n = [x for x in facts["notices"] if x["published"] <= as_of]
-    notices = [x for x in pub_n if (x["until"] == "end" or (x["until"] == "next print" and latest["published"] <= x["published"])
+    if "skype_close" in ended:      # Skype's calls have left the business: the gross margin signal's trigger names payments alone
+        assert engine.count("Payments and calls outgrow marketplaces") == 1
+        engine = engine.replace("Payments and calls outgrow marketplaces", "Payments outgrow marketplaces")
+    notices = [x for x in pub_n if x["id"] not in ended and (x["until"] == "end" or (x["until"] == "next print" and latest["published"] <= x["published"])
                                     or (x["until"] not in ("end", "next print") and x["until"] not in {n["id"] for n in pub_n}))]
     guide_text = f"{next_q} outlook: {q_text}; {year_text}{margin_bit}" + "".join(f"; {x['text']}" for x in notices)
     cat3 = (f"(3) The {fy_now} EPS guide — ${_eps_rng(ge['eps_guide'])} GAAP ({ge['doc']})" if ge else
@@ -330,7 +341,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: no disruption theme is live for an online marketplace on AS_OF ──
     live = sorted(k for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
-    assert live == ["OFFSHORE"], (as_of, live, "a theme with no encoding is live: decide its encoding first")
+    assert live in (["OFFSHORE"], ["CLOUD", "OFFSHORE"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
     stage = "none"
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("A slowdown shows up in the next quarter's revenue guide first, then in\n"
@@ -338,6 +349,10 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an online marketplace on this date (OFFSHORE, the one theme live, is scoped to "
            "IT services, which eBay does not sell), so the watch list is empty")
+    if "CLOUD" in live:     # out of scope, read on the vintage 10-K's own words
+        cl = TAXO["themes"]["CLOUD"]
+        why = (h["why"] + "; no live disruption theme covers an online marketplace on this date: OFFSHORE is scoped to IT services, which eBay does not sell, and CLOUD "
+               f"(live from {cl['live_from']}) to '{cl['scope']}', and {h['theme_reads']['CLOUD']}, so the watch list is empty")
     cat4 = (f"(4) Operating expenses — marketing, product development, G&A and transaction losses {latest['opex_pct']:+.1f}% against revenue "
             f"{latest['sales_pct']:+.1f}% in {latest['quarter']} ({latest['opex_gap_pp']:+.1f}pp)")
 

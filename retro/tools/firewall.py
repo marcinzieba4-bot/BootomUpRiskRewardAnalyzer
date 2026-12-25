@@ -10619,6 +10619,9 @@ try:
                                 "doc": "PLANTED", "eps_guide": [-2.0, -1.0], "eps_row": "PLANTED", "eps_guide_note": "PLANTED"})
         for n in [n for n in f["notices"] if n["published"] < cutoff] + [{"id": "skype_close"}]:
             f["notices"].append({"id": n["id"], "published": later, "source": last["source"], "until": "end", "text": "PLANTED"})
+        for n in [n for n in f["notices"] if n["published"] < cutoff]:
+            f.setdefault("notice_ends", []).append({"id": n["id"], "published": later, "source": last["source"], "reason": "PLANTED"})
+        v["theme_reads"] = {"CLOUD": "PLANTED"}
         f["events"].append({"published": later, "source": last["source"], "theme": "PLANTED", "kind": "PLANTED", "doc": "PLANTED"})
         f["company_names"].append({"published": later, "name": "PLANTED", "source": last["source"]})
         f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 7, "label": "PLANTED"})
