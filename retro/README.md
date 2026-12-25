@@ -116212,7 +116212,9 @@ each preliminary 8-K agrees with the release after it. `retro_tool run` passes o
 (a print that is only the previous one, a full year its 10-K had replaced, a Q3 FY08 guide a week early, and three yearly ranges before their year is current). `leak_scan --show 9999`: 0 hits in 42,383 pairs, positive control 105 of
 105. `forward_refs`: 10, all the filings' own "fiscal year 2009" and "2010" in their guides. `selftext`: 4 misses in 721 tokens, a method label and the computed $2,377M. Models of each vintage and kind of print were read by eye.
 
-<!-- HPQ firewall result -->
+**Firewall** (after the build and this section were committed, before any outcome; one cutoff at a time). At all 18 cutoffs above 0 files changed and 0 models hold planted text: 1, 7, 19, 20, 33, 34, 37, 46, 47, 50, 59, 72, 85,
+90, 97, 99, 102 and 105 models. The plants: a print and a Q4 print with absurd figures, a later vintage, a guide in each of the four forms, yearly ranges, a note, a dividend, a listing, a split, an event, a company name, and
+prices times 10 from the cutoff. Positive checks: a yearly range, a quarter guide and a note planted on 2008-06-03 reach 2008-06-06 and not 2008-05-30, and a model whose source is dated after AS_OF is refused.
 
 **Judgement calls that could carry hindsight.** The session knew that Hewlett-Packard's shares fell in 2008 and recovered in 2009, and what followed.
 - FY2005 kept at $0.82 on a margin of $21M (2 classes if excluded): it sets BEAR and XBULL.
