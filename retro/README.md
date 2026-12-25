@@ -120779,7 +120779,7 @@ python3 retro/build_fdx.py --weekly 2008-01-01 2009-12-31 # 105 dates, 2008-01-0
 python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/FDX/20*/ --no-index      # split into 4 parts it takes about 90 seconds
 python3 retro/generators/fdx/controls_fdx.py              # 32 controls: 0 change an earlier date
 python3 retro/generators/fdx/sens_fdx.py SCRATCH          # the calls below, classified offline
-for c in 2008-01-04 2008-03-20 2008-06-03 2008-06-18 2008-07-17 2008-09-10 2008-09-18 2008-12-09 2008-12-18 2009-03-19 2009-06-17 2009-07-15 2009-09-17 \
+for c in 2008-01-11 2008-03-20 2008-06-03 2008-06-18 2008-07-17 2008-09-10 2008-09-18 2008-12-09 2008-12-18 2009-03-19 2009-06-17 2009-07-15 2009-09-17 \
          2009-12-17 2010-01-01; do python3 retro/tools/firewall.py $c FDX; done   # one at a time
 # after the lines above are committed: 'retro_tool.py outcome' on the same folders, 'series FDX' (labels: staging/retrospective/FDX/FINDINGS.md)
 ```
@@ -120854,7 +120854,7 @@ the first date.
 - `retro_tool run` passes on all 105 dates; 19 warnings are the company's own words about its next fiscal year.
 - **Controls:** 32, none changes a model dated before its publication; 28 change the first weekly date on or after it and 4 are inert (two prints and two ranges of 2007, replaced before the first date).
 - **Leak scan** 0 hits in 18,024 pairs (positive control 105 of 105). **Forward references** 0 in 59 facts. **Self-text** 4 misses in 508 tokens, all the generator's own words (the source prefix FX, "Every").
-- **Firewall:** see the line at the end of this section.
+- **Firewall:** the result closes this section.
 
 ### FDX 2008-2009: what the rules give (before any outcome)
 
@@ -120888,7 +120888,9 @@ Judgement calls that could carry hindsight:
 calls and the vintages; the builder stops at a new theme, a revenue guide, an excluded year or a split until its encoding is decided. The hindsight results are in
 `staging/retrospective/FDX/FINDINGS.md`: hypotheses, never inputs.
 
-<!-- FDX firewall result -->
+**Firewall result** (2026-12-25, after the models, validation outputs and this section were committed and pushed, before any outcome): all 15 cutoffs above pass, 1 to 105 dates each, 0 files changed and
+no planted text. The plants: a print with absurd figures and notes, a later vintage whose every text and figure the models quote is planted, a later EPS range and quarter guide for every guided year, a later
+Q4 release with absurd full-year actuals and an absurd restatement, a later dividend, listing, name and split record, and prices from the cutoff multiplied by ten.
 
 <!-- end of FDX -->
 
