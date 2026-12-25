@@ -246,6 +246,7 @@ def build(as_of, facts, raw, spx, engine, out):
     recast_cal = "calendar_from" in h                  # (FDX 2022-2026) the history ends with calendar years: the current one is the guided calendar year
     cal = any(p.get("guides_calendar") for p in public)      # from the Q4 FY26 release the company guides a calendar year
     prints = [p for p in public if guide_fy(p) >= first_fy and (not recast_cal or p.get("calendar") or p.get("guides_calendar"))]
+    assert not any(p.get("calendar") and p["q"] == 4 for p in public), (as_of, "a calendar year's Q4 print needs its encoding first")
     if cal and not recast_cal:
         prints = [p for p in public if p.get("calendar") or p.get("guides_calendar")]
     for p in prints:                                   # a Q4 print in scope: its year is in the history (vintage or fy_actual)

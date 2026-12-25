@@ -187,7 +187,8 @@ def one(i):
     for d in dates:
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
-            mod.build(d, f, raw, spx, engine0 if col is None else signals_at(col), out)
+            early = name.startswith("the distribution") and d < SPIN                    # (a split reading changes nothing before the day)
+            (B if early else mod).build(d, facts0 if early else f, raw, spx, engine0 if col is None else signals_at(col), out)
             buf.truncate(0)
             g = runpy.run_path(os.path.join(out, d, "model.py"), run_name="__retro__")
         q = T.retro_classify(dict(g["RESULT"], report=buf.getvalue()), g["PIT_PROFILE"], tax)

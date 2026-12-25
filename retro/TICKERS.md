@@ -6539,7 +6539,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   its own filings' one-off verdict (the ENI 2012 rule); left out, 45 classes go to CHEAP. RICH 184, FAIR 15, CHEAP 9. ENERGY_TRANSITION is on the watch list from 2015-12-18.
 <!-- APA notes end -->
 <!-- FDX notes start -->
-  FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2021-12-31, 731 dates, none refused), a full-data batch on the UPS
+  FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2026-12-18, 990 dates, none refused), a full-data batch on the UPS
   machinery (`build_fdx.py`, `fdx_engine.py.tmpl`, `retro/generators/fdx/`). The fiscal year ends on May 31. Prices are as traded by the existing split rule; 60 quarterly high and low pairs of the
   10-Ks match. EPS is the company's own figure without one-off items where a filing prints it (1998-99, 2004, 2006-09): 2007 is $6.48, then $6.67 from the Q4 FY08 release; 2008 $5.83 (GAAP $3.60); 2009
   $3.76 (GAAP $0.31). Current EPS is the midpoint of the latest fiscal-year range; a third-quarter release guides one quarter only, so the year's range stands; fiscal 2010 has none before 2009-12-17.
@@ -6557,6 +6557,10 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2018-06-20, the first figure without its one-offs alone. The recast 8-K of 2018-09-06 (pension presentation) is a vintage. Fiscal 2019's targets of 9% revenue growth and an 8.5% margin (from 7.8%) set BASE until June 2019.
   No range in force: June to September 2019 (words only), March to June 2020 (suspended), July 2020 to March 2021 (none given): the last full year's EPS stands. EV and CRYPTO are out of scope.
   CHEAP 135, FAIR 19, RICH 55: fiscal 2018-21 at GAAP moves 43 classes, every year at GAAP 69, integration expenses as a running cost 19, the fiscal 2019 targets and the suspension none.
+  2022-2026 (259 dates to 2026-12-18, none refused; `gen_fdx_2022.py`): fiscal 2022-26 stand at the company's $20.61, $14.96, $17.80, $18.19 and $20.24 (GAAP $14.33, $15.48, $17.21, $16.81, $18.55). The fiscal 2023 range is withdrawn
+  from 2022-09-16. Revenue guided alone sets BASE ("approximately flat" is 0%). After the 2024 segment merger the yield stays on priority and deferred packages. FedEx Freight leaves on 2026-06-01 as a distribution (no class against the
+  split reading); the June 2026 release guides calendar 2026, and the recast 8-K of 2026-07-21 is a vintage with calendar 2024-25 ($12.18, $14.83) from continuing operations. GENAI and GLP1 are out of scope.
+  CHEAP 54, FAIR 24, RICH 181 (RICH, AVOID on the last date): the range's years at GAAP move 16 classes, every year at GAAP 177, the recurring cost programmes 28, a window from the spin-off on 16.
 <!-- FDX notes end -->
 <!-- TRV notes start -->
   TRV (The Travelers Companies, Inc., NYSE: TRV, CIK 86312), the hundred-and-ninety-fifth ticker, sits in `staging/retrospective/TRV` (2008-01-04 to 2009-12-31, 105 dates, none refused), a
