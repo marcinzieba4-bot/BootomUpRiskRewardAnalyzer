@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  BK  ·  The Bank of New York Mellon Corporation  ·  $50.46  ·  RETROSPECTIVE as of 2023-02-24
+  Signal: ◉ BUY   Ratio B: 0.42x   Adj gap: -0.56  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2023-02-24; latest print Q4 2022 (Jan 13)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Investment services fees      $  8.31  $ 8.31  $ 8.50    +0.00    +0.19
+    +2.9% revenue in FY21
+  Investment management and pe  $  3.60  $ 3.60  $ 3.68    +0.00    +0.08
+    +6.6% revenue in FY21
+  Net interest revenue          $  2.63  $ 2.63  $ 2.69    +0.00    +0.06
+    -12.1% revenue in FY21
+  Other fee revenue, investmen  $  1.45  $ 1.45  $ 1.48    +0.00    +0.03
+    +1.7% revenue in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 15.99  $15.99  $16.35    +0.00    +0.36
+  FY2023E = FY22 $16.377B × (1 − 2.4%: the Q4 2022 revenue growth (no Q1 2023 guide), YoY, applied to the year); split pro rata to FY21 revenue by component (FY21 growth)
+  Q4 2022 (Jan 13): revenue $3.918B -2.4% YoY (-8.4% QoQ); assets under custody and administration $44.3 trillion -5.1%; noninterest expense +8.3%;
+  investment services fees +5.4%; pre-tax margin 17.48% (-904.2bp); EPS $0.62 vs $1.01
+  Revenue: revenue (fee and other revenue and net interest revenue) $3,918M vs $4,015M a year earlier, $4,279M the quarter before; assets under custody and administration $44.3 trillion vs $46.7 trillion a year earlier; assets under management $1,836 billion; investment services fees $2,173M vs $2,061M; diluted EPS $0.62 vs $1.01, GAAP; provision for credit losses $20M vs $(17)M; Tier 1 capital ratio 14.2%; diluted shares 816M; noninterest expense $3,213M vs $2,967M; investment services fees are the release's own line, treasury services in; the releases no longer print asset, issuer and clearing services fees of the group; the loss on the securities portfolio is in revenue and in its growth, as published ('Total revenue of $3.9 billion, decreased 2%; or increased 9% excluding notable items (a)' 'Investment and other revenue in 4Q22 included $449 million net loss from repositioning the securities portfolio'); BNY Mellon has ceased new banking business in Russia: 'Government sanctions and these actions are expected to result in an approximately $100 million one-time reduction in revenue in the first quarter of 2022, and also impact the firm’s annual revenue by an estimated $80 million to $100 million going forward.' (8-K, 2022-03-18); 'they have entered into a definitive agreement, pursuant to which Franklin Templeton will acquire BNY Alcentra Group Holdings, Inc. (together with its subsidiaries, “Alcentra”) from the Company.' (8-K, 2022-05-31); assets under management fell in part with 'the divestiture of Alcentra' (Q4 2022 release, 2023-01-13)
+  Q1 2023: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the expected effects of single items are components, which method r2 has no input for
+
+  FY2023E EPS check:  $15.990B × 20.3% pre-tax × (1−23.1%) ÷ 0.816B  =  $3.06  (FY2023E: no EPS guide in numbers, FY22's $4.59 stands)
+  FY2025E BEAR check: $15.990B × 20.3% ÷ 0.756B  =  $3.31  (scenario $4.19)
+  FY2025E BULL check: $16.350B × 20.7% ÷ 0.756B  =  $3.45  (scenario $5.40)
+  Every 1pp of pre-tax margin ≈ $0.151 EPS ≈ $1.93/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-8.0%     ≥8.0%    ≥32.0%     -2.4%  ◦ BASE  ██░░
+  Assets under custody growth           -20.0%    ≥-1.0%    ≥17.0%    ≥31.0%     -5.1%  ⚠ BEAR  █░░░
+  Expense growth less revenue          +43.0pp   ≤24.0pp    ≤4.0pp  ≤-23.0pp   +10.7pp  ◦ BASE  ██░░
+  Investment services fees growth        -8.0%     ≥6.0%    ≥20.0%    ≥33.0%     +5.4%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -2300.0bp  ≥-1070.0bp  ≥160.0bp  ≥660.0bp  -904.2bp  ◦ BASE  ██░░
+  Crypto: disintermediation of custody and payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   2.38 / 4.00  (back-solved from $50.46 + 15% hurdle)
+  SCA adjustment:    +0.17  ·  EPP-distance adj +0.00  →  Adj composite 1.82  →  Gap -0.56  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenue +2.8%; Q4 investment services fees +5.4%, assets under management $1,836B  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.0x FY23E vs a 12.8x 10-yr median (22nd percentile of its own range)  (+0.47 × 25%  =  +0.117)
+    -  Growth vs own history: Q4 2022 revenue growth (no Q1 2023 guide) -2.4% vs a 1.4% 10-yr median  (-0.38 × 20%  =  -0.076)
+    +  Tier 1 capital ratio 14.2% at the end of Q4 2022, dividend $1.48 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -2.4%    -25.0%  -22.6%  Markets, spreads and fee revenue fall
+  Assets under custody growth            -5.1%    -20.0%  -14.9%  Client assets shrink with markets and…
+  Expense growth less revenue          +10.7pp   +43.0pp  +32.3pp  Noninterest expense does not fall wit…
+  Investment services fees growth        +5.4%     -8.0%  -13.4%  Fees fall with volumes and values
+  Pre-tax margin change               -904.2bp  -2300.0bp  -1395.8bp  Expenses and write-downs outrun revenue
+  Crypto: disintermediation of custody and payments    +2.0/4    +1.0/4  -1.0/4  Clients hold and move assets in crypt…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$46.78  (model)  /  $39.81 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from +6.0% (Q3 2022) to -2.4% YoY (Q4 2022), -8.4% on the quarter before;
+  the bear case needs assets under custody (-5.1% YoY now) shrinking further
+  and investment services fees (+5.4% YoY) falling with them. A market downturn shows up in client assets and asset-based fees first;
+  the bear needs it in net interest revenue and the securities book as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.59  (FY2023E: no EPS guide in numbers, FY22's $4.59 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2013 11.7x, 2014 12.9x, 2015 12.5x, 2016 10.3x, 2017 12.3x, 2018 10.6x, 2019 10.2x, 2020 6.9x, 2021 9.6x, 2022 8.1x, 2023 10.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $45.90/share
+  Current $50.46 vs Updated EPP $45.90:  +10%  moderate distance to floor
+  Bear $39.81 vs Updated EPP $45.90:  -13%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -8.0       -5.6   BASE floor (vs -2 now)
+  Assets under custody growth                   -1.0       +4.1   BASE floor (vs -5 now)
+  Expense growth less revenue                   24.0      +13.3   BASE floor (vs +11 now)
+  Investment services fees growth                6.0       +0.6   BASE floor (vs +5 now)
+  Pre-tax margin change                      -1070.0     -165.8   BASE floor (vs -904 now)
+  Crypto: disintermediation of custody and payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.59 × (1+0.0%)² = $4.59
+  At 12x P/E (conservative):  $55.08/share
+  + Cumul. dividends (2yr):  +$3.05/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $55.08  (▲4.62 from $50.46)
+  Conservative total return:  +15% over 2yr  = +8%/yr
+
+  At 11.0x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2025E EPS of $3.95,
+  i.e. -7.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $36.22  –  $54.48  (at 78th pct of range)
+  Annual dividend:      $1.48/share  (yield 2.9%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.90
+  1-sigma range (1yr):  $36.13  –  $64.79  ($50.46 ± 28%)
+  2-sigma range (1yr):  $21.80  –  $79.12
+  ────────────────────────────────────────────────────────────
+  Bear $39.81 requires:  ~0.7σ price move  (within normal vol range)
+  A custody bank whose earnings follow markets and client assets: the stock is +35% off its October
+  low (52 weeks) while revenue went from +6.0% (Q3 2022) to -2.4% YoY (Q4 2022), -8.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        4.19    9.5x  $  39.81    40.7%     11.5%   +29.2pp  EPS -4.5%/yr (worst year FY12-FY22, capped at 0%); P/E to its 10th pct
+  BASE        4.72   12.8x  $  60.42    44.2%     40.1%    +4.2pp  EPS +1.4%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        5.40   14.0x  $  75.60    12.7%     40.7%   -28.1pp  EPS +8.5%/yr (FY12-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.10   15.1x  $  92.11     2.4%      7.7%    -5.3pp  EPS +15.2%/yr (best 2-yr run FY12-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $54.71  /  Market EV: $66.68  /  Current: $50.46
+  Conservative EV (2yr, ④): $55.08 + $3.05 divs = $58.13 total value
+  Downside (→ Bear $39.81): 21.1%   Upside (→ Bull $75.60): 49.8%   Ratio B 0.42x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $50.46 the market needs $66.73 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.38 against a model
+  read of 1.82: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.42x     +10%    -0.56  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.10x     +10%    -0.17  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.66x     +10%    -0.95  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.34x     +10%    -0.46  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.52x     +10%    -0.67  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.42x     +10%    -0.26  MODESTLY OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.42x     -15%    -0.36  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.42x     +10%    -0.22  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2023 print (the quarter ends in March) — revenue against the Q4 2022 revenue growth (no Q1 2023 guide): -2.4% YoY
+  (2) Client assets — $44.3 trillion under custody and administration at the end of Q4 2022 (-5.1% YoY): asset-based fees follow them
+  (3) A Q1 2023 revenue guide — none: the company gives no company-wide revenue, EPS or margin outlook in numbers in any filing; fees, net interest revenue and securities gains and losses are in each release
+  (4) Investment services fees — +5.4% in Q4 2022 against revenue -2.4%: lost clients or repricing would show here first
+  (5) Capital at 11x — dividend $0.37 a quarter: 'our Board of Directors approved an increase of the quarterly cash dividend on our common shares by 9% to $0.37 per share.' (Q2 2022 release); Tier 1 capital ratio 14.2% at the end of Q4 2022; 'Board of Directors authorized a new common share repurchase program of $5 billion, effective Jan. 1, 2023.' (Q4 2022 release, 2023-01-13)
+  ◉ BUY  |  EPP floor $45.90  |  ADD below ~$51.36  |  TRIM above $75.60
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  BK  ·  The Bank of New York Mellon Corporation  ·  $107.99  ·  RETROSPECTIVE as of 2025-10-24
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.30  [OVERVALUED]
+  Point-in-time: 20 sources, latest published 2025-10-24; latest print Q3 2025 (Oct 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2025E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Investment services fees      $ 10.29  $10.29  $10.77    +0.00    +0.48
+    +6.5% revenue in FY24
+  Net interest income           $  4.71  $ 4.71  $ 4.93    +0.00    +0.22
+    -0.8% revenue in FY24
+  Investment management and pe  $  3.43  $ 3.43  $ 3.59    +0.00    +0.16
+    +2.6% revenue in FY24
+  Other fee revenue, investmen  $  1.91  $ 1.91  $ 2.00    +0.00    +0.09
+    +20.5% revenue in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 20.34  $20.34  $21.29    +0.00    +0.95
+  FY2025E = FY24 $18.619B × (1 + 9.3%: the Q3 2025 revenue growth (no Q4 2025 guide), YoY, applied to the year); split pro rata to FY24 revenue by component (FY24 growth)
+  Q3 2025 (Oct 16): revenue $5.081B +9.3% YoY (+1.1% QoQ); assets under custody and administration $57.8 trillion +10.9%; noninterest expense +4.4%;
+  investment services fees +10.3%; pre-tax margin 36.45% (+364.0bp); EPS $1.88 vs $1.50
+  Revenue: revenue (fee and other revenue and net interest income) $5,081M vs $4,648M a year earlier, $5,028M the quarter before; assets under custody and administration $57.8 trillion vs $52.1 trillion a year earlier; assets under management $2,142 billion; investment services fees $2,585M vs $2,344M; diluted EPS $1.88 vs $1.50, GAAP; provision for credit losses $(7)M vs $23M; Tier 1 capital ratio 14.4%; diluted shares 713M; noninterest expense $3,236M vs $3,100M; investment services fees are the release's own line, treasury services in; the releases no longer print asset, issuer and clearing services fees of the group
+  Q4 2025: no revenue, EPS or margin guide in numbers for the quarter or the year in any filing; the latest quarter's revenue growth stands in (the UNP rule); the expected effects of single items are components, which method r2 has no input for; the outlook for 2025, updated on 2025-07-15, names parts: net interest income 'Up High-Single-Digits % YoY', fee revenue up in words and expenses without notable items 'Up ~3%'; the medium-term targets over three to five years (pre-tax margin of at least 33%) guide no year; none is a figure for total revenue, EPS or a year's margin
+
+  FY2025E EPS check:  $20.340B × 31.4% pre-tax × (1−22.3%) ÷ 0.713B  =  $6.96  (FY2025E: no EPS guide in numbers, FY24's $6.03 stands)
+  FY2027E BEAR check: $20.340B × 31.4% ÷ 0.650B  =  $7.63  (scenario $5.50)
+  FY2027E BULL check: $21.290B × 31.8% ÷ 0.650B  =  $8.09  (scenario $7.81)
+  Every 1pp of pre-tax margin ≈ $0.222 EPS ≈ $2.64/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-8.0%     ≥8.0%    ≥32.0%     +9.3%  ▲ BULL  ███░
+  Assets under custody growth           -20.0%    ≥-1.0%    ≥17.0%    ≥31.0%    +10.9%  ◦ BASE  ██░░
+  Expense growth less revenue          +43.0pp   ≤24.0pp    ≤4.0pp  ≤-23.0pp    -4.9pp  ▲ BULL  ███░
+  Investment services fees growth        -8.0%     ≥6.0%    ≥20.0%    ≥33.0%    +10.3%  ◦ BASE  ██░░
+  Pre-tax margin change               -2300.0bp  ≥-1070.0bp  ≥160.0bp  ≥660.0bp  +364.0bp  ▲ BULL  ███░
+  Crypto: disintermediation of custody and payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.80 / 4.00  (back-solved from $107.99 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.50  →  Gap -1.30  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenue +5.2%; Q3 investment services fees +10.3%, assets under management $2,142B  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.9x FY25E vs a 11.9x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 2025 revenue growth (no Q4 2025 guide) +9.3% vs a 2.0% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Tier 1 capital ratio 14.4% at the end of Q3 2025, dividend $2.12 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +9.3%    -25.0%  -34.3%  Markets, spreads and fee revenue fall
+  Assets under custody growth           +10.9%    -20.0%  -30.9%  Client assets shrink with markets and…
+  Expense growth less revenue           -4.9pp   +43.0pp  +47.9pp  Noninterest expense does not fall wit…
+  Investment services fees growth       +10.3%     -8.0%  -18.3%  Fees fall with volumes and values
+  Pre-tax margin change               +364.0bp  -2300.0bp  -2664.0bp  Expenses and write-downs outrun revenue
+  Crypto: disintermediation of custody and payments    +2.0/4    +1.0/4  -1.0/4  Clients hold and move assets in crypt…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$62.04  (model)  /  $48.95 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: revenue went from +9.4% (Q2 2025) to +9.3% YoY (Q3 2025), +1.1% on the quarter before;
+  the bear case needs assets under custody (+10.9% YoY now) shrinking further
+  and investment services fees (+10.3% YoY) falling with them. A market downturn shows up in client assets and asset-based fees first;
+  the bear needs it in net interest revenue and the securities book as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.03  (FY2025E: no EPS guide in numbers, FY24's $6.03 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2015 14.1x, 2016 10.3x, 2017 12.3x, 2018 10.6x, 2019 10.2x, 2020 6.9x, 2021 9.4x, 2022 8.1x, 2023 7.8x, 2024 8.6x, 2025 12.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $60.30/share
+  Current $107.99 vs Updated EPP $60.30:  +79%  ⚠ far above floor — large drawdown room
+  Bear $48.95 vs Updated EPP $60.30:  -19%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -8.0      -17.3   BASE floor (vs +9 now)
+  Assets under custody growth                   -1.0      -11.9   BASE floor (vs +11 now)
+  Expense growth less revenue                   24.0      +28.9   BASE floor (vs -5 now)
+  Investment services fees growth                6.0       -4.3   BASE floor (vs +10 now)
+  Pre-tax margin change                      -1070.0    -1434.0   BASE floor (vs +364 now)
+  Crypto: disintermediation of custody and payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.03 × (1+11.8%)² = $7.54
+  At 11x P/E (conservative):  $82.92/share
+  + Cumul. dividends (2yr):  +$4.37/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $82.92  (▼25.07 from $107.99)
+  Conservative total return:  -19% over 2yr  = -10%/yr
+
+  11.8% EPS growth is what is left once the premium multiple (17.9x)
+  mean-reverts to 11x. Breakeven at 11x needs FY2027E EPS of $9.42,
+  i.e. 25.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $70.46  –  $110.87  (at 93th pct of range)
+  Annual dividend:      $2.12/share  (yield 2.0%)
+  Realized vol:         24% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.94
+  1-sigma range (1yr):  $82.18  –  $133.80  ($107.99 ± 24%)
+  2-sigma range (1yr):  $56.37  –  $159.61
+  ────────────────────────────────────────────────────────────
+  Bear $48.95 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A custody bank whose earnings follow markets and client assets: the stock is +47% off its April
+  low (52 weeks) while revenue went from +9.4% (Q2 2025) to +9.3% YoY (Q3 2025), +1.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        5.50    8.9x  $  48.95     9.3%      1.2%    +8.0pp  EPS -4.5%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE        7.81   11.9x  $  92.94    32.4%      4.3%   +28.1pp  EPS +13.8%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        7.81   13.2x  $ 103.09    49.1%     15.0%   +34.1pp  EPS +13.8%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.01   14.7x  $ 117.75     9.3%     79.5%   -70.2pp  EPS +15.2%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $96.14  /  Market EV: $113.64  /  Current: $107.99
+  Conservative EV (2yr, ④): $82.92 + $4.37 divs = $87.29 total value
+  Downside (→ Bear $48.95): 54.7%   Upside (→ Bull $103.09): -4.5%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $107.99 the market needs $142.82 in two years —
+  above the BULL case. That is a market composite of 3.80 against a model
+  read of 2.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +79%    -1.30  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     8.01x     +79%    -1.25  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +79%    -1.30  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +79%    -1.27  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +79%    -1.30  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +79%    -1.00  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +38%    -1.20  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +79%    -1.30  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2025 print (the quarter ends in December) — revenue against the Q3 2025 revenue growth (no Q4 2025 guide): +9.3% YoY
+  (2) Client assets — $57.8 trillion under custody and administration at the end of Q3 2025 (+10.9% YoY): asset-based fees follow them
+  (3) A Q4 2025 revenue guide — none: the company gives no total revenue, EPS or margin outlook in numbers for a quarter or a year, only net interest income, fee revenue and expenses for 2025; fees, net interest revenue and securities gains and losses are in each release
+  (4) Investment services fees — +10.3% in Q3 2025 against revenue +9.3%: lost clients or repricing would show here first
+  (5) Capital at 18x — dividend $0.53 a quarter: 'increase in the quarterly cash dividend on our common stock, from $0.47 to $0.53 per share.' (Q2 2025 10-Q); Tier 1 capital ratio 14.4% at the end of Q3 2025; 'Board of Directors authorized a new common share repurchase program of $6 billion' (Q1 2024 release, 2024-04-16)
+  ✕ AVOID  |  EPP floor $60.30  |  ADD below ~$79.00  |  TRIM above $103.09
+════════════════════════════════════════════════════════════════════════
+

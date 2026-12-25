@@ -1,0 +1,308 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BNY",
+ "company": "The Bank of New York Mellon Corporation",
+ "as_of": "2022-05-06",
+ "price_date": "2022-05-06",
+ "price": 43.76,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, assets under custody, expense, investment services fee and pre-tax margin signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'With a history of more than 235 years, BNY Mellon is a global company that manages and services assets for financial institutions, corporations and individual investors in 35 countries.' 'We are dependent on fee-based business for a substantial majority of our revenue and our fee-based revenues could be adversely affected by slowing in market activity, weak financial markets, underperformance and/or negative trends in savings rates or in investment preferences.' 'The businesses in which we operate are intensely competitive around the world.' (FY2021 10-K, business description and risk factors): DURABLE, risk 2: the 10-K ties results to markets and names intense competition, a cycle and a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2021 annual report uses the word only of the company's own systems and its suppliers' ('we and third parties have begun to incorporate cloud technologies and as our reliance on this technology grows, it may become critical to the operation of our systems and platforms.'); ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', which names no bank, and the FY2021 annual report does not contain the word; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', which names no bank, and the FY2021 annual report does not contain the word; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', which names no bank, and the FY2021 annual report has a risk factor on clients and reputation: 'Climate change concerns could adversely affect our business, affect client activity levels and damage our reputation.'; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', which names no bank, and the FY2021 10-K and its annual report do not name electric vehicles; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': on the watch list); CRYPTO names banks, so the words on cryptocurrencies put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for this company",
+  "theme_watch": [
+   {
+    "theme": "CRYPTO",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: the company's FY2021 annual report says 'In the future, financial technology firms may be able to provide traditional banking products and services by obtaining a bank-like charter, such as the OCC’s fintech charter, or offer cryptocurrencies.' It also says of its own plans: 'In 2021, we also announced a strategic initiative to develop a multi-asset digital custody and administration platform for traditional and digital assets, including cryptocurrencies.' The stock trades at 10.6x FY22E EPS, a discount to its own history. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing a loss of custody or payments business to cryptocurrencies at this company."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'With a history of more than 235 years, BNY Mellon is a global company that manages and services assets for financial institutions, corporations and individual investors in 35 countries.' 'We are dependent on fee-based business for a substantial majority of our revenue and our fee-based revenues could be adversely affected by slowing in market activity, weak financial markets, underperformance and/or negative trends in savings rates or in investment preferences.' 'The businesses in which we operate are intensely competitive around the world.' (FY2021 10-K, business description and risk factors): DURABLE, risk 2: the 10-K ties results to markets and names intense competition, a cycle and a competitive field, and nowhere uses the word cyclical of its business (the JPM, SCHW and USB reading); the themes live on these dates are read on its filings (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2021 annual report uses the word only of the company's own systems and its suppliers' ('we and third parties have begun to incorporate cloud technologies and as our reliance on this technology grows, it may become critical to the operation of our systems and platforms.'); ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', which names no bank, and the FY2021 annual report does not contain the word; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', which names no bank, and the FY2021 annual report does not contain the word; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining', which names no bank, and the FY2021 annual report has a risk factor on clients and reputation: 'Climate change concerns could adversely affect our business, affect client activity levels and damage our reputation.'; EV, live from 2020-01-01, is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', which names no bank, and the FY2021 10-K and its annual report do not name electric vehicles; CRYPTO, live from 2020-10-21, is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': on the watch list); CRYPTO names banks, so the words on cryptocurrencies put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for this company. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.22x; +6% to EPP floor; model-vs-market gap -0.03; conservative 2yr +24%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.22,
+  "ratio_b_fmt": "0.22x",
+  "epp": 41.4,
+  "epp_gap_pct": 5.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.85,
+  "sca": 0.236,
+  "adj_composite": 2.086,
+  "market_composite": 2.12,
+  "adj_gap": -0.03,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 23.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.77,
+    "pe": 10.2,
+    "price": 38.45,
+    "desc": "EPS -4.5%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.45,
+    "pe": 12.8,
+    "price": 56.96,
+    "desc": "EPS +3.7%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.85,
+    "pe": 14.1,
+    "price": 68.38,
+    "desc": "EPS +8.2%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.5,
+    "pe": 15.1,
+    "price": 83.05,
+    "desc": "EPS +15.2%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 5.7,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 23.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 5.7,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 23.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 5.7,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 23.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 5.7,
+   "adj_gap": 0.13,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 23.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.29,
+   "epp_gap_pct": 5.7,
+   "adj_gap": -0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 23.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 5.7,
+   "adj_gap": 0.27,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 23.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": -18.7,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 23.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 5.7,
+   "adj_gap": 0.36,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 23.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BK (retrospective, 2022-05-06) ◉ BUY — Ratio B 0.22x (12.1% downside to Bear $38.45 / +56.3% upside to Bull $68.38) | Adj composite 2.09 vs market 2.12: gap -0.03 [FAIRLY VALUED] | +6% above the EPP floor $41.40 (10x FY22E $4.14) | Conservative 2-yr case: +23.8% total (+11.9%/yr) | At 10.6x FY22E the 15% hurdle price $57.87 sits between the BASE and BULL cases; revenue +0.1% YoY in Q1 2022, forward revenues +0.1% (Q1 2022 revenue growth (no Q2 2022 guide)); crypto is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "BNY126",
+   "published": "2022-02-25",
+   "filed": "accepted 2022-02-25 07:05 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2021 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077722000043/bk-20211231_d2.htm",
+   "supports": "the statement of income (2019-2021): the FY21 history vintage; with the business description and risk factors"
+  },
+  {
+   "id": "BNY72",
+   "published": "2015-03-02",
+   "filed": "accepted 2015-02-27 16:38 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation FY2014 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000162828015001194/bkq4201410-kex131.htm",
+   "supports": "the financial summary (2010-2014), the statement of income, the reconciliation of EPS: the FY14 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY83",
+   "published": "2016-02-26",
+   "filed": "accepted 2016-02-26 08:20 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2015 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077716000204/bk4q201510-kex131.htm",
+   "supports": "the financial summary (2011-2015), the statement of income, the reconciliation of EPS: the FY15 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY90",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-28 07:59 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2016 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077717000065/bk4q201610-kex131.htm",
+   "supports": "the financial summary (2012-2016), the statement of income, the reconciliation of EPS: the FY16 history vintage; the price table; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY96",
+   "published": "2018-02-28",
+   "filed": "accepted 2018-02-28 06:30 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2017 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077718000069/form10-k_ex131x4q17.htm",
+   "supports": "the financial summary (2013-2017) and the statement of income: the FY17 history vintage; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY103",
+   "published": "2019-01-16",
+   "filed": "accepted 2019-01-16 06:39 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q4 2018 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077719000004/ex991_earningsreleasex4q18.htm",
+   "supports": "Q4 2018 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS; FY2018 actuals"
+  },
+  {
+   "id": "BNY104",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-27 06:54 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2018 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077719000050/form10-k_ex131x4q18.htm",
+   "supports": "the financial summary (2014-2018) and the statement of income: the FY18 history vintage; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY110",
+   "published": "2020-01-16",
+   "filed": "accepted 2020-01-16 06:33 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q4 2019 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077720000006/ex991earningsrelease4q.htm",
+   "supports": "Q4 2019 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS; FY2019 actuals"
+  },
+  {
+   "id": "BNY111",
+   "published": "2020-02-27",
+   "filed": "accepted 2020-02-27 06:53 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2019 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077720000044/form10-kex1314q19.htm",
+   "supports": "the financial summary (2015-2019) and the statement of income: the FY19 history vintage; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY116",
+   "published": "2021-01-20",
+   "filed": "accepted 2021-01-20 06:36 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q4 2020 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077721000004/ex991_earningsreleasex4q20.htm",
+   "supports": "Q4 2020 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS; FY2020 actuals"
+  },
+  {
+   "id": "BNY118",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 06:48 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation FY2020 10-K (annual report, exhibit 13.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077721000037/bk-20201231_d2.htm",
+   "supports": "the financial summary (2018-2020) and the statement of income: the FY20 history vintage; with the 10-K's business description and risk factors"
+  },
+  {
+   "id": "BNY124",
+   "published": "2022-01-18",
+   "filed": "accepted 2022-01-18 06:32 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q4 2021 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077722000002/ex991_earningsreleasex4q21.htm",
+   "supports": "Q4 2021 statement of income, Tier 1 ratio and diluted EPS; the 8-K's financial supplement (exhibit 99.2) for assets under custody and administration; FY2021 actuals"
+  },
+  {
+   "id": "BNY128",
+   "published": "2022-04-18",
+   "filed": "accepted 2022-04-18 06:30 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q1 2022 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077722000048/ex991_earningsreleasex1q22.htm",
+   "supports": "Q1 2022 statement of income, Tier 1 ratio and diluted EPS; the 8-K's financial supplement (exhibit 99.2) for assets under custody and administration"
+  },
+  {
+   "id": "BNY121",
+   "published": "2021-07-15",
+   "filed": "accepted 2021-07-15 06:32 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q2 2021 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077721000069/ex991_earningsreleasex2q21.htm",
+   "supports": "Q2 2021 statement of income, assets under custody and administration, Tier 1 ratio and diluted EPS"
+  },
+  {
+   "id": "BNY120",
+   "published": "2021-06-29",
+   "filed": "accepted 2021-06-28 17:26 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation 8-K (Item 8.01): share repurchase of up to $6.0 billion",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312521202195/d195203d8k.htm",
+   "supports": "the repurchase plan to the end of 2022"
+  },
+  {
+   "id": "BNY127",
+   "published": "2022-03-18",
+   "filed": "accepted 2022-03-17 16:48 ET (after the close), so dated the next trading day",
+   "title": "The Bank of New York Mellon Corporation 8-K (Item 7.01): business in Russia",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000119312522078398/d273307d8k.htm",
+   "supports": "banking business in Russia ceased; the expected effect on revenue"
+  },
+  {
+   "id": "BNY125",
+   "published": "2022-01-18",
+   "filed": "accepted 2022-01-18 06:32 ET (before the open)",
+   "title": "The Bank of New York Mellon Corporation Q4 2021 financial highlights (8-K exhibit 99.3)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1390777/000139077722000002/ex993_financialhighlight.htm",
+   "supports": "the outlook for parts of 2022"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-05-06",
+   "title": "Yahoo Finance daily prices, The Bank of New York Mellon Corporation common stock (NYSE: BK) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BNY/history",
+   "supports": "close $43.76 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2012-05-07"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}
