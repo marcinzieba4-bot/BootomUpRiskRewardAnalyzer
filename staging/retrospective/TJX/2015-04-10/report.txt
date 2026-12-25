@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  TJX  ·  The TJX Companies, Inc.  ·  $68.53  ·  RETROSPECTIVE as of 2015-04-10
+  Signal: ✕ AVOID   Ratio B: 3.49x   Adj gap: -1.11  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2015-04-10; latest print Q4 FY15 (February 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E net sales, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Division                     FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Marmaxx                   $    19.9  $  19.9  $  22.8      +0.0      +2.9
+    +4.2% in FY15
+  HomeGoods                 $     3.6  $   3.6  $   4.2      +0.0      +0.6
+    +14.1% in FY15
+  TJX Canada                $     3.1  $   3.1  $   3.5      +0.0      +0.4
+    +0.2% in FY15
+  TJX Europe                $     4.3  $   4.3  $   5.0      +0.0      +0.7
+    +13.0% in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    30.9  $  30.9  $  35.5      +0.0      +4.6
+  FY2016E = FY15 $29.08B × (1 + 6.3%: Q4 FY15 net sales growth applied to the year (no FY16 sales guide in numbers)); split pro rata to FY15 divisions (FY2015 10-K)
+  Q4 FY15 (February 25): net sales $8.30B +6.3%; comparable store sales +4.0%; gross margin 28.24% (+59.7bp);
+  operating margin 12.51% (+42.8bp); EPS $0.93 vs $0.81; inventory +8.5% (+2.2pp vs sales)
+  Divisions: Marmaxx $5.29B +5.4%, HomeGoods $1.03B +18.1%, TJX Canada $0.79B +2.7%, TJX Europe $1.20B +3.9%; comparable store sales +4% (constant currency); inventory $3.22B +8.5% year on year
+  FY16 guide: EPS $3.17-3.25 (after currency, wage and pension costs the company sizes; Q4 FY15 release); sales: comparable store sales growth of 1% to 2% (Q4 FY15 release; words, no range); Q1 FY16 EPS $0.64-0.66
+
+  FY2016E EPS check:  ($30.9B × 12.40% − $0.04B interest) × (1−37.6%) ÷ 0.696B  =  $3.40  (FY2016E EPS, guide midpoint $3.21)
+  FY2018E BEAR check: ($30.9B × 12.40% − interest) ÷ 0.644B  =  $3.67  (scenario $3.21)
+  FY2018E BULL check: ($35.5B × 12.80% − interest) ÷ 0.644B  =  $4.36  (scenario $4.45)
+  Every 1pp of operating margin ≈ $0.28 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                 BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Comparable store sales                -1.0%    ≥1.0%    ≥4.0%    ≥6.0%     +4.0%  ▲ BULL  ███░
+  Gross margin change                 -170.0bp  ≥-80.0bp  ≥10.0bp  ≥190.0bp   +59.7bp  ▲ BULL  ███░
+  Net sales growth                      +5.0%    ≥7.0%    ≥9.0%   ≥14.0%     +6.3%  ⚠ BEAR  █░░░
+  Inventory growth less sales growth  +31.0pp  ≤15.0pp  ≤-2.0pp  ≤-12.0pp    +2.2pp  ◦ BASE  ██░░
+  Operating margin change             -160.0bp  ≥-90.0bp  ≥-10.0bp  ≥170.0bp   +42.8bp  ▲ BULL  ███░
+  E-commerce: net effect on store sales   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   3.40 / 4.00  (back-solved from $69 + 15% hurdle)
+  SCA adjustment:    -0.01  ·  EPP-distance adj -0.10  →  Adj composite 2.29  →  Gap -1.11  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 net sales +6.0% on comparable store sales +2.0%, 3,395 stores; Q4 gross margin 28.24% (+59.7bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.3x FY16E vs a 15.4x 10-yr median (96th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY16 sales guide in numbers, Q4 FY15 net sales +6.3% vs a 6.8% 9-yr median  (-0.05 × 20%  =  -0.010)
+    +  Cash $2.49B at 2015-01-31, FY15 free cash flow $2.10B, dividend $0.70 a year, $1.7 billion of shares repurchased in fiscal 2015  (+0.30 × 15%  =  +0.045)
+    +  Online sales: an immaterial part of fiscal 2015 net sales growth — TJX sells online itself  (+0.20 × 10%  =  +0.020)
+    -  Online competition (FY2015 10-K): rivals sell 'in stores, through catalogues or other media or over the Internet'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Comparable store sales                 +4.0%     -1.0%   -5.0%  Traffic and ticket fall together
+  Gross margin change                  +59.7bp  -170.0bp  -229.7bp  Markdowns and occupancy costs compres…
+  Net sales growth                       +6.3%     +5.0%   -1.3%  Comps fall and new stores add less
+  Inventory growth less sales growth    +2.2pp   +31.0pp  +28.8pp  Inventory outruns sales; markdowns fo…
+  Operating margin change              +42.8bp  -160.0bp  -202.8bp  Expense deleverage on falling comps
+  E-commerce: net effect on store sales    +2.0/4    +1.0/4  -1.0/4  Online rivals take share faster than …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$46  (model)  /  $39 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: comparable store sales went from +2.0% (Q3 FY15) to +4.0% (Q4 FY15);
+  the bear case needs a demand recession that gross margin (+59.7bp now)
+  and expense control no longer cover. Consumer spending drives demand, by the company's own account; the
+  bear needs markdowns to rise and expenses to deleverage while comparable store sales fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.21  (FY2016E EPS, guide midpoint)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2005 14.0x, 2006 13.5x, 2007 13.5x, 2008 9.2x, 2009 6.9x, 2010 10.7x, 2011 11.8x, 2012 13.2x, 2013 15.4x, 2014 16.5x, 2015 20.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $42/share
+  Current $69 vs Updated EPP $42:  +64%  ⚠ far above floor — large drawdown room
+  Bear $39 vs Updated EPP $42:  -7%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Comparable store sales                         1.0       -3.0   BASE floor (vs +4 now)
+  Gross margin change                          -80.0     -139.7   BASE floor (vs +60 now)
+  Net sales growth                               7.0       +0.7   BASE floor (vs +6 now)
+  Inventory growth less sales growth            15.0      +12.8   BASE floor (vs +2 now)
+  Operating margin change                      -90.0     -132.8   BASE floor (vs +43 now)
+  E-commerce: net effect on store sales             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.21 × (1+8.1%)² = $3.75
+  At 15x P/E (conservative):  $56/share
+  + Cumul. dividends (2yr):  +$1.44/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $56  (▼12 from $69)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  8.1% EPS growth is what is left once the premium multiple (21.3x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2018E EPS of $4.47,
+  i.e. 18.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $51.91  –  $71.03  (at 87th pct of range)
+  Annual dividend:      $0.70/share  (yield 1.0%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.90
+  1-sigma range (1yr):  $54  –  $83  ($69 ± 22%)
+  2-sigma range (1yr):  $39  –  $98
+  ────────────────────────────────────────────────────────────
+  Bear $39 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  An off-price retailer with a 0.9 beta: the stock is +31% off its July
+  low while comparable store sales went from +2.0% (Q3 FY15) to +4.0% (Q4 FY15).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.21  12.1x  $     39    11.1%      2.7%    +8.4pp  Flat EPS (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE        3.89  15.4x  $     60    38.8%      9.5%   +29.3pp  EPS +10.1%/yr (Q4 sales + margin + buyback); P/E at its 10-yr median
+  BULL        4.45  17.2x  $     77    42.1%     33.1%    +9.0pp  EPS +17.8%/yr (FY06-FY15 CAGR); P/E holds its 75th pct
+  XBULL       5.59  19.1x  $    107     8.0%     54.6%   -46.7pp  EPS +32.0%/yr (best 2-yr run FY06-FY15); P/E at its 90th pct
+
+  Proxy EV (2yr): $69  /  Market EV: $91  /  Current: $69
+  Conservative EV (2yr, ④): $56 + $1.44 divs = $58 total value
+  Downside (→ Bear $39): 43.1%   Upside (→ Bull $77): 12.4%   Ratio B 3.49x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $69 the market needs $91 in two years —
+  above the BULL case. That is a market composite of 3.40 against a model
+  read of 2.29: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.49x     +64%    -1.11  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.55x     +64%    -0.73  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    73.47x     +64%    -1.48  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.72x     +64%    -1.02  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          5.58x     +64%    -1.21  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.49x     +64%    -0.81  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.49x     +33%    -1.01  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.49x     +64%    -0.84  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY16 print (mid-May) — the next read on comparable store sales (+4.0% now) and the guide
+  (2) Gross margin — +59.7bp in Q4 FY15: markdowns and mix against price and sourcing, what must hold if comparable store sales do not
+  (3) FY16 EPS guide $3.17-3.25 (Q4 FY15 release)
+  (4) Operating margin — 12.51% in Q4 FY15 (+42.8bp): where expense deleverage shows first
+  (5) Capital return at 21x — $1.7 billion of shares repurchased in fiscal 2015, approximately $1.8 to $1.9 billion planned in fiscal 2016: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $42  |  ADD below ~$51  |  TRIM above $77
+════════════════════════════════════════════════════════════════════════
+

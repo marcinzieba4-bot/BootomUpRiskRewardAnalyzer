@@ -27,12 +27,15 @@ the first trading day after it.
 Output goes to staging/retrospective/TJX until the series is added to the archive (--out archive/retrospective/TJX).
 
 A quarter for which the release gives margins without the one-offs in a table of its own takes both margins from that table; net sales growth
-stays as reported. A stock split ('splits', the UNP and NKE rule) restates every per-share fact from its first trading day on the new basis, and
+stays as reported. A charge with a line of its own in the statement of income that the company also leaves out ('one_offs_k') is added back to the operating
+margin. From 2015 (retro/README.md, "TJX 2014-2017"): ECOMMERCE, live from 2015-01-01, joins the watch list in the words of the latest 10-K's risk
+factor on competition (the WMT and TGT encoding); the factor pair nets to zero and the theme signal stays at 2/4. A stock split ('splits', the UNP and NKE rule) restates every per-share fact from its first trading day on the new basis, and
 no model before that day mentions it.
 
 Usage
   python3 retro/build_tjx.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_tjx.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_tjx.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_tjx.py 2008-02-21
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/TJX/<AS_OF>
 """
@@ -130,8 +133,8 @@ def rule_t(rt):
 def check_print(p):
     """Re-derive a print's growth, margins and inventory growth from its raw published figures (they must match)."""
     r = p["raw"]
-    for k, o in ((0, "op_k"), (1, "op_prior_k")):  # pre-tax income, net interest, the computer intrusion provision and an impairment set apart
-        assert abs(r["pretax_k"][k] + r["interest_k"][k] + r["intrusion_k"][k] + r["impairment_k"][k] - r[o]) < 1e-6, (p["quarter"], o)
+    for k, o in ((0, "op_k"), (1, "op_prior_k")):  # pre-tax income, net interest, the computer intrusion provision, an impairment and one-off lines set apart
+        assert abs(r["pretax_k"][k] + r["interest_k"][k] + r["intrusion_k"][k] + r["impairment_k"][k] + r.get("one_offs_k", (0, 0))[k] - r[o]) < 1e-6, (p["quarter"], o)
     # a quarter with the release's own table without the one-offs takes its margins from there (net sales too), in millions
     b = [{"rev": r["rev_k"], "cogs": r["cogs_k"], "op": r["op_k"]}, {"rev": r["rev_prior_k"], "cogs": r["cogs_prior_k"], "op": r["op_prior_k"]}]
     for k, key in enumerate(("adjusted_m", "adjusted_m_prior")):
@@ -185,9 +188,14 @@ def build(as_of, facts, raw, spx, engine, out):
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
     # no disruption theme in taxonomy_eras.json is live for an off-price retailer before 2015 (ECOMMERCE, scoped to physical retail, from
-    # 2015-01-01): an event needs its encoding decided first
-    if any(e["published"] <= as_of for e in facts["events"]):
-        sys.exit(f"{as_of}: the TJX builder has no encoding for events; decide one first")
+    # 2015-01-01). The one encoding decided (retro/README.md, "TJX 2014-2017"; the WMT rule): each 10-K's risk factor on competition, stores and
+    # e-commerce alike (ecommerce_company_acknowledged), puts ECOMMERCE on the watch list from the theme's live date, a 10-K's wording replaced
+    # by the next 10-K's. Any other event kind needs its encoding decided first
+    events = [e for e in facts["events"] if h["published"] <= e["published"] <= as_of]
+    if any(e["kind"] != "ecommerce_company_acknowledged" for e in events):
+        sys.exit(f"{as_of}: the TJX builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
+    themes = retro_tool.load_taxonomy()["themes"]
+    events = [e for e in events if themes[e["theme"]]["live_from"] <= as_of]      # a theme counts only from its live date
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
@@ -328,13 +336,36 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text: no disruption theme is live before ECOMMERCE ──
+    # ── era-dependent text, from facts only: which disruption theme has dated evidence on AS_OF ──
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none live", "No live disruption theme"
     key_tail = ("Consumer spending drives demand, by the company's own account; the\n"
                 "  bear needs markdowns to rise and expenses to deleverage while comparable store sales fall.")
     theme_summary = "no disruption theme has dated evidence"
     why = h["why"]
+    if h.get("why_theme_tail"):                    # from the FY2014 vintage the theme clause follows the theme's status on AS_OF
+        why += "; no disruption theme is live for it"
+    for e in events[-1:]:
+        # company-acknowledged, no market read. The factor pair nets to zero and the theme signal stays at 2/4, so only text changes. The
+        # registry's market-pricing event names no company, so it is quoted from its date and re-files nothing (the WMT, LOW and TGT reading)
+        mp = [x for x in themes[e["theme"]]["pit_evidence"] if x["date"] <= as_of]
+        mp_txt = (f" The theme registry dates the market's pricing of e-commerce to {mp[-1]['date']} ({mp[-1]['event']}), evidence that "
+                  "names no company." if mp else "")
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "ecommerce"
+        watch = [{"theme": "ECOMMERCE", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: TJX's own {e['doc']} says '{e['risk_quote']}' At the same time {e['offering']}. "
+                             f"The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}.{mp_txt} Re-file as DISRUPTION_EXPOSED "
+                             "(ECOMMERCE) only if dated evidence shows the market pricing online substitution of TJX's store sales "
+                             "specifically.")}]
+        factors = [(f"Online sales: {e['offering_short']} — TJX sells online itself", 0.2, 0.10),
+                   (f"Online competition ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
+        sig_name = "E-commerce: net effect on store sales"
+        trigger = "Online rivals take share faster than TJX's own online sales grow"
+        theme_summary = "e-commerce competition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        assert h.get("why_theme_tail"), "a vintage before FY2014 states that no theme is live"
+        why = h["why"] + ("; ECOMMERCE is live (from 2015-01-01) and its risk factor on competition puts it on the watch list: "
+                          "company-acknowledged, with no dated evidence that the market prices it for TJX")
     cat3 = (f"(3) {fy_now} EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (" and the words since" if gw else "") if ge else
             f"(3) A numeric {fy_now} EPS guide again — the {wd['doc']} withdrew it" if wd else f"(3) A numeric {fy_now} EPS guide — none yet")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.1f}bp): "
@@ -350,7 +381,7 @@ def build(as_of, facts, raw, spx, engine, out):
     renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]
     company = renames[-1]["name"] if renames else h["company"]
     exchange = h["exchange"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides]
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [e["id"] for e in events]
            + ([dividend_src] if dividend_src else []) + split_ids + [n["source"] for n in renames] + [public[i - 1]["source"]]
            + [p["inventory_source"] for p in [latest] if p.get("inventory_source")]
            + [i for p in prints for i in p.get("extra_sources", [])]      # a second filing a print's text rests on
