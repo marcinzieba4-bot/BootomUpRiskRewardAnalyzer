@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BAX",
+ "as_of": "2020-04-24",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (BAX, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-10-23",
+   "price": 81.09,
+   "dividends": 0.49,
+   "total_return_pct": -12.2,
+   "benchmark_total_return_pct": 23.2,
+   "excess_pct": -35.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2021-04-23",
+   "price": 87.87,
+   "dividends": 0.98,
+   "total_return_pct": -4.4,
+   "benchmark_total_return_pct": 49.2,
+   "excess_pct": -53.6,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2022-04-22",
+   "price": 73.08,
+   "dividends": 2.1,
+   "total_return_pct": -19.1,
+   "benchmark_total_return_pct": 54.6,
+   "excess_pct": -73.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2023-04-24",
+   "price": 45.4,
+   "dividends": 3.26,
+   "total_return_pct": -47.6,
+   "benchmark_total_return_pct": 52.1,
+   "excess_pct": -99.8,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2020-04-27",
+   "price": 92.67
+  },
+  "low": {
+   "date": "2022-04-22",
+   "price": 73.08
+  },
+  "max_drawdown_pct": -21.4,
+  "return_to_avg_price_m12_m24_pct": -12.6
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": false
+ }
+}

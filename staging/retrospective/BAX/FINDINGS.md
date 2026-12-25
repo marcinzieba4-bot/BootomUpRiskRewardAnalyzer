@@ -210,3 +210,82 @@ The median date returned +44.1% and beat SPY by 21.0 points.
 - A hypothesis to test on other spin-offs, not a rule: after a separation, a class built on the first reported year of the business that stays says little, and the company's own figure for that business may say more.
   On the company's figure 82 classes change, 50 of them to CHEAP; this comparison is made with hindsight and is no reason to change the EPS rule.
 - One stock, one separation and one change of management: hypotheses only.
+
+# BAX 2018-2021: hindsight findings (labels, never inputs)
+
+Written the same way, after the 209 models, the README part and the firewall result were committed and pushed. Tables: `python3 retro/generators/bax/findings_tables.py 2018,2019,2020,2021`.
+All 209 dates have 1-, 2- and 3-year outcomes. "Call held" means for CHEAP that the date cleared the hurdle or beat SPY, for FAIR that it landed within 15 points of SPY.
+
+**Summary. The model was wrong for most of this range.** Only 26 of 209 calls held over two years: 22 of 191 CHEAP and 4 of 18 FAIR. No date after 2018-11-01 beat SPY, and none after 2018-04-27 cleared the hurdle. The median date returned -4.0% and trailed SPY by
+44.2 points. From July 2019 on every one of 128 dates failed, with a median of -27.7%. The 48 dates of February to December 2021, CHEAP on almost every reading, did worst: a median of -47.0%. Over three years no date cleared the hurdle and none beat SPY.
+
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier ACCUMULATE (2018-01-05 to 2018-01-26) | 4 | +28.0% | +25.9% to +30.4% | 0 | 4 | +15.6% | 4 |
+| class CHEAP, legacy tier BUY (2018-02-02 to 2018-12-28) | 48 | +21.8% | +5.4% to +44.3% | 9 | 22 | +19.5% | 22 |
+| latest print Q3 FY17 (2018-01-05 to 2018-01-26) | 4 | +28.0% | +25.9% to +30.4% | 0 | 4 | +15.6% | 4 |
+| latest print Q4 FY17 (2018-02-02 to 2018-04-20) | 12 | +34.0% | +7.8% to +44.3% | 8 | 12 | +24.9% | 12 |
+| latest print Q1 FY18 (2018-04-27 to 2018-07-20) | 13 | +21.0% | +13.6% to +34.3% | 1 | 8 | +15.6% | 8 |
+| latest print Q2 FY18 (2018-07-27 to 2018-10-26) | 14 | +18.0% | +5.4% to +26.9% | 0 | 1 | +18.5% | 1 |
+| latest print Q3 FY18 (2018-11-01 to 2018-12-28) | 9 | +24.3% | +13.2% to +30.3% | 0 | 1 | +29.3% | 1 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +5.6% to +37.9%
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2019-01-04 to 2019-12-27) | 52 | +5.0% | -11.7% to +26.1% | 0 | 0 | +2.3% | 0 |
+| latest print Q3 FY18 (2019-01-04 to 2019-01-25) | 4 | +23.2% | +15.9% to +26.1% | 0 | 0 | +25.8% | 0 |
+| latest print Q4 FY18 (2019-02-01 to 2019-04-18) | 12 | +8.1% | +4.7% to +19.0% | 0 | 0 | +10.7% | 0 |
+| latest print Q1 FY19 (2019-04-26 to 2019-07-19) | 13 | +8.7% | -1.1% to +17.1% | 0 | 0 | +5.5% | 0 |
+| latest print Q2 FY19 (2019-07-26 to 2019-10-18) | 13 | -6.6% | -11.7% to -2.9% | 0 | 0 | -7.2% | 0 |
+| latest print Q3 FY19 (2019-10-25 to 2019-12-27) | 10 | +2.5% | -4.8% to +7.8% | 0 | 0 | -1.9% | 0 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -35.7% to +36.7%
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2020-01-03 to 2020-12-31) | 32 | -25.7% | -35.8% to +4.3% | 0 | 0 | -9.0% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2020-03-18 to 2020-07-24) | 12 | -13.8% | -23.5% to -0.9% | 0 | 0 | -7.9% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2020-03-27 to 2020-08-28) | 7 | -21.0% | -31.3% to -0.6% | 0 | 0 | -6.0% | 0 |
+| class FAIR, legacy tier WATCHLIST (2020-04-17 to 2020-04-24) | 2 | -15.5% | -19.1% to -15.5% | 0 | 0 | -12.4% | 0 |
+| latest print Q3 FY19 (2020-01-03 to 2020-03-13) | 11 | -2.2% | -8.9% to +4.3% | 0 | 0 | -9.0% | 0 |
+| latest print Q4 FY19 (2020-03-18 to 2020-04-24) | 6 | -4.0% | -19.1% to -0.6% | 0 | 0 | -3.1% | 0 |
+| latest print Q1 FY20 (2020-05-01 to 2020-07-24) | 13 | -16.7% | -23.5% to -10.4% | 0 | 0 | -7.9% | 0 |
+| latest print Q2 FY20 (2020-07-31 to 2020-10-23) | 13 | -27.7% | -31.3% to -23.7% | 0 | 0 | -7.7% | 0 |
+| latest print Q3 FY20 (2020-10-30 to 2020-12-31) | 10 | -30.7% | -35.8% to -23.4% | 0 | 0 | -10.4% | 0 |
+
+3y (53 dates with one): 0 of 53 cleared, 0 beat SPY; range -56.8% to -36.6%
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2021-01-08 to 2021-12-31) | 52 | -46.6% | -57.4% to -36.3% | 0 | 0 | -37.2% | 0 |
+| latest print Q3 FY20 (2021-01-08 to 2021-01-29) | 4 | -38.0% | -42.0% to -37.2% | 0 | 0 | -17.6% | 0 |
+| latest print Q4 FY20 (2021-02-05 to 2021-04-23) | 12 | -45.9% | -51.7% to -36.7% | 0 | 0 | -23.7% | 0 |
+| latest print Q1 FY21 (2021-04-30 to 2021-07-23) | 13 | -42.4% | -47.0% to -37.3% | 0 | 0 | -37.4% | 0 |
+| latest print Q2 FY21 (2021-07-30 to 2021-10-22) | 13 | -49.4% | -57.4% to -36.3% | 0 | 0 | -43.2% | 0 |
+| latest print Q3 FY21 (2021-10-29 to 2021-12-31) | 10 | -52.4% | -56.4% to -49.8% | 0 | 0 | -46.2% | 0 |
+
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -62.7% to -40.6%
+
+## What the labels suggest for 2018-2021 (hypotheses only)
+
+- **The CHEAP class came from the window, not from the share.** A median of 47-50 times earnings was made of 2011-2015 days priced with a business that was gone, over years restated without it. At 26-33 times reported EPS the share looked 35-45% under "its own" multiple.
+  With those days priced without the business, 118 of the 143 CHEAP dates before February 2021 lose the class. That reading was written down as a sensitivity before the outcomes; it is no reason to change the rule after them.
+- **In 2021 no tested call would have helped much.** From February 2021 only a three-year window moves a class. The multiple was low against the window's history, and the share still lost about half in two years. Why it fell lies in filings after this range, which
+  were not read. The models quote the purchase of Hillrom and score nothing for it.
+- **The gap to the EPP floor ranked backwards at the deep end.** The 59 dates more than 25% below the floor returned a median of -45.4%; the 61 dates 15-25% below it +8.7%; the 23 dates at or above it -13.8%.
+- **The adjusted gap ranked the right way, weakly:** above +1.0 a median of +9.3%, from +0.5 to +1.0 -3.1%, below +0.5 -13.8%. Most of that is the calendar, since 2018 had large gaps.
+- **The first group of 2018 is the exception that worked.** From 2018-02-02 to 04-20 all 12 CHEAP dates beat SPY, with a median of +34.0%. By late 2018 the share was still up over two years, but SPY was up more.
+- **The accounting investigation was no turning point.** The 21 dates from October 2019 to March 2020 returned a median of +0.1%, between the dates before (from July 2019, -6.6%) and after them. The restated EPS moved no class.
+- **Scenario landing:** CHEAP dates landed in BASE (108) or BEAR (83), FAIR dates all in BASE. None reached BULL, whose multiple of 70 times or more was as much an artefact of the window as the median.
+- **Across the two ranges after the separation the errors have opposite signs.** RICH on a depressed anchor missed a rise in 2016; CHEAP on an inflated median missed a fall from 2019. Both come from one seam in the accounts. A hypothesis to test on other spin-offs, not a rule:
+  until the window holds only days priced on the basis of the EPS, the class says more about the seam than about the share.
+- One stock, one restatement, one pandemic and one large purchase: hypotheses only. Overlapping weekly dates are far fewer than 209 independent cases.
