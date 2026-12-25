@@ -9804,6 +9804,18 @@
     "note": "Travelers' Brazilian property and casualty company (TRV), bought out in October 2015; first in the FY2015 10-K among the filings downloaded for that batch, so approx"
    },
    {
+    "term": "Corvus Insurance",
+    "first_seen": "2024-01-19",
+    "approx": true,
+    "note": "Travelers' cyber insurance acquisition (TRV); announced 2023-11-03, but the earliest EDGAR full-text search hit under CIK 86312 is the Q4 2023 release of 2024-01-19"
+   },
+   {
+    "term": "Definity Financial",
+    "first_seen": "2025-05-27",
+    "approx": true,
+    "note": "buyer of most of Travelers' Canadian business (TRV); the earliest EDGAR full-text search hit under CIK 86312 is the 8-K of 2025-05-27; the insurer's own name is older, so approx"
+   },
+   {
     "term": "KAFTRIO",
     "first_seen": "2020-07-31",
     "approx": true,

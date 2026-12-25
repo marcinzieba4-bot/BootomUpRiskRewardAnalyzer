@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  TRV  ·  The Travelers Companies, Inc.  ·  $184.24  ·  RETROSPECTIVE as of 2022-04-14
+  Signal: ✕ AVOID   Ratio B: 1.93x   Adj gap: -0.54  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2022-04-14; latest print Q4 2021 (2022-01-20)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Business Insurance            $ 19.05  $19.05  $20.37    +0.00    +1.32
+    +2.9% net premiums earned in FY21
+  Bond & Specialty Insurance    $  3.80  $ 3.80  $ 4.06    +0.00    +0.26
+    +11.2% net premiums earned in FY21
+  Personal Insurance            $ 14.51  $14.51  $15.51    +0.00    +1.00
+    +9.7% net premiums earned in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 37.36  $37.36  $39.94    +0.00    +2.58
+  FY2022E = FY21 $34.816B × (1 + 7.3%: the Q4 2021 revenue growth (no Q1 2022 guide), YoY, applied to the year (no FY22 revenue guide)); split pro rata to FY21 net premiums earned by segment (FY21 growth)
+  Q4 2021 (2022-01-20): total revenues $9.011B +7.3% YoY (+2.3% QoQ); net premiums earned +7.3% (written +10.0%); net investment income +9.7%;
+  combined ratio 88.0% (+130.0bp); pre-tax margin 18.31% (-93.4bp); book value per share +3.5%; EPS $5.37 vs $5.10
+  Revenue: total revenues $9,011M vs $8,397M a year earlier (+7.3%), net realized investment gains (losses) of $58M vs $50M in; net premiums earned $8,024M (+7.3%), net written premiums $7,995M (+10.0%), net investment income $743M (+9.7%); GAAP combined ratio 88.0% vs 86.7%, of which catastrophes +0.5 vs +0.4 points ($36M vs $29M pre-tax) and prior year reserve development -1.2 vs -2.4 points; quarter EPS $5.37 vs $5.10 (diluted); core income per diluted share $5.20 vs $4.91, without net realized investment gains and losses (display only); 246.4M average diluted shares in the quarter; 241.2M shares outstanding vs 252.4M a year earlier; book value per share $119.77 vs $115.68
+  Q1 2022: no revenue, EPS or margin guide in numbers in any filing for FY22; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2022E EPS check:  $37.360B × 12.8% pre-tax × (1−17.9%) ÷ 0.246B  =  $15.94  (FY2022E: no EPS guide in numbers, FY21's $14.49 stands)
+  FY2024E BEAR check: $37.360B × 12.8% ÷ 0.222B  =  $17.67  (scenario $7.37)
+  FY2024E BULL check: $39.940B × 13.2% ÷ 0.222B  =  $19.48  (scenario $18.28)
+  Every 1pp of pre-tax margin ≈ $1.245 EPS ≈ $13.58/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net premiums earned growth             -8.0%     ≥2.0%    ≥12.0%    ≥52.0%     +7.3%  ◦ BASE  ██░░
+  Combined ratio (GAAP)               +2200.0bp  ≤1140.0bp   ≤80.0bp  ≤-2030.0bp  +130.0bp  ◦ BASE  ██░░
+  Net investment income growth          -20.0%    ≥-8.0%     ≥5.0%    ≥42.0%     +9.7%  ▲ BULL  ███░
+  Book value per share growth           -69.0%   ≥-27.0%    ≥15.0%    ≥18.0%     +3.5%  ◦ BASE  ██░░
+  Pre-tax margin change               -2700.0bp  ≥-1320.0bp   ≥60.0bp  ≥1650.0bp   -93.4bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   2.71 / 4.00  (back-solved from $184.24 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj -0.10  →  Adj composite 2.17  →  Gap -0.54  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 total revenues +8.9%, net premiums earned +6.2%, combined ratio 94.5%; Q4 combined ratio 88.0% (+130bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 12.7x FY22E vs a 10.9x 10-yr median (68th percentile of its own range)  (-0.30 × 25%  =  -0.075)
+    +  Growth vs own history: Q4 2021 revenue growth (no Q1 2022 guide) +7.3% vs a 3.7% 9-yr median  (+0.36 × 20%  =  +0.072)
+    +  Book value $119.77 a share (+3.5% YoY) at the end of Q4 2021 (FY21 $119.77), dividend $3.52 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net premiums earned growth             +7.3%     -8.0%  -15.3%  Premiums shrink as prices soften or e…
+  Combined ratio (GAAP)               +130.0bp  +2200.0bp  +2070.0bp  Losses and expenses take more of prem…
+  Net investment income growth           +9.7%    -20.0%  -29.7%  Yields and invested assets fall
+  Book value per share growth            +3.5%    -69.0%  -72.5%  Investment marks and losses erode cap…
+  Pre-tax margin change                -93.4bp  -2700.0bp  -2606.6bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$106.05  (model)  /  $63.38 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: revenue went from +6.4% (Q3 2021) to +7.3% YoY (Q4 2021), +2.3% on the quarter before;
+  the bear case needs the combined ratio (+130.0bp YoY now) rising further
+  and book value (+3.5% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment marks show up in book value before they reach earnings.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $14.49  (FY2022E: no EPS guide in numbers, FY21's $14.49 stands)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2012 9.4x, 2013 7.5x, 2014 7.5x, 2015 8.8x, 2016 9.9x, 2017 15.7x, 2018 12.1x, 2019 11.6x, 2020 7.8x, 2021 9.3x, 2022 10.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $130.41/share
+  Current $184.24 vs Updated EPP $130.41:  +41%  ⚠ far above floor — large drawdown room
+  Bear $63.38 vs Updated EPP $130.41:  -51%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net premiums earned growth                     2.0       -5.3   BASE floor (vs +7 now)
+  Combined ratio (GAAP)                       1140.0    +1010.0   BASE floor (vs +130 now)
+  Net investment income growth                  -8.0      -17.7   BASE floor (vs +10 now)
+  Book value per share growth                  -27.0      -30.5   BASE floor (vs +4 now)
+  Pre-tax margin change                      -1320.0    -1226.6   BASE floor (vs -93 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $14.49 × (1+10.3%)² = $17.64
+  At 10x P/E (conservative):  $176.36/share
+  + Cumul. dividends (2yr):  +$7.25/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $176.36  (▼7.88 from $184.24)
+  Conservative total return:  -0% over 2yr  = -0%/yr
+
+  10.3% EPS growth is what is left once the premium multiple (12.7x)
+  mean-reverts to 10x. Breakeven at 10x needs FY2024E EPS of $17.70,
+  i.e. 10.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $144.44  –  $187.98  (at 91th pct of range)
+  Annual dividend:      $3.52/share  (yield 1.9%)
+  Realized vol:         21% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.60
+  1-sigma range (1yr):  $145.73  –  $222.75  ($184.24 ± 21%)
+  2-sigma range (1yr):  $107.23  –  $261.25
+  ────────────────────────────────────────────────────────────
+  Bear $63.38 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +27% off its June
+  low (52 weeks) while revenue went from +6.4% (Q3 2021) to +7.3% YoY (Q4 2021), +2.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        7.37    8.6x  $  63.38    15.5%      5.8%    +9.7pp  EPS -28.7%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE       18.28   10.9x  $ 199.25    54.1%     20.3%   +33.8pp  EPS +12.3%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       18.28   13.5x  $ 246.78    25.6%     62.1%   -36.6pp  EPS +12.3%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      24.61   15.9x  $ 391.30     4.8%     11.7%    -6.9pp  EPS +30.3%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $199.61  /  Market EV: $243.39  /  Current: $184.24
+  Conservative EV (2yr, ④): $176.36 + $7.25 divs = $183.61 total value
+  Downside (→ Bear $63.38): 65.6%   Upside (→ Bull $246.78): 33.9%   Ratio B 1.93x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $184.24 the market needs $243.66 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.71 against a model
+  read of 2.17: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.93x     +41%    -0.54  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.07x     +41%    -0.02  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     8.25x     +41%    -1.05  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.70x     +41%    -0.44  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.22x     +41%    -0.66  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.93x     +41%    -0.24  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.93x      +6%    -0.44  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.93x     +41%    -0.27  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2022 earnings (late April) — revenue against the Q4 2021 revenue growth (no Q1 2022 guide): +7.3% YoY
+  (2) Underwriting — the combined ratio was 88.0% in Q4 2021 (+130.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY22 guide — none in any filing: Travelers gives no earnings outlook in numbers for the year
+  (4) Book value — $119.77 a share at the end of Q4 2021 (+3.5% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 13x — dividend $3.52 a year, $0.88 a quarter ('The Board of Directors declared a regular quarterly dividend of $0.88 per share, an increase of 4%.'); book value $119.77 a share at the end of Q4 2021; repurchases (Q4 2021 release): 'The Company repurchased 5.1 million shares during the fourth quarter at an average price of $156.26 per share for a total of $801 million.'; 'At December 31, 2021, the Company had $4.005 billion of capacity remaining under its share repurchase authorization approved by the Board of Directors.'; deal (Q3 2017 10-Q): 'On August 4, 2017, the Company completed its previously announced acquisition of all issued and outstanding shares of Simply Business Holdings LTD (Simply Business), a leading provider of small business insurance policies in the United Kingdom, for a purchase price of approximately $464 million, which included the repayment of debt and other obligations of Simply Business.'
+  ✕ AVOID  |  EPP floor $130.41  |  ADD below ~$169.36  |  TRIM above $246.78
+════════════════════════════════════════════════════════════════════════
+
