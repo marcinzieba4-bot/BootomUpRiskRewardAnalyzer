@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "STT",
+ "as_of": "2021-06-25",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (STT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2021-12-23",
+   "price": 93.03,
+   "dividends": 1.09,
+   "total_return_pct": 13.1,
+   "benchmark_total_return_pct": 11.0,
+   "excess_pct": 2.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2022-06-24",
+   "price": 66.27,
+   "dividends": 2.23,
+   "total_return_pct": -17.7,
+   "benchmark_total_return_pct": -7.2,
+   "excess_pct": -10.5,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2023-06-23",
+   "price": 71.07,
+   "dividends": 4.69,
+   "total_return_pct": -9.0,
+   "benchmark_total_return_pct": 4.5,
+   "excess_pct": -13.5,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2024-06-25",
+   "price": 72.58,
+   "dividends": 7.39,
+   "total_return_pct": -3.9,
+   "benchmark_total_return_pct": 32.3,
+   "excess_pct": -36.2,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2022-01-14",
+   "price": 103.77
+  },
+  "low": {
+   "date": "2022-07-14",
+   "price": 59.84
+  },
+  "max_drawdown_pct": -42.3,
+  "return_to_avg_price_m12_m24_pct": -10.7
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ }
+}

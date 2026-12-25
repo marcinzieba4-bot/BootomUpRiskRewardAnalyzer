@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "STT",
+ "as_of": "2021-09-17",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (STT, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2022-03-17",
+   "price": 88.05,
+   "dividends": 1.14,
+   "total_return_pct": 5.2,
+   "benchmark_total_return_pct": 0.3,
+   "excess_pct": 4.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2022-09-16",
+   "price": 70.1,
+   "dividends": 2.28,
+   "total_return_pct": -14.7,
+   "benchmark_total_return_pct": -11.3,
+   "excess_pct": -3.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2023-09-15",
+   "price": 71.85,
+   "dividends": 4.8,
+   "total_return_pct": -9.6,
+   "benchmark_total_return_pct": 3.3,
+   "excess_pct": -13.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2024-09-17",
+   "price": 86.69,
+   "dividends": 7.56,
+   "total_return_pct": 11.1,
+   "benchmark_total_return_pct": 31.6,
+   "excess_pct": -20.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2022-01-14",
+   "price": 103.77
+  },
+  "low": {
+   "date": "2022-07-14",
+   "price": 59.84
+  },
+  "max_drawdown_pct": -42.3,
+  "return_to_avg_price_m12_m24_pct": -11.7
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": true
+ }
+}
