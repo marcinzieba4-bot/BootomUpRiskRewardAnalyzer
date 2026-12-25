@@ -22,6 +22,7 @@ Coordinator: session_01XUZFMmdg6TZRBnKDMYcJis, branch claude/practical-bohr-alyc
 | FNMA | 2010-2013 | session_01XUZFMn6pEPPVZrHFN3j3t2 | 12-25 13:16 | running |
 | USB | 2010-2013 | session_01XUZFMj7MtNosBqerWUkPS9 | 12-25 13:18 | running |
 | MDT | 2010-2013 | session_01XUZFMkyJ2JWk1f53ckrt11 | 12-25 13:18 | running |
+| HPQ | 2010-2013 | session_01XUZFMiL4MJ4Boz2AY8Eoat | 12-25 13:21 | running |
 
 ## Decisions given to sessions
 
