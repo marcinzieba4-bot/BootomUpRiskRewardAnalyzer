@@ -6,6 +6,7 @@ sens_glw.py and sens_glw_2010.py.
     python3 retro/generators/glw/sens_glw_2014.py SCRATCH [FIRST LAST]        # variants FIRST to LAST only (0-based), to split the work
 """
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -49,20 +50,23 @@ TTM = {q: round(sum(QE[x] for x in order[i - 3:i + 1]), 2) for i, q in enumerate
 ADDED = {"Q1 FY14": 428, "Q2 FY14": 447, "Q3 FY14": 463, "Q4 FY14": 1800 - 428 - 447 - 463}
 
 
+def drop(key, cond):
+    return facts_with(lambda f: f.update({key: [x for x in f[key] if not cond(x)]}))
+
+
 def organic(f):
     for p in f["prints"]:
         q = p["quarter"]
         if q in ADDED:
             f["fx_effects"] = [x for x in f["fx_effects"] if x["quarter"] != q]
             x = copy.deepcopy(next(x for x in facts0["fx_effects"] if x["quarter"] == q))
-            now, was = (int(z.replace(",", "")) for z in x["doc"].replace("$", "").split("core net sales of ")[1].replace("M", "").split(",  ")[0].split(" both")[0].rstrip(",").split(" against "))
-            x["sales_pct_ex_fx"], x["published"] = round(((now - ADDED[q]) / was - 1) * 100, 1), p["published"]
+            now, was = (int(z.replace(",", "")) for z in re.search(r"core net sales of \$([\d,]+)M against \$([\d,]+)M", x["doc"]).groups())
+            x["sales_pct_ex_fx"], x["published"], x["source"] = round(((now - ADDED[q]) / was - 1) * 100, 1), p["published"], p["source"]
             f["fx_effects"].append(x)
     f["fx_effects"].sort(key=lambda x: x["published"])
 
 
-def loser(y0):
-    return [("BULL and XBULL growth at BASE's rate", facts0, sub(engine0, [("_CAGR_ALL if _CAGR_ALL is not None else -math.inf,", "-math.inf,"), ("max(_RUNS) if _RUNS else -math.inf,", "-math.inf,")]), [], None)]
+BASERATE = ("BULL and XBULL growth at BASE's rate", facts0, sub(engine0, [("_CAGR_ALL if _CAGR_ALL is not None else -math.inf,", "-math.inf,"), ("max(_RUNS) if _RUNS else -math.inf,", "-math.inf,")]), [], None)
 
 
 KEEP = [("    window = [d for d in window if fy(d) not in excluded]\n", "    eps = {**{y: eps_hist[max(y_ for y_ in eps_hist if y_ < y)] if any(y_ < y for y_ in eps_hist) else eps_hist[min(eps_hist)] for y in excluded}, **eps}\n")]
@@ -77,7 +81,7 @@ V = [
     ("2008 at the company's $1.53, the rest GAAP", facts_with(hist14({**GAAP14, 2008: 1.53}, 2006)), engine0, [], None),
     ("2008 and 2016 out, their days kept in the window at the year before", facts0, engine0, KEEP, None),
     ("the last four quarters' EPS as current-year EPS", facts0, engine0, [(EN, f"    eps_now = {TTM!r}[latest['quarter']]\n")], None),
-    *loser(0),
+    BASERATE,
     ("growth as reported throughout, currency left in", drop("fx_effects", lambda x: True), engine0, [], None),
     ("fourth quarters as reported (no 10-Q states a figure)", drop("fx_effects", lambda x: x.get("stated_in")), engine0, [], None),
     ("growth without the consolidated Korean company in 2014", facts_with(organic), engine0, [], None),
