@@ -1,0 +1,2487 @@
+{
+ "_doc": "Dated facts for eBay Inc. (Nasdaq: EBAY, CIK 1065088), written by retro/generators/ebay/gen_ebay.py from the filings; do not edit by hand. $ thousands in 'raw' and '_k' fields, $ millions in '_m', $ billions in '_b'. See retro/README.md, EBAY.",
+ "ticker": "EBAY",
+ "sources": {
+  "EB1": {
+   "published": "1999-03-29",
+   "filed": "filed 1999-03-29 (EDGAR gives the date only)",
+   "title": "eBay Inc. 10-K405 for fiscal 1998",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000101287099000878/0001012870-99-000878.txt"
+  },
+  "EB2": {
+   "published": "2000-03-30",
+   "filed": "filed 2000-03-30 (EDGAR gives the date only)",
+   "title": "eBay Inc. 10-K for fiscal 1999",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000101287000001759/0001012870-00-001759.txt"
+  },
+  "EB3": {
+   "published": "2001-03-28",
+   "filed": "filed 2001-03-28 (EDGAR gives the date only)",
+   "title": "eBay Inc. 10-K for fiscal 2000",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000109581101001836/0001095811-01-001836.txt"
+  },
+  "EB4": {
+   "published": "2002-03-25",
+   "filed": "filed 2002-03-25 (EDGAR gives the date only)",
+   "title": "eBay Inc. 10-K for fiscal 2001",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161802001364/0000891618-02-001364.txt"
+  },
+  "EB5": {
+   "published": "2003-03-31",
+   "filed": "accepted 2003-03-31 08:17 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2002",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161803001538/0000891618-03-001538.txt"
+  },
+  "EB6": {
+   "published": "2004-03-08",
+   "filed": "accepted 2004-03-05 19:41 ET (after the close); public before the open of 2004-03-08",
+   "title": "eBay Inc. 10-K for fiscal 2003",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161804000676/0000891618-04-000676.txt"
+  },
+  "EB7": {
+   "published": "2005-02-28",
+   "filed": "accepted 2005-02-28 06:02 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2004",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013405003827/0000950134-05-003827.txt"
+  },
+  "EB8": {
+   "published": "2006-02-24",
+   "filed": "accepted 2006-02-23 20:30 ET (after the close); public before the open of 2006-02-24",
+   "title": "eBay Inc. 10-K for fiscal 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013406003678/0000950134-06-003678.txt"
+  },
+  "EB9": {
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-28 06:02 ET (before the open)",
+   "title": "eBay Inc. 10-K for fiscal 2006",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013407004291/0000950134-07-004291.txt"
+  },
+  "EB10": {
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 20:39 ET (after the close); public before the open of 2008-02-29",
+   "title": "eBay Inc. 10-K for fiscal 2007",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013408003741/0000950134-08-003741.txt"
+  },
+  "EB11": {
+   "published": "2009-02-20",
+   "filed": "accepted 2009-02-19 18:24 ET (after the close); public before the open of 2009-02-20",
+   "title": "eBay Inc. 10-K for fiscal 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013409003306/0000950134-09-003306.txt"
+  },
+  "EB12": {
+   "published": "2007-07-19",
+   "filed": "accepted 2007-07-18 16:34 ET (after the close); public before the open of 2007-07-19",
+   "title": "eBay Q2 FY07 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161807000421/0000891618-07-000421.txt",
+   "supports": "the Q2 FY07 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB13": {
+   "published": "2007-10-18",
+   "filed": "accepted 2007-10-17 17:00 ET (after the close); public before the open of 2007-10-18",
+   "title": "eBay Q3 FY07 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161807000598/0000891618-07-000598.txt",
+   "supports": "the Q3 FY07 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB14": {
+   "published": "2008-01-24",
+   "filed": "accepted 2008-01-23 16:32 ET (after the close); public before the open of 2008-01-24",
+   "title": "eBay Q4 FY07 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161808000046/0000891618-08-000046.txt",
+   "supports": "the Q4 FY07 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB15": {
+   "published": "2008-04-17",
+   "filed": "accepted 2008-04-16 16:36 ET (after the close); public before the open of 2008-04-17",
+   "title": "eBay Q1 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013408006722/0000950134-08-006722.txt",
+   "supports": "the Q1 FY08 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB16": {
+   "published": "2008-07-17",
+   "filed": "accepted 2008-07-16 16:22 ET (after the close); public before the open of 2008-07-17",
+   "title": "eBay Q2 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161808000351/0000891618-08-000351.txt",
+   "supports": "the Q2 FY08 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB17": {
+   "published": "2008-10-16",
+   "filed": "accepted 2008-10-15 16:27 ET (after the close); public before the open of 2008-10-16",
+   "title": "eBay Q3 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000095013408018015/0000950134-08-018015.txt",
+   "supports": "the Q3 FY08 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB18": {
+   "published": "2009-01-22",
+   "filed": "accepted 2009-01-21 16:54 ET (after the close); public before the open of 2009-01-22",
+   "title": "eBay Q4 FY08 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000089161809000008/0000891618-09-000008.txt",
+   "supports": "the Q4 FY08 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB19": {
+   "published": "2009-04-23",
+   "filed": "accepted 2009-04-22 16:37 ET (after the close); public before the open of 2009-04-23",
+   "title": "eBay Q1 FY09 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312509084618/0001193125-09-084618.txt",
+   "supports": "the Q1 FY09 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB20": {
+   "published": "2009-07-23",
+   "filed": "accepted 2009-07-22 16:30 ET (after the close); public before the open of 2009-07-23",
+   "title": "eBay Q2 FY09 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312509153149/0001193125-09-153149.txt",
+   "supports": "the Q2 FY09 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB21": {
+   "published": "2009-10-22",
+   "filed": "accepted 2009-10-21 16:29 ET (after the close); public before the open of 2009-10-22",
+   "title": "eBay Q3 FY09 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312509211138/0001193125-09-211138.txt",
+   "supports": "the Q3 FY09 statement of income, balance sheet, operating data and guidance"
+  },
+  "EB22": {
+   "published": "2008-10-06",
+   "filed": "accepted 2008-10-06 08:12 ET (before the open)",
+   "title": "eBay press release of October 6, 2008: the Bill Me Later agreement, a reduction of the workforce and words on the third quarter (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000129993308004651/0001299933-08-004651.txt"
+  },
+  "EB23": {
+   "published": "2009-03-12",
+   "filed": "accepted 2009-03-11 17:56 ET (after the close); public before the open of 2009-03-12",
+   "title": "eBay press release of March 11, 2009: a financial outlook for 2011 (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000129993309001155/0001299933-09-001155.txt"
+  },
+  "EB24": {
+   "published": "2009-09-02",
+   "filed": "accepted 2009-09-01 17:29 ET (after the close); public before the open of 2009-09-02",
+   "title": "eBay press release of September 1, 2009: the agreement to sell Skype (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312509185513/0001193125-09-185513.txt"
+  },
+  "EB25": {
+   "published": "2009-11-20",
+   "filed": "accepted 2009-11-19 19:29 ET (after the close); public before the open of 2009-11-20",
+   "title": "eBay 8-K of November 19, 2009: the sale of Skype completed",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065088/000119312509238625/0001193125-09-238625.txt"
+  }
+ },
+ "splits": [
+  {
+   "effective": "1999-03-02",
+   "ratio": 3,
+   "label": "three-for-one",
+   "source": "EB1"
+  },
+  {
+   "effective": "2000-05-25",
+   "ratio": 2,
+   "label": "two-for-one",
+   "source": "EB3"
+  },
+  {
+   "effective": "2003-08-29",
+   "ratio": 2,
+   "label": "two-for-one",
+   "source": "EB6"
+  },
+  {
+   "effective": "2005-02-17",
+   "ratio": 2,
+   "label": "two-for-one",
+   "source": "EB7"
+  }
+ ],
+ "history_vintages": [
+  {
+   "published": "2007-02-28",
+   "published_note": "FY2006 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY06",
+   "business_line": "online marketplaces, payments (PayPal) and communications (Skype)",
+   "sources": [
+    "EB9",
+    "EB8",
+    "EB7",
+    "EB6",
+    "EB5",
+    "EB4"
+   ],
+   "eps_normalized": {
+    "1997": 0.04,
+    "1998": 0.03,
+    "1999": 0.02,
+    "2000": 0.04,
+    "2001": 0.08,
+    "2002": 0.21,
+    "2003": 0.34,
+    "2004": 0.57,
+    "2005": 0.78,
+    "2006": 0.79
+   },
+   "eps_published": {
+    "1997": "2002-03-25",
+    "1998": "2003-03-31",
+    "1999": "2004-03-08",
+    "2000": "2005-02-28",
+    "2001": "2006-02-24",
+    "2002": "2007-02-28",
+    "2003": "2007-02-28",
+    "2004": "2007-02-28",
+    "2005": "2007-02-28",
+    "2006": "2007-02-28"
+   },
+   "revenue_usd_b": {
+    "1997": 0.04137,
+    "1998": 0.086129,
+    "1999": 0.224724,
+    "2000": 0.431424,
+    "2001": 0.748821,
+    "2002": 1.2141,
+    "2003": 2.165096,
+    "2004": 3.271309,
+    "2005": 4.552401,
+    "2006": 5.969741
+   },
+   "diluted_shares_m": {
+    "1997": 169.55,
+    "1998": 233.519,
+    "1999": 546.066,
+    "2000": 1121.384,
+    "2001": 1122.38,
+    "2002": 1171.28,
+    "2003": 1313.314,
+    "2004": 1367.72,
+    "2005": 1393.875,
+    "2006": 1425.472
+   },
+   "shares_published": {
+    "1997": "2002-03-25",
+    "1998": "2003-03-31",
+    "1999": "2004-03-08",
+    "2000": "2005-02-28",
+    "2001": "2006-02-24",
+    "2002": "2007-02-28",
+    "2003": "2007-02-28",
+    "2004": "2007-02-28",
+    "2005": "2007-02-28",
+    "2006": "2007-02-28"
+   },
+   "normalization": "GAAP diluted EPS before the cumulative effect of accounting changes, to the cent as printed, each year from the latest 10-K that reports it",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 23.84,
+   "prev_fy_op_margin_note": "$1,423.0M of $5,969.7M (FY2006 10-K)",
+   "prev_fy_op_margin_like": 23.84,
+   "prev_fy_pretax_margin": 25.92,
+   "prev_fy_pretax_margin_note": "income before income taxes $1,547.1M",
+   "prev_fy_gross_margin": 78.95,
+   "prev_fy_sales_growth": 31.1,
+   "tax_rate": 0.2724,
+   "tax_note": "provision $421.4M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplaces",
+     4.33429,
+     23.9
+    ],
+    [
+     "Payments",
+     1.44053,
+     40.1
+    ],
+    [
+     "Communications",
+     0.194921,
+     685.7
+    ]
+   ],
+   "groups_basis": "FY06 net revenues by segment (EB9)",
+   "fcf_label": "FY06",
+   "fcf_b": 1.7323,
+   "fcf_note": "cash from operations $2,247.8M less purchases of property and equipment $515.4M",
+   "cash_return_text": "FY06 stock repurchases $1,666.5M; no dividend ('We have never paid cash dividends on our stock and currently anticipate that we will continue to retain any future earnings for the foreseeable future.', FY2006 10-K); 'In January 2007, our Board authorized the expansion of the stock repurchase program to provide for the repurchase of up to an additional $2.0 billion of our common stock by January 2009.'",
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'We have never paid cash dividends on our stock and currently anticipate that we will continue to retain any future earnings for the foreseeable future.' (FY2006 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2006 10-K describes its trade so: 'Our purpose is to pioneer new communities around the world built on commerce, sustained by trust and inspired by opportunity.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'We expect transaction activity patterns on our websites to increasingly mirror general consumer buying patterns as our business continues to mature.'; the word cyclical is not in that 10-K"
+  },
+  {
+   "published": "2008-02-29",
+   "published_note": "FY2007 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY07",
+   "business_line": "online marketplaces, payments (PayPal) and communications (Skype)",
+   "sources": [
+    "EB10",
+    "EB9",
+    "EB8",
+    "EB7",
+    "EB6",
+    "EB5"
+   ],
+   "eps_normalized": {
+    "1998": 0.03,
+    "1999": 0.02,
+    "2000": 0.04,
+    "2001": 0.08,
+    "2002": 0.21,
+    "2003": 0.34,
+    "2004": 0.57,
+    "2005": 0.78,
+    "2006": 0.79
+   },
+   "eps_published": {
+    "1998": "2003-03-31",
+    "1999": "2004-03-08",
+    "2000": "2005-02-28",
+    "2001": "2006-02-24",
+    "2002": "2007-02-28",
+    "2003": "2008-02-29",
+    "2004": "2008-02-29",
+    "2005": "2008-02-29",
+    "2006": "2008-02-29"
+   },
+   "revenue_usd_b": {
+    "1998": 0.086129,
+    "1999": 0.224724,
+    "2000": 0.431424,
+    "2001": 0.748821,
+    "2002": 1.2141,
+    "2003": 2.165096,
+    "2004": 3.271309,
+    "2005": 4.552401,
+    "2006": 5.969741,
+    "2007": 7.672329
+   },
+   "diluted_shares_m": {
+    "1998": 233.519,
+    "1999": 546.066,
+    "2000": 1121.384,
+    "2001": 1122.38,
+    "2002": 1171.28,
+    "2003": 1313.314,
+    "2004": 1367.72,
+    "2005": 1393.875,
+    "2006": 1425.472,
+    "2007": 1376.174
+   },
+   "shares_published": {
+    "1998": "2003-03-31",
+    "1999": "2004-03-08",
+    "2000": "2005-02-28",
+    "2001": "2006-02-24",
+    "2002": "2007-02-28",
+    "2003": "2008-02-29",
+    "2004": "2008-02-29",
+    "2005": "2008-02-29",
+    "2006": "2008-02-29",
+    "2007": "2008-02-29"
+   },
+   "normalization": "GAAP diluted EPS before the cumulative effect of accounting changes, to the cent as printed, each year from the latest 10-K that reports it; FY2007 is left out: GAAP $0.25 after a $1,390.9M impairment of the goodwill of Skype, more than the year's $348.3M of net income (the AAPL FY2002 test). The FY2007 10-K gives the charge's effect ('The goodwill impairment charge related to Skype of $1.4 billion reduced our diluted earnings per share by $1.01.'), not an EPS without it, and none is derived (the NKE FY2018 rule); the non-GAAP $1.53 also leaves out stock-based compensation and amortization",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 7.99,
+   "prev_fy_op_margin_note": "$613.2M of $7,672.3M (FY2007 10-K)",
+   "prev_fy_op_margin_like": 26.12,
+   "prev_fy_pretax_margin": 27.92,
+   "prev_fy_pretax_margin_note": "income before income taxes $750.9M before the $1,390.9M goodwill impairment",
+   "prev_fy_gross_margin": 77.02,
+   "prev_fy_sales_growth": 28.5,
+   "tax_rate": 0.188,
+   "tax_note": "provision $402.6M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplaces",
+     5.363891,
+     23.8
+    ],
+    [
+     "Payments",
+     1.926616,
+     33.7
+    ],
+    [
+     "Communications",
+     0.381822,
+     95.9
+    ]
+   ],
+   "groups_basis": "FY07 net revenues by segment (EB10)",
+   "fcf_label": "FY07",
+   "fcf_b": 2.1871,
+   "fcf_note": "cash from operations $2,641.1M less purchases of property and equipment $454.0M",
+   "cash_return_text": "FY07 stock repurchases $1,485.4M; no dividend ('We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.', FY2007 10-K); 'We announced another stock repurchase program in January 2008 for $2.0 billion, giving us the ability to repurchase up to $2.85 billion of our common stock under our combined stock repurchase programs.'",
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.' (FY2007 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2007 10-K describes its trade so: 'Our purpose is to pioneer new communities around the world built on commerce, sustained by trust and inspired by opportunity.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'Our growth rates in our most mature markets have significantly slowed and we are losing market share in some segments.'; the word cyclical is not in that 10-K",
+   "eps_excluded": {
+    "2007": {
+     "gaap": 0.25,
+     "reason": "the AAPL FY2002 test",
+     "impairment_k": 1390938.0,
+     "net_income_k": 348251.0
+    }
+   }
+  },
+  {
+   "published": "2009-02-20",
+   "published_note": "FY2008 10-K",
+   "fiscal_year": "the calendar year",
+   "company": "eBay Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY08",
+   "business_line": "online marketplaces, payments (PayPal) and communications (Skype)",
+   "sources": [
+    "EB11",
+    "EB10",
+    "EB9",
+    "EB8",
+    "EB7",
+    "EB6"
+   ],
+   "eps_normalized": {
+    "1999": 0.02,
+    "2000": 0.04,
+    "2001": 0.08,
+    "2002": 0.21,
+    "2003": 0.34,
+    "2004": 0.57,
+    "2005": 0.78,
+    "2006": 0.79,
+    "2008": 1.36
+   },
+   "eps_published": {
+    "1999": "2004-03-08",
+    "2000": "2005-02-28",
+    "2001": "2006-02-24",
+    "2002": "2007-02-28",
+    "2003": "2008-02-29",
+    "2004": "2009-02-20",
+    "2005": "2009-02-20",
+    "2006": "2009-02-20",
+    "2008": "2009-02-20"
+   },
+   "revenue_usd_b": {
+    "1999": 0.224724,
+    "2000": 0.431424,
+    "2001": 0.748821,
+    "2002": 1.2141,
+    "2003": 2.165096,
+    "2004": 3.271309,
+    "2005": 4.552401,
+    "2006": 5.969741,
+    "2007": 7.672329,
+    "2008": 8.541261
+   },
+   "diluted_shares_m": {
+    "1999": 546.066,
+    "2000": 1121.384,
+    "2001": 1122.38,
+    "2002": 1171.28,
+    "2003": 1313.314,
+    "2004": 1367.72,
+    "2005": 1393.875,
+    "2006": 1425.472,
+    "2007": 1376.174,
+    "2008": 1312.608
+   },
+   "shares_published": {
+    "1999": "2004-03-08",
+    "2000": "2005-02-28",
+    "2001": "2006-02-24",
+    "2002": "2007-02-28",
+    "2003": "2008-02-29",
+    "2004": "2009-02-20",
+    "2005": "2009-02-20",
+    "2006": "2009-02-20",
+    "2007": "2009-02-20",
+    "2008": "2009-02-20"
+   },
+   "normalization": "GAAP diluted EPS before the cumulative effect of accounting changes, to the cent as printed, each year from the latest 10-K that reports it; FY2007 is left out: GAAP $0.25 after a $1,390.9M impairment of the goodwill of Skype, more than the year's $348.3M of net income (the AAPL FY2002 test). The FY2007 10-K gives the charge's effect ('The goodwill impairment charge related to Skype of $1.4 billion reduced our diluted earnings per share by $1.01.'), not an EPS without it, and none is derived (the NKE FY2018 rule); the non-GAAP $1.53 also leaves out stock-based compensation and amortization",
+   "pe_window_start": "1998-09-24",
+   "prev_fy_op_margin": 24.3,
+   "prev_fy_op_margin_note": "$2,075.7M of $8,541.3M (FY2008 10-K)",
+   "prev_fy_op_margin_like": 24.3,
+   "prev_fy_pretax_margin": 25.56,
+   "prev_fy_pretax_margin_note": "income before income taxes $2,183.6M",
+   "prev_fy_gross_margin": 73.91,
+   "prev_fy_sales_growth": 11.3,
+   "tax_rate": 0.1851,
+   "tax_note": "provision $404.1M over the same pre-tax income",
+   "groups": [
+    [
+     "Marketplaces",
+     5.586751,
+     4.2
+    ],
+    [
+     "Payments",
+     2.403669,
+     24.8
+    ],
+    [
+     "Communications",
+     0.550841,
+     44.3
+    ]
+   ],
+   "groups_basis": "FY08 net revenues by segment (EB11)",
+   "fcf_label": "FY08",
+   "fcf_b": 2.3161,
+   "fcf_note": "cash from operations $2,882.0M less purchases of property and equipment $565.9M",
+   "cash_return_text": "FY08 stock repurchases $2,179.7M; no dividend ('We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.', FY2008 10-K); 'In January 2008, our Board approved an additional stock repurchase program to repurchase an additional $2.0 billion of our common stock.'",
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'We have never paid cash dividends on our stock and do not anticipate paying cash dividends in the foreseeable future.' (FY2008 10-K)",
+   "kind": "DURABLE",
+   "why": "the FY2008 10-K describes its trade so: 'Our purpose is to pioneer new communities around the world built on commerce, sustained by trust and inspired by opportunity.'; rivals: 'We encounter vigorous competition in our businesses from numerous sources.'; demand: 'The current economic downturn has resulted in reduced selling prices and may reduce the volume of purchases on our Marketplaces platforms and the volume of transactions paid for using our PayPal payment service, and adversely affect our business.'; the word cyclical is not in that 10-K",
+   "eps_excluded": {
+    "2007": {
+     "gaap": 0.25,
+     "reason": "the AAPL FY2002 test",
+     "impairment_k": 1390938.0,
+     "net_income_k": 348251.0
+    }
+   }
+  }
+ ],
+ "prints": [
+  {
+   "quarter": "Q2 FY07",
+   "q": 2,
+   "fy": 2007,
+   "published": "2007-07-19",
+   "source": "EB12",
+   "release": "EB12, released after the close of 2007-07-18",
+   "raw": {
+    "sales_k": 1834429.0,
+    "sales_prior_k": 1410784.0,
+    "sales_prev_q_k": 1768074.0,
+    "gross_profit_k": 1417640.0,
+    "gross_profit_prior_k": 1113901.0,
+    "op_income_k": 456906.0,
+    "op_income_prior_k": 311414.0,
+    "opex_k": 909180.0,
+    "opex_prior_k": 744895.0,
+    "gmv_m": 14464.0,
+    "gmv_prior_m": 12896.0
+   },
+   "sales_b": 1.8344,
+   "sales_pct": 30.0,
+   "seq_pct": 3.8,
+   "gmv_b": 14.464,
+   "gmv_pct": 12.2,
+   "gross_margin": 77.28,
+   "gross_margin_bp": -167.7,
+   "op_margin": 24.91,
+   "op_margin_bp": 283.3,
+   "opex_pct": 22.1,
+   "opex_gap_pp": -8.0,
+   "eps_q": 0.27,
+   "eps_q_prior": 0.17,
+   "diluted_shares_m": 1378.697,
+   "cash_b": 3.776,
+   "debt_note": "no line for borrowings on the release's balance sheet",
+   "sales_note": "$1,834.4M against $1,410.8M; Marketplaces $1,290.6M (+26%), Payments $454.2M (+34%), Communications $89.7M (+103%); 'Net revenues in the three-month period ended Q2-07 were positively impacted by foreign currency translation of approximately $58 million'",
+   "gmv_note": "gross merchandise volume $14,464M against $12,896M (vehicles included); total payment volume $11,691M against $8,856M (+32%); active users 83.3M against 77.7M",
+   "eps_note": "GAAP diluted EPS $0.27 against $0.17",
+   "shares_note": "1,378.7M diluted shares",
+   "note": "",
+   "next_print": "Q3 FY07 release, for the quarter ending September 30, 2007"
+  },
+  {
+   "quarter": "Q3 FY07",
+   "q": 3,
+   "fy": 2007,
+   "published": "2007-10-18",
+   "source": "EB13",
+   "release": "EB13, released after the close of 2007-10-17",
+   "raw": {
+    "sales_k": 1889220.0,
+    "sales_prior_k": 1448637.0,
+    "sales_prev_q_k": 1834429.0,
+    "gross_profit_k": 1442699.0,
+    "gross_profit_prior_k": 1128642.0,
+    "op_income_k": -937693.0,
+    "op_income_prior_k": 339033.0,
+    "opex_k": 937566.0,
+    "opex_prior_k": 742413.0,
+    "gmv_m": 14395.0,
+    "gmv_prior_m": 12639.0
+   },
+   "sales_b": 1.8892,
+   "sales_pct": 30.4,
+   "seq_pct": 3.0,
+   "gmv_b": 14.395,
+   "gmv_pct": 13.9,
+   "gross_margin": 76.36,
+   "gross_margin_bp": -154.6,
+   "op_margin": -49.63,
+   "op_margin_bp": -7303.7,
+   "opex_pct": 26.3,
+   "opex_gap_pp": -4.1,
+   "eps_q": -0.69,
+   "eps_q_prior": 0.2,
+   "diluted_shares_m": 1354.786,
+   "cash_b": 4.444,
+   "debt_note": "no line for borrowings on the release's balance sheet",
+   "sales_note": "$1,889.2M against $1,448.6M; Marketplaces $1,320.6M (+26%), Payments $470.4M (+35%), Communications $98.2M (+96%); 'Net revenues in the three-month period ended September 30, 2007 were positively impacted by foreign currency translation of approximately $54 million'",
+   "gmv_note": "gross merchandise volume $14,395M against $12,639M (vehicles included); total payment volume $12,217M against $9,123M (+34%); active users 83M against 79.8M",
+   "eps_note": "GAAP diluted EPS $(0.69) against $0.20",
+   "shares_note": "1,354.8M diluted shares (a loss: the basic count)",
+   "note": "operating income holds the $1,390.9M impairment of Skype's goodwill; without it $453.2M",
+   "next_print": "Q4 FY07 release, for the quarter ending December 31, 2007"
+  },
+  {
+   "quarter": "Q4 FY07",
+   "q": 4,
+   "fy": 2007,
+   "published": "2008-01-24",
+   "source": "EB14",
+   "release": "EB14, released after the close of 2008-01-23",
+   "raw": {
+    "sales_k": 2180606.0,
+    "sales_prior_k": 1719901.0,
+    "sales_prev_q_k": 1889220.0,
+    "gross_profit_k": 1674633.0,
+    "gross_profit_prior_k": 1363584.0,
+    "op_income_k": 626140.0,
+    "op_income_prior_k": 449885.0,
+    "opex_k": 995180.0,
+    "opex_prior_k": 868301.0,
+    "gmv_m": 16213.0,
+    "gmv_prior_m": 14434.0
+   },
+   "sales_b": 2.1806,
+   "sales_pct": 26.8,
+   "seq_pct": 15.4,
+   "gmv_b": 16.213,
+   "gmv_pct": 12.3,
+   "gross_margin": 76.8,
+   "gross_margin_bp": -248.6,
+   "op_margin": 28.71,
+   "op_margin_bp": 255.6,
+   "opex_pct": 14.6,
+   "opex_gap_pp": -12.2,
+   "eps_q": 0.39,
+   "eps_q_prior": 0.25,
+   "diluted_shares_m": 1368.067,
+   "cash_b": 5.036,
+   "debt_note": "no line for borrowings on the release's balance sheet",
+   "sales_note": "$2,180.6M against $1,719.9M; Marketplaces $1,502.5M (+21%), Payments $562.7M (+35%), Communications $115.4M (+76%); 'Net revenues for the three-month period ended December 31, 2007 were positively impacted by foreign currency translation of approximately $97 million'",
+   "gmv_note": "gross merchandise volume $16,213M against $14,434M (vehicles included); net total payment volume $14,044M against $10,439M (+35%); active users 83.2M against 81.8M",
+   "eps_note": "GAAP diluted EPS $0.39 against $0.25",
+   "shares_note": "1,368.1M diluted shares",
+   "note": "",
+   "next_print": "Q1 FY08 release, for the quarter ending March 31, 2008",
+   "fy_actual": {
+    "fy": 2007,
+    "fy_label": "FY07",
+    "revenue_usd_b": 7.672329,
+    "diluted_shares_m": 1376.174,
+    "op_margin": 7.99,
+    "op_margin_note": "$613.2M of $7,672.3M (Q4 FY07 release)",
+    "op_margin_like": 26.12,
+    "pretax_margin": 27.92,
+    "pretax_margin_note": "income before income taxes $750.9M before the $1,390.9M goodwill impairment",
+    "gross_margin": 77.02,
+    "sales_growth": 28.5,
+    "tax_rate": 0.188,
+    "tax_note": "provision $402.6M over the same pre-tax income",
+    "eps_normalized": null,
+    "eps_gaap": 0.25,
+    "excluded_note": "FY2007 is left out: GAAP $0.25 after a $1,390.9M impairment of the goodwill of Skype, more than the year's $348.3M of net income (the AAPL FY2002 test); the release gives no EPS without that charge alone, and its non-GAAP $1.53 also leaves out stock-based compensation and amortization",
+    "normalization_note": "FY2007 is left out: GAAP $0.25 after a $1,390.9M impairment of the goodwill of Skype, more than the year's $348.3M of net income (the AAPL FY2002 test); the release gives no EPS without that charge alone, and its non-GAAP $1.53 also leaves out stock-based compensation and amortization"
+   }
+  },
+  {
+   "quarter": "Q1 FY08",
+   "q": 1,
+   "fy": 2008,
+   "published": "2008-04-17",
+   "source": "EB15",
+   "release": "EB15, released after the close of 2008-04-16",
+   "raw": {
+    "sales_k": 2192223.0,
+    "sales_prior_k": 1768074.0,
+    "sales_prev_q_k": 2180606.0,
+    "gross_profit_k": 1666811.0,
+    "gross_profit_prior_k": 1374385.0,
+    "op_income_k": 552777.0,
+    "op_income_prior_k": 467827.0,
+    "opex_k": 1059200.0,
+    "opex_prior_k": 859209.0,
+    "gmv_m": 16036.0,
+    "gmv_prior_m": 14281.0
+   },
+   "sales_b": 2.1922,
+   "sales_pct": 24.0,
+   "seq_pct": 0.5,
+   "gmv_b": 16.036,
+   "gmv_pct": 12.3,
+   "gross_margin": 76.03,
+   "gross_margin_bp": -170.1,
+   "op_margin": 25.22,
+   "op_margin_bp": -124.4,
+   "opex_pct": 23.3,
+   "opex_gap_pp": -0.7,
+   "eps_q": 0.34,
+   "eps_q_prior": 0.27,
+   "diluted_shares_m": 1343.989,
+   "cash_b": 4.108,
+   "debt_note": "no line for borrowings on the release's balance sheet",
+   "sales_note": "$2,192.2M against $1,768.1M; Marketplaces $1,484.3M (+19%), Payments $581.6M (+32%), Communications $126.3M (+61%); 'Net revenues for the three-month period ended March 31, 2008 were positively impacted by foreign currency translation of approximately $110 million'",
+   "gmv_note": "gross merchandise volume $16,036M against $14,281M (vehicles included); net total payment volume $14,417M against $10,777M (+34%); active users 83.9M against 82.9M",
+   "eps_note": "GAAP diluted EPS $0.34 against $0.27",
+   "shares_note": "1,344.0M diluted shares",
+   "note": "",
+   "next_print": "Q2 FY08 release, for the quarter ending June 30, 2008"
+  },
+  {
+   "quarter": "Q2 FY08",
+   "q": 2,
+   "fy": 2008,
+   "published": "2008-07-17",
+   "source": "EB16",
+   "release": "EB16, released after the close of 2008-07-16",
+   "raw": {
+    "sales_k": 2195661.0,
+    "sales_prior_k": 1834429.0,
+    "sales_prev_q_k": 2192223.0,
+    "gross_profit_k": 1633558.0,
+    "gross_profit_prior_k": 1417640.0,
+    "op_income_k": 545367.0,
+    "op_income_prior_k": 456906.0,
+    "opex_k": 1033273.0,
+    "opex_prior_k": 909180.0,
+    "gmv_m": 15684.0,
+    "gmv_prior_m": 14464.0
+   },
+   "sales_b": 2.1957,
+   "sales_pct": 19.7,
+   "seq_pct": 0.2,
+   "gmv_b": 15.684,
+   "gmv_pct": 8.4,
+   "gross_margin": 74.4,
+   "gross_margin_bp": -288.0,
+   "op_margin": 24.84,
+   "op_margin_bp": -6.9,
+   "opex_pct": 13.6,
+   "opex_gap_pp": -6.0,
+   "eps_q": 0.35,
+   "eps_q_prior": 0.27,
+   "diluted_shares_m": 1325.136,
+   "cash_b": 4.182,
+   "debt_note": "no line for borrowings on the release's balance sheet",
+   "sales_note": "$2,195.7M against $1,834.4M; Marketplaces $1,458.0M (+13%), Payments $601.8M (+33%), Communications $135.8M (+51%); 'Net revenues for the three-month period ended June 30, 2008 were positively impacted by foreign currency translation of approximately $121 million'",
+   "gmv_note": "gross merchandise volume $15,684M against $14,464M (vehicles included); net total payment volume $14,930M against $11,080M (+35%); active users 84.5M against 83.3M",
+   "eps_note": "GAAP diluted EPS $0.35 against $0.27",
+   "shares_note": "1,325.1M diluted shares",
+   "note": "",
+   "next_print": "Q3 FY08 release, for the quarter ending September 30, 2008"
+  },
+  {
+   "quarter": "Q3 FY08",
+   "q": 3,
+   "fy": 2008,
+   "published": "2008-10-16",
+   "source": "EB17",
+   "release": "EB17, released after the close of 2008-10-15",
+   "raw": {
+    "sales_k": 2117531.0,
+    "sales_prior_k": 1889220.0,
+    "sales_prev_q_k": 2195661.0,
+    "gross_profit_k": 1556568.0,
+    "gross_profit_prior_k": 1442699.0,
+    "op_income_k": 524075.0,
+    "op_income_prior_k": -937693.0,
+    "opex_k": 979773.0,
+    "opex_prior_k": 937566.0,
+    "gmv_m": 14284.0,
+    "gmv_prior_m": 14395.0
+   },
+   "sales_b": 2.1175,
+   "sales_pct": 12.1,
+   "seq_pct": -3.6,
+   "gmv_b": 14.284,
+   "gmv_pct": -0.8,
+   "gross_margin": 73.51,
+   "gross_margin_bp": -285.6,
+   "op_margin": 24.75,
+   "op_margin_bp": 7438.3,
+   "opex_pct": 4.5,
+   "opex_gap_pp": -7.6,
+   "eps_q": 0.38,
+   "eps_q_prior": -0.69,
+   "diluted_shares_m": 1297.484,
+   "cash_b": 3.777,
+   "debt_note": "no line for borrowings on the release's balance sheet",
+   "sales_note": "$2,117.5M against $1,889.2M; Marketplaces $1,376.9M (+4%), Payments $597.2M (+27%), Communications $143.5M (+46%); 'Net revenues for the three-month period ended September 30, 2008 were positively impacted by foreign currency translation of approximately $65 million'",
+   "gmv_note": "gross merchandise volume $14,284M against $14,395M (vehicles included); net total payment volume $14,812M against $11,569M (+28%); active users 85.7M against 83M",
+   "eps_note": "GAAP diluted EPS $0.38 against $(0.69)",
+   "shares_note": "1,297.5M diluted shares",
+   "note": "the year-ago quarter holds the $1,390.9M impairment of Skype's goodwill",
+   "next_print": "Q4 FY08 release, for the quarter ending December 31, 2008"
+  },
+  {
+   "quarter": "Q4 FY08",
+   "q": 4,
+   "fy": 2008,
+   "published": "2009-01-22",
+   "source": "EB18",
+   "release": "EB18, released after the close of 2009-01-21",
+   "raw": {
+    "sales_k": 2035846.0,
+    "sales_prior_k": 2180606.0,
+    "sales_prev_q_k": 2117531.0,
+    "gross_profit_k": 1456255.0,
+    "gross_profit_prior_k": 1674633.0,
+    "op_income_k": 453463.0,
+    "op_income_prior_k": 626140.0,
+    "opex_k": 881229.0,
+    "opex_prior_k": 995180.0,
+    "gmv_m": 13646.0,
+    "gmv_prior_m": 16213.0
+   },
+   "sales_b": 2.0358,
+   "sales_pct": -6.6,
+   "seq_pct": -3.9,
+   "gmv_b": 13.646,
+   "gmv_pct": -15.8,
+   "gross_margin": 71.53,
+   "gross_margin_bp": -526.6,
+   "op_margin": 22.27,
+   "op_margin_bp": -644.0,
+   "opex_pct": -11.5,
+   "opex_gap_pp": -4.8,
+   "eps_q": 0.29,
+   "eps_q_prior": 0.39,
+   "diluted_shares_m": 1284.279,
+   "cash_b": 3.459,
+   "debt_note": "borrowings of $1,000.0M under the credit agreement",
+   "sales_note": "$2,035.8M against $2,180.6M; Marketplaces $1,267.5M (-16%), Payments $623.1M (+11%), Communications $145.2M (+26%); 'Net revenues for the three-month period ended December 31, 2008 were negatively impacted by foreign currency translation of approximately $105 million'",
+   "gmv_note": "gross merchandise volume $13,646M against $16,213M ($11,470M without vehicles and $2,176M of vehicles); net total payment volume $15,988M against $14,044M (+14%); active users 86.3M against 83.2M",
+   "eps_note": "GAAP diluted EPS $0.29 against $0.39",
+   "shares_note": "1,284.3M diluted shares",
+   "note": "restructuring $49.1M in operating income, not in the expense signal",
+   "next_print": "Q1 FY09 release, for the quarter ending March 31, 2009",
+   "fy_actual": {
+    "fy": 2008,
+    "fy_label": "FY08",
+    "revenue_usd_b": 8.541261,
+    "diluted_shares_m": 1312.608,
+    "op_margin": 24.3,
+    "op_margin_note": "$2,075.7M of $8,541.3M (Q4 FY08 release)",
+    "op_margin_like": 24.3,
+    "pretax_margin": 25.56,
+    "pretax_margin_note": "income before income taxes $2,183.6M",
+    "gross_margin": 73.91,
+    "sales_growth": 11.3,
+    "tax_rate": 0.1851,
+    "tax_note": "provision $404.1M over the same pre-tax income",
+    "eps_normalized": 1.36,
+    "normalization_note": "FY08 $1.36 as reported in the Q4 FY08 release"
+   }
+  },
+  {
+   "quarter": "Q1 FY09",
+   "q": 1,
+   "fy": 2009,
+   "published": "2009-04-23",
+   "source": "EB19",
+   "release": "EB19, released after the close of 2009-04-22",
+   "raw": {
+    "sales_k": 2020586.0,
+    "sales_prior_k": 2192223.0,
+    "sales_prev_q_k": 2035846.0,
+    "gross_profit_k": 1447200.0,
+    "gross_profit_prior_k": 1666811.0,
+    "op_income_k": 422764.0,
+    "op_income_prior_k": 552777.0,
+    "opex_k": 954357.0,
+    "opex_prior_k": 1059200.0,
+    "gmv_m": 12871.0,
+    "gmv_prior_m": 16036.0
+   },
+   "sales_b": 2.0206,
+   "sales_pct": -7.8,
+   "seq_pct": -0.7,
+   "gmv_b": 12.871,
+   "gmv_pct": -19.7,
+   "gross_margin": 71.62,
+   "gross_margin_bp": -441.0,
+   "op_margin": 20.92,
+   "op_margin_bp": -429.3,
+   "opex_pct": -9.9,
+   "opex_gap_pp": -2.1,
+   "eps_q": 0.28,
+   "eps_q_prior": 0.34,
+   "diluted_shares_m": 1287.814,
+   "cash_b": 3.327,
+   "debt_note": "borrowings of $400.0M under the credit agreement",
+   "sales_note": "$2,020.6M against $2,192.2M; Marketplaces $1,224.4M (-18%), Payments $643.0M (+11%), Communications $153.2M (+21%); 'For the three-month period ended March 31, 2009 foreign currency movements against the dollar negatively impacted net revenues and operating income by approximately $191.6 million and $82.2 million, respectively'",
+   "gmv_note": "gross merchandise volume $12,871M against $16,036M ($10,797M without vehicles and $2,074M of vehicles); net total payment volume $15,859M against $14,417M (+10%); active users 88.3M against 86.2M",
+   "eps_note": "GAAP diluted EPS $0.28 against $0.34",
+   "shares_note": "1,287.8M diluted shares",
+   "note": "restructuring $6.6M in operating income, not in the expense signal",
+   "next_print": "Q2 FY09 release, for the quarter ending June 30, 2009"
+  },
+  {
+   "quarter": "Q2 FY09",
+   "q": 2,
+   "fy": 2009,
+   "published": "2009-07-23",
+   "source": "EB20",
+   "release": "EB20, released after the close of 2009-07-22",
+   "raw": {
+    "sales_k": 2097992.0,
+    "sales_prior_k": 2195661.0,
+    "sales_prev_q_k": 2020586.0,
+    "gross_profit_k": 1506219.0,
+    "gross_profit_prior_k": 1633558.0,
+    "op_income_k": 411689.0,
+    "op_income_prior_k": 545367.0,
+    "opex_k": 1013082.0,
+    "opex_prior_k": 1033273.0,
+    "gmv_m": 13427.0,
+    "gmv_prior_m": 15684.0
+   },
+   "sales_b": 2.098,
+   "sales_pct": -4.4,
+   "seq_pct": 3.8,
+   "gmv_b": 13.427,
+   "gmv_pct": -14.4,
+   "gross_margin": 71.79,
+   "gross_margin_bp": -260.6,
+   "op_margin": 19.62,
+   "op_margin_bp": -521.5,
+   "opex_pct": -2.0,
+   "opex_gap_pp": 2.5,
+   "eps_q": 0.25,
+   "eps_q_prior": 0.35,
+   "diluted_shares_m": 1300.434,
+   "cash_b": 3.134,
+   "debt_note": "borrowings of $400.0M under the credit agreement",
+   "sales_note": "$2,098.0M against $2,195.7M; Marketplaces $1,258.7M (-14%), Payments $669.3M (+11%), Communications $170.0M (+25%); 'For the three-month period ended June 30, 2009, foreign currency movements against the dollar negatively impacted net revenues and operating income by approximately $178.3 million and $93.5 million, respectively'",
+   "gmv_note": "gross merchandise volume $13,427M against $15,684M ($11,127M without vehicles and $2,300M of vehicles); net total payment volume $16,705M against $14,930M (+12%); active users 88.4M against 86.3M",
+   "eps_note": "GAAP diluted EPS $0.25 against $0.35",
+   "shares_note": "1,300.4M diluted shares",
+   "note": "restructuring $17.7M in operating income, not in the expense signal",
+   "next_print": "Q3 FY09 release, for the quarter ending September 30, 2009"
+  },
+  {
+   "quarter": "Q3 FY09",
+   "q": 3,
+   "fy": 2009,
+   "published": "2009-10-22",
+   "source": "EB21",
+   "release": "EB21, released after the close of 2009-10-21",
+   "raw": {
+    "sales_k": 2237852.0,
+    "sales_prior_k": 2117531.0,
+    "sales_prev_q_k": 2097992.0,
+    "gross_profit_k": 1593944.0,
+    "gross_profit_prior_k": 1556568.0,
+    "op_income_k": 442941.0,
+    "op_income_prior_k": 524075.0,
+    "opex_k": 1065527.0,
+    "opex_prior_k": 979773.0,
+    "gmv_m": 14578.0,
+    "gmv_prior_m": 14283.0
+   },
+   "sales_b": 2.2379,
+   "sales_pct": 5.7,
+   "seq_pct": 6.7,
+   "gmv_b": 14.578,
+   "gmv_pct": 2.1,
+   "gross_margin": 71.23,
+   "gross_margin_bp": -228.2,
+   "op_margin": 19.79,
+   "op_margin_bp": -495.6,
+   "opex_pct": 8.8,
+   "opex_gap_pp": 3.1,
+   "eps_q": 0.27,
+   "eps_q_prior": 0.38,
+   "diluted_shares_m": 1311.274,
+   "cash_b": 3.639,
+   "debt_note": "borrowings of $200.0M under the credit agreement",
+   "sales_note": "$2,237.9M against $2,117.5M; Marketplaces $1,364.6M (-1%), Payments $688.1M (+15%), Communications $185.2M (+29%); 'For the three-month period ended September 30, 2009, foreign currency movements against the dollar negatively impacted net revenues and operating income by approximately $96.7 million and $48.3 million, respectively'",
+   "gmv_note": "gross merchandise volume $14,578M against $14,283M ($12,192M without vehicles and $2,386M of vehicles); net total payment volume $17,686M against $14,812M (+19%); active users 89.2M against 87.2M",
+   "eps_note": "GAAP diluted EPS $0.27 against $0.38",
+   "shares_note": "1,311.3M diluted shares",
+   "note": "restructuring $12.7M in operating income, not in the expense signal",
+   "next_print": "Q4 FY09 release, for the quarter ending December 31, 2009"
+  }
+ ],
+ "guides": [
+  {
+   "fy": 2007,
+   "published": "2007-07-19",
+   "source": "EB12",
+   "doc": "Q2 FY07 release, 2007-07-18",
+   "quarter": "Q3 FY07",
+   "level_m": [
+    1775.0,
+    1825.0
+   ],
+   "prior_label": "Q3 FY06",
+   "prior_sales_m": 1448.637,
+   "yoy_pct": [
+    22.5,
+    26.0
+   ],
+   "quote": "eBay expects consolidated net revenues for Q3-07 to be in the range of $1.775 billion to $1.825 billion",
+   "eps_q_gaap": [
+    0.25,
+    0.27
+   ],
+   "eps_q_non_gaap": [
+    0.31,
+    0.33
+   ],
+   "rev_guide_m": [
+    7300.0,
+    7450.0
+   ],
+   "rev_quote": "eBay now expects consolidated net revenues for 2007 to be in the range of $7.300 billion to $7.450 billion",
+   "op_margin_guide_pct": 26.0,
+   "margin_row": "Operating margin | ~26% | ~33%",
+   "eps_guide": [
+    1.08,
+    1.12
+   ],
+   "eps_row": "Diluted EPS | 1.08-$1.12 | 1.34 -$1.38",
+   "eps_non_gaap": [
+    1.34,
+    1.38
+   ]
+  },
+  {
+   "fy": 2007,
+   "published": "2007-10-18",
+   "source": "EB13",
+   "doc": "Q3 FY07 release, 2007-10-17",
+   "quarter": "Q4 FY07",
+   "level_m": [
+    2100.0,
+    2150.0
+   ],
+   "prior_label": "Q4 FY06",
+   "prior_sales_m": 1719.901,
+   "yoy_pct": [
+    22.1,
+    25.0
+   ],
+   "quote": "eBay expects consolidated net revenues for Q4-07 to be in the range of $2.100 billion to $2.150 billion",
+   "eps_q_gaap": [
+    0.32,
+    0.34
+   ],
+   "eps_q_non_gaap": [
+    0.39,
+    0.41
+   ],
+   "rev_guide_m": [
+    7600.0,
+    7650.0
+   ],
+   "rev_quote": "eBay now expects consolidated net revenues for 2007 to be in the range of $7.600 billion to $7.650 billion",
+   "op_margin_guide_pct": 7.0,
+   "margin_row": "Operating margin | ~7% | ~33%",
+   "eps_guide": [
+    0.19,
+    0.21
+   ],
+   "eps_row": "Diluted EPS | 0.19-$0.21 | 1.47-$1.49",
+   "eps_non_gaap": [
+    1.47,
+    1.49
+   ],
+   "margin_charge_k": 1390938.0,
+   "margin_like_pct": 25.24,
+   "eps_guide_note": "the range holds the $1,390.9M goodwill impairment of the quarter; the July range, before it, was $1.08-1.12"
+  },
+  {
+   "fy": 2008,
+   "published": "2008-01-24",
+   "source": "EB14",
+   "doc": "Q4 FY07 release, 2008-01-23",
+   "quarter": "Q1 FY08",
+   "level_m": [
+    2000.0,
+    2050.0
+   ],
+   "prior_label": "Q1 FY07",
+   "prior_sales_m": 1768.074,
+   "yoy_pct": [
+    13.1,
+    15.9
+   ],
+   "quote": "eBay expects net revenues in the range of $2.000 to $2.050 billion",
+   "eps_q_gaap": [
+    0.28,
+    0.3
+   ],
+   "eps_q_non_gaap": [
+    0.37,
+    0.39
+   ],
+   "rev_guide_m": [
+    8500.0,
+    8750.0
+   ],
+   "rev_quote": "eBay expects net revenues in the range of $8.500 to $8.750 billion",
+   "op_margin_guide_pct": 24.0,
+   "margin_row": "Operating margin | ~24% | ~32%",
+   "eps_guide": [
+    1.27,
+    1.31
+   ],
+   "eps_row": "Diluted EPS | 1.27-$1.31 | 1.63-$1.67",
+   "eps_non_gaap": [
+    1.63,
+    1.67
+   ]
+  },
+  {
+   "fy": 2008,
+   "published": "2008-04-17",
+   "source": "EB15",
+   "doc": "Q1 FY08 release, 2008-04-16",
+   "quarter": "Q2 FY08",
+   "level_m": [
+    2100.0,
+    2150.0
+   ],
+   "prior_label": "Q2 FY07",
+   "prior_sales_m": 1834.429,
+   "yoy_pct": [
+    14.5,
+    17.2
+   ],
+   "quote": "eBay now expects net revenues in the range of $2.100 to $2.150 billion",
+   "eps_q_gaap": [
+    0.3,
+    0.32
+   ],
+   "eps_q_non_gaap": [
+    0.39,
+    0.41
+   ],
+   "rev_guide_m": [
+    8700.0,
+    9000.0
+   ],
+   "rev_quote": "eBay now expects net revenues in the range of $8.700 to $9.000 billion",
+   "op_margin_guide_pct": 25.0,
+   "margin_row": "Operating margin | ~25% | ~32%",
+   "eps_guide": [
+    1.35,
+    1.4
+   ],
+   "eps_row": "Diluted EPS | 1.35-$1.40 | 1.70-$1.75",
+   "eps_non_gaap": [
+    1.7,
+    1.75
+   ]
+  },
+  {
+   "fy": 2008,
+   "published": "2008-07-17",
+   "source": "EB16",
+   "doc": "Q2 FY08 release, 2008-07-16",
+   "quarter": "Q3 FY08",
+   "level_m": [
+    2100.0,
+    2150.0
+   ],
+   "prior_label": "Q3 FY07",
+   "prior_sales_m": 1889.22,
+   "yoy_pct": [
+    11.2,
+    13.8
+   ],
+   "quote": "eBay expects net revenues in the range of $2.100 to $2.150 billion",
+   "eps_q_gaap": [
+    0.3,
+    0.32
+   ],
+   "eps_q_non_gaap": [
+    0.39,
+    0.41
+   ],
+   "rev_guide_m": [
+    8800.0,
+    9050.0
+   ],
+   "rev_quote": "eBay now expects net revenues in the range of $8.800 to $9.050 billion",
+   "op_margin_guide_pct": 25.0,
+   "margin_row": "Operating margin | ~25% | ~32%",
+   "eps_guide": [
+    1.37,
+    1.42
+   ],
+   "eps_row": "Diluted EPS | $1.37 - $1.42 | $1.72 - $1.77",
+   "eps_non_gaap": [
+    1.72,
+    1.77
+   ]
+  },
+  {
+   "fy": 2008,
+   "published": "2008-10-16",
+   "source": "EB17",
+   "doc": "Q3 FY08 release, 2008-10-15",
+   "quarter": "Q4 FY08",
+   "level_m": [
+    2020.0,
+    2170.0
+   ],
+   "prior_label": "Q4 FY07",
+   "prior_sales_m": 2180.606,
+   "yoy_pct": [
+    -7.4,
+    -0.5
+   ],
+   "quote": "eBay expects net revenues in the range of $2.020 to $2.170 billion",
+   "eps_q_gaap": [
+    0.25,
+    0.27
+   ],
+   "eps_q_non_gaap": [
+    0.39,
+    0.41
+   ],
+   "rev_guide_m": [
+    8525.0,
+    8675.0
+   ],
+   "rev_quote": "eBay now expects net revenues in the range of $8.525 to $8.675 billion",
+   "op_margin_guide_pct": 24.0,
+   "margin_row": "Operating margin | ~24% | ~32%",
+   "eps_guide": [
+    1.32,
+    1.34
+   ],
+   "eps_row": "Diluted EPS | $ 1.32 - $ 1.34 | $ 1.69 - $ 1.71",
+   "eps_non_gaap": [
+    1.69,
+    1.71
+   ]
+  },
+  {
+   "fy": 2009,
+   "published": "2009-01-22",
+   "source": "EB18",
+   "doc": "Q4 FY08 release, 2009-01-21",
+   "quarter": "Q1 FY09",
+   "level_m": [
+    1800.0,
+    2050.0
+   ],
+   "prior_label": "Q1 FY08",
+   "prior_sales_m": 2192.223,
+   "yoy_pct": [
+    -17.9,
+    -6.5
+   ],
+   "quote": "eBay expects net revenues in the range of $1.800 to $2.050 billion",
+   "eps_q_gaap": [
+    0.21,
+    0.23
+   ],
+   "eps_q_non_gaap": [
+    0.32,
+    0.34
+   ]
+  },
+  {
+   "fy": 2009,
+   "published": "2009-04-23",
+   "source": "EB19",
+   "doc": "Q1 FY09 release, 2009-04-22",
+   "quarter": "Q2 FY09",
+   "level_m": [
+    1850.0,
+    2050.0
+   ],
+   "prior_label": "Q2 FY08",
+   "prior_sales_m": 2195.661,
+   "yoy_pct": [
+    -15.7,
+    -6.6
+   ],
+   "quote": "eBay expects net revenues in the range of $1.850 to $2.050 billion",
+   "eps_q_gaap": [
+    0.23,
+    0.26
+   ],
+   "eps_q_non_gaap": [
+    0.34,
+    0.36
+   ]
+  },
+  {
+   "fy": 2009,
+   "published": "2009-07-23",
+   "source": "EB20",
+   "doc": "Q2 FY09 release, 2009-07-22",
+   "quarter": "Q3 FY09",
+   "level_m": [
+    2050.0,
+    2150.0
+   ],
+   "prior_label": "Q3 FY08",
+   "prior_sales_m": 2117.531,
+   "yoy_pct": [
+    -3.2,
+    1.5
+   ],
+   "quote": "eBay expects net revenues in the range of $2.050 to $2.150 billion",
+   "eps_q_gaap": [
+    0.22,
+    0.24
+   ],
+   "eps_q_non_gaap": [
+    0.34,
+    0.36
+   ]
+  },
+  {
+   "fy": 2009,
+   "published": "2009-10-22",
+   "source": "EB21",
+   "doc": "Q3 FY09 release, 2009-10-21",
+   "quarter": "Q4 FY09",
+   "level_m": [
+    2200.0,
+    2300.0
+   ],
+   "prior_label": "Q4 FY08",
+   "prior_sales_m": 2035.846,
+   "yoy_pct": [
+    8.1,
+    13.0
+   ],
+   "quote": "eBay expects net revenues in the range of $2.20 billion to $2.30 billion",
+   "eps_q_gaap": [
+    0.28,
+    0.3
+   ],
+   "eps_q_non_gaap": [
+    0.38,
+    0.4
+   ],
+   "quarter_note": "These amounts assume a mid-quarter close date for the pending sale of Skype and do not reflect the gain on the pending sale of Skype of approximately $1.0 billion."
+  }
+ ],
+ "notices": [
+  {
+   "id": "q3_words",
+   "published": "2008-10-06",
+   "source": "EB22",
+   "until": "next print",
+   "text": "on October 6, 2008 the company said 'it expects to hit the low end of its Q3 2008 revenue guidance and exceed GAAP and non-GAAP earnings per share guidance': words, so the numeric ranges stand"
+  },
+  {
+   "id": "plan_2011",
+   "published": "2009-03-12",
+   "source": "EB23",
+   "until": "end",
+   "text": "the outlook of March 11, 2009 is for 2011 ('Total company revenues are expected to reach $10 billion to $12 billion in 2011, up from $8.5 billion in 2008, led by strong PayPal growth, Skype and other ecommerce formats.'), so it sets no field of the current year"
+  },
+  {
+   "id": "skype_deal",
+   "published": "2009-09-02",
+   "source": "EB24",
+   "until": "skype_close",
+   "text": "on September 1, 2009 the company agreed to sell Skype ('eBay is expected to receive approximately $1.9 billion in cash upon the completion of the sale and a note from the buyer in the principal amount of $125 million.'); its revenues stay in the figures as published"
+  },
+  {
+   "id": "skype_close",
+   "published": "2009-11-20",
+   "source": "EB25",
+   "until": "end",
+   "text": "the sale of Skype closed on November 19, 2009 ('completed the previously announced sale of the share capital of Skype Luxembourg Holdings S.à.r.l.'); the figures up to the latest release include it"
+  }
+ ],
+ "events": [],
+ "dividends": [],
+ "distributions": [],
+ "company_names": [],
+ "rule_t": {
+  "rev": {
+   "measure": "net revenue growth, % YoY",
+   "unit": 1,
+   "lower_is_better": false,
+   "raw": {
+    "1997": {
+     "source": "EB3",
+     "revenue_k": [
+      32051.0,
+      41370.0
+     ]
+    },
+    "1998": {
+     "source": "EB4",
+     "revenue_k": [
+      41370.0,
+      86129.0
+     ]
+    },
+    "1999": {
+     "source": "EB5",
+     "revenue_k": [
+      86129.0,
+      224724.0
+     ]
+    },
+    "2000": {
+     "source": "EB6",
+     "revenue_k": [
+      224724.0,
+      431424.0
+     ]
+    },
+    "2001": {
+     "source": "EB7",
+     "revenue_k": [
+      431424.0,
+      748821.0
+     ]
+    },
+    "2002": {
+     "source": "EB8",
+     "revenue_k": [
+      748821.0,
+      1214100.0
+     ]
+    },
+    "2003": {
+     "source": "EB9",
+     "revenue_k": [
+      1214100.0,
+      2165096.0
+     ]
+    },
+    "2004": {
+     "source": "EB9",
+     "revenue_k": [
+      2165096.0,
+      3271309.0
+     ]
+    },
+    "2005": {
+     "source": "EB9",
+     "revenue_k": [
+      3271309.0,
+      4552401.0
+     ]
+    },
+    "2006": {
+     "source": "EB9",
+     "revenue_k": [
+      4552401.0,
+      5969741.0
+     ]
+    }
+   },
+   "values": {
+    "1997": 29.08,
+    "1998": 108.19,
+    "1999": 160.92,
+    "2000": 91.98,
+    "2001": 73.57,
+    "2002": 62.13,
+    "2003": 78.33,
+    "2004": 51.09,
+    "2005": 39.16,
+    "2006": 31.13
+   },
+   "thresholds": {
+    "BEAR": -10,
+    "BASE": 29,
+    "BULL": 68,
+    "XBULL": 161
+   }
+  },
+  "gmv": {
+   "measure": "gross merchandise volume growth, % YoY",
+   "unit": 1,
+   "lower_is_better": false,
+   "raw": {
+    "1997": {
+     "source": "EB3",
+     "gmv_m": [
+      7.0,
+      95.0
+     ]
+    },
+    "1998": {
+     "source": "EB4",
+     "gmv_m": [
+      95.0,
+      745.0
+     ]
+    },
+    "1999": {
+     "source": "EB5",
+     "gmv_m": [
+      745.0,
+      2805.0
+     ]
+    },
+    "2000": {
+     "source": "EB6",
+     "gmv_m": [
+      2805.0,
+      5422.0
+     ]
+    },
+    "2001": {
+     "source": "EB7",
+     "gmv_m": [
+      5422.0,
+      9319.0
+     ]
+    },
+    "2002": {
+     "source": "EB7",
+     "gmv_m": [
+      9319.0,
+      14868.0
+     ]
+    },
+    "2003": {
+     "source": "EB7",
+     "gmv_m": [
+      14868.0,
+      23779.0
+     ]
+    },
+    "2004": {
+     "source": "EB8",
+     "gmv_m": [
+      23779.0,
+      34168.0
+     ]
+    },
+    "2005": {
+     "source": "EB9",
+     "gmv_m": [
+      34168.0,
+      44299.0
+     ]
+    },
+    "2006": {
+     "source": "EB9",
+     "gmv_m": [
+      44299.0,
+      52474.0
+     ]
+    }
+   },
+   "values": {
+    "1997": 1257.14,
+    "1998": 684.21,
+    "1999": 276.51,
+    "2000": 93.3,
+    "2001": 71.87,
+    "2002": 59.55,
+    "2003": 59.93,
+    "2004": 43.69,
+    "2005": 29.65,
+    "2006": 18.45
+   },
+   "thresholds": {
+    "BEAR": -29,
+    "BASE": 18,
+    "BULL": 66,
+    "XBULL": 1257
+   }
+  },
+  "gross_margin": {
+   "measure": "gross margin change, bp YoY",
+   "unit": 10,
+   "lower_is_better": false,
+   "raw": {
+    "1997": {
+     "source": "EB3",
+     "gross_profit_k": [
+      25248.0,
+      32966.0
+     ],
+     "revenue_k": [
+      32051.0,
+      41370.0
+     ]
+    },
+    "1998": {
+     "source": "EB4",
+     "gross_profit_k": [
+      32966.0,
+      70035.0
+     ],
+     "revenue_k": [
+      41370.0,
+      86129.0
+     ]
+    },
+    "1999": {
+     "source": "EB5",
+     "gross_profit_k": [
+      70035.0,
+      167136.0
+     ],
+     "revenue_k": [
+      86129.0,
+      224724.0
+     ]
+    },
+    "2000": {
+     "source": "EB6",
+     "gross_profit_k": [
+      167136.0,
+      335971.0
+     ],
+     "revenue_k": [
+      224724.0,
+      431424.0
+     ]
+    },
+    "2001": {
+     "source": "EB7",
+     "gross_profit_k": [
+      335971.0,
+      614005.0
+     ],
+     "revenue_k": [
+      431424.0,
+      748821.0
+     ]
+    },
+    "2002": {
+     "source": "EB8",
+     "gross_profit_k": [
+      614005.0,
+      1000224.0
+     ],
+     "revenue_k": [
+      748821.0,
+      1214100.0
+     ]
+    },
+    "2003": {
+     "source": "EB9",
+     "gross_profit_k": [
+      1000224.0,
+      1749038.0
+     ],
+     "revenue_k": [
+      1214100.0,
+      2165096.0
+     ]
+    },
+    "2004": {
+     "source": "EB9",
+     "gross_profit_k": [
+      1749038.0,
+      2656894.0
+     ],
+     "revenue_k": [
+      2165096.0,
+      3271309.0
+     ]
+    },
+    "2005": {
+     "source": "EB9",
+     "gross_profit_k": [
+      2656894.0,
+      3734297.0
+     ],
+     "revenue_k": [
+      3271309.0,
+      4552401.0
+     ]
+    },
+    "2006": {
+     "source": "EB9",
+     "gross_profit_k": [
+      3734297.0,
+      4712949.0
+     ],
+     "revenue_k": [
+      4552401.0,
+      5969741.0
+     ]
+    }
+   },
+   "values": {
+    "1997": 91.1,
+    "1998": 162.8,
+    "1999": -694.0,
+    "2000": 350.1,
+    "2001": 412.1,
+    "2002": 38.8,
+    "2003": -160.1,
+    "2004": 43.5,
+    "2005": 81.1,
+    "2006": -308.2
+   },
+   "thresholds": {
+    "BEAR": -1450,
+    "BASE": -690,
+    "BULL": 60,
+    "XBULL": 410
+   }
+  },
+  "opex_gap": {
+   "measure": "growth of sales and marketing, product development, general and administrative (with payroll tax on options, transaction and loan losses and the 2003 patent verdict; without amortization, merger, restructuring and impairment charges) less net revenue growth, pp",
+   "unit": 1,
+   "lower_is_better": true,
+   "raw": {
+    "1997": {
+     "source": "EB3",
+     "opex_k": [
+      18828.0,
+      22983.0
+     ],
+     "revenue_k": [
+      32051.0,
+      41370.0
+     ]
+    },
+    "1998": {
+     "source": "EB4",
+     "opex_k": [
+      22983.0,
+      56465.0
+     ],
+     "revenue_k": [
+      41370.0,
+      86129.0
+     ]
+    },
+    "1999": {
+     "source": "EB5",
+     "opex_k": [
+      56465.0,
+      165005.0
+     ],
+     "revenue_k": [
+      86129.0,
+      224724.0
+     ]
+    },
+    "2000": {
+     "source": "EB6",
+     "opex_k": [
+      165005.0,
+      297994.0
+     ],
+     "revenue_k": [
+      224724.0,
+      431424.0
+     ]
+    },
+    "2001": {
+     "source": "EB7",
+     "opex_k": [
+      297994.0,
+      436988.0
+     ],
+     "revenue_k": [
+      431424.0,
+      748821.0
+     ]
+    },
+    "2002": {
+     "source": "EB8",
+     "opex_k": [
+      436988.0,
+      630086.0
+     ],
+     "revenue_k": [
+      748821.0,
+      1214100.0
+     ]
+    },
+    "2003": {
+     "source": "EB9",
+     "opex_k": [
+      630086.0,
+      1069138.0
+     ],
+     "revenue_k": [
+      1214100.0,
+      2165096.0
+     ]
+    },
+    "2004": {
+     "source": "EB9",
+     "opex_k": [
+      1069138.0,
+      1531725.0
+     ],
+     "revenue_k": [
+      2165096.0,
+      3271309.0
+     ]
+    },
+    "2005": {
+     "source": "EB9",
+     "opex_k": [
+      1531725.0,
+      2163649.0
+     ],
+     "revenue_k": [
+      3271309.0,
+      4552401.0
+     ]
+    },
+    "2006": {
+     "source": "EB9",
+     "opex_k": [
+      2163649.0,
+      3092915.0
+     ],
+     "revenue_k": [
+      4552401.0,
+      5969741.0
+     ]
+    }
+   },
+   "values": {
+    "1997": -7.01,
+    "1998": 37.49,
+    "1999": 31.31,
+    "2000": -11.38,
+    "2001": -26.93,
+    "2002": -17.95,
+    "2003": -8.65,
+    "2004": -7.83,
+    "2005": 2.09,
+    "2006": 11.82
+   },
+   "thresholds": {
+    "BEAR": 82,
+    "BASE": 37,
+    "BULL": -7,
+    "XBULL": -27
+   }
+  },
+  "op_margin": {
+   "measure": "operating margin change, bp YoY (GAAP)",
+   "unit": 10,
+   "lower_is_better": false,
+   "raw": {
+    "1997": {
+     "source": "EB3",
+     "op_income_k": [
+      6420.0,
+      9983.0
+     ],
+     "revenue_k": [
+      32051.0,
+      41370.0
+     ]
+    },
+    "1998": {
+     "source": "EB4",
+     "op_income_k": [
+      9983.0,
+      12765.0
+     ],
+     "revenue_k": [
+      41370.0,
+      86129.0
+     ]
+    },
+    "1999": {
+     "source": "EB5",
+     "op_income_k": [
+      12765.0,
+      -3373.0
+     ],
+     "revenue_k": [
+      86129.0,
+      224724.0
+     ]
+    },
+    "2000": {
+     "source": "EB6",
+     "op_income_k": [
+      -3373.0,
+      34994.0
+     ],
+     "revenue_k": [
+      224724.0,
+      431424.0
+     ]
+    },
+    "2001": {
+     "source": "EB7",
+     "op_income_k": [
+      34994.0,
+      140426.0
+     ],
+     "revenue_k": [
+      431424.0,
+      748821.0
+     ]
+    },
+    "2002": {
+     "source": "EB8",
+     "op_income_k": [
+      140426.0,
+      354197.0
+     ],
+     "revenue_k": [
+      748821.0,
+      1214100.0
+     ]
+    },
+    "2003": {
+     "source": "EB9",
+     "op_income_k": [
+      354197.0,
+      629241.0
+     ],
+     "revenue_k": [
+      1214100.0,
+      2165096.0
+     ]
+    },
+    "2004": {
+     "source": "EB9",
+     "op_income_k": [
+      629241.0,
+      1059242.0
+     ],
+     "revenue_k": [
+      2165096.0,
+      3271309.0
+     ]
+    },
+    "2005": {
+     "source": "EB9",
+     "op_income_k": [
+      1059242.0,
+      1441707.0
+     ],
+     "revenue_k": [
+      3271309.0,
+      4552401.0
+     ]
+    },
+    "2006": {
+     "source": "EB9",
+     "op_income_k": [
+      1441707.0,
+      1422956.0
+     ],
+     "revenue_k": [
+      4552401.0,
+      5969741.0
+     ]
+    }
+   },
+   "values": {
+    "1997": 410.0,
+    "1998": -931.0,
+    "1999": -1632.2,
+    "2000": 961.2,
+    "2001": 1064.2,
+    "2002": 1042.1,
+    "2003": -11.1,
+    "2004": 331.7,
+    "2005": -71.1,
+    "2006": -783.3
+   },
+   "thresholds": {
+    "BEAR": -3420,
+    "BASE": -1630,
+    "BULL": 160,
+    "XBULL": 1060
+   }
+  }
+ },
+ "one_off_tests": {
+  "1997": {
+   "source": "EB4",
+   "charges_k": {},
+   "net_income_k": 7061.0,
+   "kept": true,
+   "verdict": "kept"
+  },
+  "1998": {
+   "source": "EB5",
+   "charges_k": {},
+   "net_income_k": 7273.0,
+   "kept": true,
+   "verdict": "kept"
+  },
+  "1999": {
+   "source": "EB6",
+   "charges_k": {
+    "merger related costs": 4359.0
+   },
+   "net_income_k": 9567.0,
+   "kept": true,
+   "verdict": "kept"
+  },
+  "2000": {
+   "source": "EB7",
+   "charges_k": {
+    "merger related costs": 1550.0
+   },
+   "net_income_k": 48294.0,
+   "kept": true,
+   "verdict": "kept"
+  },
+  "2001": {
+   "source": "EB7",
+   "charges_k": {
+    "impairment of certain equity investments": 16245.0
+   },
+   "net_income_k": 90448.0,
+   "kept": true,
+   "verdict": "kept"
+  },
+  "2002": {
+   "source": "EB7",
+   "charges_k": {
+    "impairment of certain equity investments": 3781.0
+   },
+   "net_income_k": 249891.0,
+   "kept": true,
+   "verdict": "kept"
+  },
+  "2003": {
+   "source": "EB7",
+   "charges_k": {
+    "impairment of certain equity investments": 1230.0,
+    "patent litigation": 29965.0
+   },
+   "net_income_k": 447184.0,
+   "kept": true,
+   "verdict": "kept"
+  },
+  "2004": {
+   "source": "EB11",
+   "charges_k": {},
+   "net_income_k": 778223.0,
+   "kept": true,
+   "verdict": "kept"
+  },
+  "2005": {
+   "source": "EB11",
+   "charges_k": {},
+   "net_income_k": 1082043.0,
+   "kept": true,
+   "verdict": "kept"
+  },
+  "2006": {
+   "source": "EB11",
+   "charges_k": {},
+   "net_income_k": 1125639.0,
+   "kept": true,
+   "verdict": "kept"
+  },
+  "2007": {
+   "source": "EB11",
+   "charges_k": {
+    "impairment of goodwill": 1390938.0
+   },
+   "net_income_k": 348251.0,
+   "kept": false,
+   "verdict": "the AAPL FY2002 test: the listed one-off item exceeds the year's net income"
+  },
+  "2008": {
+   "source": "EB11",
+   "charges_k": {
+    "restructuring": 49119.0
+   },
+   "net_income_k": 1779474.0,
+   "kept": true,
+   "verdict": "kept"
+  }
+ },
+ "printed_prices": {
+  "EB1": {
+   "filed": "1999-03-29",
+   "quarters": {
+    "1998Q3": [
+     18.08,
+     13.71
+    ],
+    "1998Q4": [
+     103.75,
+     8.42
+    ]
+   }
+  },
+  "EB2": {
+   "filed": "2000-03-30",
+   "quarters": {
+    "1998Q3": [
+     18.08,
+     13.71
+    ],
+    "1998Q4": [
+     103.75,
+     8.42
+    ],
+    "1999Q1": [
+     177.38,
+     55.33
+    ],
+    "1999Q2": [
+     234.0,
+     126.69
+    ],
+    "1999Q3": [
+     161.0,
+     70.28
+    ],
+    "1999Q4": [
+     186.0,
+     124.5
+    ]
+   }
+  },
+  "EB3": {
+   "filed": "2001-03-28",
+   "quarters": {
+    "1999Q1": [
+     88.69,
+     27.67
+    ],
+    "1999Q2": [
+     117.0,
+     63.34
+    ],
+    "1999Q3": [
+     80.5,
+     35.14
+    ],
+    "1999Q4": [
+     93.0,
+     62.25
+    ],
+    "2000Q1": [
+     127.5,
+     58.69
+    ],
+    "2000Q2": [
+     93.88,
+     48.56
+    ],
+    "2000Q3": [
+     77.56,
+     43.5
+    ],
+    "2000Q4": [
+     70.25,
+     26.75
+    ]
+   }
+  },
+  "EB4": {
+   "filed": "2002-03-25",
+   "quarters": {
+    "2000Q1": [
+     127.5,
+     58.69
+    ],
+    "2000Q2": [
+     93.88,
+     48.56
+    ],
+    "2000Q3": [
+     77.56,
+     43.5
+    ],
+    "2000Q4": [
+     70.25,
+     26.75
+    ],
+    "2001Q1": [
+     55.13,
+     28.44
+    ],
+    "2001Q2": [
+     71.3,
+     29.25
+    ],
+    "2001Q3": [
+     70.2,
+     41.5
+    ],
+    "2001Q4": [
+     72.74,
+     44.0
+    ]
+   }
+  },
+  "EB5": {
+   "filed": "2003-03-31",
+   "quarters": {
+    "2001Q1": [
+     55.13,
+     28.44
+    ],
+    "2001Q2": [
+     71.3,
+     29.25
+    ],
+    "2001Q3": [
+     70.2,
+     40.48
+    ],
+    "2001Q4": [
+     72.74,
+     44.0
+    ],
+    "2002Q1": [
+     69.5,
+     48.85
+    ],
+    "2002Q2": [
+     64.1,
+     49.25
+    ],
+    "2002Q3": [
+     62.47,
+     51.05
+    ],
+    "2002Q4": [
+     70.85,
+     50.22
+    ]
+   }
+  },
+  "EB6": {
+   "filed": "2004-03-08",
+   "quarters": {
+    "2002Q1": [
+     34.75,
+     24.42
+    ],
+    "2002Q2": [
+     32.05,
+     24.62
+    ],
+    "2002Q3": [
+     31.24,
+     25.52
+    ],
+    "2002Q4": [
+     35.43,
+     25.11
+    ],
+    "2003Q1": [
+     45.22,
+     33.75
+    ],
+    "2003Q2": [
+     52.89,
+     42.75
+    ],
+    "2003Q3": [
+     58.93,
+     49.87
+    ],
+    "2003Q4": [
+     64.8,
+     50.63
+    ]
+   }
+  },
+  "EB7": {
+   "filed": "2005-02-28",
+   "quarters": {
+    "2003Q1": [
+     22.61,
+     16.88
+    ],
+    "2003Q2": [
+     26.44,
+     21.38
+    ],
+    "2003Q3": [
+     29.47,
+     24.94
+    ],
+    "2003Q4": [
+     32.4,
+     25.32
+    ],
+    "2004Q1": [
+     36.02,
+     31.3
+    ],
+    "2004Q2": [
+     47.07,
+     34.53
+    ],
+    "2004Q3": [
+     47.95,
+     35.73
+    ],
+    "2004Q4": [
+     59.21,
+     45.22
+    ]
+   }
+  },
+  "EB8": {
+   "filed": "2006-02-24",
+   "quarters": {
+    "2004Q1": [
+     36.02,
+     31.3
+    ],
+    "2004Q2": [
+     47.07,
+     34.53
+    ],
+    "2004Q3": [
+     47.95,
+     35.73
+    ],
+    "2004Q4": [
+     59.21,
+     45.22
+    ],
+    "2005Q1": [
+     58.89,
+     35.0
+    ],
+    "2005Q2": [
+     40.94,
+     30.78
+    ],
+    "2005Q3": [
+     44.98,
+     32.75
+    ],
+    "2005Q4": [
+     47.6,
+     37.22
+    ]
+   }
+  },
+  "EB9": {
+   "filed": "2007-02-28",
+   "quarters": {
+    "2005Q1": [
+     58.89,
+     35.0
+    ],
+    "2005Q2": [
+     40.94,
+     30.78
+    ],
+    "2005Q3": [
+     44.98,
+     32.75
+    ],
+    "2005Q4": [
+     47.6,
+     37.22
+    ],
+    "2006Q1": [
+     47.86,
+     36.93
+    ],
+    "2006Q2": [
+     40.82,
+     28.2
+    ],
+    "2006Q3": [
+     29.48,
+     22.83
+    ],
+    "2006Q4": [
+     33.99,
+     27.0
+    ]
+   }
+  },
+  "EB10": {
+   "filed": "2008-02-29",
+   "quarters": {
+    "2006Q1": [
+     47.86,
+     36.93
+    ],
+    "2006Q2": [
+     40.82,
+     28.2
+    ],
+    "2006Q3": [
+     29.48,
+     22.83
+    ],
+    "2006Q4": [
+     33.99,
+     27.0
+    ],
+    "2007Q1": [
+     34.35,
+     28.6
+    ],
+    "2007Q2": [
+     35.41,
+     30.41
+    ],
+    "2007Q3": [
+     39.54,
+     31.87
+    ],
+    "2007Q4": [
+     40.73,
+     30.94
+    ]
+   }
+  },
+  "EB11": {
+   "filed": "2009-02-20",
+   "quarters": {
+    "2007Q1": [
+     34.35,
+     28.6
+    ],
+    "2007Q2": [
+     35.41,
+     30.41
+    ],
+    "2007Q3": [
+     39.54,
+     31.87
+    ],
+    "2007Q4": [
+     40.73,
+     30.94
+    ],
+    "2008Q1": [
+     33.53,
+     25.1
+    ],
+    "2008Q2": [
+     33.47,
+     26.89
+    ],
+    "2008Q3": [
+     29.13,
+     19.95
+    ],
+    "2008Q4": [
+     22.23,
+     10.91
+    ]
+   }
+  }
+ }
+}
