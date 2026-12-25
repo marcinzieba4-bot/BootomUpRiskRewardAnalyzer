@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  AIG  ·  American International Group, Inc.  ·  $40.13  ·  RETROSPECTIVE as of 2013-04-12
+  Signal: ✕ AVOID   Ratio B: 2.96x   Adj gap: -0.12  [FAIRLY VALUED]
+  Point-in-time: 13 sources, latest published 2013-04-12; latest print Q4 2012 (2013-02-22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenue, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2013E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Premiums                      $ 36.79  $36.79  $35.25    +0.00    -1.54
+    -2.5% in FY12
+  Policy fees                   $  2.70  $ 2.70  $ 2.59    +0.00    -0.11
+    +3.2% in FY12
+  Net investment income         $ 19.69  $19.69  $18.87    +0.00    -0.82
+    +37.9% in FY12
+  Net realized capital gains    $  0.90  $ 0.90  $ 0.86    +0.00    -0.04
+    +32.5% in FY12
+  Other income                  $  3.47  $ 3.47  $ 3.32    +0.00    -0.15
+    +34.6% in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 63.55  $63.55  $60.89    +0.00    -2.66
+  FY2013E = FY12 $65.656B × (1 − 3.2%: the Q4 2012 revenue growth (no Q1 2013 guide), YoY, applied to the year (no FY13 revenue guide)); split pro rata to FY12 total revenues by line (FY12 growth)
+  Q4 2012 (2013-02-22): total revenues $15.854B -3.2% YoY (-10.2% QoQ); premiums -2.9% (AIG Property Casualty written -0.5%); investment income -10.6%;
+  combined ratio 125.1% (+1800.0bp); pre-tax margin 3.97% (-1295.4bp); book value per share +24.0%; EPS $0.25 vs $11.26
+  Revenue: total revenues $15,854M vs $16,376M a year earlier (-3.2%; the 10-K: revenues and pre-tax income from its quarterly table, premiums and investment income the year less the nine months), realized capital gains and losses and the fair value marks in; premiums and policy fees $10,163M (-2.9%), net investment income $4,107M (-10.6%); AIG Property Casualty net premiums written $7,809M (-0.5%), combined ratio 125.1 vs 107.1; quarter EPS from continuing operations $0.25 vs $11.26 (diluted); the company's after-tax operating figure $0.20 vs $0.77; pre-tax income (loss) from continuing operations $629M vs $2,771M; 1,476.5M average diluted shares in the quarter; book value per share $66.38 vs $53.53 a year earlier; each year-ago figure is this report's own column, with the same businesses in discontinued operations; the quarter before is as its own report printed it
+  Q1 2013: no revenue, EPS or margin guide in numbers in any filing for FY13; the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2013E EPS check:  $63.550B × 14.2% pre-tax × (1−16.8%) ÷ 1.476B  =  $5.08  (FY2013E: no EPS guide in any filing, FY12's $4.44 stands)
+  FY2015E BEAR check: $63.550B × 14.2% ÷ 2.295B  =  $3.27  (scenario $0.35)
+  FY2015E BULL check: $60.890B × 14.6% ÷ 2.295B  =  $3.22  (scenario $2.48)
+  Every 1pp of pre-tax margin ≈ $0.358 EPS ≈ $6.62/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Premiums and other considerations      -1.0%     ≥5.0%    ≥11.0%    ≥24.0%     -2.9%  ⚠ BEAR  █░░░
+  Combined ratio, AIG Property Casualty  +1490.0bp  ≤760.0bp   ≤30.0bp  ≤-1560.0bp  +1800.0bp  ⚠ BEAR  █░░░
+  Net investment income growth          -10.0%     ≥2.0%    ≥14.0%    ≥24.0%    -10.6%  ⚠ BEAR  █░░░
+  Book value per share growth            +3.0%     ≥8.0%    ≥13.0%    ≥21.0%    +24.0%  ★ XBULL  ████
+  Pre-tax margin change               -1240.0bp  ≥-590.0bp   ≥60.0bp  ≥520.0bp  -1295.4bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   2.21 / 4.00  (back-solved from $40.13 + 15% hurdle)
+  SCA adjustment:    +0.29  ·  EPP-distance adj +0.20  →  Adj composite 2.09  →  Gap -0.12  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY12 total revenues +9.8%, premiums -2.1%, AIG Property Casualty combined ratio 108.6%; Q4 combined ratio 125.1% (+1800bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.0x FY13E vs a 18.5x 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median (21st percentile of its own range)  (+0.48 × 25%  =  +0.120)
+    +  Growth vs own history: Q4 2012 revenue growth (no Q1 2013 guide) -3.2% vs a -5.4% 9-yr median  (+0.22 × 20%  =  +0.044)
+    +  Book value $66.38 a share (+24.0% YoY) at the end of Q4 2012 (FY12 $66.38), dividend $0.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Premiums and other considerations      -2.9%     -1.0%   +1.9%  Premiums shrink as clients leave
+  Combined ratio, AIG Property Casualty  +1800.0bp  +1490.0bp  -310.0bp  Losses and expenses take more of prem…
+  Net investment income growth          -10.6%    -10.0%   +0.6%  Yields and invested assets fall
+  Book value per share growth           +24.0%     +3.0%  -21.0%  Investment marks and losses erode cap…
+  Pre-tax margin change               -1295.4bp  -1240.0bp  +55.4bp  Realized and valuation losses outrun …
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$16.95  (model)  /  $2.55 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from +38.8% (Q3 2012) to -3.2% YoY (Q4 2012), -10.2% on the quarter before;
+  the bear case needs the AIG Property Casualty combined ratio (+1800.0bp YoY now) rising further
+  and book value (+24.0% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment marks show up in book value before they reach earnings.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.44  (FY2013E: no EPS guide in any filing, FY12's $4.44 stands)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2003 17.2x, 2004 14.4x, 2005 17.6x, 2006 14.3x, 2007 45.1x, 2012 5.3x, 2013 7.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $62.16/share
+  Current $40.13 vs Updated EPP $62.16:  -35%  ✓ BELOW panic floor — deep-value zone
+  Bear $2.55 vs Updated EPP $62.16:  -96%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Premiums and other considerations              5.0       +7.9   BASE floor (vs -3 now)
+  Combined ratio, AIG Property Casualty           760.0    -1040.0   BASE floor (vs +1800 now)
+  Net investment income growth                   2.0      +12.6   BASE floor (vs -11 now)
+  Book value per share growth                    8.0      -16.0   BASE floor (vs +24 now)
+  Pre-tax margin change                       -590.0     +705.4   BASE floor (vs -1295 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.44 × (1+0.0%)² = $4.44
+  At 18x P/E (conservative):  $79.92/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $79.92  (▲39.79 from $40.13)
+  Conservative total return:  +99% over 2yr  = +50%/yr
+
+  At 9.0x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2015E EPS of $2.23,
+  i.e. -29.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $27.18  –  $40.68  (at 96th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         28% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.61
+  1-sigma range (1yr):  $28.73  –  $51.53  ($40.13 ± 28%)
+  2-sigma range (1yr):  $17.34  –  $62.92
+  ────────────────────────────────────────────────────────────
+  Bear $2.55 requires:  ~3.3σ price move  (unusual — requires fundamental break)
+  An insurer and financial services group whose earnings follow underwriting, catastrophes and markets: the stock is +47% off its June
+  low (52 weeks) while revenue went from +38.8% (Q3 2012) to -3.2% YoY (Q4 2012), -10.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.35    7.3x  $   2.55    44.8%     14.5%   +30.2pp  EPS -71.8%/yr (worst year FY03-FY12 ex-FY08 ex-FY09 ex-FY10 ex-FY11, capped at 0%); P/E to its 10th pct
+  BASE        2.31   18.5x  $  42.73    41.2%     50.7%    -9.5pp  EPS -27.9%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 ex-FY10 ex-FY11 median
+  BULL        2.48   21.3x  $  52.82    11.8%     29.3%   -17.4pp  EPS -25.3%/yr (FY03-FY12 ex-FY08 ex-FY09 ex-FY10 ex-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.73   59.0x  $ 279.07     2.2%      5.5%    -3.3pp  EPS +3.2%/yr (best 2-yr run FY03-FY12 ex-FY08 ex-FY09 ex-FY10 ex-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $31.20  /  Market EV: $52.90  /  Current: $40.13
+  Conservative EV (2yr, ④): $79.92 + $0.00 divs = $79.92 total value
+  Downside (→ Bear $2.55): 93.6%   Upside (→ Bull $52.82): 31.6%   Ratio B 2.96x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $40.13 the market needs $53.07 in two years —
+  above the BULL case. That is a market composite of 2.21 against a model
+  read of 2.09: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.96x     -35%    -0.12  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.33x     -35%    +0.38  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     6.57x     -35%    -0.84  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.62x     -35%    -0.09  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.39x     -35%    -0.16  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.96x     -35%    +0.18  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.96x     -47%    -0.12  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.96x     -35%    -0.01  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2013 earnings (May) — revenue against the Q4 2012 revenue growth (no Q1 2013 guide): -3.2% YoY
+  (2) Underwriting — the AIG Property Casualty combined ratio was 125.1% in Q4 2012 (+1800.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY13 outlook — none in numbers in any filing: AIG gives no company-wide revenue, EPS or margin outlook; the realized and valuation losses are in each release
+  (4) Book value — $66.38 a share at the end of Q4 2012 (+24.0% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 9x — dividend none: 'its Board of Directors has determined that it will suspend the declaration of dividends on AIG’s common stock.'; book value $66.38 a share at the end of Q4 2012; the Treasury Department's December 2012 offering of its remaining shares, 'marking the full repayment of America’s financial support of AIG' (AG86, 2013-02-22)
+  ✕ AVOID  |  EPP floor $62.16  |  ADD below ~$36.32  |  TRIM above $52.82
+════════════════════════════════════════════════════════════════════════
+

@@ -27,14 +27,19 @@ built or scored):
     growth itself has none, BASE takes the same report's year-to-date growth ('ytd_sales_pct');
   - dividend: the latest declared quarterly rate, each from the first filing that states it ('dividends'; 0 once suspended);
   - the government's credit facility, preferred stock and stake, and the May 2008 offerings, are text ('capital', the latest public).
+From 2010 (retro/README.md, "AIG 2010-2013"): EPS is the line from continuing operations; recasts of a 10-K by 8-K are vintages of their
+own; 2010 and 2011 are excluded as years distorted by one-off benefits; the insurer's property and casualty line takes the name its report
+uses ('gi_name'); a growth rate without a value reads "n/r"; the warrants of January 2011 are 'capital' text; CLOUD, live from 2012-10-30,
+is read on the 10-K in force ('cloud_note').
 
-The builder refuses guides, events, listings, company names, distributions and every live theme but OFFSHORE until an encoding is
-decided. The weekly date is the last trading day of the week, or in a print's week the first trading day after it; a print dated on a
+The builder refuses guides, events, listings, company names, distributions and every live theme but OFFSHORE and CLOUD until an encoding
+is decided. The weekly date is the last trading day of the week, or in a print's week the first trading day after it; a print dated on a
 Friday (filed after Thursday's close or before Friday's open) dates its own week and meets that day's close.
 
 Usage
   python3 retro/build_aig.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_aig.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_aig.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AIG/<AS_OF>
 """
 import argparse
@@ -123,8 +128,11 @@ def derived(r):
 
 def check_print(p):
     """Re-derive a print's growth rates, ratios and margins from its raw figures; they must match the fact sheet."""
-    for k, v in derived(p["raw"]).items():
+    r = p["raw"]
+    for k, v in derived(r).items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
+    if "ytd_revenue_m" in r:               # the growth that stands in where the year-ago quarter's revenues were negative
+        assert p["sales_pct"] is None and p["ytd_sales_pct"] == round((r["ytd_revenue_m"] / r["ytd_revenue_prior_m"] - 1) * 100 + 0.0, 1), p["quarter"]
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -299,10 +307,13 @@ def build(as_of, facts, raw, spx, engine, out):
     cat4 = (f"(4) Book value — ${latest['bvps_now']:.2f} a share at the end of {latest['quarter']} ({latest['bvps_pct']:+.1f}% YoY): "
             "investment marks and reserve charges reach capital here first")
     live = sorted((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
-    if [k for _, k, _ in live] != ["OFFSHORE"]:        # a later range reads each new live theme on the 10-K in force first
+    cloud = [t for t in live if t[1] == "CLOUD"]
+    if [k for _, k, _ in live] != ["OFFSHORE"] + ["CLOUD"] * len(cloud) or (cloud and not h.get("cloud_note")):
+        # a later range reads each new live theme on the 10-K in force first
         sys.exit(f"{as_of}: the AIG builder has no reading of the live theme(s) {[k for _, k, _ in live if k != 'OFFSHORE']}; decide one first")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an insurance and financial services group on this date "
-           "(OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)")
+           "(OFFSHORE is scoped to IT services" + "".join(f"; CLOUD, live from {d_}, to '{scope}', and {h['cloud_note']}" for d_, _, scope in cloud)
+           + "), so the watch list is empty and these words stay here (the PEP obesity rule)")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -336,6 +347,22 @@ def build(as_of, facts, raw, spx, engine, out):
                 + (f"; {latest['note']}" if latest.get("note") else "")
                 + ("; per-share figures and shares as published, before the one-for-twenty reverse split" if k_(latest["published"]) < 1 else ""))
     cash_return = f"dividend {dividend_note}; book value ${latest['bvps_now']:,.2f} a share at the end of {latest['quarter']}{cap_text}"
+    # the property and casualty line under the name its latest report uses, and "n/r" for a revenue growth without a value: display
+    # strings of the engine only (no rule, threshold or weight), replaced only where one applies
+    gi, fy_gi = latest.get("gi_name", "General Insurance"), h.get("gi_name", "General Insurance")
+    swap = {}
+    if gi != "General Insurance":
+        swap.update({'("Combined ratio, General Insurance"': f'("Combined ratio, {gi}"', "(General Insurance written ": f"({gi} written ",
+                     "the bear case needs the General Insurance combined": f"the bear case needs the {gi} combined",
+                     "Underwriting — the General Insurance combined": f"Underwriting — the {gi} combined"})
+    if latest["sales_pct"] is None or prev[0] is None:
+        swap.update({"{PREV_SALES[0]:+.1f}%": "{_now(PREV_SALES[0], '%')}", "to {L['sales_pct']:+.1f}% YoY": "to {_now(L['sales_pct'], '%')} YoY",
+                     "B {L['sales_pct']:+.1f}% YoY": "B {_now(L['sales_pct'], '%')} YoY",
+                     'f"revenue {L[\'sales_pct\']:+.1f}% YoY in': 'f"revenue {_now(L[\'sales_pct\'], \'%\')} YoY in'})
+    for old, new_ in swap.items():
+        assert engine.count(old) == 1, old
+        engine = engine.replace(old, new_)
+    fy_growth = f"{h['prev_fy_sales_growth']:+.1f}%" if h["prev_fy_sales_growth"] is not None else "n/r (the year before was negative)"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -415,7 +442,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} total revenues {h['prev_fy_sales_growth']:+.1f}%, premiums {h['prev_fy_npe_growth']:+.1f}%, General Insurance combined ratio {h['prev_fy_combined_ratio']:.1f}%; {latest['quarter'].split()[0]} combined ratio {latest['cr']:.1f}% ({latest['cr_bp']:+.0f}bp YoY)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} total revenues {fy_growth}, premiums {h['prev_fy_npe_growth']:+.1f}%, {fy_gi} combined ratio {h['prev_fy_combined_ratio']:.1f}%; {latest['quarter'].split()[0]} combined ratio {latest['cr']:.1f}% ({latest['cr_bp']:+.0f}bp YoY)")}
 BALANCE_TEXT    = {R(f"Book value ${latest['bvps_now']:,.2f} a share ({latest['bvps_pct']:+.1f}% YoY) at the end of {latest['quarter']} ({h['fy_label']} ${h['book_value_ps']:,.2f}), dividend ${dividend:.2f} a year")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(cash_return)}

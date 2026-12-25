@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AIG",
+ "as_of": "2012-06-01",
+ "computed": "2026-12-25",
+ "data_source": "Yahoo Finance daily closes + dividends (AIG, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2012-11-30",
+   "price": 33.13,
+   "dividends": 0,
+   "total_return_pct": 21.8,
+   "benchmark_total_return_pct": 12.1,
+   "excess_pct": 9.7,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2013-05-31",
+   "price": 44.46,
+   "dividends": 0,
+   "total_return_pct": 63.4,
+   "benchmark_total_return_pct": 30.0,
+   "excess_pct": 33.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2014-05-30",
+   "price": 54.07,
+   "dividends": 0.33,
+   "total_return_pct": 99.9,
+   "benchmark_total_return_pct": 55.5,
+   "excess_pct": 44.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2015-06-01",
+   "price": 58.68,
+   "dividends": 0.82,
+   "total_return_pct": 118.7,
+   "benchmark_total_return_pct": 73.4,
+   "excess_pct": 45.3,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2014-05-29",
+   "price": 54.18
+  },
+  "low": {
+   "date": "2012-06-04",
+   "price": 27.53
+  },
+  "max_drawdown_pct": -17.5,
+  "return_to_avg_price_m12_m24_pct": 80.6
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}
