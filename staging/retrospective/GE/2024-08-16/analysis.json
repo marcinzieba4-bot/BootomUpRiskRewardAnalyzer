@@ -1,0 +1,319 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GE",
+ "company": "General Electric Company, operating as GE Aerospace",
+ "as_of": "2024-08-16",
+ "price_date": "2024-08-16",
+ "price": 169.42,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); industrial and financial services signals with the company's own rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'a high-tech industrial company that today operates worldwide through three segments: Aerospace, Renewable Energy, and Power.' 'The business and operating results of our businesses have been, and will continue to be, affected by worldwide economic conditions, including conditions in the air transportation, power generation, renewable energy and other industries we serve.' (FY2023 10-K, before the spin-off of GE Vernova). 'Our Aerospace business constitutes a substantial portion of our financial results, and the majority of that business is directly tied to economic conditions in the commercial aviation sector, which is cyclical in nature.' (FY2023 10-K), so CYCLICAL (the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for an aerospace company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2023 10-K does not use the word cloud; ECOMMERCE to physical retail, malls, grocery and distribution: the FY2023 10-K does not use the word e-commerce; STREAMING to linear television networks and pay-TV bundles: the FY2023 10-K does not use the word streaming, and GE sold its last interest in NBCUniversal in 2013; ENERGY_TRANSITION to oil, gas and coal reserves and refining: GE sells aircraft engines and owns no reserves or refinery; the FY2023 10-K speaks of 'the energy transition' as a market for the turbines that left with GE Vernova; EV to combustion powertrains, auto parts and fuel retail: the FY2023 10-K does not use the words electric vehicle; CRYPTO to payment networks, banks, exchanges and remittance: the FY2023 10-K does not use the word cryptocurrency, and GE runs no payment network, deposit bank or exchange; GENAI to software seats, IT services, agencies, education and search that generative AI can replace: the FY2023 10-K names artificial intelligence as a tool GE uses and as a risk of cyberattacks ('our use of emerging and evolving technologies such as artificial intelligence and machine learning, which we expect to increase over time, presents business, reputational, legal and compliance risks'), not as a substitute; GE sells engines and their services; GLP1 to snacks, drinks and devices for sleep apnea, diabetes and the heart: the FY2023 10-K does not name GLP-1 or weight-loss drugs, and GE sells no food, drink or medical device), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'a high-tech industrial company that today operates worldwide through three segments: Aerospace, Renewable Energy, and Power.' 'The business and operating results of our businesses have been, and will continue to be, affected by worldwide economic conditions, including conditions in the air transportation, power generation, renewable energy and other industries we serve.' (FY2023 10-K, before the spin-off of GE Vernova). 'Our Aerospace business constitutes a substantial portion of our financial results, and the majority of that business is directly tied to economic conditions in the commercial aviation sector, which is cyclical in nature.' (FY2023 10-K), so CYCLICAL (the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for an aerospace company on this date (OFFSHORE is scoped to IT services and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; the FY2023 10-K does not use the word cloud; ECOMMERCE to physical retail, malls, grocery and distribution: the FY2023 10-K does not use the word e-commerce; STREAMING to linear television networks and pay-TV bundles: the FY2023 10-K does not use the word streaming, and GE sold its last interest in NBCUniversal in 2013; ENERGY_TRANSITION to oil, gas and coal reserves and refining: GE sells aircraft engines and owns no reserves or refinery; the FY2023 10-K speaks of 'the energy transition' as a market for the turbines that left with GE Vernova; EV to combustion powertrains, auto parts and fuel retail: the FY2023 10-K does not use the words electric vehicle; CRYPTO to payment networks, banks, exchanges and remittance: the FY2023 10-K does not use the word cryptocurrency, and GE runs no payment network, deposit bank or exchange; GENAI to software seats, IT services, agencies, education and search that generative AI can replace: the FY2023 10-K names artificial intelligence as a tool GE uses and as a risk of cyberattacks ('our use of emerging and evolving technologies such as artificial intelligence and machine learning, which we expect to increase over time, presents business, reputational, legal and compliance risks'), not as a substitute; GE sells engines and their services; GLP1 to snacks, drinks and devices for sleep apnea, diabetes and the heart: the FY2023 10-K does not name GLP-1 or weight-loss drugs, and GE sells no food, drink or medical device), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.14x; +14% to EPP floor; model-vs-market gap +0.10; conservative 2yr +14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.14,
+  "ratio_b_fmt": "0.14x",
+  "epp": 148.0,
+  "epp_gap_pct": 14.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.15,
+  "sca": 0.245,
+  "adj_composite": 2.395,
+  "market_composite": 2.29,
+  "adj_gap": 0.1,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 13.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 5.92,
+    "pe": 26.1,
+    "price": 155,
+    "desc": "Flat EPS (no EPS change in FY14-FY16 ex-FY15 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.59,
+    "pe": 30.4,
+    "price": 200,
+    "desc": "EPS +5.5%/yr (Q2 revenues YoY + margin + buyback); P/E at its 10-yr ex-FY15 ex-FY17 ex-FY18 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23 median"
+   },
+   "BULL": {
+    "eps": 6.59,
+    "pe": 41.2,
+    "price": 272,
+    "desc": "EPS +5.5%/yr (FY14-FY16 ex-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.59,
+    "pe": 42.3,
+    "price": 279,
+    "desc": "EPS +5.5%/yr (best 2-yr run FY14-FY16 ex-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 14.5,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 14.5,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 14.5,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 13.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 14.5,
+   "adj_gap": 0.21,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 14.5,
+   "adj_gap": -0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 14.5,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 2.2,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 14.5,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "GE (retrospective, 2024-08-16) ◉ BUY — Ratio B 0.14x (8.5% downside to Bear $155 / +60.5% upside to Bull $272) | Adj composite 2.40 vs market 2.29: gap +0.10 [FAIRLY VALUED] | +14% against the EPP floor $148 (25x FY24E $5.92) | Conservative 2-yr case: +13.6% total (+6.8%/yr) | At 28.6x FY24E the 15% hurdle price $224 sits between the BASE and BULL cases; industrial sales +4.0% and Insurance revenues +2.8% in Q2 2024, forward revenues +3.9% (Q2 2024 revenue growth (no FY24 guide)); no theme in the registry is live for an aerospace company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "GE141",
+   "published": "2024-04-11",
+   "filed": "accepted 2024-04-11 07:45 ET, before the open",
+   "title": "General Electric Company, 2023 without GE Vernova, preliminary (8-K exhibit 99.1) (accession 0000040545-24-000097)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000097/ge-20240411.htm",
+   "supports": "2023 without GE Vernova, in billions, and its two new segments"
+  },
+  {
+   "id": "GE138",
+   "published": "2024-02-02",
+   "filed": "accepted 2024-02-02 06:31 ET, before the open",
+   "title": "General Electric Company, FY2023 Form 10-K (accession 0000040545-24-000027)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000027/ge-20231231.htm",
+   "supports": "the FY2023 history vintage: 2021-2023; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE132",
+   "published": "2023-04-25",
+   "filed": "accepted 2023-04-25 06:41 ET, before the open",
+   "title": "General Electric Company, FY2022 report recast without GE HealthCare (8-K exhibit 99(a)) (accession 0000040545-23-000137)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054523000137/ge-20230425.htm",
+   "supports": "2020-2022 without GE HealthCare and under the new insurance accounting"
+  },
+  {
+   "id": "GE118",
+   "published": "2022-02-11",
+   "filed": "accepted 2022-02-11 08:33 ET, before the open",
+   "title": "General Electric Company, FY2021 Form 10-K (accession 0000040545-22-000008)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054522000008/ge-20211231.htm",
+   "supports": "the FY2021 history vintage: 2019-2021; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE107",
+   "published": "2021-02-12",
+   "filed": "accepted 2021-02-12 10:24 ET, before the close",
+   "title": "General Electric Company, FY2020 Form 10-K (accession 0000040545-21-000011)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054521000011/ge-20201231.htm",
+   "supports": "the FY2020 history vintage: 2018-2020; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE101",
+   "published": "2020-02-25",
+   "filed": "accepted 2020-02-24 16:34 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2019 Form 10-K (accession 0000040545-20-000009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054520000009/ge10-k2019.htm",
+   "supports": "the FY2019 history vintage: 2015-2019; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE95",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-26 16:36 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2018 Form 10-K (accession 0000040545-19-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054519000014/ge10-k2018.htm",
+   "supports": "the FY2018 history vintage: 2014-2018; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE85",
+   "published": "2018-02-26",
+   "filed": "accepted 2018-02-23 16:52 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2017 Form 10-K (accession 0000040545-18-000014)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054518000014/ge10-k2017.htm",
+   "supports": "the FY2017 history vintage: 2013-2017; the 2018 target on its own basis; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE75",
+   "published": "2017-02-27",
+   "filed": "accepted 2017-02-24 17:21 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, FY2016 Form 10-K (accession 0000040545-17-000010)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054517000010/ge10k2016.htm",
+   "supports": "the FY2016 history vintage: 2012-2016; the 2017 target on its own basis; the business and risk-factor sentences"
+  },
+  {
+   "id": "GE137",
+   "published": "2024-01-23",
+   "filed": "accepted 2024-01-23 06:23 ET, before the open",
+   "title": "General Electric Company, Q4 and full-year 2023 results (8-K exhibit 99) (accession 0000040545-24-000024)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000024/ge-20240123.htm",
+   "supports": "the Q4 2023 print, the 2023 figures and the words on 2024"
+  },
+  {
+   "id": "GE142",
+   "published": "2024-04-23",
+   "filed": "accepted 2024-04-23 06:22 ET, before the open",
+   "title": "General Electric Company, Q1 2024 results (8-K exhibit 99) (accession 0000040545-24-000112)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000112/ge-20240423.htm",
+   "supports": "the Q1 2024 print and the 2024 range on its own basis"
+  },
+  {
+   "id": "GE144",
+   "published": "2024-07-23",
+   "filed": "accepted 2024-07-23 06:22 ET, before the open",
+   "title": "General Electric Company, Q2 2024 results (8-K exhibit 99) (accession 0000040545-24-000174)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000174/ge-20240723.htm",
+   "supports": "the Q2 2024 print, the raised 2024 range on its own basis and the $0.28 quarterly dividend"
+  },
+  {
+   "id": "GE139",
+   "published": "2024-03-01",
+   "filed": "accepted 2024-02-29 16:54 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, approval of the GE Vernova spin-off (8-K, item 8.01) (accession 0000040545-24-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000040/ge-20240229.htm",
+   "supports": "the terms of the distribution announced on February 29, 2024"
+  },
+  {
+   "id": "GE140",
+   "published": "2024-04-02",
+   "filed": "accepted 2024-04-02 06:42 ET, before the open",
+   "title": "General Electric Company, completed spin-off of GE Vernova (8-K, item 2.01) (accession 0001193125-24-084038)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000119312524084038/d792336d8k.htm",
+   "supports": "the distribution of one GE Vernova share for every four GE shares; the name GE Aerospace"
+  },
+  {
+   "id": "GE145",
+   "published": "2024-07-23",
+   "filed": "accepted 2024-07-23 06:28 ET, before the open",
+   "title": "General Electric Company, Q2 2024 Form 10-Q (accession 0000040545-24-000176)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054524000176/ge-20240630.htm",
+   "supports": "the statement of earnings and the segments of the Q2 2024 print"
+  },
+  {
+   "id": "GE94",
+   "published": "2019-02-26",
+   "filed": "accepted 2019-02-25 17:14 ET, after the close: counted from the next trading day",
+   "title": "General Electric Company, completed spin-off and merger of GE Transportation with Wabtec (8-K exhibit 99.1) (accession 0001206774-19-000569)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000120677419000569/ge3551581-8k.htm",
+   "supports": "the distribution of 0.005371 of a Wabtec share for each GE share"
+  },
+  {
+   "id": "GE126",
+   "published": "2023-01-04",
+   "filed": "accepted 2023-01-04 06:29 ET, before the open",
+   "title": "General Electric Company, completed spin-off of GE HealthCare (8-K, item 2.01) (accession 0001193125-23-001157)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000119312523001157/d431727d8k.htm",
+   "supports": "the distribution of one GE HealthCare share for every three GE shares"
+  },
+  {
+   "id": "GE109",
+   "published": "2021-06-21",
+   "filed": "accepted 2021-06-21 08:01 ET, before the open",
+   "title": "General Electric Company, 1-for-8 reverse stock split (8-K, item 8.01) (accession 0000040545-21-000040)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054521000040/ge-20210618.htm",
+   "supports": "the reverse split of August 2, 2021"
+  },
+  {
+   "id": "GE12",
+   "published": "2007-10-12",
+   "filed": "accepted 2007-10-12 07:48 ET, before the open",
+   "title": "General Electric Company, Q3 2007 results (8-K exhibit 99) (accession 0000040545-07-000048)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054507000048/frm8k_earn.htm",
+   "supports": "the Q3 2007 print, the 2007 EPS guide and the $.28 quarterly dividend; the NYSE symbol GE"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-08-16",
+   "title": "Yahoo Finance daily prices, General Electric Company, operating as GE Aerospace common stock (NYSE: GE) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com",
+   "supports": "close $169.42 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY15 ex-FY17 ex-FY18 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23 P/E distribution from 2014-08-18, on the share basis after the 1-for-8 reverse split of 2021; the days before the Wabtec distribution of 2019-02-26 are as traded, and so are those before the GE HealthCare distribution of 2023-01-04, and so are those before the GE Vernova distribution of 2024-04-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-25"
+}

@@ -224,6 +224,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 MRVL         # the MRVL series (Marvell Technology Group Ltd.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 ASML         # the ASML series (ASML Holding N.V.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 GE           # the GE series (General Electric Company) in staging/retrospective
+    python3 retro/tools/firewall.py 2026-12-19 GE           # GE 2022-2026: also GENAI and GLP1 readings, a later name, header words and a distribution
     python3 retro/tools/firewall.py 2009-01-01 DIS          # the DIS series (The Walt Disney Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 AIG          # the AIG series (American International Group, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 AIG          # AIG 2010-2013: also a planted segment name and reading of CLOUD
@@ -10165,19 +10166,20 @@ try:
             for eps_, bound_ in (([0.01, 0.02], None), ([0.01, 0.01], "PLANTED"), (None, "PLANTED")):
                 f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "more_quotes": ["PLANTED"],
                                     "eps_guide": eps_, "eps_guide_note": "PLANTED", "eps_bound": bound_, "rev_guide_usd_b": [0.01, 0.01], "note": "PLANTED",
-                                    "eps_other": "PLANTED", "margin_words": "PLANTED"})
+                                    "eps_other": "PLANTED", "margin_words": "PLANTED", "margin_scope": "PLANTED"})
             f["guides"].append({**f["guides"][-1], "eps_guide": None, "eps_other": None, "margin_words": None, "rev_guide_usd_b": None, "withdrawn": True})      # a later withdrawal (GE 2018-2021)
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         # a later segment recast of every year, a later header line, later theme words and a planted reason for an excluded year (GE 2014-2017)
         for y in range(y0 - 1, y0 + 3):
             f["segment_recasts"].append({"published": later, "source": last["source"], "fy": y, "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED",
                                          "op_margin": -50.0, "op_margin_note": "PLANTED", "note": "PLANTED"})
-        f["business_lines"].append({"published": later, "source": last["source"], "business_line": "PLANTED", "note": "PLANTED"})
-        v.update(cloud_words="PLANTED", theme_words={t: "PLANTED" for t in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})      # EV, CRYPTO: GE 2018-2021
+        f["business_lines"].append({"published": later, "source": last["source"], "business_line": "PLANTED", "company_kind": "PLANTED", "kind_text": "PLANTED", "key_tail": "PLANTED", "note": "PLANTED"})
+        v.update(cloud_words="PLANTED", theme_words={t: "PLANTED" for t in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")},      # EV, CRYPTO: GE 2018-2021; GENAI, GLP1: GE 2022-2026
+                 company_kind="PLANTED", key_tail="PLANTED")
         f["listings"].append({"published": later, "effective": later, "source": last["source"], "exchange": "PLANTED", "symbol": "PLANTED", "note": "PLANTED"})
-        f["company_names"].append({"published": later, "effective": later, "source": last["source"], "company": "PLANTED", "note": "PLANTED"})
+        f["company_names"].append({"published": later, "effective": later, "source": last["source"], "name": "PLANTED", "note": "PLANTED"})
         f["splits"].append({"effective": later, "ratio": 0.01, "published": later, "source": last["source"], "note": "PLANTED"})
-        f["distributions"].append({"kind": "spin-off", "name": "PLANTED", "effective": later, "published": later, "source": last["source"], "note": "PLANTED"})
+        f["distributions"].append({"kind": "spin-off", "name": "PLANTED", "effective": later, "published": later, "source": last["source"], "yahoo_numerator": 999, "yahoo_denominator": 1, "note": "PLANTED"})
         f["events"].append({"published": later, "source": last["source"], "theme": "OFFSHORE", "doc": "PLANTED"})
     # </GE firewall block>
     # <DIS firewall block>

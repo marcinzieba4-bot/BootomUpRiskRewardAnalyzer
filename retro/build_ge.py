@@ -18,9 +18,9 @@ The method r2 inputs (decided before any GE model was built or scored; retro/REA
   - forward revenue growth: no filing guides a year's total revenues in numbers, so the latest quarter's growth stands in;
   - no margin guide in numbers, so no guided step; the margin signal uses the latest quarter's pre-tax margin change;
   - dividend: the latest quarterly rate from the first filing that states it in numbers, else the vintage's.
-The kind is DURABLE (the class label only): no 10-K calls the business as it stood on these dates cyclical (from FY2009 the risk factors say so
+The kind is DURABLE (the class label only): no 10-K to FY2022 calls the business as it stood on these dates cyclical (from FY2009 the risk factors say so
 of the airline industry, a customer). OFFSHORE is scoped to IT services and CLOUD, live from 2012-10-30, to on-premise IT; the builder refuses
-events, a change of name, a distribution and any other live theme until an encoding is decided, and every date from STOP on until the filings
+events and any other live theme until an encoding is decided, and every date from STOP on until the filings
 after it are encoded.
 From 2010 (retro/README.md, "GE 2010-2013"): 'segment_recasts' print the last year on new segment lines, 'restates' the year before on a Q4
 release's basis, 'fin_name' the financial column's name (GECC from the Q1 2012 release), 'margin_words' a margin figure for part of the
@@ -33,6 +33,10 @@ moves its revenues and shares; a guide marked 'withdrawn' voids the ranges befor
 statement of earnings. Yahoo books the transportation spin-off of 2019-02-26 as a split of 104:100: it is undone for the days before (the DIS
 and PFE rule), so the drop stays in the series. The 1-for-8 reverse split of 2021-08-02 is a split: from that day every figure printed before
 it is converted here (EPS and dividends times 8, shares over 8), and quoted words keep the figures as printed.
+From 2022 (retro/README.md, "GE 2022-2026"): GE gives up the column for GE Capital, and the revenues of the run-off insurance business stand for
+the financial side ('fin_name' Insurance). The spin-offs of GE HealthCare (2023-01-04) and GE Vernova (2024-04-02) are distributions like the one
+of 2019. 'company_names' holds the name GE operates under, 'company_kind' and 'key_tail' the words on what the company is, 'margin_scope' what a
+margin figure in words covers. GENAI and GLP1 are read and out of scope. The kind follows each 10-K's own word: CYCLICAL from the FY2023 10-K.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is
 the first trading day after it; GE's releases come before the open on a Friday, and then the release day itself. A Q4 print's twelve months
@@ -43,6 +47,7 @@ Usage
   python3 retro/build_ge.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_ge.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_ge.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_ge.py --weekly 2022-01-03 2026-12-18
   python3 retro/build_ge.py 2008-01-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GE/<AS_OF> --no-index
 """
@@ -73,12 +78,19 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "margin_note", "eps_note", "orders_note", "cash_note", "next_print", "source_title", "fy_actual", "fin_name", "detail_source"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "more_quotes", "eps_guide", "eps_guide_note", "eps_bound", "rev_guide_usd_b", "note"}
 YAHOO_FACTORS = {"2000-05-08": 3.0, "2019-02-26": 1.04, "2021-08-02": 0.125, "2023-01-04": 1.281, "2024-04-02": 1.253}   # every factor Yahoo books from 1998 on; a new one is refused
-STOP = "2022-01-25"     # the day of the Q4 2021 release, the first filing after the range that is not encoded: no date from it on is built
-GUIDE_OPTIONAL = {"margin_words", "eps_other", "withdrawn"}   # a margin figure for the industrial segments alone (GE 2010-2013); an EPS range on a basis of its own (GE 2014-2017)
-THEMES = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]      # in the order they go live; each read, none in scope
+STOP = "2026-12-21"     # the Monday after the last week built: no filing from it on is encoded, so no date from it on is built
+GUIDE_OPTIONAL = {"margin_words", "margin_scope", "eps_other", "withdrawn"}   # a margin figure for the industrial segments alone (GE 2010-2013); an EPS range on a basis of its own (GE 2014-2017)
+THEMES = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]      # in the order they go live; each read, none in scope
 THEME_SCOPE = {"ECOMMERCE": "physical retail, malls, grocery and distribution", "STREAMING": "linear television networks and pay-TV bundles",
                "ENERGY_TRANSITION": "oil, gas and coal reserves and refining", "EV": "combustion powertrains, auto parts and fuel retail",
-               "CRYPTO": "payment networks, banks, exchanges and remittance"}
+               "CRYPTO": "payment networks, banks, exchanges and remittance",
+               "GENAI": "software seats, IT services, agencies, education and search that generative AI can replace",
+               "GLP1": "snacks, drinks and devices for sleep apnea, diabetes and the heart"}
+INSURANCE_WORDS = {"Lending shrinks and asset gains stop": "Premiums and investment income shrink",       # the engine's words on the financial side once it is insurance alone
+                   "Industry and finance turn together": "Equipment and services turn together",
+                   "Credit losses and lower volume": "Lower volume and higher costs",
+                   "Loss provisions, restructuring, interest": "Restructuring, separation costs, interest",
+                   "volume, credit losses and restructuring charges": "volume, costs, restructuring and separation charges"}
 
 
 def fiscal_year(day):
@@ -196,9 +208,8 @@ def build(as_of, facts, raw, spx, engine, out):
         q = x["yahoo_numerator"] / x["yahoo_denominator"]
         assert x["effective"] <= as_of and round(yahoo.pop(x["effective"]), 4) == round(q, 4), (as_of, "the distribution must match the price data")
         px = {d: tuple(v * q for v in hlc) if d < x["effective"] else hlc for d, hlc in px.items()}
-    for kind in ("events", "company_names"):
-        if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
-            sys.exit(f"{as_of}: the GE builder has no encoding for {kind}; decide one first")
+    if [x for x in facts.get("events", []) if x["published"] <= as_of]:
+        sys.exit(f"{as_of}: the GE builder has no encoding for events; decide one first")
     assert {x["effective"]: x["ratio"] for x in facts["splits"] if x["effective"] <= as_of} == \
         {d: f for d, f in yahoo.items() if "1998-01-01" < d <= as_of}, (as_of, "the split records differ from Yahoo's")
     vintages, public, dividends, printed = on_basis(facts, as_of)
@@ -254,7 +265,7 @@ def build(as_of, facts, raw, spx, engine, out):
                  prev_fy_op_margin_note=cast[-1]["op_margin_note"])
     lines = [x for x in facts.get("business_lines", []) if h["published"] < x["published"] <= as_of]
     if lines:                                          # a sale closed since the vintage changes the header's line of businesses
-        h["business_line"] = lines[-1]["business_line"]
+        h.update({k: lines[-1][k] for k in ("business_line", "company_kind", "kind_text", "key_tail") if k in lines[-1]})
     ys = sorted(reported(h))
     if len(ys) > 10:   # the ten fiscal years to the latest one: a Q4 print's year that would make eleven drops the first
         keep = {str(y) for y in ys[-10:]}
@@ -304,7 +315,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_b, fy_rev_label = last_rev * (1 + latest["sales_pct"] / 100), f"the {fwd_label}, applied to the year"
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]     # no filing gives a margin guide in numbers
     mw = stated("margin_words")
-    no_margin = f"no margin guide for the whole company (its industrial segments: {mw['margin_words']}, {mw['doc']})" if mw else "no margin guide in numbers"
+    no_margin = f"no margin guide for the whole company ({(mw.get('margin_scope') or 'its industrial segments')}: {mw['margin_words']}, {mw['doc']})" if mw else "no margin guide in numbers"
     if guides:
         bits = ([f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: {ge['eps_guide_note']})"] if ge else [none_ + (f" ({other['eps_other']}, {other['doc']})" if other else "") + (f" ('{bound['eps_bound']}', a one-sided bound, {bound['doc']})" if bound else "")]) + \
                ([f"revenue {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B; {gr['doc']})"]
@@ -367,10 +378,11 @@ def build(as_of, facts, raw, spx, engine, out):
     assert live and live == THEMES[:len(live)], (as_of, "a live theme needs its scope reading for this company first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live theme covers this business"
-    theme_summary = "no theme in the registry is live for a diversified industrial and financial company on this date; none has dated evidence"
-    key_tail = ("Long-term service agreements and\n  the equipment backlog carry the industrial base; the financial side swings with credit\n"
+    what = h.get("company_kind", "a diversified industrial and financial company")
+    theme_summary = f"no theme in the registry is live for {what} on this date; none has dated evidence"
+    key_tail = h.get("key_tail") or ("Long-term service agreements and\n  the equipment backlog carry the industrial base; the financial side swings with credit\n"
                 "  losses, asset sales and its access to funding.")
-    why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial and financial company on this "
+    why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for " + what + " on this "
            "date (OFFSHORE is scoped to IT services"
            + (f" and CLOUD to on-premise hardware, storage, databases and data-center outsourcing; {h['cloud_words']}" if "CLOUD" in live else "")
            + "".join(f"; {t} to {THEME_SCOPE[t]}: {h['theme_words'][t]}" for t in live[2:])
@@ -388,9 +400,10 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if "before the open" in rt else
                f"(day after the {same_day[-1]['quarter']} print, released after the close)")
 
-    company = h["company"]
+    names = [x for x in facts.get("company_names", []) if x["published"] <= as_of and x["effective"] <= as_of]
+    company = names[-1]["name"] if names else h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]]
-           + [x["source"] for x in cast[-1:] + lines[-1:]] + [x["detail_source"] for x in (latest,) if "detail_source" in x]
+           + [x["source"] for x in cast[-1:] + lines[-1:] + names[-1:]] + [x["detail_source"] for x in (latest,) if "detail_source" in x]
            + [x["source"] for x in dist + facts["splits"] if "2010-01-01" < x["effective"] <= as_of]
            + [p["fy_actual"]["excluded_source"] for p in prints if "excluded_source" in p.get("fy_actual", {}) and p["published"] > h["published"]]
            + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]])
@@ -401,7 +414,7 @@ def build(as_of, facts, raw, spx, engine, out):
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
                                 f"distribution from {window[0]}, on the share basis after the 3-for-1 split of 2000"})
     if dist:
-        sources[-1]["supports"] += "; the days before the Wabtec distribution of 2019-02-26 are as traded"
+        sources[-1]["supports"] += "; the days before the Wabtec distribution of 2019-02-26 are as traded" + "".join(f", and so are those before the {x['name']} distribution of {x['effective']}" for x in dist[1:])
     if any(x["effective"] == "2021-08-02" <= as_of for x in facts["splits"]):
         sources[-1]["supports"] = sources[-1]["supports"].replace("the 3-for-1 split of 2000", "the 1-for-8 reverse split of 2021")
     for s in sources:
@@ -414,6 +427,10 @@ def build(as_of, facts, raw, spx, engine, out):
     if fin_name != "GECS":
         assert engine.count("GECS") == 5, "the engine's mentions of the financial side changed"
         engine = engine.replace("GECS", fin_name)
+    if fin_name == "Insurance":
+        for a, b in INSURANCE_WORDS.items():
+            assert engine.count(a) == 1, (a, "the engine's words changed")
+            engine = engine.replace(a, b)
     activity = (f"Activity: {latest['sales_note']}; {latest['seg_note']}; {latest['margin_note']}; {latest['orders_note']}; {latest['cash_note']}; "
                 f"EPS {latest['eps_note']}")
     franchise_q = (f"{latest['quarter'].split()[0]} segment profit on revenues {latest['segm']:.2f}% ({latest['segm_bp']:+.0f}bp YoY), "
