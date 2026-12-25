@@ -8,6 +8,7 @@ A print's control raises net sales and total backlog by a tenth (the rates re-de
 capital-return sentence; full-year actuals raise EPS $0.10; each vintage's last-year EPS and revenue are raised; each EPS guide rises $0.10, each
 revenue figure $1B; each group guide's words change; each dividend becomes $9.99. Four processes: about a minute.
 The 2010-2013 dates: --start 2010-01-01 --end 2013-12-31 --from 2009-10-01 --to 2013-12-31.
+The 2014-2017 dates: --start 2014-01-06 --end 2017-12-31 --from 2013-10-01 --to 2017-12-31.
 """
 import argparse
 import contextlib
@@ -51,7 +52,7 @@ def bump_print(p):
     r = p["raw"]
     r["rev_m"], r["backlog_m"] = round(r["rev_m"] * 1.1, 1), round(r["backlog_m"] * 1.1, 1)
     pct = lambda a, b: round((b / a - 1) * 100, 1)
-    m, m0 = r["op_m"] / r.get("margin_rev_m", r["rev_m"]) * 100, r["op_prior_m"] / r["rev_prior_m"] * 100
+    m, m0 = r["op_m"] / r.get("margin_rev_m", r["rev_m"]) * 100, r["op_prior_m"] / r.get("margin_rev_prior_m", r["rev_prior_m"]) * 100
     p.update(sales_b=round(r["rev_m"] / 1000, 3), sales_pct=pct(r["rev_prior_m"], r["rev_m"]), backlog_pct=pct(r["backlog_prior_m"], r["backlog_m"]),
              op_margin=round(m, 2), op_margin_bp=round((m - m0) * 100, 1))
 

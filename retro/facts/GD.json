@@ -470,6 +470,230 @@
    "title": "General Dynamics Corporation, Q3 2013 Form 10-Q",
    "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053313000019/0000040533-13-000019.txt",
    "supports": "sales growth by group expected for 2013 (display only)"
+  },
+  "GD68": {
+   "published": "2014-01-22",
+   "filed": "accepted 2014-01-22 09:27 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2013 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312514016779/0001193125-14-016779.txt",
+   "supports": "the Q4 2013 print and the 2013 figures, and the Q4 2012 quarter without its charges"
+  },
+  "GD69": {
+   "published": "2014-02-07",
+   "filed": "accepted 2014-02-07 09:05 ET, before the open",
+   "title": "General Dynamics Corporation, FY2013 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053314000002/0000040533-14-000002.txt",
+   "supports": "the FY2013 history vintage: 2009-2013; sales by group expected for 2014 (display only); the business and demand sentences"
+  },
+  "GD70": {
+   "published": "2014-04-23",
+   "filed": "accepted 2014-04-23 08:40 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2014 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312514153740/0001193125-14-153740.txt",
+   "supports": "the Q1 2014 print and the $0.62 quarterly dividend"
+  },
+  "GD71": {
+   "published": "2014-04-23",
+   "filed": "accepted 2014-04-23 10:28 ET, during the session",
+   "title": "General Dynamics Corporation, Q1 2014 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053314000010/0000040533-14-000010.txt",
+   "supports": "sales by group expected for 2014 (display only)"
+  },
+  "GD72": {
+   "published": "2014-07-23",
+   "filed": "accepted 2014-07-23 08:54 ET, before the open",
+   "title": "General Dynamics Corporation, Q2 2014 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000119312514276389/0001193125-14-276389.txt",
+   "supports": "the Q2 2014 print"
+  },
+  "GD73": {
+   "published": "2014-07-23",
+   "filed": "accepted 2014-07-23 10:13 ET, during the session",
+   "title": "General Dynamics Corporation, Q2 2014 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053314000015/0000040533-14-000015.txt",
+   "supports": "sales by group expected for 2014 (display only)"
+  },
+  "GD74": {
+   "published": "2014-10-22",
+   "filed": "accepted 2014-10-22 08:42 ET, before the open",
+   "title": "General Dynamics Corporation, Q3 2014 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053314000024/0000040533-14-000024.txt",
+   "supports": "the Q3 2014 print"
+  },
+  "GD75": {
+   "published": "2014-10-22",
+   "filed": "accepted 2014-10-22 10:10 ET, during the session",
+   "title": "General Dynamics Corporation, Q3 2014 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053314000025/0000040533-14-000025.txt",
+   "supports": "sales by group expected for 2014 (display only)"
+  },
+  "GD76": {
+   "published": "2015-01-28",
+   "filed": "accepted 2015-01-28 08:59 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2014 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053315000004/0000040533-15-000004.txt",
+   "supports": "the Q4 2014 print and the 2014 figures"
+  },
+  "GD77": {
+   "published": "2015-02-09",
+   "filed": "accepted 2015-02-09 12:08 ET, during the session",
+   "title": "General Dynamics Corporation, FY2014 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053315000009/0000040533-15-000009.txt",
+   "supports": "the FY2014 history vintage: 2010-2014; sales by group expected for 2015 (display only); the business and demand sentences"
+  },
+  "GD78": {
+   "published": "2015-04-29",
+   "filed": "accepted 2015-04-29 08:37 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2015 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053315000015/0000040533-15-000015.txt",
+   "supports": "the Q1 2015 print and the $0.69 quarterly dividend"
+  },
+  "GD79": {
+   "published": "2015-04-29",
+   "filed": "accepted 2015-04-29 10:57 ET, during the session",
+   "title": "General Dynamics Corporation, Q1 2015 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053315000016/0000040533-15-000016.txt",
+   "supports": "sales by group expected for 2015 (display only)"
+  },
+  "GD80": {
+   "published": "2015-07-29",
+   "filed": "accepted 2015-07-29 08:41 ET, before the open",
+   "title": "General Dynamics Corporation, Q2 2015 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053315000037/0000040533-15-000037.txt",
+   "supports": "the Q2 2015 print and EPS guide"
+  },
+  "GD81": {
+   "published": "2015-07-29",
+   "filed": "accepted 2015-07-29 10:08 ET, during the session",
+   "title": "General Dynamics Corporation, Q2 2015 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053315000038/0000040533-15-000038.txt",
+   "supports": "sales by group expected for 2015 (display only)"
+  },
+  "GD82": {
+   "published": "2015-10-28",
+   "filed": "accepted 2015-10-28 08:45 ET, before the open",
+   "title": "General Dynamics Corporation, Q3 2015 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053315000044/0000040533-15-000044.txt",
+   "supports": "the Q3 2015 print"
+  },
+  "GD83": {
+   "published": "2015-10-28",
+   "filed": "accepted 2015-10-28 10:15 ET, during the session",
+   "title": "General Dynamics Corporation, Q3 2015 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053315000046/0000040533-15-000046.txt",
+   "supports": "sales by group expected for 2015 (display only)"
+  },
+  "GD84": {
+   "published": "2016-01-27",
+   "filed": "accepted 2016-01-27 10:16 ET, during the session",
+   "title": "General Dynamics Corporation, Q4 and full-year 2015 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000052/0000040533-16-000052.txt",
+   "supports": "the Q4 2015 print and the 2015 figures"
+  },
+  "GD85": {
+   "published": "2016-02-08",
+   "filed": "accepted 2016-02-08 11:26 ET, during the session",
+   "title": "General Dynamics Corporation, FY2015 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000056/0000040533-16-000056.txt",
+   "supports": "the FY2015 history vintage: 2011-2015; sales by group expected for 2016 (display only); the business and demand sentences"
+  },
+  "GD86": {
+   "published": "2016-04-27",
+   "filed": "accepted 2016-04-27 08:36 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2016 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000063/0000040533-16-000063.txt",
+   "supports": "the Q1 2016 print and the $0.76 quarterly dividend"
+  },
+  "GD87": {
+   "published": "2016-04-27",
+   "filed": "accepted 2016-04-27 10:09 ET, during the session",
+   "title": "General Dynamics Corporation, Q1 2016 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000065/0000040533-16-000065.txt",
+   "supports": "sales by group expected for 2016 (display only)"
+  },
+  "GD88": {
+   "published": "2016-07-27",
+   "filed": "accepted 2016-07-27 08:40 ET, before the open",
+   "title": "General Dynamics Corporation, Q2 2016 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000079/0000040533-16-000079.txt",
+   "supports": "the Q2 2016 print and EPS guide"
+  },
+  "GD89": {
+   "published": "2016-07-27",
+   "filed": "accepted 2016-07-27 10:07 ET, during the session",
+   "title": "General Dynamics Corporation, Q2 2016 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000081/0000040533-16-000081.txt",
+   "supports": "sales by group expected for 2016 (display only)"
+  },
+  "GD90": {
+   "published": "2016-10-26",
+   "filed": "accepted 2016-10-26 08:25 ET, before the open",
+   "title": "General Dynamics Corporation, Q3 2016 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000088/0000040533-16-000088.txt",
+   "supports": "the Q3 2016 print"
+  },
+  "GD91": {
+   "published": "2016-10-26",
+   "filed": "accepted 2016-10-26 10:41 ET, during the session",
+   "title": "General Dynamics Corporation, Q3 2016 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053316000090/0000040533-16-000090.txt",
+   "supports": "sales by group expected for 2016 (display only)"
+  },
+  "GD92": {
+   "published": "2017-01-27",
+   "filed": "accepted 2017-01-27 08:35 ET, before the open",
+   "title": "General Dynamics Corporation, Q4 and full-year 2016 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000002/0000040533-17-000002.txt",
+   "supports": "the Q4 2016 print and the 2016 figures, also restated for the revenue standard adopted on January 1, 2017 (text only)"
+  },
+  "GD93": {
+   "published": "2017-02-06",
+   "filed": "accepted 2017-02-06 09:42 ET, during the session",
+   "title": "General Dynamics Corporation, FY2016 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000006/0000040533-17-000006.txt",
+   "supports": "the FY2016 history vintage: 2012-2016; sales by group expected for 2017 (display only); the business and demand sentences"
+  },
+  "GD94": {
+   "published": "2017-04-26",
+   "filed": "accepted 2017-04-26 08:36 ET, before the open",
+   "title": "General Dynamics Corporation, Q1 2017 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000012/0000040533-17-000012.txt",
+   "supports": "the Q1 2017 print and the $0.84 quarterly dividend"
+  },
+  "GD95": {
+   "published": "2017-04-26",
+   "filed": "accepted 2017-04-26 10:24 ET, during the session",
+   "title": "General Dynamics Corporation, Q1 2017 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000014/0000040533-17-000014.txt",
+   "supports": "sales by group expected for 2017 (display only)"
+  },
+  "GD96": {
+   "published": "2017-07-26",
+   "filed": "accepted 2017-07-26 08:43 ET, before the open",
+   "title": "General Dynamics Corporation, Q2 2017 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000031/0000040533-17-000031.txt",
+   "supports": "the Q2 2017 print and EPS guide"
+  },
+  "GD97": {
+   "published": "2017-07-26",
+   "filed": "accepted 2017-07-26 10:10 ET, during the session",
+   "title": "General Dynamics Corporation, Q2 2017 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000033/0000040533-17-000033.txt",
+   "supports": "sales by group expected for 2017 (display only)"
+  },
+  "GD98": {
+   "published": "2017-10-25",
+   "filed": "accepted 2017-10-25 08:43 ET, before the open",
+   "title": "General Dynamics Corporation, Q3 2017 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000040/0000040533-17-000040.txt",
+   "supports": "the Q3 2017 print"
+  },
+  "GD99": {
+   "published": "2017-10-25",
+   "filed": "accepted 2017-10-25 10:38 ET, during the session",
+   "title": "General Dynamics Corporation, Q3 2017 Form 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053317000043/0000040533-17-000043.txt",
+   "supports": "sales by group expected for 2017 (display only)"
   }
  },
  "history_vintages": [
@@ -2132,6 +2356,964 @@
    "theme_reads": {
     "CLOUD": "the group’s information-technology services go mostly to government agencies, and the FY2012 10-K names the cloud three times, always as a service General Dynamics itself offers"
    }
+  },
+  {
+   "published": "2014-02-07",
+   "doc": "FY2013 10-K",
+   "sources": [
+    "GD69",
+    "GD28",
+    "GD37",
+    "GD45",
+    "GD53",
+    "GD60",
+    "GD61"
+   ],
+   "company": "General Dynamics Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY13",
+   "kind": "DURABLE",
+   "why": "'U.S. defense spending is driven by threats to national security' (FY2013 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); 'In each of the past three years, approximately two-thirds of our revenues were from the U.S. government' (Item 1A)",
+   "eps_normalized": {
+    "2004": 2.96,
+    "2005": 3.58,
+    "2006": 4.2,
+    "2007": 5.1,
+    "2008": 6.22,
+    "2009": 6.2,
+    "2010": 6.82,
+    "2011": 6.94,
+    "2012": 6.48,
+    "2013": 7.03
+   },
+   "revenue_usd_b": {
+    "2004": 18.868,
+    "2005": 20.975,
+    "2006": 24.063,
+    "2007": 27.24,
+    "2008": 29.3,
+    "2009": 31.981,
+    "2010": 32.466,
+    "2011": 32.677,
+    "2012": 31.513,
+    "2013": 31.218
+   },
+   "diluted_shares_m": {
+    "2004": 402.9,
+    "2005": 404.8,
+    "2006": 406.8,
+    "2007": 408.1,
+    "2008": 398.7,
+    "2009": 387.9,
+    "2010": 385.2,
+    "2011": 367.5,
+    "2012": 355.7,
+    "2013": 353.5
+   },
+   "eps_detail": {
+    "2004": {
+     "figure": 2.96,
+     "printed": 2.96,
+     "source": "GD28",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2005": {
+     "figure": 3.58,
+     "printed": 3.58,
+     "source": "GD37",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2006": {
+     "figure": 4.2,
+     "printed": 4.2,
+     "source": "GD45",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2007": {
+     "figure": 5.1,
+     "printed": 5.1,
+     "source": "GD53",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2008": {
+     "figure": 6.22,
+     "printed": 6.22,
+     "source": "GD61",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2009": {
+     "figure": 6.2,
+     "printed": 6.2,
+     "source": "GD69",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 6.82,
+     "printed": 6.82,
+     "source": "GD69",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 6.94,
+     "printed": 6.94,
+     "source": "GD69",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2012": {
+     "figure": 6.48,
+     "printed": 6.48,
+     "source": "GD60",
+     "divided_by": 1,
+     "basis": "the company's, before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges",
+     "reported": -0.94,
+     "reported_source": "GD69"
+    },
+    "2013": {
+     "figure": 7.03,
+     "printed": 7.03,
+     "source": "GD69",
+     "divided_by": 1,
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2004": {
+     "printed_m": 402.9,
+     "source": "GD28",
+     "times": 1
+    },
+    "2005": {
+     "printed_m": 404.8,
+     "source": "GD37",
+     "times": 1
+    },
+    "2006": {
+     "printed_m": 406.8,
+     "source": "GD45",
+     "times": 1
+    },
+    "2007": {
+     "printed_m": 408.1,
+     "source": "GD53",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 398.7,
+     "source": "GD61",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 387.9,
+     "source": "GD69",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 385.2,
+     "source": "GD69",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 367.5,
+     "source": "GD69",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 355.7,
+     "source": "GD60",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 353.5,
+     "source": "GD69",
+     "times": 1
+    }
+   },
+   "revenue_sources": {
+    "2004": "GD28",
+    "2005": "GD37",
+    "2006": "GD45",
+    "2007": "GD53",
+    "2008": "GD61",
+    "2009": "GD69",
+    "2010": "GD69",
+    "2011": "GD69",
+    "2012": "GD69",
+    "2013": "GD69"
+   },
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; figures printed before the 2-for-1 split of 2006-03-27 are halved; 2012 $6.48 before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges (a loss of $0.94 as reported; Q4 2012 release)",
+   "pe_window_start": null,
+   "prev_fy_op_margin": 11.8,
+   "prev_fy_op_margin_note": "operating earnings $3,685M / net sales $31,218M (FY2013 10-K)",
+   "prev_fy_pretax_margin": 11.55,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes $3,607M / net sales $31,218M (FY2013 10-K)",
+   "prev_fy_sales_growth": -0.9,
+   "prev_fy_backlog_pct": -10.3,
+   "prev_fy_op_growth": 2.5,
+   "tax_rate": 0.3108,
+   "tax_note": "provision for income taxes $1,121M / earnings before income taxes $3,607M (FY2013 10-K)",
+   "cash_b": 5.301,
+   "cash_label": "FY13",
+   "cash_words": "cash and equivalents",
+   "ocf_b": 3.106,
+   "cash_return_text": "common stock purchased $740M in 2013 (FY2013 10-K)",
+   "key_head": "The 10-K ties defense spending\n  to threats to national security; ",
+   "litigation": "the A-12 contract\n  litigation was settled at a $129M loss after tax in 2013,\n  in discontinued operations (FY2013 10-K).",
+   "business_line": "business aviation, combat vehicles and munitions, shipbuilding, information systems and technology",
+   "groups": [
+    [
+     "Aerospace",
+     8.118,
+     17.4
+    ],
+    [
+     "Combat Systems",
+     6.12,
+     -23.4
+    ],
+    [
+     "Marine Systems",
+     6.712,
+     1.8
+    ],
+    [
+     "Information Systems and Technology",
+     10.268,
+     2.5
+    ]
+   ],
+   "groups_basis": "FY13 net sales by group (FY2013 10-K)",
+   "theme_reads": {
+    "CLOUD": "the group’s information-technology services go mostly to government agencies, and the FY2013 10-K names the cloud twice, as a service General Dynamics itself offers and as what a company it bought provides",
+    "ECOMMERCE": "the FY2013 10-K does not name it"
+   }
+  },
+  {
+   "published": "2015-02-09",
+   "doc": "FY2014 10-K",
+   "sources": [
+    "GD77",
+    "GD37",
+    "GD45",
+    "GD53",
+    "GD60",
+    "GD61",
+    "GD69"
+   ],
+   "company": "General Dynamics Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY14",
+   "kind": "DURABLE",
+   "why": "'U.S. defense spending is driven by threats to national security' (FY2014 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); 'Approximately 60 percent of our revenues are from the U.S. government' (Item 1A)",
+   "eps_normalized": {
+    "2005": 3.58,
+    "2006": 4.2,
+    "2007": 5.1,
+    "2008": 6.22,
+    "2009": 6.2,
+    "2010": 6.66,
+    "2011": 6.8,
+    "2012": 6.48,
+    "2013": 7.03,
+    "2014": 7.83
+   },
+   "revenue_usd_b": {
+    "2005": 20.975,
+    "2006": 24.063,
+    "2007": 27.24,
+    "2008": 29.3,
+    "2009": 31.981,
+    "2010": 31.964,
+    "2011": 32.122,
+    "2012": 30.992,
+    "2013": 30.93,
+    "2014": 30.852
+   },
+   "diluted_shares_m": {
+    "2005": 404.8,
+    "2006": 406.8,
+    "2007": 408.1,
+    "2008": 398.7,
+    "2009": 387.9,
+    "2010": 385.2,
+    "2011": 367.5,
+    "2012": 355.7,
+    "2013": 353.5,
+    "2014": 341.3
+   },
+   "eps_detail": {
+    "2005": {
+     "figure": 3.58,
+     "printed": 3.58,
+     "source": "GD37",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2006": {
+     "figure": 4.2,
+     "printed": 4.2,
+     "source": "GD45",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2007": {
+     "figure": 5.1,
+     "printed": 5.1,
+     "source": "GD53",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2008": {
+     "figure": 6.22,
+     "printed": 6.22,
+     "source": "GD61",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2009": {
+     "figure": 6.2,
+     "printed": 6.2,
+     "source": "GD69",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 6.66,
+     "printed": 6.66,
+     "source": "GD77",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 6.8,
+     "printed": 6.8,
+     "source": "GD77",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2012": {
+     "figure": 6.48,
+     "printed": 6.48,
+     "source": "GD60",
+     "divided_by": 1,
+     "basis": "the company's, before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges",
+     "reported": -1.08,
+     "reported_source": "GD77"
+    },
+    "2013": {
+     "figure": 7.03,
+     "printed": 7.03,
+     "source": "GD77",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2014": {
+     "figure": 7.83,
+     "printed": 7.83,
+     "source": "GD77",
+     "divided_by": 1,
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2005": {
+     "printed_m": 404.8,
+     "source": "GD37",
+     "times": 1
+    },
+    "2006": {
+     "printed_m": 406.8,
+     "source": "GD45",
+     "times": 1
+    },
+    "2007": {
+     "printed_m": 408.1,
+     "source": "GD53",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 398.7,
+     "source": "GD61",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 387.9,
+     "source": "GD69",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 385.2,
+     "source": "GD77",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 367.5,
+     "source": "GD77",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 355.7,
+     "source": "GD60",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 353.5,
+     "source": "GD77",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 341.3,
+     "source": "GD77",
+     "times": 1
+    }
+   },
+   "revenue_sources": {
+    "2005": "GD37",
+    "2006": "GD45",
+    "2007": "GD53",
+    "2008": "GD61",
+    "2009": "GD69",
+    "2010": "GD77",
+    "2011": "GD77",
+    "2012": "GD77",
+    "2013": "GD77",
+    "2014": "GD77"
+   },
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; figures printed before the 2-for-1 split of 2006-03-27 are halved; 2010 to 2013 without the axle business, sold in January 2015; 2012 $6.48 before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges (a loss of $1.08 as reported; Q4 2012 release)",
+   "pe_window_start": null,
+   "prev_fy_op_margin": 12.61,
+   "prev_fy_op_margin_note": "operating earnings $3,889M / net sales $30,852M (FY2014 10-K)",
+   "prev_fy_pretax_margin": 12.32,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes $3,802M / net sales $30,852M (FY2014 10-K)",
+   "prev_fy_sales_growth": -0.3,
+   "prev_fy_backlog_pct": 57.8,
+   "prev_fy_op_growth": 5.4,
+   "tax_rate": 0.2969,
+   "tax_note": "provision for income taxes $1,129M / earnings before income taxes $3,802M (FY2014 10-K)",
+   "cash_b": 4.388,
+   "cash_label": "FY14",
+   "cash_words": "cash and equivalents",
+   "ocf_b": 3.728,
+   "cash_return_text": "common stock purchased $3,382M in 2014 (FY2014 10-K)",
+   "key_head": "The 10-K ties defense spending\n  to threats to national security; ",
+   "litigation": "a $146M loss after tax on the\n  sale of the axle business is in discontinued\n  operations, outside the EPS used here (FY2014 10-K).",
+   "business_line": "business aviation, combat vehicles and munitions, shipbuilding, information systems and technology",
+   "groups": [
+    [
+     "Aerospace",
+     8.649,
+     6.5
+    ],
+    [
+     "Combat Systems",
+     5.732,
+     -1.7
+    ],
+    [
+     "Marine Systems",
+     7.312,
+     8.9
+    ],
+    [
+     "Information Systems and Technology",
+     9.159,
+     -10.8
+    ]
+   ],
+   "groups_basis": "FY14 net sales by group (FY2014 10-K)",
+   "theme_reads": {
+    "CLOUD": "the group’s information-technology services go mostly to government agencies, and the FY2014 10-K names the cloud once, as a service General Dynamics itself offers",
+    "ECOMMERCE": "the FY2014 10-K does not name it",
+    "STREAMING": "the FY2014 10-K does not name it",
+    "ENERGY_TRANSITION": "the FY2014 10-K does not name climate or carbon rules; it names renewable fuels and gas-powered ships as things General Dynamics develops"
+   }
+  },
+  {
+   "published": "2016-02-08",
+   "doc": "FY2015 10-K",
+   "sources": [
+    "GD85",
+    "GD45",
+    "GD53",
+    "GD60",
+    "GD61",
+    "GD69",
+    "GD77"
+   ],
+   "company": "General Dynamics Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY15",
+   "kind": "DURABLE",
+   "why": "'Levels of U.S. defense spending are driven by threats to national security' (FY2015 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); 'Approximately 55 percent of our revenue is from the U.S. government' (Item 1A)",
+   "eps_normalized": {
+    "2006": 4.2,
+    "2007": 5.1,
+    "2008": 6.22,
+    "2009": 6.2,
+    "2010": 6.66,
+    "2011": 6.8,
+    "2012": 6.48,
+    "2013": 7.03,
+    "2014": 7.83,
+    "2015": 9.08
+   },
+   "revenue_usd_b": {
+    "2006": 24.063,
+    "2007": 27.24,
+    "2008": 29.3,
+    "2009": 31.981,
+    "2010": 31.964,
+    "2011": 32.122,
+    "2012": 30.992,
+    "2013": 30.93,
+    "2014": 30.852,
+    "2015": 31.469
+   },
+   "diluted_shares_m": {
+    "2006": 406.8,
+    "2007": 408.1,
+    "2008": 398.7,
+    "2009": 387.9,
+    "2010": 385.2,
+    "2011": 367.5,
+    "2012": 355.7,
+    "2013": 353.5,
+    "2014": 341.3,
+    "2015": 326.7
+   },
+   "eps_detail": {
+    "2006": {
+     "figure": 4.2,
+     "printed": 4.2,
+     "source": "GD45",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2007": {
+     "figure": 5.1,
+     "printed": 5.1,
+     "source": "GD53",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2008": {
+     "figure": 6.22,
+     "printed": 6.22,
+     "source": "GD61",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2009": {
+     "figure": 6.2,
+     "printed": 6.2,
+     "source": "GD69",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 6.66,
+     "printed": 6.66,
+     "source": "GD77",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 6.8,
+     "printed": 6.8,
+     "source": "GD85",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2012": {
+     "figure": 6.48,
+     "printed": 6.48,
+     "source": "GD60",
+     "divided_by": 1,
+     "basis": "the company's, before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges",
+     "reported": -1.08,
+     "reported_source": "GD85"
+    },
+    "2013": {
+     "figure": 7.03,
+     "printed": 7.03,
+     "source": "GD85",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2014": {
+     "figure": 7.83,
+     "printed": 7.83,
+     "source": "GD85",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2015": {
+     "figure": 9.08,
+     "printed": 9.08,
+     "source": "GD85",
+     "divided_by": 1,
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2006": {
+     "printed_m": 406.8,
+     "source": "GD45",
+     "times": 1
+    },
+    "2007": {
+     "printed_m": 408.1,
+     "source": "GD53",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 398.7,
+     "source": "GD61",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 387.9,
+     "source": "GD69",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 385.2,
+     "source": "GD77",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 367.5,
+     "source": "GD85",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 355.7,
+     "source": "GD60",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 353.5,
+     "source": "GD85",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 341.3,
+     "source": "GD85",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 326.7,
+     "source": "GD85",
+     "times": 1
+    }
+   },
+   "revenue_sources": {
+    "2006": "GD45",
+    "2007": "GD53",
+    "2008": "GD61",
+    "2009": "GD69",
+    "2010": "GD77",
+    "2011": "GD85",
+    "2012": "GD85",
+    "2013": "GD85",
+    "2014": "GD85",
+    "2015": "GD85"
+   },
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; figures printed before the 2-for-1 split of 2006-03-27 are halved; 2010 to 2013 without the axle business, sold in January 2015; 2012 $6.48 before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges (a loss of $1.08 as reported; Q4 2012 release)",
+   "pe_window_start": null,
+   "prev_fy_op_margin": 13.28,
+   "prev_fy_op_margin_note": "operating earnings $4,178M / net sales $31,469M (FY2015 10-K)",
+   "prev_fy_pretax_margin": 13.04,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes $4,102M / net sales $31,469M (FY2015 10-K)",
+   "prev_fy_sales_growth": 2.0,
+   "prev_fy_backlog_pct": -8.7,
+   "prev_fy_op_growth": 7.4,
+   "tax_rate": 0.2772,
+   "tax_note": "provision for income taxes $1,137M / earnings before income taxes $4,102M (FY2015 10-K)",
+   "cash_b": 2.785,
+   "cash_label": "FY15",
+   "cash_words": "cash and equivalents",
+   "ocf_b": 2.499,
+   "cash_return_text": "common stock purchased $3,233M in 2015 (FY2015 10-K)",
+   "key_head": "The 10-K ties defense spending\n  to threats to national security; ",
+   "litigation": "nothing is in discontinued\n  operations in 2015, after a $140M loss after tax\n  in 2014 (FY2015 10-K).",
+   "business_line": "business aviation, combat vehicles and munitions, shipbuilding, information systems and technology",
+   "groups": [
+    [
+     "Aerospace",
+     8.851,
+     2.3
+    ],
+    [
+     "Combat Systems",
+     5.64,
+     -1.6
+    ],
+    [
+     "Marine Systems",
+     8.013,
+     9.6
+    ],
+    [
+     "Information Systems and Technology",
+     8.965,
+     -2.1
+    ]
+   ],
+   "groups_basis": "FY15 net sales by group (FY2015 10-K)",
+   "theme_reads": {
+    "CLOUD": "the group’s information-technology services go mostly to government agencies, and the FY2015 10-K names the cloud twice, as a service General Dynamics itself offers and as a demand its security products meet",
+    "ECOMMERCE": "the FY2015 10-K does not name it",
+    "STREAMING": "the FY2015 10-K does not name it",
+    "ENERGY_TRANSITION": "the FY2015 10-K names greenhouse gas once, as what the renewable fuel Gulfstream buys saves, and stricter emission limits as a chance for its shipyards"
+   }
+  },
+  {
+   "published": "2017-02-06",
+   "doc": "FY2016 10-K",
+   "sources": [
+    "GD93",
+    "GD53",
+    "GD60",
+    "GD61",
+    "GD69",
+    "GD77",
+    "GD85"
+   ],
+   "company": "General Dynamics Corporation",
+   "exchange": "NYSE",
+   "fy_label": "FY16",
+   "kind": "DURABLE",
+   "why": "'Levels of U.S. defense spending are driven by threats to national security' (FY2016 10-K, Item 1A): the 10-K does not call its markets cyclical, so DURABLE (the LMT reading); '60 percent of our consolidated revenue in 2016 was from the U.S. government' (Item 1A)",
+   "eps_normalized": {
+    "2007": 5.1,
+    "2008": 6.22,
+    "2009": 6.2,
+    "2010": 6.66,
+    "2011": 6.8,
+    "2012": 6.48,
+    "2013": 7.03,
+    "2014": 7.83,
+    "2015": 9.08,
+    "2016": 9.87
+   },
+   "revenue_usd_b": {
+    "2007": 27.24,
+    "2008": 29.3,
+    "2009": 31.981,
+    "2010": 31.964,
+    "2011": 32.122,
+    "2012": 30.992,
+    "2013": 30.93,
+    "2014": 30.852,
+    "2015": 31.469,
+    "2016": 31.353
+   },
+   "diluted_shares_m": {
+    "2007": 408.1,
+    "2008": 398.7,
+    "2009": 387.9,
+    "2010": 385.2,
+    "2011": 367.5,
+    "2012": 355.7,
+    "2013": 353.5,
+    "2014": 341.3,
+    "2015": 326.7,
+    "2016": 310.4
+   },
+   "eps_detail": {
+    "2007": {
+     "figure": 5.1,
+     "printed": 5.1,
+     "source": "GD53",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2008": {
+     "figure": 6.22,
+     "printed": 6.22,
+     "source": "GD61",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2009": {
+     "figure": 6.2,
+     "printed": 6.2,
+     "source": "GD69",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2010": {
+     "figure": 6.66,
+     "printed": 6.66,
+     "source": "GD77",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2011": {
+     "figure": 6.8,
+     "printed": 6.8,
+     "source": "GD85",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2012": {
+     "figure": 6.48,
+     "printed": 6.48,
+     "source": "GD60",
+     "divided_by": 1,
+     "basis": "the company's, before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges",
+     "reported": -1.08,
+     "reported_source": "GD93"
+    },
+    "2013": {
+     "figure": 7.03,
+     "printed": 7.03,
+     "source": "GD93",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2014": {
+     "figure": 7.83,
+     "printed": 7.83,
+     "source": "GD93",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2015": {
+     "figure": 9.08,
+     "printed": 9.08,
+     "source": "GD93",
+     "divided_by": 1,
+     "basis": "GAAP"
+    },
+    "2016": {
+     "figure": 9.87,
+     "printed": 9.87,
+     "source": "GD93",
+     "divided_by": 1,
+     "basis": "GAAP"
+    }
+   },
+   "shares_detail": {
+    "2007": {
+     "printed_m": 408.1,
+     "source": "GD53",
+     "times": 1
+    },
+    "2008": {
+     "printed_m": 398.7,
+     "source": "GD61",
+     "times": 1
+    },
+    "2009": {
+     "printed_m": 387.9,
+     "source": "GD69",
+     "times": 1
+    },
+    "2010": {
+     "printed_m": 385.2,
+     "source": "GD77",
+     "times": 1
+    },
+    "2011": {
+     "printed_m": 367.5,
+     "source": "GD85",
+     "times": 1
+    },
+    "2012": {
+     "printed_m": 355.7,
+     "source": "GD60",
+     "times": 1
+    },
+    "2013": {
+     "printed_m": 353.5,
+     "source": "GD93",
+     "times": 1
+    },
+    "2014": {
+     "printed_m": 341.3,
+     "source": "GD93",
+     "times": 1
+    },
+    "2015": {
+     "printed_m": 326.7,
+     "source": "GD93",
+     "times": 1
+    },
+    "2016": {
+     "printed_m": 310.4,
+     "source": "GD93",
+     "times": 1
+    }
+   },
+   "revenue_sources": {
+    "2007": "GD53",
+    "2008": "GD61",
+    "2009": "GD69",
+    "2010": "GD77",
+    "2011": "GD85",
+    "2012": "GD93",
+    "2013": "GD93",
+    "2014": "GD93",
+    "2015": "GD93",
+    "2016": "GD93"
+   },
+   "normalization": "diluted EPS from continuing operations, each year from the latest 10-K that reports it; 2010 to 2013 without the axle business, sold in January 2015; 2012 $6.48 before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges (a loss of $1.08 as reported; Q4 2012 release); 2015 and 2016 as reported (the 10-K's Note S puts them at $9.29 and $8.64 under the revenue standard adopted on January 1, 2017)",
+   "pe_window_start": null,
+   "prev_fy_op_margin": 13.74,
+   "prev_fy_op_margin_note": "operating earnings $4,309M / net sales $31,353M (FY2016 10-K)",
+   "prev_fy_pretax_margin": 13.49,
+   "prev_fy_pretax_margin_note": "earnings from continuing operations before income taxes $4,231M / net sales $31,353M (FY2016 10-K)",
+   "prev_fy_sales_growth": -0.4,
+   "prev_fy_backlog_pct": -9.6,
+   "prev_fy_op_growth": 3.1,
+   "tax_rate": 0.2763,
+   "tax_note": "provision for income taxes $1,169M / earnings before income taxes $4,231M (FY2016 10-K)",
+   "cash_b": 2.334,
+   "cash_label": "FY16",
+   "cash_words": "cash and equivalents",
+   "ocf_b": 2.198,
+   "cash_return_text": "common stock purchased $1,996M in 2016 (FY2016 10-K)",
+   "key_head": "The 10-K ties defense spending\n  to threats to national security; ",
+   "litigation": "a further $84M loss after tax\n  on the A-12 settlement is in discontinued operations,\n  outside the EPS used here (FY2016 10-K).",
+   "business_line": "business aviation, combat vehicles and munitions, shipbuilding, information systems and technology",
+   "groups": [
+    [
+     "Aerospace",
+     8.362,
+     -5.5
+    ],
+    [
+     "Combat Systems",
+     5.602,
+     -0.7
+    ],
+    [
+     "Marine Systems",
+     8.202,
+     2.4
+    ],
+    [
+     "Information Systems and Technology",
+     9.187,
+     2.5
+    ]
+   ],
+   "groups_basis": "FY16 net sales by group (FY2016 10-K)",
+   "theme_reads": {
+    "CLOUD": "the group’s information-technology services go mostly to government agencies, and the FY2016 10-K names the cloud three times, as a service General Dynamics itself offers and as a demand its security products meet",
+    "ECOMMERCE": "the FY2016 10-K does not name it",
+    "STREAMING": "the FY2016 10-K does not name it",
+    "ENERGY_TRANSITION": "the FY2016 10-K names no climate or carbon rule; it names stricter emission limits as a chance for its shipyards"
+   }
   }
  ],
  "prints": [
@@ -3269,6 +4451,722 @@
    "diluted_shares_m": 352.9,
    "next_print": "Q4 2013 print (late January)",
    "cash_return_text": "common stock purchased $696M and dividends $394M in the first nine months (Q3 2013 release)"
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-01-22",
+   "source": "GD68",
+   "release": "Jan 22",
+   "release_time": "before the open on Jan 22: 8-K accepted 09:27 ET",
+   "raw": {
+    "rev_m": 8107.0,
+    "rev_prior_m": 8078.0,
+    "op_m": 921.0,
+    "op_prior_m": 836.0,
+    "backlog_m": 46005.0,
+    "backlog_prior_m": 51281.0,
+    "diluted_shares_m": 354.6,
+    "deliveries": 40,
+    "deliveries_prior": 33,
+    "aero_backlog_m": 13943.0,
+    "aero_backlog_prior_m": 15667.0,
+    "margin_rev_prior_m": 8247.0,
+    "op_prior_reported_m": -1902.0
+   },
+   "sales_b": 8.107,
+   "sales_pct": 0.4,
+   "backlog_pct": -10.3,
+   "op_pct": 10.2,
+   "op_margin": 11.36,
+   "op_margin_bp": 122.4,
+   "eps_q": 1.76,
+   "eps_q_prior": 1.39,
+   "eps_pct": 26.6,
+   "diluted_shares_m": 354.6,
+   "next_print": "Q1 2014 print (late April)",
+   "cash_return_text": "common stock purchased $740M and dividends $591M in the year (Q4 2013 release)",
+   "eps_prior_reported": -6.07,
+   "note": "the year-ago operating earnings, margin and EPS are the company's figures before goodwill and intangible asset impairments, contract disputes accruals, restructuring, inventory and debt retirement charges, printed again in this release; as reported Q4 2012 was an operating loss of $1,902M and a loss of $6.07 a share; net sales as reported",
+   "fy_actual": {
+    "fy": 2013,
+    "fy_label": "FY13",
+    "eps_normalized": 7.03,
+    "eps_reported": 7.03,
+    "revenue_usd_b": 31.218,
+    "diluted_shares_m": 353.5,
+    "normalization_note": "2013 $7.03 (Q4 2013 release)",
+    "op_margin": 11.8,
+    "pretax_margin": 11.55,
+    "pretax_margin_note": "earnings from continuing operations before income taxes $3,607M / net sales $31,218M (Q4 2013 release)",
+    "sales_growth": -0.9,
+    "backlog_pct": -10.3,
+    "op_growth": 2.5,
+    "tax_rate": 0.3108,
+    "tax_note": "provision for income taxes $1,121M / earnings before income taxes $3,607M",
+    "groups": [
+     [
+      "Aerospace",
+      8.118,
+      17.4
+     ],
+     [
+      "Combat Systems",
+      6.12,
+      -23.4
+     ],
+     [
+      "Marine Systems",
+      6.712,
+      1.8
+     ],
+     [
+      "Information Systems and Technology",
+      10.268,
+      2.5
+     ]
+    ],
+    "groups_basis": "FY13 net sales by group (Q4 2013 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-23",
+   "source": "GD70",
+   "release": "Apr 23",
+   "release_time": "before the open on Apr 23: 8-K accepted 08:40 ET",
+   "raw": {
+    "rev_m": 7324.0,
+    "rev_prior_m": 7404.0,
+    "op_m": 871.0,
+    "op_prior_m": 847.0,
+    "backlog_m": 56004.0,
+    "backlog_prior_m": 48451.0,
+    "diluted_shares_m": 347.2,
+    "deliveries": 35,
+    "deliveries_prior": 30,
+    "aero_backlog_m": 12946.0,
+    "aero_backlog_prior_m": 15226.0
+   },
+   "sales_b": 7.324,
+   "sales_pct": -1.1,
+   "backlog_pct": 15.6,
+   "op_pct": 2.8,
+   "op_margin": 11.89,
+   "op_margin_bp": 45.3,
+   "eps_q": 1.71,
+   "eps_q_prior": 1.62,
+   "eps_pct": 5.6,
+   "diluted_shares_m": 347.2,
+   "next_print": "Q2 2014 print (late July)",
+   "cash_return_text": "common stock purchased $1,430M and dividends $198M in the first quarter (Q1 2014 release)"
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-23",
+   "source": "GD72",
+   "release": "Jul 23",
+   "release_time": "before the open on Jul 23: 8-K accepted 08:54 ET",
+   "raw": {
+    "rev_m": 7474.0,
+    "rev_prior_m": 7834.0,
+    "op_m": 949.0,
+    "op_prior_m": 961.0,
+    "backlog_m": 71093.0,
+    "backlog_prior_m": 49301.0,
+    "diluted_shares_m": 342.8,
+    "deliveries": 33,
+    "deliveries_prior": 35,
+    "aero_backlog_m": 12728.0,
+    "aero_backlog_prior_m": 14663.0
+   },
+   "sales_b": 7.474,
+   "sales_pct": -4.6,
+   "backlog_pct": 44.2,
+   "op_pct": -1.2,
+   "op_margin": 12.7,
+   "op_margin_bp": 43.0,
+   "eps_q": 1.88,
+   "eps_q_prior": 1.81,
+   "eps_pct": 3.9,
+   "diluted_shares_m": 342.8,
+   "next_print": "Q3 2014 print (late October)",
+   "cash_return_text": "common stock purchased $2,691M and dividends $411M in the first half (Q2 2014 release)"
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-22",
+   "source": "GD74",
+   "release": "Oct 22",
+   "release_time": "before the open on Oct 22: 8-K accepted 08:42 ET",
+   "raw": {
+    "rev_m": 7751.0,
+    "rev_prior_m": 7735.0,
+    "op_m": 999.0,
+    "op_prior_m": 961.0,
+    "backlog_m": 74433.0,
+    "backlog_prior_m": 47809.0,
+    "diluted_shares_m": 338.2,
+    "deliveries": 38,
+    "deliveries_prior": 34,
+    "aero_backlog_m": 12067.0,
+    "aero_backlog_prior_m": 13823.0
+   },
+   "sales_b": 7.751,
+   "sales_pct": 0.2,
+   "backlog_pct": 55.7,
+   "op_pct": 4.0,
+   "op_margin": 12.89,
+   "op_margin_bp": 46.5,
+   "eps_q": 2.05,
+   "eps_q_prior": 1.84,
+   "eps_pct": 11.4,
+   "diluted_shares_m": 338.2,
+   "next_print": "Q4 2014 print (late January)",
+   "cash_return_text": "common stock purchased $3,117M and dividends $618M in the first nine months (Q3 2014 release)"
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-01-28",
+   "source": "GD76",
+   "release": "Jan 28",
+   "release_time": "before the open on Jan 28: 8-K accepted 08:59 ET",
+   "raw": {
+    "rev_m": 8362.0,
+    "rev_prior_m": 8047.0,
+    "op_m": 1067.0,
+    "op_prior_m": 924.0,
+    "backlog_m": 72410.0,
+    "backlog_prior_m": 45885.0,
+    "diluted_shares_m": 335.8,
+    "deliveries": 38,
+    "deliveries_prior": 40,
+    "aero_backlog_m": 13232.0,
+    "aero_backlog_prior_m": 13943.0
+   },
+   "sales_b": 8.362,
+   "sales_pct": 3.9,
+   "backlog_pct": 57.8,
+   "op_pct": 15.5,
+   "op_margin": 12.76,
+   "op_margin_bp": 127.8,
+   "eps_q": 2.19,
+   "eps_q_prior": 1.76,
+   "eps_pct": 24.4,
+   "diluted_shares_m": 335.8,
+   "next_print": "Q1 2015 print (late April)",
+   "cash_return_text": "common stock purchased $3,382M and dividends $822M in the year (Q4 2014 release)",
+   "fy_actual": {
+    "fy": 2014,
+    "fy_label": "FY14",
+    "eps_normalized": 7.83,
+    "eps_reported": 7.83,
+    "revenue_usd_b": 30.852,
+    "diluted_shares_m": 341.3,
+    "normalization_note": "2014 $7.83 (Q4 2014 release)",
+    "op_margin": 12.61,
+    "pretax_margin": 12.32,
+    "pretax_margin_note": "earnings from continuing operations before income taxes $3,802M / net sales $30,852M (Q4 2014 release)",
+    "sales_growth": -0.3,
+    "backlog_pct": 57.8,
+    "op_growth": 5.4,
+    "tax_rate": 0.2969,
+    "tax_note": "provision for income taxes $1,129M / earnings before income taxes $3,802M",
+    "groups": [
+     [
+      "Aerospace",
+      8.649,
+      6.5
+     ],
+     [
+      "Combat Systems",
+      5.732,
+      -1.7
+     ],
+     [
+      "Marine Systems",
+      7.312,
+      8.9
+     ],
+     [
+      "Information Systems and Technology",
+      9.159,
+      -10.8
+     ]
+    ],
+    "groups_basis": "FY14 net sales by group (Q4 2014 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-29",
+   "source": "GD78",
+   "release": "Apr 29",
+   "release_time": "before the open on Apr 29: 8-K accepted 08:37 ET",
+   "raw": {
+    "rev_m": 7784.0,
+    "rev_prior_m": 7265.0,
+    "op_m": 1027.0,
+    "op_prior_m": 874.0,
+    "backlog_m": 70541.0,
+    "backlog_prior_m": 55873.0,
+    "diluted_shares_m": 334.7,
+    "deliveries": 34,
+    "deliveries_prior": 35,
+    "aero_backlog_m": 13094.0,
+    "aero_backlog_prior_m": 12946.0
+   },
+   "sales_b": 7.784,
+   "sales_pct": 7.1,
+   "backlog_pct": 26.3,
+   "op_pct": 17.5,
+   "op_margin": 13.19,
+   "op_margin_bp": 116.3,
+   "eps_q": 2.14,
+   "eps_q_prior": 1.71,
+   "eps_pct": 25.1,
+   "diluted_shares_m": 334.7,
+   "next_print": "Q2 2015 print (late July)",
+   "cash_return_text": "common stock purchased $620M and dividends $206M in the first quarter (Q1 2015 release)"
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-29",
+   "source": "GD80",
+   "release": "Jul 29",
+   "release_time": "before the open on Jul 29: 8-K accepted 08:41 ET",
+   "raw": {
+    "rev_m": 7882.0,
+    "rev_prior_m": 7474.0,
+    "op_m": 1081.0,
+    "op_prior_m": 949.0,
+    "backlog_m": 70026.0,
+    "backlog_prior_m": 71093.0,
+    "diluted_shares_m": 331.4,
+    "deliveries": 36,
+    "deliveries_prior": 33,
+    "aero_backlog_m": 14018.0,
+    "aero_backlog_prior_m": 12728.0
+   },
+   "sales_b": 7.882,
+   "sales_pct": 5.5,
+   "backlog_pct": -1.5,
+   "op_pct": 13.9,
+   "op_margin": 13.71,
+   "op_margin_bp": 101.7,
+   "eps_q": 2.27,
+   "eps_q_prior": 1.88,
+   "eps_pct": 20.7,
+   "diluted_shares_m": 331.4,
+   "next_print": "Q3 2015 print (late October)",
+   "cash_return_text": "common stock purchased $1,565M and dividends $432M in the first half (Q2 2015 release)"
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-28",
+   "source": "GD82",
+   "release": "Oct 28",
+   "release_time": "before the open on Oct 28: 8-K accepted 08:45 ET",
+   "raw": {
+    "rev_m": 7994.0,
+    "rev_prior_m": 7751.0,
+    "op_m": 1034.0,
+    "op_prior_m": 999.0,
+    "backlog_m": 68742.0,
+    "backlog_prior_m": 74433.0,
+    "diluted_shares_m": 321.9,
+    "deliveries": 40,
+    "deliveries_prior": 38,
+    "aero_backlog_m": 13559.0,
+    "aero_backlog_prior_m": 12067.0
+   },
+   "sales_b": 7.994,
+   "sales_pct": 3.1,
+   "backlog_pct": -7.6,
+   "op_pct": 3.5,
+   "op_margin": 12.93,
+   "op_margin_bp": 4.6,
+   "eps_q": 2.28,
+   "eps_q_prior": 2.05,
+   "eps_pct": 11.2,
+   "diluted_shares_m": 321.9,
+   "next_print": "Q4 2015 print (late January)",
+   "cash_return_text": "common stock purchased $2,729M and dividends $655M in the first nine months (Q3 2015 release)"
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-01-27",
+   "source": "GD84",
+   "release": "Jan 27",
+   "release_time": "during the session on Jan 27: 8-K accepted 10:16 ET",
+   "raw": {
+    "rev_m": 7809.0,
+    "rev_prior_m": 8362.0,
+    "op_m": 1036.0,
+    "op_prior_m": 1067.0,
+    "backlog_m": 66120.0,
+    "backlog_prior_m": 72410.0,
+    "diluted_shares_m": 318.3,
+    "deliveries": 37,
+    "deliveries_prior": 38,
+    "aero_backlog_m": 13398.0,
+    "aero_backlog_prior_m": 13232.0
+   },
+   "sales_b": 7.809,
+   "sales_pct": -6.6,
+   "backlog_pct": -8.7,
+   "op_pct": -2.9,
+   "op_margin": 13.27,
+   "op_margin_bp": 50.7,
+   "eps_q": 2.4,
+   "eps_q_prior": 2.19,
+   "eps_pct": 9.6,
+   "diluted_shares_m": 318.3,
+   "next_print": "Q1 2016 print (late April)",
+   "cash_return_text": "common stock purchased $3,233M and dividends $873M in the year (Q4 2015 release)",
+   "fy_actual": {
+    "fy": 2015,
+    "fy_label": "FY15",
+    "eps_normalized": 9.08,
+    "eps_reported": 9.08,
+    "revenue_usd_b": 31.469,
+    "diluted_shares_m": 326.7,
+    "normalization_note": "2015 $9.08 (Q4 2015 release)",
+    "op_margin": 13.28,
+    "pretax_margin": 13.04,
+    "pretax_margin_note": "earnings from continuing operations before income taxes $4,102M / net sales $31,469M (Q4 2015 release)",
+    "sales_growth": 2.0,
+    "backlog_pct": -8.7,
+    "op_growth": 7.4,
+    "tax_rate": 0.2772,
+    "tax_note": "provision for income taxes $1,137M / earnings before income taxes $4,102M",
+    "groups": [
+     [
+      "Aerospace",
+      8.851,
+      2.3
+     ],
+     [
+      "Combat Systems",
+      5.64,
+      -1.6
+     ],
+     [
+      "Marine Systems",
+      8.013,
+      9.6
+     ],
+     [
+      "Information Systems and Technology",
+      8.965,
+      -2.1
+     ]
+    ],
+    "groups_basis": "FY15 net sales by group (Q4 2015 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-27",
+   "source": "GD86",
+   "release": "Apr 27",
+   "release_time": "before the open on Apr 27: 8-K accepted 08:36 ET",
+   "raw": {
+    "rev_m": 7724.0,
+    "rev_prior_m": 7784.0,
+    "op_m": 1053.0,
+    "op_prior_m": 1027.0,
+    "backlog_m": 64734.0,
+    "backlog_prior_m": 70541.0,
+    "diluted_shares_m": 312.3,
+    "deliveries": 31,
+    "deliveries_prior": 34,
+    "aero_backlog_m": 12612.0,
+    "aero_backlog_prior_m": 13094.0
+   },
+   "sales_b": 7.724,
+   "sales_pct": -0.8,
+   "backlog_pct": -8.2,
+   "op_pct": 2.5,
+   "op_margin": 13.63,
+   "op_margin_bp": 43.9,
+   "eps_q": 2.34,
+   "eps_q_prior": 2.14,
+   "eps_pct": 9.3,
+   "diluted_shares_m": 312.3,
+   "next_print": "Q2 2016 print (late July)",
+   "cash_return_text": "common stock purchased $1,026M and dividends $215M in the first quarter (Q1 2016 release)"
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-07-27",
+   "source": "GD88",
+   "release": "Jul 27",
+   "release_time": "before the open on Jul 27: 8-K accepted 08:40 ET",
+   "raw": {
+    "rev_m": 7665.0,
+    "rev_prior_m": 7882.0,
+    "op_m": 1070.0,
+    "op_prior_m": 1081.0,
+    "backlog_m": 63233.0,
+    "backlog_prior_m": 70026.0,
+    "diluted_shares_m": 310.2,
+    "deliveries": 31,
+    "deliveries_prior": 36,
+    "aero_backlog_m": 11755.0,
+    "aero_backlog_prior_m": 14018.0
+   },
+   "sales_b": 7.665,
+   "sales_pct": -2.8,
+   "backlog_pct": -9.7,
+   "op_pct": -1.0,
+   "op_margin": 13.96,
+   "op_margin_bp": 24.5,
+   "eps_q": 2.44,
+   "eps_q_prior": 2.27,
+   "eps_pct": 7.5,
+   "diluted_shares_m": 310.2,
+   "next_print": "Q3 2016 print (late October)",
+   "cash_return_text": "common stock purchased $1,189M and dividends $447M in the first half (Q2 2016 release)",
+   "note": "the release: 'Excluding a $23 million non-recurring gain on the sale of a business in the second quarter of 2015, margin expanded 60 basis points'"
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-10-26",
+   "source": "GD90",
+   "release": "Oct 26",
+   "release_time": "before the open on Oct 26: 8-K accepted 08:25 ET",
+   "raw": {
+    "rev_m": 7731.0,
+    "rev_prior_m": 7994.0,
+    "op_m": 1069.0,
+    "op_prior_m": 1034.0,
+    "backlog_m": 61971.0,
+    "backlog_prior_m": 68742.0,
+    "diluted_shares_m": 309.7,
+    "deliveries": 30,
+    "deliveries_prior": 40,
+    "aero_backlog_m": 11523.0,
+    "aero_backlog_prior_m": 13559.0
+   },
+   "sales_b": 7.731,
+   "sales_pct": -3.3,
+   "backlog_pct": -9.8,
+   "op_pct": 3.4,
+   "op_margin": 13.83,
+   "op_margin_bp": 89.3,
+   "eps_q": 2.48,
+   "eps_q_prior": 2.28,
+   "eps_pct": 8.8,
+   "diluted_shares_m": 309.7,
+   "next_print": "Q4 2016 print (late January)",
+   "cash_return_text": "common stock purchased $1,514M and dividends $678M in the first nine months (Q3 2016 release)"
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-01-27",
+   "source": "GD92",
+   "release": "Jan 27",
+   "release_time": "before the open on Jan 27: 8-K accepted 08:35 ET",
+   "raw": {
+    "rev_m": 8233.0,
+    "rev_prior_m": 7809.0,
+    "op_m": 1117.0,
+    "op_prior_m": 1036.0,
+    "backlog_m": 59800.0,
+    "backlog_prior_m": 66120.0,
+    "diluted_shares_m": 308.5,
+    "deliveries": 36,
+    "deliveries_prior": 37,
+    "aero_backlog_m": 10989.0,
+    "aero_backlog_prior_m": 13398.0
+   },
+   "sales_b": 8.233,
+   "sales_pct": 5.4,
+   "backlog_pct": -9.6,
+   "op_pct": 7.8,
+   "op_margin": 13.57,
+   "op_margin_bp": 30.1,
+   "eps_q": 2.62,
+   "eps_q_prior": 2.4,
+   "eps_pct": 9.2,
+   "diluted_shares_m": 308.5,
+   "next_print": "Q1 2017 print (late April)",
+   "cash_return_text": "common stock purchased $1,996M and dividends $911M in the year (Q4 2016 release)",
+   "note": "the release also restates 2016 for the revenue standard adopted on January 1, 2017: revenue $30,561M, operating earnings $3,734M and EPS $8.64, against $31,353M, $4,309M and $9.87 as reported",
+   "fy_actual": {
+    "fy": 2016,
+    "fy_label": "FY16",
+    "eps_normalized": 9.87,
+    "eps_reported": 9.87,
+    "revenue_usd_b": 31.353,
+    "diluted_shares_m": 310.4,
+    "normalization_note": "2016 $9.87 (Q4 2016 release)",
+    "op_margin": 13.74,
+    "pretax_margin": 13.49,
+    "pretax_margin_note": "earnings from continuing operations before income taxes $4,231M / net sales $31,353M (Q4 2016 release)",
+    "sales_growth": -0.4,
+    "backlog_pct": -9.6,
+    "op_growth": 3.1,
+    "tax_rate": 0.2763,
+    "tax_note": "provision for income taxes $1,169M / earnings before income taxes $4,231M",
+    "groups": [
+     [
+      "Aerospace",
+      8.362,
+      -5.5
+     ],
+     [
+      "Combat Systems",
+      5.602,
+      -0.7
+     ],
+     [
+      "Marine Systems",
+      8.202,
+      2.4
+     ],
+     [
+      "Information Systems and Technology",
+      9.187,
+      2.5
+     ]
+    ],
+    "groups_basis": "FY16 net sales by group (Q4 2016 release)"
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-04-26",
+   "source": "GD94",
+   "release": "Apr 26",
+   "release_time": "before the open on Apr 26: 8-K accepted 08:36 ET",
+   "raw": {
+    "rev_m": 7441.0,
+    "rev_prior_m": 7476.0,
+    "op_m": 1035.0,
+    "op_prior_m": 924.0,
+    "backlog_m": 60364.0,
+    "backlog_prior_m": 66656.0,
+    "diluted_shares_m": 307.3,
+    "deliveries": 30,
+    "deliveries_prior": 28,
+    "aero_backlog_m": 12579.0,
+    "aero_backlog_prior_m": 14553.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 7.441,
+   "sales_pct": -0.5,
+   "backlog_pct": -9.4,
+   "op_pct": 12.0,
+   "op_margin": 13.91,
+   "op_margin_bp": 155.0,
+   "eps_q": 2.48,
+   "eps_q_prior": 2.08,
+   "eps_pct": 19.2,
+   "diluted_shares_m": 307.3,
+   "next_print": "Q2 2017 print (late July)",
+   "cash_return_text": "common stock purchased $354M and dividends $230M in the first quarter (Q1 2017 release)",
+   "note": "year-ago figures as this release restates them for the revenue standard adopted on January 1, 2017"
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-07-26",
+   "source": "GD96",
+   "release": "Jul 26",
+   "release_time": "before the open on Jul 26: 8-K accepted 08:43 ET",
+   "raw": {
+    "rev_m": 7675.0,
+    "rev_prior_m": 7774.0,
+    "op_m": 1056.0,
+    "op_prior_m": 1027.0,
+    "backlog_m": 58567.0,
+    "backlog_prior_m": 65045.0,
+    "diluted_shares_m": 305.3,
+    "deliveries": 30,
+    "deliveries_prior": 36,
+    "aero_backlog_m": 12236.0,
+    "aero_backlog_prior_m": 13544.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 7.675,
+   "sales_pct": -1.3,
+   "backlog_pct": -10.0,
+   "op_pct": 2.8,
+   "op_margin": 13.76,
+   "op_margin_bp": 54.8,
+   "eps_q": 2.45,
+   "eps_q_prior": 2.3,
+   "eps_pct": 6.5,
+   "diluted_shares_m": 305.3,
+   "next_print": "Q3 2017 print (late October)",
+   "cash_return_text": "common stock purchased $901M and dividends $483M in the first half (Q2 2017 release)",
+   "note": "year-ago figures as this release restates them for the revenue standard adopted on January 1, 2017"
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-10-25",
+   "source": "GD98",
+   "release": "Oct 25",
+   "release_time": "before the open on Oct 25: 8-K accepted 08:43 ET",
+   "raw": {
+    "rev_m": 7580.0,
+    "rev_prior_m": 7657.0,
+    "op_m": 1052.0,
+    "op_prior_m": 1015.0,
+    "backlog_m": 63929.0,
+    "backlog_prior_m": 63820.0,
+    "diluted_shares_m": 303.8,
+    "deliveries": 30,
+    "deliveries_prior": 29,
+    "aero_backlog_m": 11815.0,
+    "aero_backlog_prior_m": 13368.0,
+    "deliveries_words": "finished aircraft delivered"
+   },
+   "sales_b": 7.58,
+   "sales_pct": -1.0,
+   "backlog_pct": 0.2,
+   "op_pct": 3.6,
+   "op_margin": 13.88,
+   "op_margin_bp": 62.3,
+   "eps_q": 2.52,
+   "eps_q_prior": 2.36,
+   "eps_pct": 6.8,
+   "diluted_shares_m": 303.8,
+   "next_print": "Q4 2017 print (late January)",
+   "cash_return_text": "common stock purchased $1,172M and dividends $735M in the first nine months (Q3 2017 release)",
+   "note": "year-ago figures as this release restates them for the revenue standard adopted on January 1, 2017"
   }
  ],
  "guides": [
@@ -3469,6 +5367,39 @@
     6.7
    ],
    "eps_words": "we anticipate earnings per share from continuing operations to be in the range of $6.60 to $6.70"
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-29",
+   "source": "GD80",
+   "doc": "Q2 2015 release",
+   "eps_guide": [
+    8.7,
+    8.8
+   ],
+   "eps_words": "The company is increasing full-year EPS guidance for continuing operations from $8.05 - $8.10 to $8.70 - $8.80."
+  },
+  {
+   "fy": 2016,
+   "published": "2016-07-27",
+   "source": "GD88",
+   "doc": "Q2 2016 release",
+   "eps_guide": [
+    9.7,
+    9.7
+   ],
+   "eps_words": "Given the strong performance in the first half of 2016, the company is increasing full-year EPS guidance for continuing operations from $9.20 to $9.70."
+  },
+  {
+   "fy": 2017,
+   "published": "2017-07-26",
+   "source": "GD96",
+   "doc": "Q2 2017 release",
+   "eps_guide": [
+    9.7,
+    9.75
+   ],
+   "eps_words": "The company is increasing its full-year EPS guidance from $9.50 - $9.55 to $9.70 - $9.75."
   }
  ],
  "group_guides": [
@@ -3919,6 +5850,294 @@
     "Marine Systems": "the Marine Systems group’s 2013 full-year revenues to remain near 2012 levels",
     "Information Systems and Technology": "to be slightly lower than 2012"
    }
+  },
+  {
+   "fy": 2014,
+   "published": "2014-02-07",
+   "source": "GD69",
+   "doc": "FY2013 10-K",
+   "words": {
+    "Aerospace": "about 11%",
+    "Combat Systems": "down 4-4.5%",
+    "Marine Systems": "2.5%",
+    "Information Systems and Technology": "down nearly 20%"
+   },
+   "quotes": {
+    "Aerospace": "we expect an increase of approximately 11 percent in the group’s revenues in 2014 compared with 2013",
+    "Combat Systems": "We expect the Combat Systems group’s revenues in 2014 to decrease 4 to 4.5 percent from 2013",
+    "Marine Systems": "We expect the Marine Systems group’s 2014 revenues to increase 2.5 percent from 2013",
+    "Information Systems and Technology": "We expect 2014 revenues in the Information Systems and Technology group to decrease nearly 20 percent from 2013"
+   }
+  },
+  {
+   "fy": 2014,
+   "published": "2014-04-23",
+   "source": "GD71",
+   "doc": "Q1 2014 10-Q",
+   "words": {
+    "Aerospace": "about 11%",
+    "Combat Systems": "down 4-4.5%",
+    "Marine Systems": "about 2.5%",
+    "Information Systems and Technology": "down nearly 20%"
+   },
+   "quotes": {
+    "Aerospace": "We expect an increase of approximately 11 percent in the group’s full-year revenues in 2014 compared with 2013",
+    "Combat Systems": "We expect the Combat Systems group’s full-year revenues in 2014 to decrease 4 to 4.5 percent from 2013",
+    "Marine Systems": "We expect the Marine Systems group’s 2014 full-year revenues to increase about 2.5 percent from 2013",
+    "Information Systems and Technology": "We expect 2014 full-year revenues in the Information Systems and Technology group to decrease nearly 20 percent from 2013"
+   }
+  },
+  {
+   "fy": 2014,
+   "published": "2014-07-23",
+   "source": "GD73",
+   "doc": "Q2 2014 10-Q",
+   "words": {
+    "Aerospace": "about 8%",
+    "Combat Systems": "about $5.7B",
+    "Marine Systems": "about 4.5%",
+    "Information Systems and Technology": "down 15%"
+   },
+   "quotes": {
+    "Aerospace": "We expect an increase of approximately 8 percent in the group’s full-year revenues in 2014 compared with 2013",
+    "Combat Systems": "We expect the Combat Systems group’s full-year revenues in 2014 to be about $5.7 billion",
+    "Marine Systems": "We expect the Marine Systems group’s 2014 full-year revenues to increase about 4.5 percent from 2013",
+    "Information Systems and Technology": "We expect 2014 full-year revenues in the Information Systems and Technology group to decrease 15 percent from 2013"
+   }
+  },
+  {
+   "fy": 2014,
+   "published": "2014-10-22",
+   "source": "GD75",
+   "doc": "Q3 2014 10-Q",
+   "words": {
+    "Aerospace": "about 8%",
+    "Combat Systems": "about $5.7B",
+    "Marine Systems": "about 7%",
+    "Information Systems and Technology": "about $9B, down 12%"
+   },
+   "quotes": {
+    "Aerospace": "We expect an increase of approximately 8 percent in the group's full-year revenues in 2014 compared with 2013",
+    "Combat Systems": "We expect the Combat Systems group’s full-year revenues in 2014 to be about $5.7 billion",
+    "Marine Systems": "We expect the Marine Systems group’s 2014 full-year revenues to increase about 7 percent from 2013",
+    "Information Systems and Technology": "We expect 2014 full-year revenues in the Information Systems and Technology group to be approximately $9 billion, down 12 percent from 2013"
+   }
+  },
+  {
+   "fy": 2015,
+   "published": "2015-02-09",
+   "source": "GD77",
+   "doc": "FY2014 10-K",
+   "words": {
+    "Aerospace": "about 8%",
+    "Combat Systems": "about flat",
+    "Marine Systems": "2-2.5%",
+    "Information Systems and Technology": "down about 5.5%"
+   },
+   "quotes": {
+    "Aerospace": "We expect an increase of approximately 8 percent in the group’s revenues in 2015 compared with 2014",
+    "Combat Systems": "We expect the Combat Systems group’s revenues and margins in 2015 to be consistent with 2014",
+    "Marine Systems": "We expect the Marine Systems group’s 2015 revenues to increase 2 to 2.5 percent from 2014",
+    "Information Systems and Technology": "We expect 2015 revenues in the Information Systems and Technology group to decrease approximately 5.5 percent from 2014"
+   }
+  },
+  {
+   "fy": 2015,
+   "published": "2015-04-29",
+   "source": "GD79",
+   "doc": "Q1 2015 10-Q",
+   "words": {
+    "Aerospace": "about 8%",
+    "Combat Systems": "about flat",
+    "Marine Systems": "about 2-2.5%",
+    "Information Systems and Technology": "down about 5.5%"
+   },
+   "quotes": {
+    "Aerospace": "we expect an increase of approximately 8 percent in the group's full-year revenues in 2015 compared with 2014",
+    "Combat Systems": "we expect the Combat Systems group’s revenues and operating margins in 2015 to be consistent with 2014",
+    "Marine Systems": "we expect the Marine Systems group’s 2015 full-year revenues to increase approximately 2 to 2.5 percent from 2014",
+    "Information Systems and Technology": "we expect 2015 full-year revenues in the Information Systems and Technology group to decrease approximately 5.5 percent from 2014"
+   }
+  },
+  {
+   "fy": 2015,
+   "published": "2015-07-29",
+   "source": "GD81",
+   "doc": "Q2 2015 10-Q",
+   "words": {
+    "Aerospace": "about 6%",
+    "Combat Systems": "about flat",
+    "Marine Systems": "about 7%",
+    "Information Systems and Technology": "about flat"
+   },
+   "quotes": {
+    "Aerospace": "We expect an increase in the group's full-year revenues of approximately 6 percent in 2015 compared with 2014",
+    "Combat Systems": "We expect the Combat Systems group’s 2015 revenues to be generally consistent with 2014",
+    "Marine Systems": "We expect the Marine Systems group’s 2015 full-year revenues to increase approximately 7 percent from 2014",
+    "Information Systems and Technology": "We expect 2015 full-year revenues in the Information Systems and Technology group to be essentially flat compared with 2014"
+   }
+  },
+  {
+   "fy": 2015,
+   "published": "2015-10-28",
+   "source": "GD83",
+   "doc": "Q3 2015 10-Q",
+   "words": {
+    "Aerospace": "about 4%",
+    "Combat Systems": "about flat",
+    "Marine Systems": "about 7%",
+    "Information Systems and Technology": "about flat"
+   },
+   "quotes": {
+    "Aerospace": "We expect an increase in the group's full-year revenue of approximately 4 percent in 2015 compared with 2014",
+    "Combat Systems": "We expect the Combat Systems group’s 2015 revenue to be generally consistent with 2014",
+    "Marine Systems": "We expect the Marine Systems group’s 2015 full-year revenue to increase approximately 7 percent from 2014",
+    "Information Systems and Technology": "We expect 2015 full-year revenue in the Information Systems and Technology group to be essentially flat compared with 2014"
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-02-08",
+   "source": "GD85",
+   "doc": "FY2015 10-K",
+   "words": {
+    "Aerospace": "modestly higher",
+    "Combat Systems": "up slightly",
+    "Marine Systems": "about flat",
+    "Information Systems and Technology": "about flat"
+   },
+   "quotes": {
+    "Aerospace": "We expect the group’s 2016 revenue to be modestly higher and margin somewhat lower compared with 2015",
+    "Combat Systems": "We expect the Combat Systems group’s revenue to increase slightly in 2016",
+    "Marine Systems": "We expect the Marine Systems group’s 2016 revenue to be consistent with 2015",
+    "Information Systems and Technology": "We expect 2016 revenue in the Information Systems and Technology group to be consistent with 2015"
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-04-27",
+   "source": "GD87",
+   "doc": "Q1 2016 10-Q",
+   "words": {
+    "Aerospace": "slightly lower",
+    "Combat Systems": "up slightly",
+    "Marine Systems": "about flat",
+    "Information Systems and Technology": "about flat"
+   },
+   "quotes": {
+    "Aerospace": "We expect the group's full-year revenue to be slightly lower and operating margin somewhat higher compared with 2015",
+    "Combat Systems": "We expect the Combat Systems group’s full-year revenue to increase slightly in 2016",
+    "Marine Systems": "We expect the Marine Systems group’s full-year 2016 revenue to be consistent with 2015",
+    "Information Systems and Technology": "We expect full-year 2016 revenue in the Information Systems and Technology group to be consistent with 2015"
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-07-27",
+   "source": "GD89",
+   "doc": "Q2 2016 10-Q",
+   "words": {
+    "Aerospace": "$8.5-8.6B",
+    "Combat Systems": "up slightly",
+    "Marine Systems": "somewhat higher",
+    "Information Systems and Technology": "up slightly"
+   },
+   "quotes": {
+    "Aerospace": "We expect the group's full-year 2016 revenue to be between $8.5 and $8.6 billion",
+    "Combat Systems": "We expect the Combat Systems group’s full-year revenue to increase slightly in 2016",
+    "Marine Systems": "We expect the Marine Systems group’s full-year 2016 revenue to be somewhat higher compared with 2015",
+    "Information Systems and Technology": "We expect full-year 2016 revenue in the Information Systems and Technology group to be up slightly from 2015"
+   }
+  },
+  {
+   "fy": 2016,
+   "published": "2016-10-26",
+   "source": "GD91",
+   "doc": "Q3 2016 10-Q",
+   "words": {
+    "Aerospace": "$8.4-8.5B",
+    "Combat Systems": "up slightly",
+    "Marine Systems": "somewhat higher",
+    "Information Systems and Technology": "up slightly"
+   },
+   "quotes": {
+    "Aerospace": "We expect the group's full-year 2016 revenue to be between $8.4 and $8.5 billion",
+    "Combat Systems": "We expect the Combat Systems group’s full-year revenue to increase slightly in 2016",
+    "Marine Systems": "We expect the Marine Systems group’s full-year 2016 revenue to be somewhat higher compared with 2015",
+    "Information Systems and Technology": "We expect full-year 2016 revenue in the Information Systems and Technology group to be up slightly from 2015"
+   }
+  },
+  {
+   "fy": 2017,
+   "published": "2017-02-06",
+   "source": "GD93",
+   "doc": "FY2016 10-K",
+   "words": {
+    "Aerospace": "about 6%",
+    "Combat Systems": "6-7%",
+    "Marine Systems": "down slightly",
+    "Information Systems and Technology": "up slightly"
+   },
+   "quotes": {
+    "Aerospace": "We expect the Aerospace group’s 2017 revenue to be up about 6 percent from 2016",
+    "Combat Systems": "We expect the Combat Systems group’s revenue to increase between 6 and 7 percent in 2017",
+    "Marine Systems": "We expect the Marine Systems group’s revenue to decrease slightly in 2017",
+    "Information Systems and Technology": "We expect the Information Systems and Technology group’s revenue to increase slightly in 2017"
+   }
+  },
+  {
+   "fy": 2017,
+   "published": "2017-04-26",
+   "source": "GD95",
+   "doc": "Q1 2017 10-Q",
+   "words": {
+    "Aerospace": "about 6%",
+    "Combat Systems": "6-7%",
+    "Marine Systems": "down slightly",
+    "Information Systems and Technology": "up slightly"
+   },
+   "quotes": {
+    "Aerospace": "We expect the group’s full-year 2017 revenue to increase about 6 percent from 2016",
+    "Combat Systems": "We expect the Combat Systems group’s full-year revenue to increase between 6 and 7 percent in 2017",
+    "Marine Systems": "We expect the Marine Systems group’s full-year revenue to decrease slightly in 2017",
+    "Information Systems and Technology": "We expect full-year revenue in the Information Systems and Technology group to increase slightly in 2017"
+   }
+  },
+  {
+   "fy": 2017,
+   "published": "2017-07-26",
+   "source": "GD97",
+   "doc": "Q2 2017 10-Q",
+   "words": {
+    "Aerospace": "about $8.1B",
+    "Combat Systems": "about 7%",
+    "Marine Systems": "about $8.1B",
+    "Information Systems and Technology": "about flat"
+   },
+   "quotes": {
+    "Aerospace": "We expect the group’s full-year 2017 revenue to be approximately $8.1 billion",
+    "Combat Systems": "We expect the Combat Systems group’s full-year revenue to increase approximately 7% in 2017",
+    "Marine Systems": "We expect the Marine Systems group’s full-year revenue to be about $8.1 billion",
+    "Information Systems and Technology": "We expect full-year revenue in the Information Systems and Technology group to be essentially flat from 2016"
+   }
+  },
+  {
+   "fy": 2017,
+   "published": "2017-10-25",
+   "source": "GD99",
+   "doc": "Q3 2017 10-Q",
+   "words": {
+    "Aerospace": "about $8-8.1B",
+    "Combat Systems": "about $5.9B",
+    "Marine Systems": "about flat",
+    "Information Systems and Technology": "about flat"
+   },
+   "quotes": {
+    "Aerospace": "We expect the group’s full-year 2017 revenue to be consistent with our second-quarter estimate of approximately $8 to $8.1 billion",
+    "Combat Systems": "We expect the Combat Systems group’s full-year 2017 revenue to be consistent with our prior outlook of $5.9 billion",
+    "Marine Systems": "We expect the Marine Systems group’s full-year 2017 revenue to remain steady compared with 2016",
+    "Information Systems and Technology": "We expect full-year revenue in the Information Systems and Technology group to be essentially flat from 2016"
+   }
   }
  ],
  "dividends": [
@@ -3977,6 +6196,34 @@
    "quarterly": 0.56,
    "note": "$0.56 quarterly, raised in March 2013 (Q1 2013 release)",
    "quote": "in March, the board of directors increased the company’s quarterly dividend by 10 percent to $0.56 per share"
+  },
+  {
+   "published": "2014-04-23",
+   "source": "GD70",
+   "quarterly": 0.62,
+   "note": "$0.62 quarterly, raised in March 2014 (Q1 2014 release)",
+   "quote": "in March, the board of directors increased the company’s quarterly dividend by 10.7 percent to $0.62 per share"
+  },
+  {
+   "published": "2015-04-29",
+   "source": "GD78",
+   "quarterly": 0.69,
+   "note": "$0.69 quarterly, raised in March 2015 (Q1 2015 release)",
+   "quote": "in March, the board of directors increased the company’s quarterly dividend by 11.3 percent to $0.69 per share"
+  },
+  {
+   "published": "2016-04-27",
+   "source": "GD86",
+   "quarterly": 0.76,
+   "note": "$0.76 quarterly, raised in March 2016 (Q1 2016 release)",
+   "quote": "in March, the board of directors increased the company’s quarterly dividend by 10.1 percent to $0.76 per share"
+  },
+  {
+   "published": "2017-04-26",
+   "source": "GD94",
+   "quarterly": 0.84,
+   "note": "$0.84 quarterly, raised in March 2017 (Q1 2017 release)",
+   "quote": "in March, the board of directors increased the company’s quarterly dividend by 10.5 percent to $0.84 per share"
   }
  ],
  "events": [],
@@ -4487,5 +6734,6 @@
   }
  },
  "price_basis": "Yahoo's GD series is on the share basis after the 2-for-1 split of 2006-03-27, its last by 2009-12-31, so on every date built the close is the price as traded; the per-share figures printed before it are halved. The quarterly high and low prices of the 10-Ks for 1996-2008 (160 comparisons) agree with it within 1.0%",
- "price_check_2010": "The quarterly high and low prices of the 10-Ks for 2009-2012 (56 comparisons) agree with Yahoo's within 0.1%"
+ "price_check_2010": "The quarterly high and low prices of the 10-Ks for 2009-2012 (56 comparisons) agree with Yahoo's within 0.1%",
+ "price_check_2014": "The quarterly high and low prices of the 10-Ks for 2013-2016 (56 comparisons) agree with Yahoo's within 0.1%"
 }

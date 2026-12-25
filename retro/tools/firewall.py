@@ -1806,7 +1806,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                     op_margin=1.0, op_margin_bp=-9999.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, next_print="PLANTED",
                     cash_return_text="PLANTED", note="PLANTED",
                     raw=dict(rev_m=1, rev_prior_m=99, op_m=1, op_prior_m=99, backlog_m=1, backlog_prior_m=99, deliveries=1, deliveries_prior=99,
-                             aero_backlog_m=1, aero_backlog_prior_m=99, diluted_shares_m=1)),
+                             aero_backlog_m=1, aero_backlog_prior_m=99, diluted_shares_m=1, deliveries_words="PLANTED")),
          # </GD plant>
          # <BAX plant>
          "BAX": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0, cc_pct=-60.0,
@@ -11057,7 +11057,7 @@ try:
                              "backlog_pct": -60.0, "op_growth": -60.0, "tax_rate": 0.99, "tax_note": "PLANTED", "groups": [["PLANTED", 1, -99]],
                              "groups_basis": "PLANTED"}
         v.update(vt, company="PLANTED", exchange="PLANTED", business_line="PLANTED", normalization="PLANTED", why="PLANTED", fy_label="FY99", litigation="PLANTED",
-                 kind="PLANTED", key_head="PLANTED", theme_reads={"CLOUD": "PLANTED"},
+                 kind="PLANTED", key_head="PLANTED", theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
                  pe_window_start="2099-01-01", prev_fy_op_margin_note="PLANTED", cash_b=99.0, cash_label="PLANTED", cash_words="PLANTED", ocf_b=99.0,
                  cash_return_text="PLANTED", revenue_usd_b={y: 0.01 for y in v["revenue_usd_b"]}, diluted_shares_m={y: 1.0 for y in v["diluted_shares_m"]})
         for y in range(int(cutoff[:4]) - 1, int(cutoff[:4]) + 3):

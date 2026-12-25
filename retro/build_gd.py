@@ -28,12 +28,20 @@ reading. The builder refuses a date on which another theme is live, and any even
 the history and that quarter's EPS, operating earnings and margin use the company's figures ('margin_rev_m': the revenue its margin stands on); net sales
 stay as reported. The Q4 2011 release guides no EPS, so 2011's $6.94 stands until the Q1 2012 release.
 
+2014-2017 (retro/README.md, "GD 2014-2017"): the Q4 2013 release compares with that loss quarter, so its year-ago EPS, operating earnings and margin are the
+company's figures too, which it prints again ('margin_rev_prior_m', 'op_prior_reported_m', 'eps_prior_reported'). The releases of these years give an EPS
+range only in July 2015, 2016 and 2017 (the call gives the first one): until then the last full year's EPS stands. The revenue standard adopted on
+2017-01-01 restates the year-ago quarters in the 2017 releases; the history keeps the figures of the FY2016 10-K's statements. ECOMMERCE, STREAMING and
+ENERGY_TRANSITION go live and are out of scope: each vintage in force has its reading from the 10-K.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first
-trading day after it. Every release was filed on a Wednesday, before the open or during the session.
+trading day after it. Every release was filed on a Wednesday, before the open or during the session; that of Q4 2016 on
+Friday 2017-01-27, before the open, so its week keeps that day.
 
 Usage
   python3 retro/build_gd.py --weekly 2008-01-01 2009-12-31      # 105 dates, 2008-01-04 .. 2009-12-31
   python3 retro/build_gd.py --weekly 2010-01-04 2013-12-31      # 209 dates, 2010-01-08 .. 2013-12-31
+  python3 retro/build_gd.py --weekly 2014-01-06 2017-12-31      # 208 dates, 2014-01-10 .. 2017-12-29
   python3 retro/build_gd.py 2008-02-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/GD/20*/ --no-index
 """
@@ -62,11 +70,13 @@ ENGINE_THRESHOLDS = {"backlog": (-18, -7, 3, 44), "sales": (5, 11, 17, 28), "op_
 RULE_T_UNITS = {"backlog": 1, "sales": 1, "op_earnings": 1, "eps": 1, "op_margin": 10}
 RULE_T_RAW = {"backlog": "backlog_m", "sales": "sales_m", "op_earnings": "op_m", "eps": "eps"}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "backlog_pct", "op_pct", "op_margin", "op_margin_bp",
-              "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "next_print", "cash_return_text", "note", "fy_actual", "eps_reported"}
+              "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "next_print", "cash_return_text", "note", "fy_actual", "eps_reported", "eps_prior_reported"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "rev_guide_usd_b", "rev_words", "eps_guide", "eps_words", "note"}
 GROUP_KEYS = {"fy", "published", "source", "doc", "words", "quotes"}
 OFFSHORE_SCOPE = "offshore delivery taking share in Western consulting, systems integration and outsourcing"
 CLOUD_SCOPE = "public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing"
+LATER_SCOPES = {"ECOMMERCE": "e-commerce displacing physical retail, malls, grocery and distribution", "STREAMING": "streaming displacing linear television and pay-TV bundles",
+                "ENERGY_TRANSITION": "decarbonisation stranding oil, gas and coal reserves and refining"}      # live from 2015 on; the taxonomy's scopes
 
 
 def eps_rng(lo, hi):
@@ -105,7 +115,7 @@ def check_print(p):
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     r = p["raw"]
     pct = lambda a, b: round((b / a - 1) * 100, 1)
-    m, m0 = r["op_m"] / r.get("margin_rev_m", r["rev_m"]) * 100, r["op_prior_m"] / r["rev_prior_m"] * 100
+    m, m0 = r["op_m"] / r.get("margin_rev_m", r["rev_m"]) * 100, r["op_prior_m"] / r.get("margin_rev_prior_m", r["rev_prior_m"]) * 100
     e, e0 = p["eps_q"], p["eps_q_prior"]
     assert e0 > 0 and r["op_prior_m"] > 0, (p["quarter"], "a loss a year earlier needs its encoding first")
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]), "backlog_pct": pct(r["backlog_prior_m"], r["backlog_m"]),
@@ -116,6 +126,8 @@ def check_print(p):
         assert abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     assert ("eps_reported" in p) == ("margin_rev_m" in r) == ("op_reported_m" in r) and ("eps_reported" not in p or p.get("note")), \
         (p["quarter"], "a print on the company's figures keeps the reported ones and says so")
+    assert ("eps_prior_reported" in p) == ("margin_rev_prior_m" in r) == ("op_prior_reported_m" in r) and ("eps_prior_reported" not in p or p.get("note")), \
+        (p["quarter"], "a year-ago quarter on the company's figures keeps the reported ones and says so")
     assert (p["q"] == 4) == ("fy_actual" in p), (p["quarter"], "a Q4 print, and only one, has full-year actuals")
 
 
@@ -150,8 +162,9 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     themes = retro_tool.load_taxonomy()["themes"]
     live = sorted(k for k, t in themes.items() if t["live_from"] <= as_of)
-    if live not in (["OFFSHORE"], ["CLOUD", "OFFSHORE"]):
-        sys.exit(f"{as_of}: themes {live} are live and the GD builder reads OFFSHORE and CLOUD only; decide the others first")
+    later = [k for k in LATER_SCOPES if k in live]
+    if [k for k in live if k not in LATER_SCOPES] not in (["OFFSHORE"], ["CLOUD", "OFFSHORE"]):
+        sys.exit(f"{as_of}: themes {live} are live and the GD builder reads OFFSHORE, CLOUD and {', '.join(LATER_SCOPES)} only; decide the others first")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
     h = {**h, "extended": ""}
     for p in prints:
@@ -257,6 +270,11 @@ def build(as_of, facts, raw, spx, engine, out):
     if "CLOUD" in live:
         reading = (f"OFFSHORE (live from {themes['OFFSHORE']['live_from']}) is scoped to {OFFSHORE_SCOPE}, and CLOUD (live from {themes['CLOUD']['live_from']}) to {CLOUD_SCOPE}, "
                    f"neither to defense systems, ships or business jets ({h['theme_reads']['CLOUD']})")
+    if later:
+        named = [("OFFSHORE", OFFSHORE_SCOPE), ("CLOUD", CLOUD_SCOPE)] + [(k, LATER_SCOPES[k]) for k in later]
+        named = [f"{k} (live from {themes[k]['live_from']}) {'is scoped ' if k == 'OFFSHORE' else ''}to {t}" for k, t in named]
+        reads = [f"{k}: {h['theme_reads'][k]}" for k in ["CLOUD"] + later]
+        reading = f"{', '.join(named[:-1])} and {named[-1]}, none of them to defense systems, ships or business jets ({'; '.join(reads)})"
     theme_summary = reading + ", so no theme in scope has dated evidence"
     why = h["why"] + "; " + reading + ", so no disruption theme in scope is live"
     cat3 = f"(3) {fy_now} EPS guide {eps_fig} ({ge['doc']}): the company's own read of the year" if ge else f"(3) A {fy_now} EPS guide in numbers — none yet"
@@ -287,7 +305,7 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     r = latest["raw"]
     volumes = (f"Total backlog ${r['backlog_m'] / 1000:.1f}B at the quarter's end against ${r['backlog_prior_m'] / 1000:.1f}B a year earlier ({latest['backlog_pct']:+.1f}%), "
-               f"aerospace ${r['aero_backlog_m'] / 1000:.1f}B against ${r['aero_backlog_prior_m'] / 1000:.1f}B; {r['deliveries']} green aircraft delivered against {r['deliveries_prior']}; "
+               f"aerospace ${r['aero_backlog_m'] / 1000:.1f}B against ${r['aero_backlog_prior_m'] / 1000:.1f}B; {r['deliveries']} {r.get('deliveries_words', 'green aircraft delivered')} against {r['deliveries_prior']}; "
                f"operating earnings ${r['op_m']:,.0f}M against ${r['op_prior_m']:,.0f}M" + (f"; {latest['note']}" if latest.get("note") else ""))
     R = repr
     head = f'''#!/usr/bin/env python3
