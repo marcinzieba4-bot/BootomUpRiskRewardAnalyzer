@@ -1,7 +1,7 @@
 # Sector split: the bull label for growth sectors, value for the rest (HINDSIGHT)
 
-**Status: pre-declared, before the first run.** Sections 1–5 were written and committed before any result existed.
-Results go in section 6.
+**Status: run.** Sections 1–5 were written and committed (2a1f8f3a457) before any result existed. Section 6 has
+the results; everything in it beyond the four verdicts is post-hoc.
 
 Code: `sector_split.py` (`compute OUT.json`, then `report OUT.json`). It uses the engine of `liquidity_bulls_wide.py`
 on the 182 US-dollar series (`RETRO_UNIVERSE=wide182`).
@@ -114,4 +114,118 @@ These are named in advance, and every result is a hypothesis:
 
 ## 6. Results
 
-*(Filled in after the run.)*
+**Status: run** (first-Friday formation, prices to 2026-12-24, after costs). Each cell reads return a year / worst
+drawdown / return ÷ worst drawdown. Tables: `sector_split.py report OUT.json`.
+
+### 6.1 The verdicts (pre-declared)
+
+| | Result | Numbers |
+|---|---|---|
+| **T1** tech bulls vs tech equal | **PASS** | 2008–16: +21.9% vs +13.9%; 2017–26: +30.8% vs +27.1% |
+| **T2** non-tech CHEAP vs non-tech equal | **PASS, barely** | 2008–16: +13.4% vs +13.3%; 2017–26: +16.1% vs +14.1% |
+| **T3** SPLIT vs equal (ungated) and vs LiquidityBulls (both filters) | **FAIL** | Ungated, SPLIT wins (+14.4% vs +13.7%; +19.4% vs +15.9%). Under both filters, return ÷ max DD is 0.27 vs 0.25 in 2008–16 but **0.87 vs 1.01 in 2017–26** |
+| **T4** SPLIT vs equal on MORE114 and OLD68 | **PASS** | MORE114: +14.3% vs +13.6%; OLD68: +20.7% vs +16.7% |
+
+By the rule of section 4, the split is **not** proposed as LiquidityBulls v2. It picks better stocks than equal weight
+and than the bull label everywhere: ungated, 2008–2026, SPLIT returned +17.0% against +14.7% for LiquidityBulls'
+picks and +14.8% for equal weight. But under LiquidityBulls' two filters its worst drawdown since 2017 is −14.9%,
+against −12.2%.
+
+### 6.2 What carries the result
+
+**The tech half works only on the original tech names.** T1 was suggested by the earlier result, so its real test is
+the 13 tech names added later (AMAT, CSCO, GLW, HPQ, INTU, LRCX, MRVL, NOW, ORCL, PANW, PLTR, QCOM, TXN). On them, the bull
+label **lost**:
+
+| Tech sleeve, ungated | 2008–2026 | 2008–2016 | 2017–2026 | Years won |
+|---|---|---|---|---|
+| OLD68 tech bulls vs tech equal | +33.4% vs +25.0% | +27.9% vs +19.9% | +38.6% vs +29.7% | |
+| MORE114 tech bulls vs tech equal | +14.7% vs +16.4% | +10.5% vs +8.2% | +18.7% vs +24.2% | 9 of 19; lost every year 2018–2022 |
+
+The label rarely rated the software compounders bullish. Share of first-Friday models rated bullish since 2017:
+
+| Rated bullish | Names |
+|---|---|
+| Rarely | NOW 0% (never, in 172 months), ORCL 5%, PANW 15%, INTU 22%, MRVL 23% |
+| Often | LRCX 74%, AMAT 65%; PLTR 91% of its 35 months |
+
+On W182 the label still won 15 of 19 years, but mostly through the 11 original names.
+
+**The value half is weak and era-bound.** CHEAP outside tech added +0.1 points a year in 2008–2016 and +2.0 in
+2017–2026. It won 11 of 19 years. The CHEAP label is largely a market-wide state: it covered about 97 of 148 names in 2008
+and 15 of 155 in 2014. In cheap markets the sleeve is close to equal weight.
+
+**The book is mostly the value sleeve.** Equal weight across names gave tech bulls 3–34% of the names (about 16% on
+average). Most of the split's extra return over LiquidityBulls' picks therefore comes from the non-tech value sleeve, which
+replaces the bull label outside tech.
+
+### 6.3 The best book found: SPLIT under the trend filter alone (post-hoc)
+
+| W182 | 2008–2026 | 2008–2016 | 2017–2026 |
+|---|---|---|---|
+| **SPLIT, trend filter** | **+13.1% / −18.4% / 0.71** | +11.1% / −18.4% / 0.60 | +15.1% / −17.2% / 0.88 |
+| Equal weight, trend filter | +11.3% / −19.6% / 0.58 | +10.4% / −19.6% / 0.53 | +12.2% / −15.8% / 0.77 |
+| LiquidityBulls (both filters) | +9.8% / −27.8% / 0.35 | +7.0% / −27.8% / 0.25 | +12.3% / −12.2% / 1.01 |
+| SPLIT, both filters | +10.0% / −24.7% / 0.40 | +6.8% / −24.7% / 0.27 | +12.9% / −14.9% / 0.87 |
+
+- It beats equal weight under the same filter in both eras, on return and on return ÷ drawdown. On OLD68:
+  +16.4% / −18.9% / 0.87 against +12.8% / −20.2% / 0.64.
+- **The edge is lumpy.** It beat equal weight in only 10 of 19 years. Most of the gain came in 2013, 2016, 2021, 2025
+  and 2026 (+7 to +10 points each).
+- **The edge is small on the new names.** On MORE114 the ratio is 0.53, the same as equal weight's.
+- It is invested 78% of the time, against 48% for LiquidityBulls. Volatility 12.3%, Sharpe 1.07 (equal weight with the
+  trend filter: 11.0% and 1.03).
+
+The trend filter is what makes it work. The liquidity filter adds no protection to this book: under both filters its
+worst drawdown deepens to −24.7%.
+
+### 6.4 The variants (post-hoc)
+
+| W182, ungated | 2008–2016 | 2017–2026 |
+|---|---|---|
+| Non-tech equal (benchmark) | +13.3% | +14.1% |
+| Non-tech CHEAP | +13.4% | +16.1% |
+| **Non-tech P/E percentile, cheapest third** | **+16.1%** | +14.5% |
+| Non-tech valuation gap, top third | +12.9% | +16.1% |
+| Non-tech dividend yield, top third | +12.4% | +13.8% |
+
+- **P/E against the stock's own history** is the only value measure that beat equal weight in both eras. It is
+  strong in 2008–2016, when CHEAP did nothing. SPLIT-PE under the trend filter gives +12.8% / −19.2% / 0.67.
+- **Dividend yield** loses on return in both eras, but its books are the calmest. SPLIT-DY under both filters had a
+  worst drawdown of −19.1% (2008–2026), the shallowest of any book with the liquidity filter.
+- **Adding health to the growth side (G2)** helps a little. Tech and health bulls beat their equal weight by +1.9 and
+  +5.6 points in the two eras. SPLIT-G2 under the trend filter gives +13.5% / −18.9% / 0.71, and 0.95 in 2017–2026.
+
+### 6.5 The as-run formation (sensitivity)
+
+*(The as-run sensitivity is running; this section is filled in when it finishes.)*
+
+### 6.6 The split's picks now (each series' latest model, 2026-09-25 to 2026-12-18)
+
+**14 tech bulls:** MU, INTC, AVGO, TXN, PLTR, NVDA, AMAT, LRCX, ORCL, GLW, ACN, AMD, CSCO, MSFT.
+
+**53 non-tech CHEAP names:**
+
+| Sector | Names |
+|---|---|
+| Utilities (10) | AEP, AWK, CEG, D, EIX, EXC, SRE, VST, WEC, XEL |
+| Energy (8) | BKR, DVN, FANG, HAL, OKE, SHEL, SLB, TRGP |
+| Financials (8) | AIG, ALL, FISV, PGR, PNC, PYPL, SCHW, SPGI |
+| Health (7) | ABT, AZN, BAX, BSX, ISRG, MDT, UNH |
+| Media (7) | CHTR, CMCSA, DIS, DTEGY, NFLX, T, TMUS |
+| Discretionary (5) | AMZN, BKNG, CMG, LOW, TGT |
+| Industrials (4) | BA, HON, TDG, UBER |
+| Materials (3) | DOW, LIN, PPG |
+| Staples (1) | KHC |
+
+The trend filter is on (SPY above its 200-day average since the close of 2026-12-23), so SPLIT under the trend filter
+alone would be invested. LiquidityBulls stays in cash, because liquidity is DOWN.
+
+### 6.7 The hindsight in these results
+
+- T1 restates a result already seen. Its out-of-sample half, the new tech names, failed.
+- Section 6.3's book was picked after the run, from 15 combinations of book and filter. Its edge over equal weight came
+  in five years.
+- The value variants (6.4) were named in advance, but the choice among them is post-hoc.
+- The ten sector buckets were assigned in 2026, by today's business lines.
+- None of this enters a model, a fact sheet or a method rule.
