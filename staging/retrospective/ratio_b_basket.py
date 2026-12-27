@@ -74,7 +74,7 @@ def tr_index(symbol):
     return days, out
 
 
-IDX = {s: tr_index(s) for s in TICKERS + ("SPY",)}
+IDX = {s: tr_index(getattr(X, "SYMBOL", {}).get(s, s)) for s in TICKERS + ("SPY",)}   # BRK.B and NOT (wide182) only
 LAST = min(IDX[s][0][-1] for s in IDX)
 DAYS = IDX["SPY"][0]
 

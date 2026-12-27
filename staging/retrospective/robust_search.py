@@ -77,7 +77,8 @@ import os
 import statistics
 import sys
 
-os.environ["RETRO_UNIVERSE"] = "wide"
+if os.environ.get("RETRO_UNIVERSE") not in ("wide182", "more"):   # liquidity_bulls_wide.py sets wide182
+    os.environ["RETRO_UNIVERSE"] = "wide"
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 with contextlib.redirect_stdout(io.StringIO()):

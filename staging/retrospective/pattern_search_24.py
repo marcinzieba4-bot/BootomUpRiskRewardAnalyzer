@@ -78,7 +78,7 @@ EPS_NORM_RE = re.compile(r"^EPS_NORM\s*=\s*(\{[^}]*\})", re.M)
 SIGNALS = ("rb", "epp_gap", "base_up", "adj_gap", "cons2y", "proxy", "obsol", "pe_pctl", "eps_fy_g", "eps_q_g",
            "chg_1m", "chg_12m", "mom_12_1", "dd_52w", "vol", "dy")
 
-PX = {t: rt.fetch_prices(t) for t in ALL}
+PX = {t: rt.fetch_prices(X.SYMBOL.get(t, t)) for t in ALL}   # X.SYMBOL: BRK.B and NOT (wide182) only
 PXK = {t: sorted(PX[t][0]) for t in ALL}
 QP = {}
 for t in ALL:

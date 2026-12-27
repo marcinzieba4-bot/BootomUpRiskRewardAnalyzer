@@ -42,13 +42,30 @@ LATER = ("BKR", "BMY", "CAT", "CMCSA", "CTVA", "F", "KMI", "LMT", "MAR", "NVDA",
 WIDE = ("ADBE", "AMD", "AMGN", "AWK", "AXP", "CB", "CHTR", "CRM", "DOW", "EIX", "ETR", "FANG", "GOOG", "HON", "IBM", "INTC",
         "JPM", "LLY", "LYB", "META", "MMM", "MNST", "MRNA", "MU", "NEE", "NEM", "NFLX", "OKE", "PG", "PM", "PYPL", "SBUX",
         "SCHW", "SPGI", "SYK", "TMO", "TRGP", "UNH", "UPS", "V", "VMC", "WFC", "WM", "WMB")
+# The 114 further US-dollar series built to 2026-12-25 (liquidity_bulls_wide.py). RETRO_UNIVERSE=wide182 adds them to the
+# sixty-eight; RETRO_UNIVERSE=more uses them alone. Left out: the eighteen series priced in euros, kroner or francs on their
+# home exchanges (YAHOO_SYMBOL with an exchange suffix, BMW among them), GEV (no date built) and EA (its post-delisting price
+# history needs a source that refused this container). Off by default, so every earlier script reproduces unchanged.
+MORE = ("ABBV", "ABNB", "ABT", "AEP", "AIG", "ALL", "AMAT", "AMZN", "APA", "AZN", "BA", "BAC", "BAX", "BIIB", "BKNG",
+        "BLK", "BNY", "BRK.B", "BSX", "C", "CEG", "CL", "CMG", "COP", "COST", "CSCO", "CVS", "CVX", "D", "DE", "DHR",
+        "DIS", "DTE", "DTEGY", "DUK", "DVN", "EBAY", "ECL", "ELV", "EMR", "ETN", "EXC", "FCX", "FDX", "FISV", "FNMA", "GD",
+        "GE", "GILD", "GLW", "GS", "HAL", "HD", "HLT", "HPQ", "INTU", "ISRG", "JNJ", "KHC", "KKR", "KMB", "KO", "LIN",
+        "LRCX", "MA", "MCD", "MDLZ", "MDT", "MET", "MO", "MPC", "MRK", "MRSH", "MRVL", "MS", "NOT", "NOW", "ORCL", "ORLY",
+        "OXY", "PANW", "PCG", "PEG", "PGR", "PH", "PLTR", "PNC", "PPG", "PRU", "PSX", "QCOM", "RTX", "SHEL", "SLB", "SRE",
+        "STT", "T", "TDG", "TGT", "TJX", "TMUS", "TRV", "TSLA", "TT", "TTWO", "TXN", "UBER", "USB", "VLO", "VRTX", "VST",
+        "VZ", "WEC", "XEL")
+SYMBOL = {"BRK.B": "BRK-B", "NOT": "NVS"}   # Yahoo symbols that differ from the series key (each model's YAHOO_SYMBOL)
 UNIVERSE = os.environ.get("RETRO_UNIVERSE")
-ALL = {"all": DISCOVERY + TEST + LATER, "wide": DISCOVERY + TEST + LATER + WIDE, "wide_new": WIDE}.get(UNIVERSE, DISCOVERY + TEST)
+ALL = {"all": DISCOVERY + TEST + LATER, "wide": DISCOVERY + TEST + LATER + WIDE, "wide_new": WIDE,
+       "wide182": DISCOVERY + TEST + LATER + WIDE + MORE, "more": MORE}.get(UNIVERSE, DISCOVERY + TEST)
 SERIES = {t: "archive/retrospective/ACN" if t == "ACN" else f"staging/retrospective/{t}" for t in ALL}
 SETS = (("discovery (ACN, UNP, LOW)", DISCOVERY), ("out of sample (the eight newer tickers)", TEST), ("all eleven", ALL))
 PE_NOW = re.compile(r"^PE_NOW_PCTL\s*=\s*(\d+)\s*(?:#.*)?$", re.M)
 # "since the listing range" is the form for a date less than a year after a listing (PM 2008, PYPL 2016; wide_backtest.py)
 RANGE_52W = re.compile(r"(?:52-week range|since the listing range):\s*\$([\d,.]+)\s+–\s+\$([\d,.]+)")
+# A date under a year after a spin-off or merger of the wide182 series (MDLZ 2012, MO 2008, RTX 2020) prints "Since <date>:",
+# "Since <date> range:" or "Range since <date>:"; read only where the form above is absent, so earlier series read as before.
+RANGE_SINCE = re.compile(r"(?:Since \d{4}-\d{2}-\d{2}(?: range)?|Range since \d{4}-\d{2}-\d{2}):\s*\$([\d,.]+)\s+–\s+\$([\d,.]+)")
 med = statistics.median_high
 
 # Frozen in cross_ticker.py on ACN, UNP and LOW; copied unchanged.
@@ -74,7 +91,8 @@ def load():
             a = json.load(open(os.path.join(f, "analysis.json")))
             found = PE_NOW.findall(open(os.path.join(f, "model.py"), encoding="utf-8").read())
             assert len(found) == 1, f"{t} {d}: expected one PE_NOW_PCTL literal, found {len(found)}"
-            hi = float(RANGE_52W.search(open(os.path.join(f, "report.txt"), encoding="utf-8").read()).group(2).replace(",", ""))
+            rep = open(os.path.join(f, "report.txt"), encoding="utf-8").read()
+            hi = float((RANGE_52W.search(rep) or RANGE_SINCE.search(rep)).group(2).replace(",", ""))
             o = json.load(open(os.path.join(f, "outcome.json"))) if os.path.exists(os.path.join(f, "outcome.json")) else {}
             r = {"ticker": t, "as_of": d, "date": dt.date.fromisoformat(d), "year": int(d[:4]), "price": a["price"],
                  "class": a["classification"]["price_state"], "tier": a["legacy_signal_short"],
@@ -111,7 +129,8 @@ def load():
 
 R = load()
 SCORED = [r for r in R if "tr_2y" in r]
-BASE = {t: med([r["tr_2y"] for r in SCORED if r["ticker"] == t]) for t in ALL}
+# a series with no two-year outcome yet (wide182: UBER, listed in the history from 2026) has no base
+BASE = {t: med(v) for t in ALL for v in [[r["tr_2y"] for r in SCORED if r["ticker"] == t]] if v}
 MARKET_WIDE = lambda r: r["breadth_down"] is not None and r["breadth_down"] >= 0.5
 
 

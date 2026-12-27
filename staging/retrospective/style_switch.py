@@ -109,7 +109,7 @@ def signals(d):
 RULES = ("Y3", "Y6", "C3", "I50", "I3", "COMBO A", "COMBO B")
 
 # ── the baskets ──────────────────────────────────────────────────────────────
-PX = {t: rt.fetch_prices(t) for t in X.ALL}
+PX = {t: rt.fetch_prices(X.SYMBOL.get(t, t)) for t in X.ALL}   # X.SYMBOL: BRK.B and NOT (wide182) only
 PXK = {t: sorted(PX[t][0]) for t in X.ALL}
 
 
