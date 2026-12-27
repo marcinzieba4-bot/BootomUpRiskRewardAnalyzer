@@ -145,6 +145,19 @@ The strategy is the end of four studies, each with its rules written down before
 - **Re-examine** if 12 months of live signals trail SPY by more than 10 points while invested over half the time.
 - **Stop paper-tracking** if a live drawdown passes −28% (the worst in the full history).
 
+**Review item from the 182-stock re-run (2026-12-27, `LIQUIDITY_BULLS_WIDE.md`).** The rules were re-run unchanged on
+the 114 US stocks built after this version was frozen. The results:
+
+- **The filters carried over.** On those stocks, the worst drawdown since 2017 was −15.6% under the filters, against
+  −30.1% with the bull stocks always held.
+- **The bullish label did not carry over.** On those stocks, over 2008–2026, the bulls returned +11.5% a year against
+  +13.0% for an equal-weight basket of all of them. An equal-weight basket under the same two filters matched this
+  strategy's return / max drawdown.
+
+The strategy's edge is therefore its two filters, not its stock picking. The universe stays at 68, as that study
+decided in advance. A version that changes it, or replaces the bull label with a broad basket, would need its own
+pre-declared test.
+
 ## 7. Running it
 
 | When | What |

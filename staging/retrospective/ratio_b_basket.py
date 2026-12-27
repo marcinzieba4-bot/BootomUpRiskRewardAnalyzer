@@ -86,7 +86,10 @@ def level(symbol, date):
 
 # point-in-time Ratio B and the BULL upside on each ticker's first as-of date of the month
 FIRST = defaultdict(dict)
+FIRST7 = os.environ.get("RETRO_FORM") == "first7"   # liquidity_bulls_wide.py, post-hoc: only models dated by the 7th of the month
 for r in sorted(X.R, key=lambda r: r["as_of"]):
+    if FIRST7 and int(r["as_of"][8:]) > 7:
+        continue
     if r["ticker"] not in FIRST[r["as_of"][:7]]:
         a = json.load(open(os.path.join(X.ROOT, X.SERIES[r["ticker"]], r["as_of"], "analysis.json")))
         FIRST[r["as_of"][:7]][r["ticker"]] = {"ticker": r["ticker"], "as_of": r["as_of"], "rb": a["metrics"]["ratio_b"],

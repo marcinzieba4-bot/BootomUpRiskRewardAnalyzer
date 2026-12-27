@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
 HINDSIGHT: LiquidityBulls v1.0 (LIQUIDITY_BULLS.md) re-run on the 182 US-dollar series built to 2026-12-25, with the 114
-series built after the strategy was frozen tested on their own. Pre-declared in LIQUIDITY_BULLS_WIDE.md (sections 1-4)
-before the first run; the explorations (section 5) are named there in advance and labelled post-hoc. Everything printed
+series built after the strategy was frozen tested on their own. Pre-declared in LIQUIDITY_BULLS_WIDE.md (sections 1-5)
+before the first run; the explorations (section 5) are named there in advance and labelled post-hoc, and the follow-ups
+(followup(), section 6.5) and the first-Friday formation (RETRO_FORM=first7, section 6.3) were added after it. Everything printed
 is a label or a hypothesis: nothing here may enter a model, a fact sheet, a builder or a method rule (retro/README.md,
 "The one rule"), and no rule found here changes LiquidityBulls without a new version, pre-declared, and a full re-run.
 
@@ -13,8 +14,10 @@ net-liquidity regime is UP and SPY's total-return index is above its 200-day ave
 federal funds rate, with 0.10% per switch (net_liquidity_gate.py, the "trend" gate).
 
     RETRO_UNIVERSE is set to wide182 below (cross_ticker_oos.py: the 68 + MORE).
-    python3 staging/retrospective/liquidity_bulls_wide.py compute OUT.json     # the engine run (about 10 minutes to load)
-    python3 staging/retrospective/liquidity_bulls_wide.py report OUT.json      # every table, from OUT.json
+    python3 staging/retrospective/liquidity_bulls_wide.py compute OUT.json [pre|followup|both]   # about 10 minutes
+    RETRO_FORM=first7 python3 staging/retrospective/liquidity_bulls_wide.py compute OUT.json both # the formation check
+    python3 staging/retrospective/liquidity_bulls_wide.py report OUT.json [main verdicts halves years explore breadth
+                                                                            followup now]        # tables from OUT.json
 """
 import bisect
 import contextlib
@@ -38,7 +41,7 @@ DEFENSIVE = ("STAPLES", "UTILITIES", "HEALTH")
 # =====================================================================================================================
 # compute: the engine run
 # =====================================================================================================================
-def compute(out_path):
+def compute(out_path, mode="pre"):
     with contextlib.redirect_stdout(io.StringIO()):
         import net_liquidity_gate as G
     RS, NLS, DG, B, X, RG = G.RS, G.NLS, G.DG, G.B, G.B.X, G.DG.RG
@@ -58,6 +61,13 @@ def compute(out_path):
         return {m: RS.equal(m, u) for m in MONTHS}
 
     books, sets = {}, {}
+    if mode == "followup":
+        books = followup(G, U, SECTOR)
+        with open(out_path, "w") as fh:
+            json.dump({"days": DAYS, "months": MONTHS, "books": books, "frac_trend": G.FRAC["trend"],
+                       "frac_trendonly": G.FRAC["trendonly"], "form": os.environ.get("RETRO_FORM", "as run")}, fh)
+        print("wrote", out_path)
+        return
 
     # ---- sections 2-3: the pre-declared books on each universe ----
     for name, u in U.items():
@@ -237,13 +247,49 @@ def compute(out_path):
         me = NLS.load_metrics(t, latest[t])
         now[t] = {"as_of": latest[t], "fund": me["FUND"], "sector": SECTOR[t], "new": t in MORE}
 
+    if mode == "both":
+        books.update(followup(G, U, SECTOR))
     out = {"days": DAYS, "months": MONTHS, "books": books, "sets": sets, "breadth": breadth,
+           "frac_trendonly": G.FRAC["trendonly"], "form": os.environ.get("RETRO_FORM", "as run"),
            "frac_trend": G.FRAC["trend"], "frac_liq": G.FRAC["daily"], "sector": {t: SECTOR[t] for t in ALL},
            "more": MORE, "old": OLD, "now": now, "last": B.LAST,
            "fund_hist": {m: {t: meas[m][t]["FUND"] for t in meas[m] if t in ALL} for m in MONTHS}}
     with open(out_path, "w") as fh:
         json.dump(out, fh)
     print("wrote", out_path)
+
+
+def followup(G, U, SECTOR):
+    """POST-HOC, written after section 6's first results (E9 top 15, E4 tech): does concentration by composite hold on
+    each stock subset, without tech, ungated and under the trend filter alone? Labels only."""
+    RS, NLS, DG = G.RS, G.NLS, G.DG
+    MONTHS, meas = G.MONTHS, NLS.MEAS
+    out = {}
+
+    def topn(u, n, drop=()):
+        p = {}
+        for m in MONTHS:
+            names = [t for t in DG.listed(m, u) if t in meas[m] and SECTOR[t] not in drop]
+            top = sorted(names, key=lambda t: (-meas[m][t]["FUND"], -meas[m][t]["ADJ"], t))[:n]
+            p[m] = {t: 1 / len(top) for t in top} if top else None
+        return RS.daily(DG.cohorts(p, u, 3), "FIX10")
+
+    for name in ("W182", "OLD68", "MORE114", "W182-A", "W182-B"):
+        u = U[name]
+        for n in (10, 15, 20):
+            r = topn(u, n)
+            out[f"F1|{name}|top {n}"] = G.gate(r, "trend")
+            if n == 15 and name in ("W182", "OLD68", "MORE114"):
+                out[f"F2|{name}|top 15 ungated"] = r
+                out[f"F3|{name}|top 15 trend only"] = G.gate(r, "trendonly")
+        print("followup", name, flush=True)
+    out["F4|W182|top 15 without tech"] = G.gate(topn(U["W182"], 15, ("TECH",)), "trend")
+    eq = RS.daily({m: RS.equal(m, U["W182"]) for m in MONTHS}, "FIX10")
+    out["F5|W182|equal weight, trend only"] = G.gate(eq, "trendonly")
+    for name in ("OLD68", "MORE114"):
+        rb = RS.daily(G.bull_book(U[name]), "FIX10")
+        out[f"F6|{name}|LB"] = G.gate(rb, "trend")
+    return out
 
 
 def daily_cash_aware(RS, W, NDAYS):
@@ -288,15 +334,24 @@ def report(path, only=None):
     D, BK = S["days"], S["books"]
     want = lambda k: only is None or k in only
 
-    def line(name, key, lo, hi, f=None):
+    def line(name, key, lo, hi, f=None, inv_text=None):
         s = stats(D, BK[key], lo, hi, f)
-        inv = f"{s['inv'] * 100:.0f}%" if s["inv"] is not None else "100%"
+        inv = inv_text or (f"{s['inv'] * 100:.0f}%" if s["inv"] is not None else "100%")
         return (f"| {name} | {s['cagr'] * 100:+.1f}% | {s['vol'] * 100:.1f}% | {s['sharpe']:.2f} | {s['mdd'] * 100:.1f}% | "
                 f"{s['calmar']:.2f} | {s['ulcer'] * 100:.1f}% | {inv} |")
 
     head = "| Book | Return a year | Volatility | Sharpe | Worst drawdown | Return / max DD | Ulcer | Invested |\n|---|---|---|---|---|---|---|---|"
-    ft, fl = S["frac_trend"], S["frac_liq"]
-    fr = {"LB": ft, "LIQ": fl, "EQF": ft}
+    ft, fl = S["frac_trend"], S.get("frac_liq")
+    fto = S.get("frac_trendonly")
+    if fto is None and "SPY" in BK:                           # rebuild it from SPY's total-return series (engine days)
+        lv, v = [1.0], 1.0
+        for x in BK["SPY"][1:]:
+            v *= 1 + x
+            lv.append(v)
+        up = [i >= 199 and lv[i] > statistics.fmean(lv[i - 199:i + 1]) for i in range(len(lv))]
+        fto = [0.0] + [1.0 if up[j - 1] else 0.0 for j in range(1, len(lv))]
+    fr = {"LB": ft, "LIQ": fl, "EQF": ft, "TRD": fto}
+    print(f"Formation: {S.get('form', 'as run')}.")
     print(f"HINDSIGHT. Days {D[1]} to {D[-1]}; formations {S['months'][0]} to {S['months'][-1]}; after costs.\n")
 
     if want("main"):
@@ -354,7 +409,12 @@ def report(path, only=None):
             print(line("LiquidityBulls (reference)", "W182|LB", lo, hi, ft))
             for k in BK:
                 if k[:1] == "E" and not k.startswith("E4|"):
-                    print(line(k, k, lo, hi))
+                    if k.startswith("E8|"):
+                        print(line(k, k, lo, hi, inv_text="100% (sleeve off-gate)"))
+                    elif k.startswith("E2|"):
+                        print(line(k, k, lo, hi, inv_text="under 48%"))
+                    else:
+                        print(line(k, k, lo, hi, ft))
             print()
         print(f"#### Sectors (2008-2026 and 2017-2026)\n\n| Sector | Bulls alone, ungated | Bulls alone, gated | LB without it (2008-2026) | LB without it (2017-2026) |\n|---|---|---|---|---|")
         for s in sorted(set(S["sector"].values())):
@@ -385,6 +445,16 @@ def report(path, only=None):
             print(f"| {y} | {statistics.fmean(br[m]['share'] for m in g):.0%} | {statistics.fmean(br[m]['n'] for m in g):.0f} |")
         print()
 
+    if want("followup") and any(k.startswith("F") for k in BK):
+        print("### Follow-ups (post-hoc, written after the first results)\n")
+        for era, lo, hi in ERAS[:3]:
+            print(f"#### {era}\n\n{head}")
+            for k in BK:
+                if k[:1] == "F":
+                    f = fto if "trend only" in k else (None if "ungated" in k else ft)
+                    print(line(k, k, lo, hi, f))
+            print()
+
     if want("now"):
         now = S["now"]
         bulls = sorted((t for t in now if now[t]["fund"] >= LABEL_CUT), key=lambda t: -now[t]["fund"])
@@ -400,6 +470,6 @@ def report(path, only=None):
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     if cmd == "compute":
-        compute(sys.argv[2])
+        compute(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "pre")
     else:
         report(sys.argv[2], set(sys.argv[3:]) or None)
