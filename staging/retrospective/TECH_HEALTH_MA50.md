@@ -153,7 +153,8 @@ Each pair gives 2008–2016, then 2017–2026. The as-run formation fails all fo
 The worst drawdown ran from 2008-06-05 to 2009-03-03. **Liquidity was UP on every day of 2008**, because the Fed's
 balance sheet grew as it lent into the crisis. The book lost 24.2% in 2008, against −0.3% for LiquidityBulls, whose
 trend filter had it in cash. This repeats the finding of `NET_LIQUIDITY_GATE`: liquidity alone fails in a crash the
-Fed fights. In 2020 the same happened on a smaller scale (+12.2% for the year, after a fall inside it).
+Fed fights. In 2020 the same happened on a smaller scale. The book fell 19.0% inside the year, its worst drawdown since 2017,
+against −13.9% with both filters, and ended the year +12.2%.
 
 **With the SPY trend filter added** (post-hoc), the same selection:
 
@@ -197,7 +198,7 @@ Any stop beats none since 2017, where a stop cuts the worst drawdown from −28.
 - On OLD68's 19 names, MAIN under both filters gave +17.3% / −19.6% / 0.88 (2008–2026), against 0.43 for LiquidityBulls
   v1. Those are the names on which the tech and health idea was formed, so this is not evidence.
 
-**Recent years are strong.** The book beat equal weight by about +10 points a year in 2024 and 2025 and by +8.5 in
+**Recent years are strong.** The book beat equal weight by +11.2 points in 2024 and +10.0 in 2025 and by +8.5 in
 2026 (to 2026-12-24).
 
 ### 6.4 The picks now
