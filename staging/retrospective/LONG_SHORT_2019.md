@@ -160,7 +160,8 @@ pay for shorting something that rises 27% a year. Shorting tech bears while liqu
 - made money only in 2022 (+12.5%), 2025 (+13.5%) and 2026 (+15.1%).
 
 Liquidity DOWN did not mean tech went down. Over 2019–2026, DOWN regimes held 2019, most of 2022, late 2023 and most of
-2024. Tech fell only in 2022.
+2024. The shorts paid only where the bear names themselves fell: in 2022, and in 2025–2026, when the low-rated
+software names (CRM, NOW, ADBE among them) fell.
 
 The bear label is also thin. It averaged 2.2 tech names a month, and the bottom-third fallback was used in 68 of 93
 months. The other short signals (the bottom third every month, or RICH non-bulls) also lost money as shorts. The best
