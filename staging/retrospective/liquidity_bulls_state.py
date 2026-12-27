@@ -37,6 +37,14 @@ SID, NAME = "liquiditybulls", "LiquidityBulls"
 LIVE_FROM = "2026-12-07"            # v1: the first trading day after the rules were fixed (2026-12-06)
 LIVE_FROM_V2 = "2026-12-28"         # v2: the first trading day after its rules were fixed (2026-12-27)
 V2_N, V2_CAP, V2_HALF_N = 10, 3, 5
+GOLIVE_MONTHS = ("2026-11", "2026-12")  # formed at go-live as if on time (purchase after their newest model)
+MAX_MODEL_AGE = 45                         # days: an older newest model leaves the company out of a live formation
+JOURNAL = os.environ.get("LB_JOURNAL_DIR") or os.path.join(HERE, "live", "liquiditybulls")
+PICK_COLS = ["month", "formed_on", "basis", "companies", "models_in_month", "newest_model", "oldest_model", "bulls",
+             "picks (ticker:sector:eps_growth:composite:model_date)"]
+NAV_COLS = ["date", "invested", "liquidity", "trend_up", "month", "book_return", "strategy_return", "nav", "cash_rate",
+            "stops", "recorded_at"]
+REV_COLS = ["date", "recorded", "recomputed", "found_at"]
 BAND = 0.0025
 COST = 0.001
 
@@ -134,6 +142,54 @@ def compute(out):
     with open(os.path.join(out, "raw.json"), "w") as fh:
         json.dump(raw, fh)
     print("raw.json written:", DAYS[0], "to", DAYS[-1], "| months", MONTHS[0], "to", MONTHS[-1])
+
+
+# ---------------------------------------------------------------- the live journal (v2): files
+def read_csv(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, newline="") as fh:
+        return list(csv.DictReader(l for l in fh if not l.startswith("#")))
+
+
+def append_csv(path, cols, rows, note=None):
+    """Append rows (dicts) to a CSV, writing the header (and a note) when the file is new. Never rewrites a line."""
+    if not rows and os.path.exists(path):
+        return
+    new = not os.path.exists(path)
+    with open(path, "a", newline="") as fh:
+        if new and note:
+            fh.write("".join(f"# {x}\n" for x in note))
+        w = csv.DictWriter(fh, fieldnames=cols)
+        if new:
+            w.writeheader()
+        for r_ in rows:
+            w.writerow({k: r_.get(k, "") for k in cols})
+
+
+def read_picks(jdir):
+    """{month: frozen set} from picks.csv."""
+    out = {}
+    for r_ in read_csv(os.path.join(jdir, "picks.csv")):
+        names, sec, eps, fund, asof = [], {}, {}, {}, {}
+        for x in r_[PICK_COLS[-1]].split():
+            t, sc, g, f, a = x.split(":")
+            names.append(t)
+            sec[t], eps[t], fund[t], asof[t] = sc, (None if g == "" else float(g)), float(f), a
+        out[r_["month"]] = {"month": r_["month"], "formed_on": r_["formed_on"], "basis": r_["basis"],
+                            "listed": int(r_["companies"]), "in_month": int(r_["models_in_month"]), "newest": r_["newest_model"],
+                            "oldest": r_["oldest_model"], "bulls": int(r_["bulls"]), "names": names, "sector": sec,
+                            "eps": eps, "fund": fund, "as_of": asof}
+    return out
+
+
+PICKS_NOTE = ["LiquidityBulls v2: each month's ten picks, frozen when formed (append-only; never edit a line).",
+              "formed_on: the market date of the run that formed the set (the go-live sets 2026-11 and 2026-12 were formed on",
+              "2026-12-27 as if on time). basis: the book buys at the close of the first trading day after this date.",
+              "eps_growth: latest-quarter EPS growth as a fraction (capped at 3 = +300%); composite: the model's fundamental composite."]
+NAV_NOTE = ["LiquidityBulls v2 live journal from 2026-12-28 (append-only; a recorded day is never changed: a later",
+            "recomputation that differs goes to revisions.csv). Returns are fractions after costs; nav starts at 100 at the",
+            "close before the first live day. invested: 1 if both filters were UP at the previous close."]
 
 
 # ---------------------------------------------------------------- stage 1, version 2.0
@@ -269,6 +325,130 @@ def compute_v2(out):
     picks_today = sorted(rank_pick({t: {"FUND": v_["fund"], "ADJ": v_["adj"]} for t, v_ in rows_now.items()},
                                    list(rows_now), sc_now), key=lambda t: (sc_now[t] is None, -(sc_now[t] or 0), t))
 
+    # ---- the live journal: frozen monthly picks and the live book from the first live day ----
+    os.makedirs(JOURNAL, exist_ok=True)
+    frozen = read_picks(JOURNAL)
+    D8 = lambda d: datetime.date.fromisoformat(d)  # noqa: E731
+
+    def form(m, formed_on, golive):
+        """A live formation: each company's latest model dated by the 7th (at most MAX_MODEL_AGE days old), v2's rule."""
+        cutoff = f"{m}-07"
+        rows, sc, asofs = {}, {}, {}
+        for t in ALL:
+            ds_ = [x for x in hist.get(t, []) if x <= cutoff]
+            if not ds_ or (D8(cutoff) - D8(ds_[-1])).days > MAX_MODEL_AGE or not DG.level_before(t, RG.plus(cutoff, 1)):
+                continue
+            mt = NLS.load_metrics(t, ds_[-1])
+            rows[t], sc[t], asofs[t] = {"FUND": mt["FUND"], "ADJ": mt["ADJ"]}, eps(None, t, ds_[-1]), ds_[-1]
+        if len(rows) < 3:
+            return None
+        p = rank_pick(rows, list(rows), sc)
+        names = sorted(p, key=lambda t: (sc[t] is None, -(sc[t] or 0), t))
+        amax = max(asofs.values())
+        return {"month": m, "formed_on": formed_on, "basis": amax if golive else max(amax, formed_on), "listed": len(rows),
+                "in_month": sum(a[:7] == m for a in asofs.values()), "newest": amax, "oldest": min(asofs.values()),
+                "bulls": sum(rows[t]["FUND"] >= NLS.LABEL_CUT for t in rows), "names": names,
+                "sector": {t: SECTOR[t] for t in names}, "eps": {t: sc[t] for t in names},
+                "fund": {t: rows[t]["FUND"] for t in names}, "as_of": {t: asofs[t] for t in names}}
+
+    added = []
+    mm = GOLIVE_MONTHS[0]
+    while mm <= last[:7]:
+        if mm not in frozen and (mm in GOLIVE_MONTHS or last >= f"{mm}-08"):
+            x = form(mm, "2026-12-27" if mm in GOLIVE_MONTHS else last, mm in GOLIVE_MONTHS)
+            if x:
+                frozen[mm] = x
+                added.append(x)
+        y_, m_ = divmod(int(mm[:4]) * 12 + int(mm[5:]), 12)
+        mm = f"{y_:04d}-{m_ + 1:02d}"
+    fmt_g = lambda g: "" if g is None else f"{g:.6g}"  # noqa: E731
+    append_csv(os.path.join(JOURNAL, "picks.csv"), PICK_COLS,
+               [{"month": x["month"], "formed_on": x["formed_on"], "basis": x["basis"], "companies": x["listed"],
+                 "models_in_month": x["in_month"], "newest_model": x["newest"], "oldest_model": x["oldest"], "bulls": x["bulls"],
+                 PICK_COLS[-1]: " ".join(f"{t}:{x['sector'][t]}:{fmt_g(x['eps'][t])}:{x['fund'][t]:.4g}:{x['as_of'][t]}"
+                                         for t in x["names"])} for x in added], PICKS_NOTE)
+
+    # the month sequence: the engine's last two formations, then the frozen live ones (each bought after its basis date)
+    seq = [(m, {t: 1 / len(pk) for t in pk}, B.ENTRY[m]) for m, pk in ((m, pick(m, ALL)) for m in MONTHS[-2:])]
+    for m in sorted(frozen):
+        x = frozen[m]
+        k = bisect.bisect_right(DAYS, x["basis"])
+        seq.append((m, {t: 1 / len(x["names"]) for t in x["names"]}, DAYS[k] if k < NDAYS else None))
+    W = []
+    for wi in range(2, len(seq)):
+        m, _, entry = seq[wi]
+        if entry is None:
+            break
+        w = {}
+        for _, p, _ in seq[wi - 2:wi + 1]:
+            for t, x in p.items():
+                if DG.level_before(t, RG.plus(entry, 1)):
+                    w[t] = w.get(t, 0) + x / 3
+        tot = sum(w.values())
+        W.append((m, entry, {t: x / tot for t, x in w.items()}))
+    LV, CL = RS.CR.LEVEL, {}
+    jl = bisect.bisect_left(DAYS, LIVE_FROM_V2)
+    first_live = DAYS[jl] if jl < NDAYS else DAYS[-1]
+    s0 = max([wi for wi, (_, e, _) in enumerate(W) if e < first_live] or [0])
+    book, stops, month_of, holdings = [0.0] * NDAYS, [[] for _ in range(NDAYS)], [None] * NDAYS, []
+    prev = {}
+    for wi in range(s0, len(W)):
+        m, entry, w = W[wi]
+        e = DAYS.index(entry)
+        end = DAYS.index(W[wi + 1][1]) if wi + 1 < len(W) else NDAYS - 1
+        total, cost = [0.0] * (end - e + 1), [0.0] * (end - e + 1)
+        snap = []
+        for t, x in w.items():
+            L = LV[t]
+            held, val, order, out_day = True, x, False, None
+            total[0] += val
+            for k, j in enumerate(range(e + 1, end + 1), start=1):
+                if held:
+                    val *= L[j] / L[j - 1]
+                if order:
+                    held, order, out_day = False, False, DAYS[j]
+                    cost[k] += COST * 2 / len(w)
+                    stops[j].append(t)
+                elif held:
+                    order = L[j] / L[e] - 1 <= -0.10
+                total[k] += val
+            if wi == len(W) - 1:
+                if t not in CL:
+                    CL[t] = B.rt.fetch_prices(t)[0]
+                c0 = CL[t].get(entry)
+                snap.append({"ticker": t, "weight": x, "entry": entry, "entry_close": c0, "stop_price": c0 * 0.9 if c0 else None,
+                             "move": val / x - 1, "sector": SECTOR[t],
+                             "status": "held" if held and not order else
+                             ("stop hit; sells at the next close" if held else f"stopped {out_day}")})
+        turn = sum(abs(w.get(t, 0) - prev.get(t, 0)) for t in set(w) | set(prev)) if prev else 1.0
+        for k in range(1, len(total)):
+            book[e + k] = total[k] / total[k - 1] - 1 - cost[k] - (COST * turn if k == 1 else 0.0)
+            month_of[e + k] = m
+        prev = w
+        if wi == len(W) - 1:
+            holdings = sorted(snap, key=lambda z: (-z["weight"], z["ticker"]))
+    f, cash = G.FRAC["trend"], G.CASH
+    live = {"jdir": JOURNAL, "from": LIVE_FROM_V2, "days": DAYS[jl:], "book": book[jl:],
+            "strategy": [f[j] * book[j] + (1 - f[j]) * cash[j] - COST * abs(f[j] - f[j - 1]) for j in range(jl, NDAYS)],
+            "f": f[jl:], "cash": cash[jl:], "liq": [G.STATE_D[j - 1] for j in range(jl, NDAYS)],
+            "trend": [bool(G.TREND[j - 1]) for j in range(jl, NDAYS)], "month": month_of[jl:], "stops": stops[jl:],
+            "ff": [G.FF_V[bisect.bisect_right(G.FF_D, DAYS[j - 1]) - 1] for j in range(jl, NDAYS)],
+            "holdings": holdings, "book_month": W[-1][0], "book_entry": W[-1][1], "added": [x["month"] for x in added]}
+    lm = sorted(hist[t][-1] for t in ALL if hist.get(t))
+    models = {"newest": lm[-1], "oldest": lm[0], "fresh14": sum(1 for a in lm if (D8(last) - D8(a)).days <= 14), "n": len(lm)}
+    ent = {m: e_ for m, _, e_ in seq}
+    live_sets = []
+    for m in sorted(frozen):
+        x = dict(frozen[m], live=True, decision=None, entry=ent.get(m))
+        x["eps"] = {t: r6(g) for t, g in x["eps"].items()}
+        live_sets.append(x)
+    last3 = (monthly + live_sets)[-3:]
+    wts = {}
+    for x in last3:
+        for t in x["names"]:
+            wts[t] = wts.get(t, 0) + 1 / len(x["names"]) / len(last3)
+    book_now = {"months": [x["month"] for x in last3], "weights": wts}
+
     rr = lambda d: {k: [r6(x) for x in v] for k, v in d.items()}
     raw = {"version": "v2", "live_from": LIVE_FROM_V2, "days": DAYS, "books": rr(books), "sets": {un: rr(d) for un, d in sets.items()},
            "captest": rr(captest), "top_sector": top_sector,
@@ -277,11 +457,46 @@ def compute_v2(out):
            "spy_trend": tr, "liq": liq, "leave": leave, "need": leave + 5 * BAND * SM.MA[i], "weeks": weeks,
            "reg_spells": reg_spells, "ff_last": [G.FF_D[-1], G.FF_V[-1]], "monthly": monthly, "live_sets": live_sets,
            "book_now": book_now, "rows_now": rows_now, "picks_today": picks_today, "d_now": d_now,
+           "live": {k: ([r6(x) for x in v] if k in ("book", "strategy", "cash") else v) for k, v in live.items()},
+           "models": models,
            "label_cut": NLS.LABEL_CUT, "universe": list(ALL), "sector_of": {t: SECTOR[t] for t in ALL}}
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "raw.json"), "w") as fh:
         json.dump(raw, fh)
     print("raw.json written (v2):", DAYS[0], "to", DAYS[-1], "| months", MONTHS[0], "to", MONTHS[-1])
+
+
+def journal(R):
+    """Append the run's new live days to nav.csv (append-only) and log differences on recorded days in revisions.csv.
+    A day is recorded only once its close is final (after 16:30 New York time on that day)."""
+    import zoneinfo
+    L = R["live"]
+    path, rpath = os.path.join(L["jdir"], "nav.csv"), os.path.join(L["jdir"], "revisions.csv")
+    rows = read_csv(path)
+    rec = {r_["date"]: r_ for r_ in rows}
+    ny = datetime.datetime.now(zoneinfo.ZoneInfo("America/New_York"))
+    final = lambda d: d < ny.date().isoformat() or (d == ny.date().isoformat() and ny.hour * 60 + ny.minute >= 990)  # noqa: E731
+    stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    nav = float(rows[-1]["nav"]) if rows else 100.0
+    last_rec = rows[-1]["date"] if rows else ""
+    new, revs = [], []
+    for i, d in enumerate(L["days"]):
+        x = L["strategy"][i]
+        if d in rec:
+            if abs(float(rec[d]["strategy_return"]) - x) > 5e-5:
+                revs.append({"date": d, "recorded": rec[d]["strategy_return"], "recomputed": f"{x:.7f}", "found_at": stamp})
+            continue
+        if d <= last_rec or not final(d):
+            continue
+        nav *= 1 + x
+        new.append({"date": d, "invested": int(L["f"][i]), "liquidity": L["liq"][i], "trend_up": int(L["trend"][i]),
+                    "month": L["month"][i] or "", "book_return": f"{L['book'][i]:.7f}", "strategy_return": f"{x:.7f}",
+                    "nav": f"{nav:.4f}", "cash_rate": L["ff"][i], "stops": " ".join(L["stops"][i]), "recorded_at": stamp})
+    append_csv(path, NAV_COLS, new, NAV_NOTE)
+    append_csv(rpath, REV_COLS, revs, ["Recorded live days whose recomputation differs by more than 0.5 bp. The record keeps",
+                                        "the recorded value; these lines only document the difference."])
+    rows = read_csv(path)
+    return {"rows": rows, "ret": {r_["date"]: float(r_["strategy_return"]) for r_ in rows}, "new": len(new), "revisions": len(revs)}
 
 
 # ---------------------------------------------------------------- stage 2: the state
@@ -292,6 +507,12 @@ def assemble(out):
     BK = R["books"]
     F = R["frac"]["trend"]
     S = BK["strategy"]
+    LJ = journal(R) if R.get("live") else None
+    if LJ:                                   # the recorded live days replace the backtest's from the first live day
+        pos = {d: j for j, d in enumerate(D)}
+        for d, x in LJ["ret"].items():
+            if d in pos:
+                S[pos[d]] = x
 
     def seg(r, lo=None, hi=None):
         """Daily returns of days in (lo, hi]: lo and hi are dates; lo is the close the period starts from."""
@@ -518,9 +739,18 @@ def assemble(out):
         "captest": {era: {k: stats(v_, lo, hi) for k, v_ in R.get("captest", {}).items()} for era, lo, hi in ERAS},
         "top_sector": {k: statistics.fmean(v_.values()) * 100 for k, v_ in R.get("top_sector", {}).items()},
         "bulls_now": bulls_now, "book_now": {"months": R["book_now"]["months"], "weights": book},
+        "live": None if not LJ else {
+            "from": R["live"]["from"], "jdir": R["live"]["jdir"], "days": len(LJ["rows"]),
+            "invested_days": sum(int(r_["invested"]) for r_ in LJ["rows"]),
+            "since": (float(LJ["rows"][-1]["nav"]) / 100 - 1) * 100 if LJ["rows"] else 0.0,
+            "through": LJ["rows"][-1]["date"] if LJ["rows"] else None, "new": LJ["new"], "revisions": LJ["revisions"],
+            "rows": LJ["rows"][-60:], "holdings": R["live"]["holdings"], "book_month": R["live"]["book_month"],
+            "book_entry": R["live"]["book_entry"], "added": R["live"]["added"]},
+        "models": R.get("models"),
         "monthly_sets": [{"month": m["month"], "entry": m["entry"], "n": len(m["names"]), "listed": m["listed"],
                           "bulls": m.get("bulls"), "names": m["names"], "eps": m.get("eps", {}), "sector": m.get("sector", {}),
-                          "live": m.get("live", False)} for m in R["monthly"] + R.get("live_sets", [])],
+                          "live": m.get("live", False), "formed_on": m.get("formed_on"), "in_month": m.get("in_month"),
+                          "newest": m.get("newest"), "oldest": m.get("oldest")} for m in R["monthly"] + R.get("live_sets", [])],
     }
     with open(os.path.join(out, "state.json"), "w") as fh:
         json.dump(state, fh, separators=(",", ":"))
@@ -552,6 +782,9 @@ def assemble(out):
             v_ *= 1 + S[j]
             w.writerow([D[j], int(F[j]), LQ[j - 1], int(bool(TU[j - 1])), f"{S[j] * 100:.4f}", f"{v_:.3f}",
                         f"{BK['spy'][j] * 100:.4f}"])
+    if LJ:
+        print("journal:", len(LJ["rows"]), "live days, +%d new, %d revisions" % (LJ["new"], LJ["revisions"]),
+              "| picks added:", ", ".join(R["live"]["added"]) or "none")
     print("state.json:", last, "| position", state["signals"]["position"], "| trades", len(trades),
           "| YTD", f"{perf[2]['strategy']:+.2f}%", "| full", f"{st['2008-2026']['strategy']['ann']:+.1f}%",
           f"{st['2008-2026']['strategy']['maxdd']:.1f}%")

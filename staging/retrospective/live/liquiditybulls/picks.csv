@@ -1,0 +1,7 @@
+# LiquidityBulls v2: each month's ten picks, frozen when formed (append-only; never edit a line).
+# formed_on: the market date of the run that formed the set (the go-live sets 2026-11 and 2026-12 were formed on
+# 2026-12-27 as if on time). basis: the book buys at the close of the first trading day after this date.
+# eps_growth: latest-quarter EPS growth as a fraction (capped at 3 = +300%); composite: the model's fundamental composite.
+month,formed_on,basis,companies,models_in_month,newest_model,oldest_model,bulls,picks (ticker:sector:eps_growth:composite:model_date)
+2026-11,2026-12-27,2026-11-06,182,172,2026-11-06,2026-09-25,91,BAX:HEALTH:3:2.4:2026-11-06 MU:TECH:3:3.7:2026-11-06 OXY:ENERGY:3:2.9:2026-11-06 SRE:UTILITIES:3:2.4:2026-11-06 VLO:ENERGY:3:2.65:2026-11-06 APA:ENERGY:2.50877:2.6:2026-11-06 AVGO:TECH:2.15294:3.2:2026-10-30 LYB:MATERIALS:1.83755:2.85:2026-11-06 NVDA:TECH:1.27778:3:2026-11-06 TGT:DISCRETIONARY:1.00488:2.4:2026-11-06
+2026-12,2026-12-27,2026-12-04,180,115,2026-12-04,2026-10-23,88,BAX:HEALTH:3:2.4:2026-12-04 MU:TECH:3:3.7:2026-11-13 SRE:UTILITIES:3:2.4:2026-12-04 VLO:ENERGY:3:2.65:2026-12-04 OXY:ENERGY:2.7451:2.6:2026-12-04 APA:ENERGY:2.50877:2.6:2026-12-04 AVGO:TECH:2.15294:3.2:2026-10-30 LYB:MATERIALS:1.83755:2.85:2026-11-20 NVDA:TECH:1.27778:3:2026-11-06 DIS:MEDIA:1.06849:3.3:2026-12-04

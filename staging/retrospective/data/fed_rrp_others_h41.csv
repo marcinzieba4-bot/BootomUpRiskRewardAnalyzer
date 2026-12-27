@@ -2,6 +2,7 @@
 # foreign official accounts), Wednesday level, millions of dollars (series RESPPLLRD_N.WW), fetched 2026-12-06 from
 # https://www.federalreserve.gov/datadownload/ (Data Download Program, the H41 package). Current vintage. Published the next day.
 # 2026-12-09 and 2026-12-16 appended 2026-12-27 from the same H41 package (earlier rows unchanged; 2026-11-04 to 2026-12-02 checked equal).
+# Rolling update by fed_data_update.py from the same package: last run 2026-12-27, data to 2026-12-16.
 date,value
 2002-12-18,0
 2002-12-25,0

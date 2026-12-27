@@ -6,6 +6,7 @@ Build (and optionally deploy) LiquidityBulls' pages in the Discretionary AI Stra
     python3 staging/retrospective/liquidity_bulls_state.py assemble OUT  # state.json and the CSVs
     python3 staging/retrospective/liquidity_bulls_site.py OUT            # the pages, into OUT/site/
     python3 staging/retrospective/liquidity_bulls_site.py OUT --deploy   # also: back up, upload, invalidate
+    python3 staging/retrospective/liquidity_bulls_refresh.py              # all of it, as the daily scheduled task runs it
 
 The section's layout is CycleAnalyzer's (scripts/site_discretionary.py there): a registry the hub renders from, and
 for each strategy four tab pages, a feed and downloads. Deploying upserts this strategy's registry entry and keeps every
@@ -186,6 +187,19 @@ def page_now(S):
     srows = "".join(f"<tr><td><span class='pill {'on' if s == 'UP' else 'off'}'>{s}</span></td><td>{day(a)}</td><td>{day(b) if b < A['market'] else 'now'}</td></tr>"
                     for s, a, b in reversed(sp))
     bulls = "".join(f"<span>{e(t)}<small>{f:.2f}</small></span>" for t, f, _ in S["bulls_now"])
+    LV, MD = S.get("live") or {}, S.get("models") or {}
+    jrows = "".join(
+        f"<tr><td>{day(r['date'])}</td><td>{'in' if r['invested'] == '1' else 'cash'}</td><td>{e(r['liquidity'])}</td>"
+        f"<td>{'UP' if r['trend_up'] == '1' else 'DOWN'}</td><td class='{cl(float(r['strategy_return']))}'>{sg(float(r['strategy_return']) * 100, 2)}</td>"
+        f"<td>{float(r['nav']):.2f}</td><td class='l'>{e(r['stops']) or '—'}</td></tr>" for r in reversed(LV.get("rows", [])[-15:]))
+    hold = LV.get("holdings", [])
+    usd = lambda x: "—" if x is None else f"${x:,.2f}"  # noqa: E731
+    hrows = "".join(
+        f"<tr><td><b>{e(h['ticker'])}</b></td><td class='l'>{e(SECTOR_NAME.get(h['sector'], h['sector']))}</td><td>{h['weight'] * 100:.1f}%</td>"
+        f"<td>{usd(h['entry_close'])}</td><td>{usd(h['stop_price'])}</td>"
+        f"<td class='{cl(h['move'])}'>{sg(h['move'] * 100, 1)}</td><td class='l'>{e(('stopped ' + day(h['status'][8:])) if h['status'].startswith('stopped ') else h['status'])}</td></tr>" for h in hold)
+    n_held = sum(1 for h in hold if h["status"] == "held")
+    nxt = (datetime.date.fromisoformat(A["market"][:8] + "01") + datetime.timedelta(days=32)).replace(day=8)
     picks = "".join(f"<tr><td><b>{e(t)}</b></td><td class='l'>{e(SECTOR_NAME.get(sec, sec))}</td><td class='{cl(g)}'>{sg(None if g is None else g * 100, 0)}</td><td>{f:.2f}</td></tr>"
                     for t, g, f, sec in S["picks_today"])
     brows = "".join(f"<span>{e(t)}<small>{w * 100:.1f}%</small></span>" for t, w in book)
@@ -197,7 +211,7 @@ def page_now(S):
 
     body = f"""<div class="eyebrow">What is on now</div>
 <h1>{NAME} on {day(A['market'])}</h1>
-<p class="sub">Version 2.0 · liquidity from the Fed's H.4.1 of <b>{day(A['h41_week'])}</b> · prices to {day(A['market'])} · picks from the company
+<p class="sub">Version 2.0 · refreshed every weekday after the US close · liquidity from the Fed's H.4.1 of <b>{day(A['h41_week'])}</b> · prices to {day(A['market'])} · picks from the company
 models to {day(A['models'])} · paper-tracked from {day(S['strategy']['live_from'])}; returns in % of capital, after costs.</p>
 {act}
 <h2>Performance</h2>
@@ -218,14 +232,25 @@ models to {day(A['models'])} · paper-tracked from {day(S['strategy']['live_from
 </div>
 <h3>The latest H.4.1 weeks ($ trillion)</h3>
 <div class="tscroll"><table><thead><tr><th>Wednesday</th><th>Total assets</th><th>TGA</th><th>Reverse repos</th><th>Net liquidity</th><th>Week change</th><th>Used from</th></tr></thead><tbody>{wrows}</tbody></table></div>
-<h2>The stocks</h2>
-<p class="sub"><b>Today's ten picks</b>, from each company's latest model: of the {len(S['bulls_now'])} stocks rated Bull or Extreme Bull
-(of {len(S['universe'])}), the ten with the highest latest-quarter EPS growth, at most three from one sector. This is the set the next
-monthly formation would make from today's models; the book only buys while both filters are on.</p>
+<h2>Live record</h2>
+<p class="sub">Version 2.0 is paper-tracked from {day(LV.get('from'))}. Each trading day is written once to the journal after its close
+and never changed; a later recomputation that differs is listed in revisions.csv instead. {f"Journal through {day(LV['through'])}: {LV['days']} trading days, invested on {LV['invested_days']}, <b class='{cl(LV['since'])}'>{sg(LV['since'], 2)}</b>." if LV.get('days') else f"The first live day is {wday(LV.get('from') or A['market'])}; the journal starts with that day's close."}</p>
+{f'<div class="tscroll" style="max-width:820px"><table><thead><tr><th>Day</th><th>Book</th><th>Liquidity</th><th>SPY trend</th><th>Return</th><th>NAV</th><th class="l">Stops</th></tr></thead><tbody>{jrows}</tbody></table></div>' if jrows else ''}
+<div class="dl" style="margin:12px 0"><a href="{BASE}/data/journal/nav.csv">nav.csv</a><a href="{BASE}/data/journal/picks.csv">picks.csv</a><a href="{BASE}/data/journal/revisions.csv">revisions.csv</a><a href="{BASE}/data/journal/runs.csv">runs.csv</a></div>
+<h2>The book</h2>
+<p class="sub">The {e(LV.get('book_month', ''))} rebalance, bought at the close of {day(LV.get('book_entry'))}: the three newest monthly picks
+({e(', '.join(S['book_now']['months']))}) held together. {n_held} of {len(hold)} positions held. The book is in the market only while both
+filters are on; out of the market the positions are still tracked, so stops and the next rebalance follow the rules. The stop is 10% below
+the purchase close (total return; the price shown ignores dividends) and sells at the next close.</p>
+<div class="tscroll" style="max-width:880px"><table><thead><tr><th>Stock</th><th class="l">Sector</th><th>Weight</th><th>Bought at</th><th>Stop near</th><th>Since purchase<br>(to the exit if stopped)</th><th class="l">Status</th></tr></thead><tbody>{hrows}</tbody></table></div>
+<h2>The next picks</h2>
+<p class="sub">The {nxt.strftime('%B')} picks form on the first run on or after {day(nxt.isoformat())}, from each company's latest model dated
+by the 7th, and are then frozen. From today's models they would be: of the {len(S['bulls_now'])} stocks rated Bull or Extreme Bull
+(of {len(S['universe'])}), the ten with the highest latest-quarter EPS growth, at most three from one sector.</p>
 <div class="tscroll" style="max-width:560px"><table><thead><tr><th>Stock</th><th class="l">Sector</th><th>EPS growth, latest quarter</th><th>Composite</th></tr></thead><tbody>{picks}</tbody></table></div>
-<p class="sub"><b>The book if both filters turned on today ({nb} names):</b> the three newest monthly picks held together
-({e(', '.join(S['book_now']['months']))}), each name's weight in grey. Each position carries a 10% stop from its purchase price.</p>
-<div class="names">{brows}</div>
+<p class="sub"><b>Company models:</b> newest {day(MD.get('newest'))}, {MD.get('fresh14', 0)} of {MD.get('n', 0)} dated within 14 days
+of {day(A['market'])}, oldest {day(MD.get('oldest'))}. The models are point-in-time research built in batches; a company whose newest
+model is more than 45 days old on the 7th is left out of that month's picks.</p>
 <p class="sub"><b>All {len(S['bulls_now'])} stocks rated bullish today</b> (composite of at least {S['label_cut']}), composite in grey:</p>
 <div class="names">{bulls}</div>
 """
@@ -249,7 +274,7 @@ C('c_tr',{{type:'line',data:{{labels:D.td,datasets:[line('Distance from the 200-
 # ---------------------------------------------------------------- Strategy
 def page_strategy(S, md_text):
     import markdown
-    doc = markdown.markdown(md_text, extensions=["tables", "sane_lists"])
+    doc = markdown.markdown(md_text, extensions=["tables", "sane_lists", "fenced_code"])
     doc = doc.replace("<table>", '<div class="tscroll"><table>').replace("</table>", "</table></div>")
     return shell(f"{NAME} — Strategy", "strategy", f'<div class="doc"><div class="eyebrow">Strategy document</div>{doc}</div>')
 
@@ -402,7 +427,7 @@ def page_trades(S):
         f"<td class='neg'>{sg(t['maxdd'], 1)}</td><td class='why'>{e(t['why_in'])}</td><td class='why'>{e(t['why_out'])}</td>"
         f"<td class='wrap'>{len(t['names'])}: {e(', '.join(t['names']))}</td></tr>" for t in reversed(T))
     fmt = lambda m, t: f"{t} ({SECTOR_NAME.get(m['sector'].get(t), '')}{'' if m['eps'].get(t) is None else ', ' + sg(m['eps'][t] * 100, 0)})"  # noqa: E731
-    mrows = "".join(f"<tr><td>{e(m['month'])}</td><td>{day(m['entry']) if m['entry'] else 'live only'}</td><td>{m['n']} of {m['bulls']} bulls</td>"
+    mrows = "".join(f"<tr><td>{e(m['month'])}</td><td>{('formed ' + day(m['formed_on']) + '<br>') if m.get('formed_on') else ''}{day(m['entry']) if m['entry'] else 'pending'}</td><td>{m['n']} of {m['bulls']} bulls</td>"
                     f"<td class='wrap'>{e(', '.join(fmt(m, t) for t in m['names']))}</td></tr>" for m in reversed(S["monthly_sets"]))
     body = f"""<div class="eyebrow">Trades</div>
 <h1>{NAME}: every trade</h1>
@@ -471,7 +496,12 @@ def build(out):
     files = {k: v.encode() for k, v in pages.items()}
     for f in ("trades.csv", "bull_sets.csv", "daily.csv"):
         files[f"discretionary-ai/{SID}/data/{f}"] = open(os.path.join(out, f), "rb").read()
-    feed = {k: S[k] for k in ("strategy", "asof", "signals", "performance", "bulls_now", "picks_today", "book_now", "last_trade")}
+    jdir = (S.get("live") or {}).get("jdir")
+    for f in ("picks.csv", "nav.csv", "revisions.csv", "runs.csv"):
+        if jdir and os.path.exists(os.path.join(jdir, f)):
+            files[f"discretionary-ai/{SID}/data/journal/{f}"] = open(os.path.join(jdir, f), "rb").read()
+    feed = {k: S[k] for k in ("strategy", "asof", "signals", "performance", "bulls_now", "picks_today", "book_now", "last_trade", "models")}
+    feed["live"] = {k: v for k, v in (S.get("live") or {}).items() if k not in ("jdir", "rows")}
     feed["stats"] = {era: {k: S["stats"][era][k] for k in ("strategy", "spy", "bulls_always", "all_bulls")} for era in S["stats"]}
     files[f"data/discretionary-ai/{SID}.json"] = json.dumps(feed, indent=1).encode()
     site = os.path.join(out, "site")

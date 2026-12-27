@@ -1,0 +1,3 @@
+# Recorded live days whose recomputation differs by more than 0.5 bp. The record keeps
+# the recorded value; these lines only document the difference.
+date,recorded,recomputed,found_at

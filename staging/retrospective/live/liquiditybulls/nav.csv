@@ -1,0 +1,4 @@
+# LiquidityBulls v2 live journal from 2026-12-28 (append-only; a recorded day is never changed: a later
+# recomputation that differs goes to revisions.csv). Returns are fractions after costs; nav starts at 100 at the
+# close before the first live day. invested: 1 if both filters were UP at the previous close.
+date,invested,liquidity,trend_up,month,book_return,strategy_return,nav,cash_rate,stops,recorded_at
