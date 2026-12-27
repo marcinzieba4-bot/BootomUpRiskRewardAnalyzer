@@ -351,8 +351,9 @@ def assemble(out):
         for k in ("strategy", "spy", "bulls_always", "liquidity_only", "trend_only", "equal", "all_bulls"):
             if k in BK:
                 row[k] = cum(seg(BK[k], lo)) * 100
-        if lo:
-            row["invested"] = statistics.fmean(F[j] for j in range(1, N) if D[j] > lo) * 100
+        inv_ = [F[j] for j in range(1, N) if lo and D[j] > lo]
+        if inv_:
+            row["invested"] = statistics.fmean(inv_) * 100
         perf.append(row)
     v, pk = 1.0, 1.0
     for x in S[1:]:

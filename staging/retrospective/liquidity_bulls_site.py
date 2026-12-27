@@ -11,7 +11,8 @@ The section's layout is CycleAnalyzer's (scripts/site_discretionary.py there): a
 for each strategy four tab pages, a feed and downloads. Deploying upserts this strategy's registry entry and keeps every
 other entry, refreshes the hub's inline copy of the registry, backs up every object it replaces under
 backups/<stamp>-discretionary/, uploads, and invalidates the CloudFront paths. The page style (liquidity_bulls_site.css)
-is the section's own. HINDSIGHT: see LIQUIDITY_BULLS.md. Model output, not investment advice.
+is the section's own. It renders a version-2.0 state (liquidity_bulls_state.py compute without --v1). HINDSIGHT: see
+LIQUIDITY_BULLS.md. Model output, not investment advice.
 """
 import datetime
 import html
@@ -29,6 +30,10 @@ BUCKET, PREFIX, DIST = "s3bucketmz", "veerock-site/static", "E15IJW4438D21G"
 MINUS = "−"
 CSS = open(os.path.join(HERE, "liquidity_bulls_site.css")).read()
 GOLD, INK, BLUE, GREEN, RED, GREY = "#9a6f12", "#12122a", "#2a78d6", "#1baf7a", "#dc2626", "#8b90ab"
+PICKS = "The ten picks, always held"
+SECTOR_NAME = {"TECH": "Tech", "MEDIA": "Media & telecom", "ENERGY": "Energy", "MATERIALS": "Materials",
+               "INDUSTRIALS": "Industrials", "DISCRETIONARY": "Consumer disc.", "STAPLES": "Staples", "HEALTH": "Health",
+               "FINANCIALS": "Financials", "UTILITIES": "Utilities"}
 FRAME_JS = """
 (function(){
   var inFrame=false;try{inFrame=window.self!==window.top}catch(e){inFrame=true}
@@ -95,6 +100,11 @@ def next_day(s):
     return d.isoformat()
 
 
+def lc(s):
+    """Lower-case a reason's first letter for use mid-sentence, but keep an acronym such as SPY."""
+    return s if s[:2].isupper() else s[:1].lower() + s[1:]
+
+
 def legend(items):
     return '<div class="legend">' + "".join(f'<span><i style="background:{c}"></i>{e(t)}</span>' for t, c in items) + "</div>"
 
@@ -121,7 +131,7 @@ td.wrap{{white-space:normal;min-width:240px;max-width:360px;text-align:left;font
 </style><script>{FRAME_JS}</script></head><body>
 <nav class="topnav"><div class="in"><a class="brand" href="/discretionary-ai/#{SID}/{active}">ZembiHF <span>·</span> {NAME}</a>{nav}<a href="/discretionary-ai/">All strategies</a></div></nav>
 <div class="wrap">{body}
-<footer class="pg">{NAME} is model output from AI-written company research and public Fed data, tracked on paper; it is not investment advice. Its rules were chosen with hindsight on 2017–2026 data. Past and simulated performance is not indicative of future results.</footer>
+<footer class="pg">{NAME} is model output from AI-written company research and public Fed data, tracked on paper; it is not investment advice. Its rules were chosen with hindsight on 2008–2026 data. Past and simulated performance is not indicative of future results.</footer>
 </div>{js_data}{chart_js}</body></html>"""
 
 
@@ -136,9 +146,9 @@ def page_now(S):
     nb = len(book)
     wk = datetime.date.fromisoformat(A["h41_week"])
     h41_wed, h41_rel, h41_use = ((wk + datetime.timedelta(days=n)).isoformat() for n in (7, 8, 12))
-    pos_line = (f"<b>Position: in the market</b>, holding the {nb}-name bull book." if on else
+    pos_line = (f"<b>Position: in the market</b>, holding the {nb}-name book." if on else
                 f"<b>Position: cash</b>, earning the federal funds rate ({G['cash_rate']:.2f}%)."
-                + (f" Out since the close of {day(lt['exit'])} ({e(lt['why_out'].lower())})." if lt and lt["exit"] else ""))
+                + (f" Out since the close of {day(lt['exit'])} ({e(lc(lt['why_out']))})." if lt and lt["exit"] else ""))
     liq_line = (f"<b>Liquidity: {L['state']}</b> since {day(L['since'])}. Net liquidity's 100-day average moved "
                 f"<b>{sg(L['c20'], 2)}</b> over 20 trading days; the regime turns {'DOWN below ' + sg(-L['band'], 2) if L['state'] == 'UP' else 'UP above ' + sg(L['band'], 2)}.")
     tr_line = (f"<b>Market trend: {'UP' if T['state'] == 'UP' else 'DOWN'}</b> since {day(T['since'])}. SPY (total return) is "
@@ -154,7 +164,7 @@ def page_now(S):
         need_line = "<b>Both filters are on.</b> The book stays in until either turns off."
     act = f"""<div class="action"><h3>{'In the market' if on else 'Out of the market'}</h3><ul>
 <li>{pos_line}</li><li>{liq_line}</li><li>{tr_line}</li><li>{need_line}</li>
-<li><b>Next data:</b> the Fed's H.4.1 for Wednesday {day(h41_wed)} is released {wday(h41_rel)}; the rules use it from {wday(h41_use)}. SPY's trend is checked at every close. The bullish set refreshes with each month's new company models.</li></ul></div>"""
+<li><b>Next data:</b> the Fed's H.4.1 for Wednesday {day(h41_wed)}, normally released the next day ({wday(h41_rel)}; holiday weeks can run later). The rules use it from {wday(h41_use)}, and never before it is published. SPY's trend is checked at every close. The ten picks refresh each month from the company models dated by the 7th.</li></ul></div>"""
 
     tiles = ""
     for lab in ("MTD", "QTD", "YTD", "Last 12 months", "Since live signals", "Since inception"):
@@ -176,22 +186,24 @@ def page_now(S):
     srows = "".join(f"<tr><td><span class='pill {'on' if s == 'UP' else 'off'}'>{s}</span></td><td>{day(a)}</td><td>{day(b) if b < A['market'] else 'now'}</td></tr>"
                     for s, a, b in reversed(sp))
     bulls = "".join(f"<span>{e(t)}<small>{f:.2f}</small></span>" for t, f, _ in S["bulls_now"])
+    picks = "".join(f"<tr><td><b>{e(t)}</b></td><td class='l'>{e(SECTOR_NAME.get(sec, sec))}</td><td class='{cl(g)}'>{sg(None if g is None else g * 100, 0)}</td><td>{f:.2f}</td></tr>"
+                    for t, g, f, sec in S["picks_today"])
     brows = "".join(f"<span>{e(t)}<small>{w * 100:.1f}%</small></span>" for t, w in book)
     ltxt = ""
     if lt:
-        ltxt = (f"<p class='sub'>Last trade: in at the close of {day(lt['entry'])} ({e(lt['why_in'].lower())}), "
-                + (f"out at the close of {day(lt['exit'])} ({e(lt['why_out'].lower())}), " if lt["exit"] else "still open, ")
+        ltxt = (f"<p class='sub'>Last trade: in at the close of {day(lt['entry'])} ({e(lc(lt['why_in']))}), "
+                + (f"out at the close of {day(lt['exit'])} ({e(lc(lt['why_out']))}), " if lt["exit"] else "still open, ")
                 + f"{lt['days']} trading days, <b class='{cl(lt['ret'])}'>{sg(lt['ret'], 2)}</b> after costs (SPY {sg(lt['spy'], 2)}).</p>")
 
     body = f"""<div class="eyebrow">What is on now</div>
 <h1>{NAME} on {day(A['market'])}</h1>
-<p class="sub">Liquidity from the Fed's H.4.1 of <b>{day(A['h41_week'])}</b> · prices to {day(A['market'])} · bullish set from the company
+<p class="sub">Version 2.0 · liquidity from the Fed's H.4.1 of <b>{day(A['h41_week'])}</b> · prices to {day(A['market'])} · picks from the company
 models to {day(A['models'])} · paper-tracked from {day(S['strategy']['live_from'])}; returns in % of capital, after costs.</p>
 {act}
 <h2>Performance</h2>
 <p class="sub">Before {day(S['strategy']['live_from'])} the figures are the backtest: the same rules on point-in-time signals. From then on they are the signals as published.</p>
 <div class="grid">{tiles}</div>
-<div class="panel">{legend([(NAME, GOLD), ('SPY', INK), ('Bull stocks, always held', BLUE)])}
+<div class="panel">{legend([(NAME, GOLD), ('SPY', INK), (PICKS, BLUE)])}
 <div class="chart"><canvas id="c_1y"></canvas></div><p class="note">Cumulative return over the last 12 months, %. Green bands: days {NAME} was in the market.</p></div>
 {ltxt}
 <h2>The indicators</h2>
@@ -207,11 +219,15 @@ models to {day(A['models'])} · paper-tracked from {day(S['strategy']['live_from
 <h3>The latest H.4.1 weeks ($ trillion)</h3>
 <div class="tscroll"><table><thead><tr><th>Wednesday</th><th>Total assets</th><th>TGA</th><th>Reverse repos</th><th>Net liquidity</th><th>Week change</th><th>Used from</th></tr></thead><tbody>{wrows}</tbody></table></div>
 <h2>The stocks</h2>
-<p class="sub"><b>Bullish on fundamentals today: {len(S['bulls_now'])} of {len(S['universe']) if 'universe' in S else 68}</b> (composite of at least {S.get('label_cut', 2.375)}: Bull or Extreme Bull), from each company's latest model. Composite in grey.</p>
-<div class="names">{bulls}</div>
-<p class="sub"><b>The book if both filters turned on today ({nb} names):</b> the three newest monthly bullish sets held together
+<p class="sub"><b>Today's ten picks</b>, from each company's latest model: of the {len(S['bulls_now'])} stocks rated Bull or Extreme Bull
+(of {len(S['universe'])}), the ten with the highest latest-quarter EPS growth, at most three from one sector. This is the set the next
+monthly formation would make from today's models; the book only buys while both filters are on.</p>
+<div class="tscroll" style="max-width:560px"><table><thead><tr><th>Stock</th><th class="l">Sector</th><th>EPS growth, latest quarter</th><th>Composite</th></tr></thead><tbody>{picks}</tbody></table></div>
+<p class="sub"><b>The book if both filters turned on today ({nb} names):</b> the three newest monthly picks held together
 ({e(', '.join(S['book_now']['months']))}), each name's weight in grey. Each position carries a 10% stop from its purchase price.</p>
 <div class="names">{brows}</div>
+<p class="sub"><b>All {len(S['bulls_now'])} stocks rated bullish today</b> (composite of at least {S['label_cut']}), composite in grey:</p>
+<div class="names">{bulls}</div>
 """
     d1 = S["d1y"]
     ind = S["indicators"]
@@ -220,7 +236,7 @@ models to {day(A['models'])} · paper-tracked from {day(S['strategy']['live_from
             "lc": [x["c20"] for x in ind["liq"]], "lu": [1 if x["state"] == "UP" else 0 for x in ind["liq"]],
             "td": [x["date"] for x in ind["trend"]], "tv": [x["dist"] for x in ind["trend"]], "band": S["signals"]["liquidity"]["band"]}
     charts = f"""
-C('c_1y',{{type:'line',data:{{labels:D.d,datasets:[line('{NAME}',D.s,'{GOLD}',2.4),line('SPY',D.p,'{INK}',1.4),line('Bull stocks, always held',D.b,'{BLUE}',1.4)]}},options:Object.assign(base('%'),{{}})}});
+C('c_1y',{{type:'line',data:{{labels:D.d,datasets:[line('{NAME}',D.s,'{GOLD}',2.4),line('SPY',D.p,'{INK}',1.4),line('{PICKS}',D.b,'{BLUE}',1.4)]}},options:Object.assign(base('%'),{{}})}});
 (function(){{var c=Chart.getChart('c_1y');if(c){{c.options.plugins.shade={{on:D.on}};c.update()}}}})();
 C('c_liq',{{type:'line',data:{{labels:D.ld,datasets:[line('Net liquidity',D.lv,'{BLUE}',1.4),line('100-day average',D.lm,'{GOLD}',2.4)]}},options:base('T',3)}});
 C('c_c20',{{type:'line',data:{{labels:D.ld,datasets:[line('20-day change',D.lc,'{GOLD}',2),line('+band',D.ld.map(function(){{return D.band}}),'{RED}',1,[5,4]),line('−band',D.ld.map(function(){{return -D.band}}),'{RED}',1,[5,4])]}},options:base('%')}});
@@ -239,8 +255,8 @@ def page_strategy(S, md_text):
 
 
 # ---------------------------------------------------------------- Backtest
-LAB = {"strategy": NAME, "liquidity_only": "Liquidity filter only", "trend_only": "Trend filter only",
-       "bulls_always": "Bull stocks, always held", "equal": "Equal weight, all 68", "spy": "SPY"}
+LAB = {"strategy": NAME, "all_bulls": "All bulls, both filters (v1's pick on 182)", "liquidity_only": "Liquidity filter only",
+       "trend_only": "Trend filter only", "bulls_always": PICKS, "equal": "Equal weight, all 182", "spy": "SPY"}
 
 
 def stat_row(lab, era, s, hl=False):
@@ -256,11 +272,12 @@ def stat_row(lab, era, s, hl=False):
 
 def page_backtest(S):
     st = S["stats"]
-    a, b = st["2017-2026"]["strategy"], st["2008-2026"]["strategy"]
-    t1 = (tile("Return a year", sg(a["ann"], 1), "2017–2026, compounded", cl(a["ann"]))
-          + tile("Max drawdown", sg(a["maxdd"], 1), f"SPY {sg(st['2017-2026']['spy']['maxdd'], 1)}", "neg")
-          + tile("Sharpe", f"{a['sharpe']:.2f}", f"Sortino {a['sortino']:.2f}")
-          + tile("Return / max drawdown", f"{a['calmar']:.2f}", f"SPY {st['2017-2026']['spy']['calmar']:.2f}")
+    a, b = st["2019-2026"]["strategy"], st["2008-2026"]["strategy"]
+    ab = st["2019-2026"]["all_bulls"]
+    t1 = (tile("Return a year", sg(a["ann"], 1), f"2019–2026 · all bulls {sg(ab['ann'], 1)}", cl(a["ann"]))
+          + tile("Max drawdown", sg(a["maxdd"], 1), f"all bulls {sg(ab['maxdd'], 1)} · SPY {sg(st['2019-2026']['spy']['maxdd'], 1)}", "neg")
+          + tile("Sharpe", f"{a['sharpe']:.2f}", f"all bulls {ab['sharpe']:.2f} · Sortino {a['sortino']:.2f}")
+          + tile("Return / max drawdown", f"{a['calmar']:.2f}", f"all bulls {ab['calmar']:.2f} · SPY {st['2019-2026']['spy']['calmar']:.2f}")
           + tile("Volatility", f"{a['vol']:.1f}%", "annualized, daily")
           + tile("Invested", f"{a['invested']:.0f}%", "of trading days"))
     t2 = (tile("Return a year", sg(b["ann"], 1), "2008–2026, compounded", cl(b["ann"]))
@@ -270,47 +287,60 @@ def page_backtest(S):
           + tile("Positive years", f"{b['pos_years'][0]}/{b['pos_years'][1]}", f"worst {sg(b['worst_year'][1], 1)} ({b['worst_year'][0]})")
           + tile("Worst month", sg(b["worst_month"][1], 1), b["worst_month"][0], "neg"))
     rows = ""
-    for k in ("strategy", "liquidity_only", "trend_only", "bulls_always", "equal", "spy"):
-        for era in ("2017-2026", "2008-2016", "2008-2026"):
+    for k in ("strategy", "all_bulls", "liquidity_only", "trend_only", "bulls_always", "equal", "spy"):
+        for era in ("2019-2026", "2008-2018", "2008-2026"):
             rows += stat_row(LAB[k], era.replace("-", "–"), st[era][k], k == "strategy")
     yrs = sorted(S["years"]["strategy"], reverse=True)
     yr_rows = "".join(
         f"<tr><td>{y}</td><td>{S['invested_years'][y]:.0f}%</td>"
         + "".join(f"<td class='{cl(S['years'][k][y])}'>{'<b>' if k == 'strategy' else ''}{sg(S['years'][k][y], 1)}{'</b>' if k == 'strategy' else ''}</td>"
-                  for k in ("strategy", "liquidity_only", "trend_only", "bulls_always", "spy")) + "</tr>" for y in yrs)
+                  for k in ("strategy", "all_bulls", "liquidity_only", "trend_only", "spy")) + "</tr>" for y in yrs)
     cr = "".join(
         f"<tr><td>{day(c['peak'])} → {day(c['trough'])}</td><td class='neg'>{sg(c['spy'], 1)}</td><td>{c['invested']:.0f}%</td>"
         + "".join(f"<td class='{cl(c[k])}'>{'<b>' if k == 'strategy' else ''}{sg(c[k], 1)}{'</b>' if k == 'strategy' else ''}</td>"
                   for k in ("strategy", "liquidity_only", "trend_only", "bulls_always")) + "</tr>" for c in S["crashes"])
     own = "".join(f"<tr><td>{day(o['peak'])}</td><td>{day(o['trough'])}</td><td>{day(o['recovered']) if o['recovered'] else 'not yet'}</td>"
                   f"<td class='neg'>{sg(o['depth'], 1)}</td><td class='{cl(o['spy'])}'>{sg(o['spy'], 1)}</td></tr>" for o in S["own_dd"])
+    SETN = {"A": "Half A (every other of the 182; top 5)", "B": "Half B (the rest; top 5)",
+            "NEW114": "The 114 added in the wide run", "OLD68": "The original 68"}
     sets = ""
     for un, d in S["sets"].items():
-        for era in ("2017-2026", "2008-2016"):
+        for era in ("2019-2026", "2008-2018"):
             x, y = d[era]["strategy"], d[era]["bulls_always"]
-            sets += (f"<tr><td>{e(un)}</td><td>{era.replace('-', '–')}</td><td class='{cl(x['ann'])}'>{sg(x['ann'], 1)}</td><td class='neg'>{sg(x['maxdd'], 1)}</td>"
+            sets += (f"<tr><td>{e(SETN.get(un, un))}</td><td>{era.replace('-', '–')}</td><td class='{cl(x['ann'])}'>{sg(x['ann'], 1)}</td><td class='neg'>{sg(x['maxdd'], 1)}</td>"
                      f"<td>{x['calmar']:.2f}</td><td class='{cl(y['ann'])}'>{sg(y['ann'], 1)}</td><td class='neg'>{sg(y['maxdd'], 1)}</td><td>{y['calmar']:.2f}</td></tr>")
-    s68 = st
-    for era in ("2008-2016", "2017-2026"):
-        x, y = s68[era]["strategy"], s68[era]["bulls_always"]
-        sets = (f"<tr class='hl'><td>All 68</td><td>{era.replace('-', '–')}</td><td class='{cl(x['ann'])}'>{sg(x['ann'], 1)}</td><td class='neg'>{sg(x['maxdd'], 1)}</td>"
+    for era in ("2008-2018", "2019-2026"):
+        x, y = st[era]["strategy"], st[era]["bulls_always"]
+        sets = (f"<tr class='hl'><td>All 182 (top 10)</td><td>{era.replace('-', '–')}</td><td class='{cl(x['ann'])}'>{sg(x['ann'], 1)}</td><td class='neg'>{sg(x['maxdd'], 1)}</td>"
                 f"<td>{x['calmar']:.2f}</td><td class='{cl(y['ann'])}'>{sg(y['ann'], 1)}</td><td class='neg'>{sg(y['maxdd'], 1)}</td><td>{y['calmar']:.2f}</td></tr>") + sets
+    CT = S["captest"]
+    CTN = [("W182|CAP3", "Top 10 by EPS growth, max 3 a sector (v2)"), ("W182|EPSG", "Top 10 by EPS growth, no cap"),
+           ("W182|ALL", "All bulls (v1's pick)")]
+    cap_rows = ""
+    for key, lab in CTN:
+        u, g = CT["2008-2018"][key + "|ungated"], CT["2019-2026"][key + "|both"]
+        g8 = CT["2019-2026"][key + "|ungated"]
+        cap_rows += (f"<tr class='{'hl' if key.endswith('CAP3') else ''}'><td>{e(lab)}</td><td class='{cl(u['ann'])}'>{sg(u['ann'], 1)}</td>"
+                     f"<td class='{cl(g8['ann'])}'>{sg(g8['ann'], 1)}</td><td class='{cl(g['ann'])}'>{sg(g['ann'], 1)}</td>"
+                     f"<td class='neg'>{sg(g['maxdd'], 1)}</td><td>{g['calmar']:.2f}</td><td>{g['sharpe']:.2f}</td></tr>")
+    tsec = S.get("top_sector", {})
     body = f"""<div class="eyebrow">Backtest</div>
 <h1>{NAME}, {day(st['2008-2026']['strategy']['from'])} – {day(S['asof']['market'])}</h1>
 <p class="sub">Daily, after 0.10% costs on every trade and switch, cash at the effective federal funds rate. The rules were chosen on
-2017–2026, so 2008–2016 is the check outside that era. Every figure is simulated; read LiquidityBulls' strategy document for the hindsight in it.</p>
-<h3>2017–2026: the era the version was chosen on</h3><div class="grid">{t1}</div>
+2017–2026 and the ten-pick selection was tested on 2008–2026, so no part of this history is untouched. Liquidity data is taken as valid
+from 2019. Every figure is simulated; read LiquidityBulls' strategy document for the hindsight in it.</p>
+<h3>2019–2026: the years the liquidity signal is trusted</h3><div class="grid">{t1}</div>
 <h3>2008–2026: the full history</h3><div class="grid">{t2}</div>
-<div class="panel">{legend([(NAME, GOLD), ('SPY', INK), ('Bull stocks, always held', BLUE)])}
+<div class="panel">{legend([(NAME, GOLD), ('SPY', INK), (PICKS, BLUE)])}
 <div class="chart"><canvas id="c_eq"></canvas></div><p class="note">Growth of $100, log scale, weekly. Green bands: weeks {NAME} was in the market.</p></div>
-<div class="panel"><h3 style="margin-top:0">Drawdown from the highest value (%)</h3>{legend([(NAME, GOLD), ('SPY', INK), ('Bull stocks, always held', BLUE)])}
+<div class="panel"><h3 style="margin-top:0">Drawdown from the highest value (%)</h3>{legend([(NAME, GOLD), ('SPY', INK), (PICKS, BLUE)])}
 <div class="chart sm"><canvas id="c_dd"></canvas></div></div>
 <h2>By period</h2>
 <p class="sub">Return / max drawdown is the yearly return over the worst drawdown. Ulcer is the root mean square of the daily drawdown: how deep and how long the typical drawdown runs.</p>
 <div class="tscroll"><table><thead><tr><th>Book</th><th>Period</th><th>Return / yr</th><th>Vol</th><th>Sharpe</th><th>Sortino</th><th>Max DD</th><th>Return / max DD</th><th>Ulcer</th><th>Positive years</th><th>Worst year</th><th>Invested</th></tr></thead><tbody>{rows}</tbody></table></div>
 <h2>Where the crashes went</h2>
 <p class="sub">SPY's eight worst drawdowns since 2008, peak to trough, and each book over the same days.</p>
-<div class="tscroll"><table><thead><tr><th>SPY peak → trough</th><th>SPY</th><th>{NAME} invested</th><th>{NAME}</th><th>Liquidity only</th><th>Trend only</th><th>Bulls always</th></tr></thead><tbody>{cr}</tbody></table></div>
+<div class="tscroll"><table><thead><tr><th>SPY peak → trough</th><th>SPY</th><th>{NAME} invested</th><th>{NAME}</th><th>Liquidity only</th><th>Trend only</th><th>Picks always</th></tr></thead><tbody>{cr}</tbody></table></div>
 <p class="sub">The two filters catch different falls. The liquidity regime stands aside in slow, Fed-driven bear markets (2018's quantitative
 tightening, 2022). The 200-day trend steps aside in fast shocks that come while liquidity is still rising (2020, 2025). Before 2017 the
 liquidity regime was UP through the 2008–2011 crises (quantitative easing), and only the trend filter helped.</p>
@@ -318,15 +348,22 @@ liquidity regime was UP through the 2008–2011 crises (quantitative easing), an
 <div class="tscroll"><table><thead><tr><th>Peak</th><th>Trough</th><th>Recovered</th><th>Depth</th><th>SPY over the same days</th></tr></thead><tbody>{own}</tbody></table></div>
 <h2>Calendar years</h2>
 <div class="panel">{legend([(NAME, GOLD), ('SPY', INK)])}<div class="chart sm"><canvas id="c_yr"></canvas></div></div>
-<div class="tscroll" style="max-height:460px;overflow:auto"><table><thead><tr><th>Year</th><th>Invested</th><th>{NAME}</th><th>Liquidity only</th><th>Trend only</th><th>Bulls always</th><th>SPY</th></tr></thead><tbody>{yr_rows}</tbody></table></div>
+<div class="tscroll" style="max-height:460px;overflow:auto"><table><thead><tr><th>Year</th><th>Invested</th><th>{NAME}</th><th>All bulls, both filters</th><th>Liquidity only</th><th>Trend only</th><th>SPY</th></tr></thead><tbody>{yr_rows}</tbody></table></div>
+<h2>The sector cap</h2>
+<p class="sub">Version 2.0 caps any one sector at three of the ten picks; the next-best bull from another sector takes the place. The cap
+was added when v2 was adopted, and tested before deployment against the uncapped rule and against all bulls (BULL_SELECTION_182.md,
+section 7). Without the cap the largest sector averaged {tsec.get('uncapped', 0):.0f}% of the picks; with it, {tsec.get('cap3', 0):.0f}%.</p>
+<div class="tscroll"><table><thead><tr><th>Selection, all 182</th><th>2008–2018, no filters</th><th>2019–2026, no filters</th><th>2019–2026, both filters</th><th>Max DD</th><th>Return / max DD</th><th>Sharpe</th></tr></thead><tbody>{cap_rows}</tbody></table></div>
 <h2>Other sets of stocks</h2>
-<p class="sub">The same rules on halves of the 68 (A: every other name, B: the rest) and on the 44 names added last (NEW44).</p>
-<div class="tscroll"><table><thead><tr><th>Stocks</th><th>Period</th><th>{NAME} return</th><th>Max DD</th><th>Return / max DD</th><th>Bulls always return</th><th>Max DD</th><th>Return / max DD</th></tr></thead><tbody>{sets}</tbody></table></div>
+<p class="sub">The same rules on halves of the 182 (A: every other name, B: the rest; top 5 with at most 3 a sector), on the 114 names added
+in the wide run and on the original 68 (top 10 each).</p>
+<div class="tscroll"><table><thead><tr><th>Stocks</th><th>Period</th><th>{NAME} return</th><th>Max DD</th><th>Return / max DD</th><th>Picks always held</th><th>Max DD</th><th>Return / max DD</th></tr></thead><tbody>{sets}</tbody></table></div>
 <h2>How this version was picked</h2>
-<p class="sub">Four versions were run on the same bull stocks (all with the 10% stop), with the comparison fixed before the first run
-(net_liquidity_gate.py). The liquidity filter alone failed its pre-declared test: it kept the worst drawdown (the 2020 crash). Adding the
-200-day trend filter, a variant listed in advance, gave the shallowest drawdown since 2017 on all four sets of stocks, and was picked after
-the run. Before 2017 the trend filter alone did better; that is stated wherever these figures are shown.</p>
+<p class="sub">Version 1.0 held every bull among 68 stocks; the filters were picked from four versions run with the comparison fixed in advance
+(net_liquidity_gate.py). Version 2.0 keeps those filters and holding rules and widens the list to all 182 series. Nine ways of choosing
+ten bulls a month were then run, with four checks fixed before the first run: beat holding all bulls before 2019 and since, under the
+filters, and on both halves of the stocks. Only the latest-quarter EPS growth passed all four. Momentum earned the most since 2019 but
+lagged all bulls before it. Nine rules were tried, so a winner by chance is possible; paper tracking is the real test.</p>
 """
     c = S["curve"]
     data = {"d": c["dates"], "s": [round(100 * (1 + x / 100), 2) for x in c["strategy"]],
@@ -337,8 +374,8 @@ the run. Before 2017 the trend filter alone did better; that is stated wherever 
     charts = f"""Chart.register(shade);
 var o=base('');o.scales.y.type='logarithmic';o.scales.y.ticks.callback=function(v){{var s=String(v);return /^(1|2|5)0*$/.test(s)?'$'+v:''}};
 o.plugins.tooltip.callbacks.label=function(c){{return ' '+c.dataset.label+': $'+c.parsed.y.toFixed(0)}};o.plugins.shade={{on:D.on}};
-C('c_eq',{{type:'line',data:{{labels:D.d,datasets:[line('{NAME}',D.s,'{GOLD}',2.4),line('SPY',D.p,'{INK}',1.4),line('Bull stocks, always held',D.b,'{BLUE}',1.4)]}},options:o}});
-C('c_dd',{{type:'line',data:{{labels:D.d,datasets:[line('{NAME}',D.sd,'{GOLD}',2),line('SPY',D.pd,'{INK}',1.2),line('Bull stocks, always held',D.bd,'{BLUE}',1.2)]}},options:base('%',1)}});
+C('c_eq',{{type:'line',data:{{labels:D.d,datasets:[line('{NAME}',D.s,'{GOLD}',2.4),line('SPY',D.p,'{INK}',1.4),line('{PICKS}',D.b,'{BLUE}',1.4)]}},options:o}});
+C('c_dd',{{type:'line',data:{{labels:D.d,datasets:[line('{NAME}',D.sd,'{GOLD}',2),line('SPY',D.pd,'{INK}',1.2),line('{PICKS}',D.bd,'{BLUE}',1.2)]}},options:base('%',1)}});
 var yo=base('%',1);yo.interaction={{mode:'index',intersect:false}};
 C('c_yr',{{type:'bar',data:{{labels:D.y,datasets:[{{label:'{NAME}',data:D.ys,backgroundColor:'{GOLD}',borderRadius:4}},{{label:'SPY',data:D.yp,backgroundColor:'{INK}',borderRadius:4}}]}},options:yo}});
 """
@@ -364,23 +401,25 @@ def page_trades(S):
         f"<td class='{cl(t['ret'])}'><b>{sg(t['ret'], 2)}</b></td><td class='{cl(t['spy'])}'>{sg(t['spy'], 2)}</td>"
         f"<td class='neg'>{sg(t['maxdd'], 1)}</td><td class='why'>{e(t['why_in'])}</td><td class='why'>{e(t['why_out'])}</td>"
         f"<td class='wrap'>{len(t['names'])}: {e(', '.join(t['names']))}</td></tr>" for t in reversed(T))
-    mrows = "".join(f"<tr><td>{e(m['month'])}</td><td>{day(m['entry']) if m['entry'] else 'live only'}</td><td>{m['n']} of {m['listed']}</td><td class='wrap'>{e(', '.join(m['names']))}</td></tr>"
-                    for m in reversed(S["monthly_sets"]))
+    fmt = lambda m, t: f"{t} ({SECTOR_NAME.get(m['sector'].get(t), '')}{'' if m['eps'].get(t) is None else ', ' + sg(m['eps'][t] * 100, 0)})"  # noqa: E731
+    mrows = "".join(f"<tr><td>{e(m['month'])}</td><td>{day(m['entry']) if m['entry'] else 'live only'}</td><td>{m['n']} of {m['bulls']} bulls</td>"
+                    f"<td class='wrap'>{e(', '.join(fmt(m, t) for t in m['names']))}</td></tr>" for m in reversed(S["monthly_sets"]))
     body = f"""<div class="eyebrow">Trades</div>
 <h1>{NAME}: every trade</h1>
 <p class="sub">A trade is one stretch in the market: bought at the close on the day both filters are on, sold at the close on the day
-either turns off. Inside a trade the book holds the last three monthly bullish sets, renewed each month, with a 10% stop on each position.
+either turns off. Inside a trade the book holds the last three monthly picks of ten, renewed each month, with a 10% stop on each position.
 Returns after costs; trades before {day(S['strategy']['live_from'])} are the backtest.</p>
 <div class="grid">{tiles}</div>
 <div class="dl" style="margin:16px 0"><a href="{BASE}/data/trades.csv">trades.csv</a><a href="{BASE}/data/bull_sets.csv">bull_sets.csv</a><a href="{BASE}/data/daily.csv">daily.csv</a></div>
 <h2>Trades, newest first</h2>
 <input class="filter" placeholder="Filter, e.g. 2022 or NVDA" oninput="flt(this,'tt')">
-<div class="tscroll" style="max-height:720px;overflow:auto"><table id="tt"><thead><tr><th>In (close)</th><th>Out (close)</th><th>Days</th><th>Return</th><th>SPY</th><th>Max DD</th><th class="l">Why in</th><th class="l">Why out</th><th class="l">Newest bullish set at entry</th></tr></thead><tbody>{rows}</tbody></table></div>
-<h2>The monthly bullish sets</h2>
-<p class="sub">Each month's stocks rated Bull or Extreme Bull by their first model of the month, bought on the purchase day when the
-filters are on. The book holds the last three sets equally.</p>
+<div class="tscroll" style="max-height:720px;overflow:auto"><table id="tt"><thead><tr><th>In (close)</th><th>Out (close)</th><th>Days</th><th>Return</th><th>SPY</th><th>Max DD</th><th class="l">Why in</th><th class="l">Why out</th><th class="l">Newest picks at entry</th></tr></thead><tbody>{rows}</tbody></table></div>
+<h2>The monthly picks</h2>
+<p class="sub">Each month's ten picks: of the stocks rated Bull or Extreme Bull by their models dated by the 7th, the ten with the highest
+latest-quarter EPS growth, at most three from one sector (sector and EPS growth in brackets). Bought on the purchase day when the filters
+are on; the book holds the last three sets equally.</p>
 <input class="filter" placeholder="Filter, e.g. MSFT" oninput="flt(this,'tm')">
-<div class="tscroll" style="max-height:640px;overflow:auto"><table id="tm"><thead><tr><th>Month</th><th>Purchase day</th><th>Bullish</th><th class="l">Names</th></tr></thead><tbody>{mrows}</tbody></table></div>
+<div class="tscroll" style="max-height:640px;overflow:auto"><table id="tm"><thead><tr><th>Month</th><th>Purchase day</th><th>Picked</th><th class="l">Picks</th></tr></thead><tbody>{mrows}</tbody></table></div>
 <script>function flt(i,id){{var q=i.value.toLowerCase();document.querySelectorAll('#'+id+' tbody tr').forEach(function(r){{r.style.display=r.textContent.toLowerCase().indexOf(q)<0?'none':''}})}}</script>
 """
     return shell(f"{NAME} — Trades", "trades", body)
@@ -393,21 +432,22 @@ def registry_entry(S):
     G = S["signals"]
     L, T = G["liquidity"], G["trend"]
     if G["position"] == "IN":
-        sig = f"In the market: liquidity UP and SPY above its 200-day average; holding {len(S['book_now']['weights'])} bullish stocks."
+        sig = f"In the market: liquidity UP and SPY above its 200-day average; holding {len(S['book_now']['weights'])} stocks."
     else:
         sig = (f"Cash. Liquidity {L['state']} since {day(L['since'])}"
                + (f" (needs net liquidity near ${L['need']:.2f}T to turn UP)" if L["state"] != "UP" else "")
-               + f"; SPY {sg(T['dist'], 1)} vs its 200-day average. {len(S['bulls_now'])} stocks rated bullish.")
+               + f"; SPY {sg(T['dist'], 1)} vs its 200-day average. Picks if it turns on: {', '.join(x[0] for x in S['picks_today'])}.")
     return dict(
         id=SID, name=NAME, group="Equities", eyebrow="Equities · US stocks",
-        tagline="Hold the US stocks the AI-written company models rate Bull or Extreme Bull, but only while Fed net liquidity "
-                "is rising and SPY is above its 200-day average; otherwise sit in cash. A 10% stop on every position.",
-        assets=["US stocks (68)", "Cash"], horizon="Weeks to months", rebalance="Monthly picks · daily gate",
+        tagline="Of 182 US stocks, hold the ten rated Bull or Extreme Bull by the AI-written company models with the fastest "
+                "quarterly EPS growth (at most three per sector), but only while Fed net liquidity is rising and SPY is above its "
+                "200-day average; otherwise sit in cash. A 10% stop on every position.",
+        assets=["US stocks (182)", "Cash"], horizon="Weeks to months", rebalance="Monthly picks · daily gate",
         status="Paper-tracked", live_since=S["strategy"]["live_from"], asof=S["asof"]["market"],
         stats=[dict(label="YTD", value=round(per["YTD"]["strategy"], 2), unit="%"),
                dict(label="Since live signals", value=round(per["Since live signals"]["strategy"], 2), unit="%"),
-               dict(label="Backtest Sharpe", value=round(st["sharpe"], 2), unit=""),
-               dict(label="Max drawdown", value=round(st["maxdd"], 1), unit="%")],
+               dict(label="Sharpe since 2019", value=round(S["stats"]["2019-2026"]["strategy"]["sharpe"], 2), unit=""),
+               dict(label="Max drawdown since 2019", value=round(S["stats"]["2019-2026"]["strategy"]["maxdd"], 1), unit="%")],
         compare=dict(ytd=round(per["YTD"]["strategy"], 2), since_live=round(per["Since live signals"]["strategy"], 2),
                      ann=round(st["ann"], 1), vol=round(st["vol"], 1), sharpe=round(st["sharpe"], 2), maxdd=round(st["maxdd"], 1)),
         signal=sig, signal_asof=S["asof"]["market"],
@@ -431,8 +471,8 @@ def build(out):
     files = {k: v.encode() for k, v in pages.items()}
     for f in ("trades.csv", "bull_sets.csv", "daily.csv"):
         files[f"discretionary-ai/{SID}/data/{f}"] = open(os.path.join(out, f), "rb").read()
-    feed = {k: S[k] for k in ("strategy", "asof", "signals", "performance", "bulls_now", "book_now", "last_trade")}
-    feed["stats"] = {era: {k: S["stats"][era][k] for k in ("strategy", "spy", "bulls_always")} for era in S["stats"]}
+    feed = {k: S[k] for k in ("strategy", "asof", "signals", "performance", "bulls_now", "picks_today", "book_now", "last_trade")}
+    feed["stats"] = {era: {k: S["stats"][era][k] for k in ("strategy", "spy", "bulls_always", "all_bulls")} for era in S["stats"]}
     files[f"data/discretionary-ai/{SID}.json"] = json.dumps(feed, indent=1).encode()
     site = os.path.join(out, "site")
     for k, v in files.items():

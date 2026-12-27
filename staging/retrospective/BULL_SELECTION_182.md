@@ -252,3 +252,64 @@ It is also compared with uncapped EPSG, and the share of the largest sector in t
 - If it fails either, the result is reported to the owner before anything is deployed.
 
 Formation: first Friday only, since that is v2's rule.
+
+### 7.3 Results of the cap test (first-Friday formation; run 2026-12-27)
+
+`liquidity_bulls_state.py compute` (v2) then `assemble`. The uncapped and all-bulls rows reproduce section 6 exactly: EPSG under
+both filters, 2019–2026, +16.1% / −11.2% / 1.43; all bulls +11.8% / −12.2% / 0.97. So the v2 engine matches the study's.
+
+| Check | EPSG-CAP3 (v2) | EPSG, no cap | All bulls | Verdict |
+|---|---|---|---|---|
+| R1: 2008–2018, no filters, return a year | **+14.4%** | +15.0% | +11.2% | pass |
+| R2: 2019–2026, no filters, return a year | **+26.3%** | +27.4% | +19.6% | pass |
+| R3: 2019–2026, both filters, return ÷ max DD (return) | **1.40** (+15.5%) | 1.43 (+16.1%) | 0.97 (+11.8%) | pass |
+| R4: half A, top 5, both filters, 2019–2026 | **+17.5%** | — | +12.2% | pass |
+| R4: half B, top 5, both filters, 2019–2026 | **+12.0%** | — | +11.4% | pass |
+
+**EPSG-CAP3 passes all four checks, so v2 goes live with the cap, as section 7.2 decided in advance.**
+
+**What the cap costs and buys:**
+
+- Since 2019, under both filters, it costs 0.6 points a year (+15.5% against +16.1%). The worst drawdown is about
+  the same: −11.1% against −11.2%.
+- Over 2008–2026 it costs 0.5 points a year (+13.2% against +13.7%). The worst drawdown is −27.5% against −26.5%.
+- The largest sector's share of the picks falls from 35% to 29% on average.
+- On half B the cap's return ÷ max drawdown (0.86) is below all bulls' (0.90). R4 compares returns only, so it passes.
+
+The cap is insurance against one sector's crash and costs a little return. The backtest has no sector crash big
+enough to show its benefit.
+
+**Today's v2 picks** (latest models), with the cap: BAX, MU, SRE, VLO, OXY, APA, AVGO, LYB, NVDA, DIS. CVX and
+SHEL, the fourth and fifth energy names, give way to NVDA and DIS.
+
+**A finding from the run (post-hoc, recorded as found).** The full history's second-worst drawdown, −23.4% from May
+to June 2013, comes from one stock.
+
+- FNMA, in conservatorship and quoted over the counter, rose about 476% from March to July 2013.
+- It sat in every monthly pick from December 2012 to May 2013, so its rise and partial fall drive 2013's +81.6%.
+- FNMA is picked only in 2012–2017, so it does not touch 2019–2026.
+
+A sensitivity without FNMA follows in 7.4. It is a check only and changes no rule.
+
+### 7.4 Sensitivity: without FNMA (post-hoc, a check only)
+
+Run with `liquidity_bulls_v2_no_fnma.py`: the same v2 rule and the all-bulls book on 181 series, FNMA removed.
+
+| | v2, all 182 | v2, no FNMA | All bulls, all 182 | All bulls, no FNMA |
+|---|---|---|---|---|
+| 2008–2018, no filters | +14.4% | **+11.9%** | +11.2% | **+10.2%** |
+| 2008–2018, both filters | +11.6% / −27.5% | +9.4% / −27.5% | +8.3% / −27.8% | +7.5% / −28.2% |
+| 2019–2026, both filters | +15.5% / −11.1% | +15.5% / −11.1% | +11.8% / −12.2% | +11.7% / −12.3% |
+| 2008–2026, both filters | +13.2% / −27.5% | +11.9% / −27.5% | +9.8% / −27.8% | +9.3% / −28.2% |
+
+**What it shows:**
+
+- **Since 2019 nothing changes.** FNMA was never picked then.
+- **Before 2019 the rule still beats all bulls without FNMA,** but the margin halves: 1.7 points a year with no
+  filters, against 3.2 with it.
+- **One stock carries about 2.5 points a year** of v2's 2008–2018 return with no filters, and 1.3 points of its
+  2008–2026 return under the filters.
+- R1 would still pass without FNMA.
+
+No rule changes. FNMA stays in the list, because the historical universe rule put it there and its prices are
+real. The full-history figures quoted for v2 include it, and the strategy document says so.
