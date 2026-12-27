@@ -198,7 +198,22 @@ worst drawdown deepens to −24.7%.
 
 ### 6.5 The as-run formation (sensitivity)
 
-*(The as-run sensitivity is running; this section is filled in when it finishes.)*
+With the as-run formation (each month's set waits for the latest series), **T3 flips to PASS**. Under both filters,
+2017–2026, SPLIT's 0.87 now beats LiquidityBulls' 0.84, because LiquidityBulls' own drawdown deepens to −14.6% under
+this formation. T1, T2 and T4 pass in both formations.
+
+The verdict stands on the pre-declared first-Friday formation: **T3 FAIL**. But T3 sits on a knife edge, and the
+difference between the split and LiquidityBulls under both filters is within the noise of the formation rule.
+
+| W182 | First Friday (primary) | As run |
+|---|---|---|
+| SPLIT, trend filter, 2008–2026 | +13.1% / −18.4% / 0.71 | +13.5% / −18.7% / 0.73 |
+| SPLIT, trend filter, 2017–2026 | +15.1% / −17.2% / 0.88 | +16.1% / −16.5% / 0.98 |
+| Equal weight, trend filter, 2008–2026 | +11.3% / −19.6% / 0.58 | +11.6% / −19.7% / 0.59 |
+| LiquidityBulls, both filters, 2017–2026 | +12.3% / −12.2% / 1.01 | +12.2% / −14.6% / 0.84 |
+| MORE114 tech bulls vs tech equal, ungated, 2017–2026 | +18.7% vs +24.2% | +18.6% vs +24.6% |
+
+The section 6.3 book and the failure of the tech label on the new tech names hold in both formations.
 
 ### 6.6 The split's picks now (each series' latest model, 2026-09-25 to 2026-12-18)
 
