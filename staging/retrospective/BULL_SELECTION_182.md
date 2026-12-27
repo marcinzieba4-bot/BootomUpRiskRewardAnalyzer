@@ -1,7 +1,7 @@
 # Choosing within the bull set on all 182 stocks (HINDSIGHT)
 
-**Status: pre-declared, before the first run.** Sections 1–5 were written and committed before any result existed.
-Results go in section 6.
+**Status: run.** Sections 1–5 were written and committed (e00a2d8fa98) before any result existed. Section 6 has
+the results; everything in it beyond the test of section 4 is post-hoc.
 
 Code: `bull_selection_182.py` (`compute OUT.json`, then `report OUT.json`). It uses the LiquidityBulls engine on the 182
 US-dollar series (`RETRO_UNIVERSE=wide182`).
@@ -112,4 +112,98 @@ These are named in advance, and every result is a hypothesis:
 
 ## 6. Results
 
-*(Filled in after the run.)*
+First-Friday formation, prices to 2026-12-24, after costs. "Both filters" means liquidity UP and SPY above its 200-day
+average. Tables: `bull_selection_182.py report OUT.json`.
+
+### 6.1 The test (pre-declared): one robust rule, EPSG
+
+| Rule | R1 ungated 2008–18 | R2 ungated 2019–26 | R3 both filters 2019–26: return ÷ max DD (return) | R4 halves A, B | Robust |
+|---|---|---|---|---|---|
+| All bulls (baseline) | +11.2% | +19.6% | 0.97 (+11.8%) | +12.2%, +11.4% | |
+| MOM | +8.8% ✗ | +34.5% ✓ | 1.44 (+19.0%) ✓ | +16.8%, +21.1% ✓ | no |
+| MOM12 | +10.1% ✗ | +33.8% ✓ | 1.38 (+19.2%) ✓ | +17.9%, +20.2% ✓ | no |
+| HIGH | +8.7% ✗ | +16.9% ✗ | 1.02 (+12.0%) ✓ | +11.6%, +11.8% ✗ | no |
+| FUND | +9.6% ✗ | +21.1% ✓ | 1.47 (+14.5%) ✓ | +14.7%, +13.0% ✓ | no |
+| LOWVOL | +8.7% ✗ | +11.3% ✗ | 0.72 (+7.8%) ✗ | +8.3%, +6.9% ✗ | no |
+| **EPSG** | **+15.0% ✓** | **+27.4% ✓** | **1.43 (+16.1%) ✓** | **+17.5%, +12.0% ✓** | **YES** |
+| CHEAP | +14.3% ✓ | +15.5% ✗ | 0.47 (+9.9%) ✗ | +7.4%, +12.0% ✗ | no |
+| GAP | +12.0% ✓ | +21.3% ✓ | 0.94 (+15.2%) ✗ | +10.5%, +16.0% ✗ | no |
+| QM | +9.6% ✗ | +28.8% ✓ | 1.51 (+17.5%) ✓ | +19.0%, +13.0% ✓ | no |
+
+**EPSG** keeps the 10 bulls with the highest latest-quarter EPS growth. It is the only rule that beat all bulls in both
+eras without the filters. By the rule of section 4 it is proposed as **LiquidityBulls v2 (182 stocks)**, for paper
+tracking.
+
+**The caveat: the as-run formation.** There, EPSG passes R1–R3 but misses R4 in half B by 0.2 points a year (+10.8%
+against +11.0%), and no rule is robust. Its edge is real in both eras ungated, but thin on one half of the stocks
+under the filters.
+
+### 6.2 Momentum and the composite: big since 2019, and lost before
+
+| Rule | Ungated 2008–2018 | Ungated 2019–2026 | Both filters 2019–2026 |
+|---|---|---|---|
+| All bulls (baseline) | +11.2% | +19.6% | +11.8% / −12.2% |
+| MOM (the owner's example) | +8.8% | +34.5% | +19.0% / −13.2% |
+| QM (composite + momentum) | +9.6% | +28.8% | +17.5% / −11.6%, ratio 1.51, the best |
+| FUND (composite) | +9.6% | +21.1% | +14.5% / −9.8%, the shallowest drawdown |
+
+All three lost to all bulls in 2008–2018. This is the era dependence found before (`LIQUIDITY_BULLS_WIDE.md` 6.5).
+MOM's 2026 (+55%) rests on a few large moves: MRNA's 12-1 momentum is +765% on its latest model.
+
+**The others:**
+
+- **LOWVOL, HIGH and CHEAP** did not help.
+- **CHEAP and GAP** won before 2019 and lost after.
+
+### 6.3 EPSG in detail (post-hoc)
+
+**Size** (both filters, 2019–2026, return ÷ max drawdown; ungated 2008–2018 return in brackets):
+
+| 5 names | 10 names | 15 names | 20 names | All bulls |
+|---|---|---|---|---|
+| 1.23 (+18.3%) | 1.43 (+15.0%) | 1.47 (+12.3%) | 1.24 (+12.3%) | 0.97 (+11.2%) |
+
+The rule beat all bulls at every size, in both measures.
+
+**Risk from 2019-01-02, both filters:**
+
+| | EPSG top 10 | All bulls (v1 rules, 182) |
+|---|---|---|
+| Return a year | **+16.1%** | +11.7% to +11.8% |
+| Total | +228% | +143% |
+| Volatility | 10.7% | 8.1% |
+| Sharpe (no risk-free) | **1.45** | 1.42 |
+| Worst drawdown | −11.2% (2020-01-17 → 02-28) | −12.2% |
+| Return ÷ max DD | **1.43** | 0.97 |
+| Worst month | −6.9% | −8.4% |
+| Months up | 83% | 84% |
+
+**Calendar years, both filters (EPSG against all bulls):**
+
+| Year | EPSG | All bulls | Year | EPSG | All bulls |
+|---|---|---|---|---|---|
+| 2019 | +8.3% | +6.3% | 2023 | +17.9% | +19.0% |
+| 2020 | +11.0% | +1.5% | 2024 | +15.8% | +16.2% |
+| 2021 | +11.7% | +25.6% | 2025 | +23.4% | +14.0% |
+| 2022 | +3.7% | −2.0% | 2026 | +39.8% | +15.9% |
+
+EPSG trailed in 2021, 2023 and 2024. Its gains came in 2020, 2022, 2025 and 2026, so the edge is uneven.
+
+**Gates.** With the trend filter alone, EPSG gave +19.6% / −16.6% / 1.18 since 2019.
+
+### 6.4 The picks now (latest models; the book is in cash while liquidity is DOWN)
+
+| Rule | Top 10 among 90 bulls |
+|---|---|
+| **EPSG** | MU, VLO, BAX, SRE, OXY, APA, AVGO, LYB, CVX, SHEL |
+| MOM | MRNA, MU, AMD, INTC, MPC, VLO, PSX, APA, TRGP, TGT |
+| QM | MU, INTC, TXN, DOW, LYB, CAT, AMAT, MPC, TGT, LLY |
+
+EPSG's list is heavy in energy (VLO, OXY, APA, CVX, SHEL): five of ten names now. The rule has no sector cap.
+
+### 6.5 The hindsight in these results
+
+- Nine rules were tried. One passed the primary test, and it missed by 0.2 points under the other formation. A lucky
+  winner cannot be ruled out. Paper tracking is the real test.
+- The 182 stocks are today's large caps, so survivorship remains.
+- None of this enters a model, a fact sheet or a method rule.
