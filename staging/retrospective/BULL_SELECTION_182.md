@@ -207,3 +207,48 @@ EPSG's list is heavy in energy (VLO, OXY, APA, CVX, SHEL): five of ten names now
   winner cannot be ruled out. Paper tracking is the real test.
 - The 182 stocks are today's large caps, so survivorship remains.
 - None of this enters a model, a fact sheet or a method rule.
+
+## 7. LiquidityBulls v2 and the sector cap (pre-declared 2026-12-27, before its first run)
+
+The owner adopted EPSG as **LiquidityBulls v2** and added a cap of **three names per sector** ("yes, cap sector to 3
+names"). The cap is a new rule, so its effect is measured before the site changes.
+
+### 7.1 The v2 rules, fixed here
+
+**Stocks:** the 182 US-dollar series, in the ten sector buckets of `regime_select.py`.
+
+**Each month's picks:**
+
+1. Read each series' first model dated by the 7th of the month (first Friday).
+2. Take the bulls: composite of at least 2.375.
+3. Rank them by latest-quarter EPS growth (`pattern_search_24.features`: `eps_q` against `eps_q_prior`, capped at
+   ±300%, from prints published by the model's as-of date). A bull without a reading ranks last. Ties are broken by
+   composite, then ticker.
+4. Walk down the ranking and take each name unless its sector already has three. Stop at ten. With fewer eligible
+   bulls, hold fewer.
+5. With fewer than three bulls in all, use the top third by composite (v1's fallback).
+
+**Holding:**
+
+- equal weight within each monthly set, and the last three sets held together;
+- a 10% stop on each position from its purchase, and 0.10% costs;
+- invested only while, at the prior close, BAND25 liquidity is UP and SPY's total-return index is above its 200-day
+  average. Otherwise cash at the fed funds rate, with 0.10% per switch.
+
+**Live from 2026-12-28**, the first trading day after these rules were fixed.
+
+### 7.2 The cap test
+
+The capped rule (EPSG-CAP3) is put through the four checks of section 4, against all bulls:
+
+- top 10 on W182;
+- top 5 with a cap of 3 in each half.
+
+It is also compared with uncapped EPSG, and the share of the largest sector in the picks is reported.
+
+**What follows:**
+
+- If EPSG-CAP3 passes R1 and R3, v2 goes live with the cap.
+- If it fails either, the result is reported to the owner before anything is deployed.
+
+Formation: first Friday only, since that is v2's rule.

@@ -9,9 +9,13 @@ The strategy is the gate study's "both" book, fixed in net_liquidity_gate.py's d
 - held only on days when, at the previous close, (1) the smoothed net-liquidity regime (BAND25) read UP and (2) SPY's
   total-return index was above its 200-day average; otherwise cash at the effective federal funds rate.
 
+Version 2.0 (2026-12-27, BULL_SELECTION_182.md section 7; the live version from 2026-12-28): the same holding rules
+and filters on all 182 US-dollar series, but each month only ten bulls: the highest latest-quarter EPS growth, at most
+three per sector, from the models dated by the 7th of the month.
+
 Two stages:
-    python3 staging/retrospective/liquidity_bulls_state.py compute OUT_DIR   # the engine (minutes): OUT_DIR/raw.json
-    python3 staging/retrospective/liquidity_bulls_state.py assemble OUT_DIR  # raw.json -> state.json and the CSVs
+    python3 staging/retrospective/liquidity_bulls_state.py compute OUT_DIR [--v1]   # the engine (minutes): OUT_DIR/raw.json
+    python3 staging/retrospective/liquidity_bulls_state.py assemble OUT_DIR         # raw.json -> state.json and the CSVs
 
 Nothing here is an input to any model, fact sheet, builder or method rule (retro/README.md, "The one rule"). Reads only.
 """
@@ -30,7 +34,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 SID, NAME = "liquiditybulls", "LiquidityBulls"
-LIVE_FROM = "2026-12-07"            # the first trading day after the rules were fixed (2026-12-06)
+LIVE_FROM = "2026-12-07"            # v1: the first trading day after the rules were fixed (2026-12-06)
+LIVE_FROM_V2 = "2026-12-28"         # v2: the first trading day after its rules were fixed (2026-12-27)
+V2_N, V2_CAP, V2_HALF_N = 10, 3, 5
 BAND = 0.0025
 COST = 0.001
 
@@ -130,6 +136,154 @@ def compute(out):
     print("raw.json written:", DAYS[0], "to", DAYS[-1], "| months", MONTHS[0], "to", MONTHS[-1])
 
 
+# ---------------------------------------------------------------- stage 1, version 2.0
+def compute_v2(out):
+    os.environ["RETRO_UNIVERSE"] = "wide182"
+    os.environ["RETRO_FORM"] = "first7"
+    with contextlib.redirect_stdout(io.StringIO()):
+        import net_liquidity_gate as G
+        import pattern_search_24 as PS
+    SM, NLS = G.SM, G.NLS
+    DG, RS, B, P, X, RG = G.DG, G.RS, G.B, G.P, G.X, G.RG
+    DAYS, NDAYS, MONTHS = G.DAYS, G.NDAYS, G.MONTHS
+    ALL = tuple(sorted(B.TICKERS))
+    MORE = tuple(sorted(X.MORE))
+    OLD = tuple(t for t in ALL if t not in MORE)
+    assert len(ALL) == 182 and len(MORE) == 114 and B.FIRST7
+    SECTOR = RG.SECTOR_OF
+    meas = NLS.MEAS
+    cache = {}
+
+    def eps(m, t, as_of=None):
+        """Latest-quarter EPS growth on the model's as-of date (pattern_search_24's reading)."""
+        if as_of is None and (m, t) in PS.ROWS:
+            return PS.ROWS[(m, t)].get("eps_q_g")
+        k = (t, as_of or meas[m][t]["as_of"])
+        if k not in cache:
+            try:
+                cache[k] = PS.features(t, {"as_of": k[1]}).get("eps_q_g")
+            except Exception:                                   # no reading: ranks last
+                cache[k] = None
+        return cache[k]
+
+    def rank_pick(rows, names, score, n=V2_N, cap=V2_CAP):
+        """The v2 pick from {ticker: metrics} rows: bulls by EPS growth, at most `cap` per sector, up to n names."""
+        names = [t for t in names if t in rows]
+        bulls = [t for t in names if rows[t]["FUND"] >= NLS.LABEL_CUT]
+        if len(bulls) < 3:
+            return NLS.bull_pick(rows, names, "LABEL") or {}
+        ranked = sorted(bulls, key=lambda t: (score[t] is None, -(score[t] or 0), -rows[t]["FUND"], t))
+        chosen, cnt = [], {}
+        for t in ranked:
+            if cap and cnt.get(SECTOR[t], 0) >= cap:
+                continue
+            chosen.append(t)
+            cnt[SECTOR[t]] = cnt.get(SECTOR[t], 0) + 1
+            if len(chosen) == n:
+                break
+        return {t: 1 / len(chosen) for t in chosen}
+
+    def pick(m, u, n=V2_N, cap=V2_CAP):
+        names = DG.listed(m, u)
+        return rank_pick(meas[m], names, {t: eps(m, t) for t in names if t in meas[m]}, n, cap)
+
+    def book(u, n=V2_N, cap=V2_CAP):
+        return DG.cohorts({m: pick(m, u, n, cap) for m in MONTHS}, u, 3)
+
+    rb = RS.daily(book(ALL), "FIX10")
+    ab = RS.daily(G.bull_book(ALL), "FIX10")
+    books = {"strategy": G.gate(rb, "trend"), "liquidity_only": G.gate(rb, "daily"), "trend_only": G.gate(rb, "trendonly"),
+             "bulls_always": rb, "all_bulls": G.gate(ab, "trend"),
+             "equal": RS.daily({m: RS.equal(m, ALL) for m in MONTHS}, "FIX10"), "spy": P.SPY}
+    sets = {}
+    for un, u, n in (("A", ALL[0::2], V2_HALF_N), ("B", ALL[1::2], V2_HALF_N), ("NEW114", MORE, V2_N), ("OLD68", OLD, V2_N)):
+        r0 = RS.daily(book(u, n), "FIX10")
+        sets[un] = {"strategy": G.gate(r0, "trend"), "bulls_always": r0}
+    print("books", flush=True)
+
+    # the cap test (BULL_SELECTION_182.md 7.2)
+    unc = RS.daily(book(ALL, V2_N, None), "FIX10")
+    captest = {"W182|CAP3|ungated": rb, "W182|CAP3|both": books["strategy"], "W182|EPSG|ungated": unc,
+               "W182|EPSG|both": G.gate(unc, "trend"), "W182|ALL|ungated": ab, "W182|ALL|both": books["all_bulls"]}
+    for un in ("A", "B"):
+        u = ALL[0::2] if un == "A" else ALL[1::2]
+        captest[f"{un}|CAP3|both"] = sets[un]["strategy"]
+        captest[f"{un}|ALL|both"] = G.gate(RS.daily(G.bull_book(u), "FIX10"), "trend")
+    top_sector = {}
+    for m in MONTHS:
+        for lab, cap in (("cap3", V2_CAP), ("uncapped", None)):
+            p = pick(m, ALL, V2_N, cap)
+            cnt = {}
+            for t in p:
+                cnt[SECTOR[t]] = cnt.get(SECTOR[t], 0) + 1
+            top_sector.setdefault(lab, {})[m] = max(cnt.values()) / len(p) if p else 0
+
+    # the SPY trend, on the total-return index the backtest used, and SPY's printed close for display
+    sd, sv = G.SPY_LV
+    closes, _ = B.rt.fetch_prices("SPY")
+    tr = {}
+    for i in range(max(199, len(sd) - 560), len(sd)):
+        tr[sd[i]] = {"tr": sv[i], "ma200": statistics.fmean(sv[i - 199:i + 1]), "close": closes.get(sd[i])}
+    SPYD = NLS.SPYD
+    i0 = max(SM.FIRST, len(SPYD) - 560)
+    liq = [{"date": SPYD[i], "level": NLS.NLD[i], "ma": SM.MA[i], "c20": SM.chg(i, 20), "state": SM.CANDS["BAND25"][i]}
+           for i in range(i0, len(SPYD))]
+    i = len(SPYD) - 1
+    leave = statistics.fmean(NLS.NLD[i - 99:i - 79])
+    weeks = [{"wed": d, "usable": u, "ta": NLS.TA[d], "tga": NLS.TGA[d], "rrp": NLS.RRP[d], "net": n}
+             for d, u, n in zip(NLS.NL_DATES[-14:], NLS.NL_USE[-14:], NLS.NL[-14:])]
+    reg_spells = [[s_, SPYD[a], SPYD[b]] for s_, a, b in SM.spells(SM.CANDS["BAND25"], bisect.bisect_left(SPYD, "2008-01-01"))]
+
+    def set_row(m, p, live=False):
+        rows = meas[m]
+        return {"month": m, "decision": None if live else DG.DEC[m], "entry": None if live else B.ENTRY[m],
+                "listed": len(DG.listed(m, ALL)), "bulls": sum(rows[t]["FUND"] >= NLS.LABEL_CUT for t in DG.listed(m, ALL) if t in rows),
+                "names": sorted(p, key=lambda t: (eps(m, t) is None, -(eps(m, t) or 0), t)), "fund": {t: rows[t]["FUND"] for t in p},
+                "eps": {t: r6(eps(m, t)) for t in p}, "sector": {t: SECTOR[t] for t in p},
+                "as_of": {t: rows[t]["as_of"] for t in p}, **({"live": True} if live else {})}
+    monthly = [set_row(m, pick(m, ALL)) for m in MONTHS]
+    live_sets = [set_row(m, pick(m, ALL), True) for m in sorted(meas) if m > MONTHS[-1]]
+    last3 = (monthly + live_sets)[-3:]
+    wts = {}
+    for x in last3:
+        for t in x["names"]:
+            wts[t] = wts.get(t, 0) + 1 / len(x["names"]) / len(last3)
+    book_now = {"months": [x["month"] for x in last3], "weights": wts}
+
+    # today: each series' latest model, and the pick it would make
+    last = DAYS[-1]
+    d_now = next(x for x in (G.RG.plus(last, k) for k in range(1, 8)) if datetime.date.fromisoformat(x).weekday() < 5)
+    hist = {}
+    for r_ in sorted(X.R, key=lambda r_: r_["as_of"]):
+        hist.setdefault(r_["ticker"], []).append(r_["as_of"])
+    rows_now, sc_now = {}, {}
+    for t in ALL:
+        if not DG.level_before(t, d_now):
+            continue
+        ds_ = [x for x in hist.get(t, []) if x < d_now]
+        if ds_:
+            mt = NLS.load_metrics(t, ds_[-1])
+            sc_now[t] = eps(None, t, ds_[-1])
+            rows_now[t] = {"fund": mt["FUND"], "adj": mt["ADJ"], "fev": mt["FEV"], "as_of": ds_[-1], "eps": r6(sc_now[t]),
+                           "sector": SECTOR[t]}
+    picks_today = sorted(rank_pick({t: {"FUND": v_["fund"], "ADJ": v_["adj"]} for t, v_ in rows_now.items()},
+                                   list(rows_now), sc_now), key=lambda t: (sc_now[t] is None, -(sc_now[t] or 0), t))
+
+    rr = lambda d: {k: [r6(x) for x in v] for k, v in d.items()}
+    raw = {"version": "v2", "live_from": LIVE_FROM_V2, "days": DAYS, "books": rr(books), "sets": {un: rr(d) for un, d in sets.items()},
+           "captest": rr(captest), "top_sector": top_sector,
+           "frac": {k: G.FRAC[k] for k in ("trend", "daily", "trendonly")},
+           "liq_state": G.STATE_D, "trend_up": G.TREND, "cash": [r6(x) for x in G.CASH],
+           "spy_trend": tr, "liq": liq, "leave": leave, "need": leave + 5 * BAND * SM.MA[i], "weeks": weeks,
+           "reg_spells": reg_spells, "ff_last": [G.FF_D[-1], G.FF_V[-1]], "monthly": monthly, "live_sets": live_sets,
+           "book_now": book_now, "rows_now": rows_now, "picks_today": picks_today, "d_now": d_now,
+           "label_cut": NLS.LABEL_CUT, "universe": list(ALL), "sector_of": {t: SECTOR[t] for t in ALL}}
+    os.makedirs(out, exist_ok=True)
+    with open(os.path.join(out, "raw.json"), "w") as fh:
+        json.dump(raw, fh)
+    print("raw.json written (v2):", DAYS[0], "to", DAYS[-1], "| months", MONTHS[0], "to", MONTHS[-1])
+
+
 # ---------------------------------------------------------------- stage 2: the state
 def assemble(out):
     R = json.load(open(os.path.join(out, "raw.json")))
@@ -186,15 +340,17 @@ def assemble(out):
     m_prev = (datetime.date.fromisoformat(last[:8] + "01") - datetime.timedelta(days=1)).isoformat()
     q_prev = (datetime.date.fromisoformat(f"{last[:4]}-{q_start}-01") - datetime.timedelta(days=1)).isoformat()
     l12 = f"{int(last[:4]) - 1}{last[4:]}"
-    live_lo = max(d for d in D if d < LIVE_FROM)
+    live_from = R.get("live_from", LIVE_FROM)
+    live_lo = max(d for d in D if d < live_from)
     periods = [("MTD", m_prev, f"since {last[:8]}01"), ("QTD", q_prev, f"since {last[:4]}-{q_start}-01"),
                ("YTD", y0, f"since {last[:4]}-01-01"), ("Last 12 months", l12, f"since {l12}"),
-               ("Since live signals", live_lo, f"first live day {LIVE_FROM}"), ("Since inception", None, f"since {D[0]}")]
+               ("Since live signals", live_lo, f"first live day {live_from}"), ("Since inception", None, f"since {D[0]}")]
     perf = []
     for lab, lo, note in periods:
         row = {"label": lab, "start": lo, "note": note}
-        for k in ("strategy", "spy", "bulls_always", "liquidity_only", "trend_only", "equal"):
-            row[k] = cum(seg(BK[k], lo)) * 100
+        for k in ("strategy", "spy", "bulls_always", "liquidity_only", "trend_only", "equal", "all_bulls"):
+            if k in BK:
+                row[k] = cum(seg(BK[k], lo)) * 100
         if lo:
             row["invested"] = statistics.fmean(F[j] for j in range(1, N) if D[j] > lo) * 100
         perf.append(row)
@@ -205,10 +361,11 @@ def assemble(out):
     dd_now = (v / pk - 1) * 100
 
     ERAS = (("2008-2026", None, None), ("2017-2026", "2016-12-31", None), ("2008-2016", None, "2016-12-31"),
-            ("2017-2021", "2016-12-31", "2021-12-31"), ("2022-2026", "2021-12-31", None))
+            ("2017-2021", "2016-12-31", "2021-12-31"), ("2022-2026", "2021-12-31", None), ("2019-2026", "2018-12-31", None),
+            ("2008-2018", None, "2018-12-31"))
     fk = {"strategy": "trend", "liquidity_only": "daily", "trend_only": "trendonly"}
     st = {era: {k: stats(BK[k], lo, hi, R["frac"][fk[k]] if k in fk else None) for k in BK} for era, lo, hi in ERAS}
-    sets = {un: {era: {k: stats(v_[k], lo, hi) for k in v_} for era, lo, hi in ERAS[:3]} for un, v_ in R["sets"].items()}
+    sets = {un: {era: {k: stats(v_[k], lo, hi) for k in v_} for era, lo, hi in ERAS} for un, v_ in R["sets"].items()}
 
     years = {}
     for k in BK:
@@ -233,7 +390,7 @@ def assemble(out):
             pk_ = max(pk_, v_)
             o.append((v_, v_ / pk_ - 1))
         return o
-    PTH = {k: path(BK[k]) for k in ("strategy", "spy", "bulls_always", "liquidity_only", "trend_only")}
+    PTH = {k: path(BK[k]) for k in ("strategy", "spy", "bulls_always", "liquidity_only", "trend_only", "all_bulls") if k in BK}
     wk = [datetime.date.fromisoformat(x).isocalendar()[:2] for x in D]
     keep = [j for j in range(N) if j == N - 1 or wk[j] != wk[j + 1]]
     curve = {"dates": [D[j] for j in keep], "inv": [F[j + 1] if j + 1 < N else F[j] for j in keep]}
@@ -333,7 +490,8 @@ def assemble(out):
     ff_d, ff_v = R["ff_last"]
 
     state = {
-        "strategy": {"id": SID, "name": NAME, "live_from": LIVE_FROM, "band": BAND * 100, "cost": COST * 100},
+        "strategy": {"id": SID, "name": NAME, "live_from": live_from, "band": BAND * 100, "cost": COST * 100,
+                     "version": R.get("version", "v1")},
         "asof": {"market": last, "next_day": R["d_now"], "h41_week": R["weeks"][-1]["wed"],
                  "h41_usable": R["weeks"][-1]["usable"], "models": model_asof, "ff": [ff_d, ff_v]},
         "signals": {
@@ -353,10 +511,15 @@ def assemble(out):
                        "trend": [{"date": d, "close": tr[d]["close"], "dist": round((tr[d]["tr"] / tr[d]["ma200"] - 1) * 100, 2)}
                                  for d in tdays[-505:]],
                        "reg_spells": [s for s in R["reg_spells"] if s[2] >= "2017-01-01"]},
-        "universe": R["universe"], "label_cut": R["label_cut"],
+        "universe": R["universe"], "label_cut": R["label_cut"], "sector_of": R.get("sector_of", {}),
+        "picks_today": [[t, R["rows_now"][t].get("eps"), R["rows_now"][t]["fund"], R["rows_now"][t].get("sector")]
+                        for t in R.get("picks_today", [])],
+        "captest": {era: {k: stats(v_, lo, hi) for k, v_ in R.get("captest", {}).items()} for era, lo, hi in ERAS},
+        "top_sector": {k: statistics.fmean(v_.values()) * 100 for k, v_ in R.get("top_sector", {}).items()},
         "bulls_now": bulls_now, "book_now": {"months": R["book_now"]["months"], "weights": book},
         "monthly_sets": [{"month": m["month"], "entry": m["entry"], "n": len(m["names"]), "listed": m["listed"],
-                          "names": m["names"], "live": m.get("live", False)} for m in R["monthly"] + R.get("live_sets", [])],
+                          "bulls": m.get("bulls"), "names": m["names"], "eps": m.get("eps", {}), "sector": m.get("sector", {}),
+                          "live": m.get("live", False)} for m in R["monthly"] + R.get("live_sets", [])],
     }
     with open(os.path.join(out, "state.json"), "w") as fh:
         json.dump(state, fh, separators=(",", ":"))
@@ -370,9 +533,15 @@ def assemble(out):
                         f"{t['maxdd']:.2f}", t["why_in"], t["why_out"], t["month"], " ".join(t["names"])])
     with open(os.path.join(out, "bull_sets.csv"), "w", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(["month", "purchase_day", "listed", "bullish", "names"])
-        for m in R["monthly"]:
-            w.writerow([m["month"], m["entry"], m["listed"], len(m["names"]), " ".join(m["names"])])
+        if R.get("version") == "v2":
+            w.writerow(["month", "purchase_day", "listed", "bullish", "picked", "picks (ticker:sector:eps_growth_pct)"])
+            for m in R["monthly"] + R.get("live_sets", []):
+                w.writerow([m["month"], m["entry"] or "live", m["listed"], m["bulls"], len(m["names"]),
+                            " ".join(f"{t}:{m['sector'][t]}:{'' if m['eps'][t] is None else round(m['eps'][t] * 100)}" for t in m["names"])])
+        else:
+            w.writerow(["month", "purchase_day", "listed", "bullish", "names"])
+            for m in R["monthly"]:
+                w.writerow([m["month"], m["entry"], m["listed"], len(m["names"]), " ".join(m["names"])])
     with open(os.path.join(out, "daily.csv"), "w", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(["date", "invested", "liquidity_regime", "spy_above_200d", "strategy_return_pct", "strategy_index",
@@ -389,4 +558,7 @@ def assemble(out):
 
 if __name__ == "__main__":
     cmd, out = sys.argv[1], sys.argv[2]
-    compute(out) if cmd == "compute" else assemble(out)
+    if cmd == "compute":
+        compute(out) if "--v1" in sys.argv[3:] else compute_v2(out)
+    else:
+        assemble(out)
