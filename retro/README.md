@@ -22750,7 +22750,8 @@ The hindsight results are in `staging/retrospective/V/FINDINGS.md` ("2018-2021")
 the newest branch of the repository was `claude/elegant-euler-ie0dkl` (its last commit "V retrospective: hindsight outcomes and findings
 for 2018-2021", 2026-11-20 11:49 UTC), and this session's branch was its ancestor, so it was fast-forwarded to it. All 254 weekly dates
 were built, 2022-01-07 to 2026-11-13, from the same fact sheet, builder and engine (thresholds unchanged: rule T over the decade of the
-FY2008 10-K). The range starts on 2022-01-03, the Monday after the last built week (2021-12-31). The last date is 2026-11-13: the series
+FY2008 10-K). The range starts on 2022-01-03, the Monday after the last built week (2021-12-31). The last date is 2026-11-13 (the series
+now runs to 2026-12-24, "V 2026 (gap fill)"): it
 was built on 2026-11-20 before that day's close, so the week of 2026-11-16 has no date (the ACN, JPM and LMT precedent; a rebuild after
 the close adds 2026-11-20, and the newest dates have no outcome yet). The 636 models of 2009-2021 rebuild byte-identical.
 
@@ -22911,6 +22912,66 @@ Judgement calls that could carry hindsight:
 - the last date set by the build time (2026-11-13), and the parts of the filings listed above as not read.
 
 The hindsight results are in `staging/retrospective/V/FINDINGS.md` ("2022-2026"): hypotheses, never inputs.
+
+### V 2026 (gap fill): no new fact, six more weeks on the Q4 FY26 print and the FY2026 10-K
+
+```bash
+python3 retro/build_v.py --weekly 2026-11-16 2026-12-27                     # 6 dates, 2026-11-20 .. 2026-12-24
+for c in 2026-11-14 2026-12-28; do python3 retro/tools/firewall.py $c V; done
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-13. The FY2026 10-K (accepted 2026-11-05 16:07 ET, dated 2026-11-06) was already the
+vintage on 2026-11-13. EDGAR's list for Visa Inc. (CIK 1403161, the only one V uses) from the close of 2026-11-13 to 2026-12-28 holds four
+filings besides Forms 4 and 144 (not read). None states a fact the model takes, so no fact, rule or builder line changed and there is no
+generator:
+
+- **The 8-K of 2026-11-23** (Item 5.02, accepted 16:13 ET, after the close, so dated 2026-11-24; read whole) reports a performance stock
+  option for the chief executive: 378,940 shares, about $50 million, with vesting hurdles at $500, $550 and $600 a share. Adds nothing: pay
+  is not an input, and a hurdle for an award is not a guide or a price target.
+- **The proxy statement** (DEF 14A, accepted 2026-12-09 16:45 ET, dated 2026-12-10). Adds nothing: its fiscal 2026 figures are the 10-K's
+  (net revenue $45.9B, GAAP EPS $12.32, non-GAAP $13.27), and its EPS goals are for past years only; those for fiscal 2027 and 2028 "will be
+  established by the Compensation Committee within the first 90 days of the respective fiscal year". The adjusted $13.15 of the performance
+  shares is a pay measure, not the EPS basis. Its key statistics, the fiscal 2027 pay section, the option's terms and Appendix A were read;
+  the rest was searched for guidance, fiscal 2027, dividends, EPS, repurchases, splits, restatements and crypto.
+- **The DEFA14A** (the same evening; read whole, both page images included) is the notice of the 2027 annual meeting (2027-01-26). Adds nothing.
+- **The annual report to shareholders** (ARS, a PDF, the same evening). Adds nothing: the 10-K bound with a chief executive's letter. The
+  letter was read whole: no outlook in numbers for a year ahead. The bound 10-K was compared with the filed one by script: of its 1,324
+  distinct numbers, the 19 not found in the filed text are five note maturities at a sentence's end and the addresses and
+  telephone numbers of the last pages; no financial figure is among them. The letter's stablecoin figures
+  ("stablecoin-linked card programs", $10 billion of purchases in fiscal 2026) are the company's own words on its own offering; the CRYPTO
+  watch item takes its wording from the 10-K, so they change nothing.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged; no new name reaches a model.
+
+Checks: the 890 dates to 2026-11-13 rebuild byte for byte. `retro_tool run` passes on all six; its one warning is FY2023's 2,085M diluted
+shares and the FY2029 label read as years. The firewall changes none of the 890 models before 2026-11-14 and none of the 896 before
+2026-12-28, with no planted text. With no new fact, `verbatim.py`, the controls and the grep of earlier dates for new figures have nothing to
+test and were not run; `forward_refs` and `selftext` from 2026-11-14 had no fact to scan. `leak_scan` over all 896 models exits non-zero on 64
+hits in 2,079,624 pairs, all on dates from 2010 to 2017 and all read: trading-day counts of the window, FY2013's share count after the 2015
+split (2,624M), and closes and 52-week lows that share their digits with a later margin.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (FY26 $12.32) | Class | Tier | Ratio B | Adjusted gap | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-11-13 (before) | $425.76 | 34.6x | RICH | WATCHLIST | 1.40x | -1.27 | 8/8 |
+| 2026-11-20 | $401.87 | 32.6x | RICH | ACCUMULATE | 1.02x | -0.93 | 7/8 |
+| 2026-11-27 | $429.56 | 34.9x | RICH | WATCHLIST | 1.46x | -1.30 | 8/8 |
+| 2026-12-04 | $430.97 | 35.0x | RICH | WATCHLIST | 1.46x | -1.31 | 8/8 |
+| 2026-12-11 | $429.40 | 34.9x | RICH | WATCHLIST | 1.43x | -1.29 | 8/8 |
+| 2026-12-18 | $428.21 | 34.8x | RICH | WATCHLIST | 1.40x | -1.27 | 8/8 |
+| 2026-12-24 | $447.41 | 36.3x | RICH | AVOID | 1.80x | -1.45 | 8/8 |
+
+- **The class never moves; the tier follows the price alone.** The fall to $401.87 lifts the tier to ACCUMULATE for one week, and the rise to
+  $447.41 takes it to AVOID. ACCUMULATE beside RICH is the legacy tier reading Ratio B only; the class still says the price is high.
+- **The scenarios barely move:** BEAR $249.75-250.74, BASE $482.09-483.74, BULL $551.43-556.39, the proxy composite 1.70. The changes come
+  from the ten-year window rolling by six weeks.
+- **On 2026-12-24:** $447.41 is 58% above the EPP floor of $283.36 (23x, unchanged); the conservative case returns 4.8% over two years.
+- **What the calls rest on:** no filing gives an outlook for FY2027 in numbers, so BASE is Q4 FY26's +13.2% revenue growth with the buyback
+  (+15.8%/yr) and the current-year EPS stays FY26's $12.32, until the Q1 FY27 print.
+
+Judgement calls that could carry hindsight: none new; the six dates inherit the V 2022-2026 calls (GAAP EPS, the 2002-2008 thresholds, CRYPTO as
+a watch item).
 
 ## SPGI (The McGraw-Hill Companies): the twenty-ninth ticker, in staging, 2008-2026
 
