@@ -986,3 +986,12 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-09 | $209.06 | Accenture plc Q4/FY26 results | 2.50 | +1.81 | -0.24x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-10-16 | $229.68 | Accenture plc Q4/FY26 results | 2.50 | +1.91 | -0.16x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-10-22 | $258.74 | Accenture plc Q4/FY26 results | 2.50 | +1.45 | -0.06x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $258.24 | Accenture plc Q4/FY26 results | 2.50 | +1.44 | -0.04x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-06 | $260.50 | Accenture plc Q4/FY26 results | 2.50 | +1.41 | -0.02x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $250.49 | Accenture plc Q4/FY26 results | 2.50 | +1.49 | -0.05x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $221.17 | Accenture plc Q4/FY26 results | 2.50 | +1.91 | -0.15x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $241.84 | Accenture plc Q4/FY26 results | 2.50 | +1.57 | -0.08x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $256.63 | Accenture plc Q4/FY26 results | 2.50 | +1.42 | -0.01x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $238.93 | Accenture plc Q4/FY26 results | 2.50 | +1.58 | -0.07x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $222.15 | Accenture plc Q1 FY27 results | 2.00 | +1.19 | -0.12x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $225.76 | Accenture plc Q1 FY27 results | 2.00 | +1.19 | -0.11x | BUY | AI-FEAR BASKET (CHEAP) | 8/8 CHEAP | - | - | - | - |
