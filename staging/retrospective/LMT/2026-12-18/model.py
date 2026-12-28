@@ -131,6 +131,14 @@ SOURCES = [
         "supports": "Q3 2025: sales $18,609M vs $17,104M, segment operating profit $2,029M vs $1,870M, diluted EPS $6.95 vs $6.80, total backlog $179,071M, average diluted shares 232.8M"
     },
     {
+        "id": "LM114",
+        "published": "2026-10-23",
+        "filed": "2026-10-22 17:13 ET, after the close (dated the next trading day)",
+        "title": "Lockheed Martin Q3 2026 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm",
+        "supports": "the fourth quarter 2026 dividend of $3.60 per share (Management's Discussion and Analysis, Dividends)"
+    },
+    {
         "id": "W0",
         "published": "2026-12-18",
         "title": "Yahoo Finance daily prices, LMT and S&P 500, truncated at AS_OF",
@@ -171,7 +179,7 @@ FY_E, FY_E_S, FY_H, FY_PREV = 'FY2026E', 'FY26E', 'FY2028E', 'FY25'
 PREV_FY_MARGIN = 8.98   # segment operating margin, segment operating profit $6,743M / sales $75,048M (FY2025 10-K)
 CHECK_PRETAX_MARGIN = 7.89   # earnings before income taxes $5,922M / sales $75,048M (FY2025 10-K), for the EPS check
 TAX_RATE      = 0.1528   # income tax expense $905M / earnings before income taxes $5,922M (FY2025 10-K)
-CONS_DIVIDEND = 13.80   # $3.45 quarterly ('Additionally, on Oct. 9, 2025, the company authorized a fourth quarter dividend payment of $3.45 per share, representing an increase of $0.15 per share, or 5%, over the prior quarterly dividend payment', Q3 2025 release; no 8-K that day)
+CONS_DIVIDEND = 14.40   # $3.60 quarterly ('In October 2026, subsequent to our third quarter, we authorized a fourth quarter 2026 dividend payment of $3.60 per share, an increase of $0.15 per share over our third quarter 2026 dividend of $3.45 per share', Q3 2026 10-Q; the Q3 2026 release states no amount)
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Segment operating margin change'
 
@@ -192,7 +200,7 @@ GROUPS          = [('Aeronautics', 30.257, 5.7), ('Missiles and Fire Control', 1
 GROUPS_BASIS    = 'FY25 sales by business segment (FY2025 10-K, Selected Financial Data by Business Segment)'
 NEXT_PRINT      = 'Q4 2026 print (late January)'
 SHARE_GAIN_TEXT = 'Franchise: FY25 net sales +5.6%, backlog +10.0%, segment operating profit +10.8%; Q3 segment margin 10.76% (-14.1bp)'
-BALANCE_TEXT    = 'FY25 year-end cash and cash equivalents $4.121B, FY25 operating cash flow $8.557B, dividend $13.80 a year, repurchases of common stock $3,000M in 2025 (FY2025 10-K)'
+BALANCE_TEXT    = 'FY25 year-end cash and cash equivalents $4.121B, FY25 operating cash flow $8.557B, dividend $14.40 a year, repurchases of common stock $3,000M in 2025 (FY2025 10-K)'
 VOLUMES_TEXT    = "Total backlog $291,984M at the quarter's end against $179,071M at September 28, 2025 (Q3 2025 release) (+63.1%); segment operating profit $2,229M against $2,029M a year earlier (+9.9%), as the releases show them"
 CAPITAL_RETURN  = "no share repurchases in 2026 (statement of cash flows: 'Repurchases of common stock | — | (2,250)')"
 THEME_FACTORS   = []

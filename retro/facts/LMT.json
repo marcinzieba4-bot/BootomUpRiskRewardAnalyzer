@@ -792,6 +792,13 @@
    "title": "Lockheed Martin Q3 2026 results (8-K, Exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066780/ex991q32026.htm",
    "supports": "Q3 2026: sales $20,711M vs $18,609M, segment operating profit $2,229M vs $2,029M, diluted EPS $7.97 vs $6.95, total backlog $291,984M, average diluted shares 231.5M"
+  },
+  "LM114": {
+   "published": "2026-10-23",
+   "filed": "2026-10-22 17:13 ET, after the close (dated the next trading day)",
+   "title": "Lockheed Martin Q3 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm",
+   "supports": "the fourth quarter 2026 dividend of $3.60 per share (Management's Discussion and Analysis, Dividends)"
   }
  },
  "history_vintages": [
@@ -8496,6 +8503,12 @@
    "source": "LM108",
    "quarterly": 3.45,
    "note": "$3.45 quarterly ('Additionally, on Oct. 9, 2025, the company authorized a fourth quarter dividend payment of $3.45 per share, representing an increase of $0.15 per share, or 5%, over the prior quarterly dividend payment', Q3 2025 release; no 8-K that day)"
+  },
+  {
+   "published": "2026-10-23",
+   "source": "LM114",
+   "quarterly": 3.6,
+   "note": "$3.60 quarterly ('In October 2026, subsequent to our third quarter, we authorized a fourth quarter 2026 dividend payment of $3.60 per share, an increase of $0.15 per share over our third quarter 2026 dividend of $3.45 per share', Q3 2026 10-Q; the Q3 2026 release states no amount)"
   }
  ],
  "events": [],

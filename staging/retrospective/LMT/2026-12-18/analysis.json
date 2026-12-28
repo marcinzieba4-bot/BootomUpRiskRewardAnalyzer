@@ -38,7 +38,7 @@
   "market_composite": 2.85,
   "adj_gap": -0.43,
   "valuation": "MODESTLY OVERVALUED",
-  "cons_return_2yr": 13.2,
+  "cons_return_2yr": 13.4,
   "scenarios": {
    "BEAR": {
     "eps": 20.03,
@@ -74,7 +74,7 @@
    "adj_gap": -0.43,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 13.2,
+   "cons_return_2yr": 13.4,
    "price_state": "FAIR"
   },
   {
@@ -84,7 +84,7 @@
    "adj_gap": 0.07,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 13.2,
+   "cons_return_2yr": 13.4,
    "price_state": "FAIR"
   },
   {
@@ -94,7 +94,7 @@
    "adj_gap": -0.77,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 13.2,
+   "cons_return_2yr": 13.4,
    "price_state": "RICH"
   },
   {
@@ -104,7 +104,7 @@
    "adj_gap": -0.28,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 13.2,
+   "cons_return_2yr": 13.4,
    "price_state": "FAIR"
   },
   {
@@ -114,7 +114,7 @@
    "adj_gap": -0.54,
    "verdict": "OVERVALUED",
    "legacy_tier": "AVOID",
-   "cons_return_2yr": 13.2,
+   "cons_return_2yr": 13.4,
    "price_state": "RICH"
   },
   {
@@ -124,7 +124,7 @@
    "adj_gap": -0.13,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 13.2,
+   "cons_return_2yr": 13.4,
    "price_state": "FAIR"
   },
   {
@@ -134,7 +134,7 @@
    "adj_gap": -0.43,
    "verdict": "MODESTLY OVERVALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 13.2,
+   "cons_return_2yr": 13.4,
    "price_state": "FAIR"
   },
   {
@@ -144,7 +144,7 @@
    "adj_gap": -0.03,
    "verdict": "FAIRLY VALUED",
    "legacy_tier": "WATCHLIST",
-   "cons_return_2yr": 13.2,
+   "cons_return_2yr": 13.4,
    "price_state": "FAIR"
   }
  ],
@@ -152,7 +152,7 @@
   "FAIR",
   "RICH"
  ],
- "summary": "LMT (retrospective, 2026-12-18) ◐ WATCHLIST — Ratio B 1.69x (49.8% downside to Bear $302 / +29.4% upside to Bull $778) | Adj composite 2.42 vs market 2.85: gap -0.43 [MODESTLY OVERVALUED] | +23% above the EPP floor $489 (16x FY26E $30.55) | Conservative 2-yr case: +13.2% total (+6.6%/yr) | At 19.7x FY26E the 15% hurdle price $795 sits above the BULL case; backlog +63.1% in Q3 2026, forward revenues +6.6-9.3% (FY26 net sales guide); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to e-commerce displacing physical retail, malls, grocery and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear TV networks and pay-TV bundles, ENERGY_TRANSITION (live from 2015-12-12) to decarbonisation stranding oil, gas and coal reserves and refining, EV (live from 2020-01-01) to battery-electric vehicles displacing ICE powertrains, auto parts suppliers and fuel retail, CRYPTO (live from 2020-10-21) to crypto-assets disintermediating payments networks, banks, exchanges and remittance, GENAI (live from 2022-11-30) to generative or autonomous AI substituting software seats, IT services and BPO hours, professional information, search, education content and mobility, and GLP1 (live from 2023-08-08) to GLP-1 obesity drugs reducing demand for snacks, beverages and sleep-apnea, diabetes and cardio devices; the 10-Ks name no offshore competition, e-commerce, streaming, electric vehicles, crypto-assets or GLP-1 drugs and do not mention cloud; Lockheed Martin holds no oil, gas or coal reserves or refining, and the 10-Ks name climate change only as a source of regulation and cost ('potential impacts relating to climate change could result in laws, regulations or policies that significantly increase our direct and indirect operational and compliance burdens') and of severe weather ('extreme weather conditions, some of which may be exacerbated by climate change'); the 10-Ks name artificial intelligence only among technological advances enabling new factors of competition ('Technological advances in such areas as additive manufacturing, data analytics, digital engineering, artificial intelligence, advanced materials, autonomy and robotics, and new business models such as commercial access to space'), as a threat in others' hands ('the use of emerging technologies, such as artificial intelligence and quantum computing, for nefarious purposes') and as a technology to integrate into its own processes and offerings ('our business may be adversely affected if we cannot successfully integrate the technology into our internal business processes and product and service offerings'), never as a substitute for its aircraft, missiles, helicopters and satellites, so no theme in scope has dated evidence.",
+ "summary": "LMT (retrospective, 2026-12-18) ◐ WATCHLIST — Ratio B 1.69x (49.8% downside to Bear $302 / +29.4% upside to Bull $778) | Adj composite 2.42 vs market 2.85: gap -0.43 [MODESTLY OVERVALUED] | +23% above the EPP floor $489 (16x FY26E $30.55) | Conservative 2-yr case: +13.4% total (+6.7%/yr) | At 19.7x FY26E the 15% hurdle price $795 sits above the BULL case; backlog +63.1% in Q3 2026, forward revenues +6.6-9.3% (FY26 net sales guide); OFFSHORE (live from 2004-11-05) is scoped to offshore delivery taking share in Western consulting, systems integration and outsourcing, CLOUD (live from 2012-10-30) to public cloud displacing on-premise hardware, storage, databases and data-center outsourcing, ECOMMERCE (live from 2015-01-01) to e-commerce displacing physical retail, malls, grocery and distribution, STREAMING (live from 2015-08-04) to streaming displacing linear TV networks and pay-TV bundles, ENERGY_TRANSITION (live from 2015-12-12) to decarbonisation stranding oil, gas and coal reserves and refining, EV (live from 2020-01-01) to battery-electric vehicles displacing ICE powertrains, auto parts suppliers and fuel retail, CRYPTO (live from 2020-10-21) to crypto-assets disintermediating payments networks, banks, exchanges and remittance, GENAI (live from 2022-11-30) to generative or autonomous AI substituting software seats, IT services and BPO hours, professional information, search, education content and mobility, and GLP1 (live from 2023-08-08) to GLP-1 obesity drugs reducing demand for snacks, beverages and sleep-apnea, diabetes and cardio devices; the 10-Ks name no offshore competition, e-commerce, streaming, electric vehicles, crypto-assets or GLP-1 drugs and do not mention cloud; Lockheed Martin holds no oil, gas or coal reserves or refining, and the 10-Ks name climate change only as a source of regulation and cost ('potential impacts relating to climate change could result in laws, regulations or policies that significantly increase our direct and indirect operational and compliance burdens') and of severe weather ('extreme weather conditions, some of which may be exacerbated by climate change'); the 10-Ks name artificial intelligence only among technological advances enabling new factors of competition ('Technological advances in such areas as additive manufacturing, data analytics, digital engineering, artificial intelligence, advanced materials, autonomy and robotics, and new business models such as commercial access to space'), as a threat in others' hands ('the use of emerging technologies, such as artificial intelligence and quantum computing, for nefarious purposes') and as a technology to integrate into its own processes and offerings ('our business may be adversely affected if we cannot successfully integrate the technology into our internal business processes and product and service offerings'), never as a substitute for its aircraft, missiles, helicopters and satellites, so no theme in scope has dated evidence.",
  "sources": [
   {
    "id": "LM110",
@@ -265,6 +265,14 @@
    "title": "Lockheed Martin Q3 2025 results (8-K, Exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828025045582/ex991q32025.htm",
    "supports": "Q3 2025: sales $18,609M vs $17,104M, segment operating profit $2,029M vs $1,870M, diluted EPS $6.95 vs $6.80, total backlog $179,071M, average diluted shares 232.8M"
+  },
+  {
+   "id": "LM114",
+   "published": "2026-10-23",
+   "filed": "2026-10-22 17:13 ET, after the close (dated the next trading day)",
+   "title": "Lockheed Martin Q3 2026 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm",
+   "supports": "the fourth quarter 2026 dividend of $3.60 per share (Management's Discussion and Analysis, Dividends)"
   },
   {
    "id": "W0",
