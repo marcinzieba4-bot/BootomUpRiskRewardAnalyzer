@@ -989,3 +989,9 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-30 | $636.95 | Lockheed Martin Q3 2026 results | 2.30 | -0.68 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-11-06 | $567.08 | Lockheed Martin Q3 2026 results | 2.30 | -0.10 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-11-13 | $596.04 | Lockheed Martin Q3 2026 results | 2.30 | -0.37 | 1.59x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-20 | $565.50 | Lockheed Martin Q3 2026 results | 2.30 | -0.09 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-11-27 | $605.88 | Lockheed Martin Q3 2026 results | 2.30 | -0.46 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-04 | $627.11 | Lockheed Martin Q3 2026 results | 2.30 | -0.62 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $610.34 | Lockheed Martin Q3 2026 results | 2.30 | -0.49 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-18 | $601.16 | Lockheed Martin Q3 2026 results | 2.30 | -0.43 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-24 | $624.79 | Lockheed Martin Q3 2026 results | 2.30 | -0.61 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
