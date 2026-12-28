@@ -29557,6 +29557,47 @@ Judgement calls that could carry hindsight:
 The hindsight results for 2022-2026 are in `staging/retrospective/SCHW/FINDINGS.md`, computed after the firewall result was pushed:
 hypotheses, never inputs.
 
+### SCHW 2026 (gap fill): no new fact, five more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_schw.py --weekly 2026-11-23 2026-12-27                  # 5 dates, 2026-11-27 .. 2026-12-24
+```
+
+Built on 2026-12-28, before that day's open, to close the weeks after 2026-11-20. EDGAR (CIK 316709) lists five filings from 2026-11-20 to
+2026-12-28: two read here, and a Form 144, a Form 4 and a Form 3 (not read). No fact, rule or builder line changed, so there is no
+generator and no new source:
+
+- **The S-3ASR** (accepted 2026-11-25 09:02 ET, before the open) is a shelf registration. Adds nothing: no guide, common dividend rate or
+  restated figure. The cover, the forward-looking statements, the documents incorporated, the company description and the use of proceeds
+  were read; the terms of the securities, Part II and the exhibits were searched only. Its 1,726,007,705 common shares outstanding on October 30, 2026 are
+  not the diluted count the model takes (1,733M, Q3 2026).
+- **The 8-K of 2026-12-10** (Item 5.02, accepted 16:30 ET, after the close, so dated 2026-12-11) elects a fourteenth director, Stephen
+  Klar. Adds nothing: a board seat changes no reported figure or guided number.
+- **The listing line stays NYSE.** Both filings, and already the Q3 2026 10-Q (dated 2026-11-09), name the Texas Stock Exchange beside the
+  New York Stock Exchange. The fact sheet's listing is display only and the NYSE listing continues, so nothing changes.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+
+Checks: the 986 dates to 2026-11-20 rebuild byte for byte. `retro_tool run` passes on all five. The firewall changes none of the 986 models
+before 2026-11-21 and none of the 991 before 2026-12-28, with no planted text. With no new fact, `verbatim.py`, the controls and the grep of
+earlier dates for new figures have nothing to test and were not run; `forward_refs` and `selftext` from 2026-11-21 had no fact to scan.
+`leak_scan` over all 991 models exits non-zero on 51 hits in 1,705,717 pairs, all in 2008-2023 models and all read: 26 are trading-day counts
+in the P/E-window comment, 21 a 52-week high or low, and 4 the date's own close.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and ACCUMULATE on all five,** as on 2026-11-20 (DURABLE, COMPOUNDER AT LOW PRICE; robustness 7 or 8 of 8): $89.89-95.54 is
+  19.3-20.5x FY25's $4.65, the 27th-40th percentile of its own range, under a 21.3-21.4x median.
+- **Only the price moves the read.** BEAR $40, BASE $128, BULL $150, the proxy composite 2.70 and the EPP floor of $83.70 hold; Ratio B is
+  0.82-1.02x and the adjusted gap +0.77 to +1.05.
+- **On 2026-12-24:** $95.54, 20.5x, CHEAP, ACCUMULATE, Ratio B 1.02x, EPP floor $83.70 (the price 14% above it). With EPS growth 1.5 points
+  a year lower, that date's tier would be WATCHLIST.
+- **The base is a year old.** The model values FY25's $4.65 until the Q4 2026 print, though the first three quarters of 2026 already sum to
+  $4.53 ($1.37, $1.54, $1.62). That print replaces the base and the revenue growth that carries BASE.
+- **A quotation cut short, left as it is.** The print note's sentence on the business update ends at "this morning from 7:30 a." (or
+  "8:00 a."), cut at the full stop of "a.m.". 193 models carry it, from the Q1 2023 print to these five. Text only, and an earlier fact, so
+  it was reported to the coordinating session and not changed here.
+
+Judgement calls that could carry hindsight: none new; the five dates inherit the SCHW 2022-2026 calls.
+
 ## NEE (FPL Group): the thirty-fifth ticker, in staging, 2008-2009
 
 The NEE series is built apart from the other thirty-four and shares nothing with them but the machinery: its own fact sheet
