@@ -11633,7 +11633,7 @@ python3 retro/build_bkr.py --weekly 2026-11-09 2026-12-27                   # 7 
 
 Built on 2026-12-28, to close the weeks after 2026-11-06. Both registrants were listed from 2026-11-05 to 2026-12-28: Baker Hughes Company
 (CIK 1701605) has two 8-Ks and an S-3ASR besides Forms 4, a Form 144 and a Schedule 13G (not read); Baker Hughes Holdings LLC (808362) has
-only the same S-3ASR. No fact, code or rule changed, so there is no generator:
+only the same S-3ASR. No fact or rule changed, so there is no generator (one text correction in the builder, below):
 
 - **The 8-K of 2026-11-20** (Item 8.01, accepted 16:15 ET, after the close, so dated Monday 2026-11-23) updates the Chart Industries
   financial statements to June 30, 2026 and the pro forma statements of income. Adds nothing: pro forma figures (2025 revenue $31,647M and
@@ -11671,8 +11671,12 @@ Seen in the build (method behaviour, not tuned):
 - **On 2026-12-24:** $48.82, 18.8x, CHEAP, BUY, Ratio B 0.14x, EPP floor $42 (the price 17% above it).
 - **The BULL price still rests on the gap in the history** (2018's $0.45 to 2025's $2.60, +28.5%/yr; "BKR 2022-2026"), so the low Ratio B
   is weaker evidence than it looks.
-- **A stale fixed sentence, left alone:** catalysts (1) and (3) say no filing guides revenue, although the guide line above them quotes the
-  September range. It has been so since 2026-09-11; correcting it would change earlier models, so it is reported, not edited.
+- **A contradicting sentence, corrected** (2026-12-28, at the coordinator's request). Catalysts (1) and (3) said no filing guides revenue,
+  while the guide line of the same report quotes the September range. When a dollar revenue guide for the year is in force the builder now
+  writes "no EPS guide to read it against; FY26 revenue is guided in the presentation of 2026-09-09" and "no EPS or margin guide in numbers;
+  revenue is guided in the presentation of 2026-09-09"; otherwise both sentences are as before. 16 models change, in those two sentences
+  only: the nine from 2026-09-11 to 2026-11-06 and the seven here. The other 894 rebuild byte for byte, no number, class or tier moves, and
+  the outcomes were not touched. `retro_tool run` passes on the 16; the firewall was run again at 2026-09-11 and 2026-11-09.
 
 Judgement calls that could carry hindsight: the October guidance left out (above); otherwise none new, the seven dates inherit the BKR
 2022-2026 calls.
