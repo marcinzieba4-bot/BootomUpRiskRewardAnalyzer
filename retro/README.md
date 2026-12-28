@@ -57594,7 +57594,7 @@ Checks: `firewall.py` and `controls.py` do not support this builder, so the sect
 print, vintage, dividend, EPS notice and prices planted from 2026-11-03, 2026-12-07 and 2026-12-28, none of the 983, 988 and 991 earlier models
 changes. `retro_tool run` passes on all three. With no new fact there is nothing to verify word for word, to control or to grep for, so
 those were not run; `forward_refs` and `selftext` from 2026-12-05 had no fact to scan. `leak_scan`, run over the 988 earlier models, exits
-non-zero on 436 hits in 1,576,568 pairs. All were sorted by token and read: digits inside the archive URLs and file hashes, a shared URL prefix,
+non-zero on 436 hits in 1,576,568 pairs (the three new ones, scanned apart, have none). All were sorted by token and read: digits inside the archive URLs and file hashes, a shared URL prefix,
 and the decimals of two computed margin changes (-5,192bp in 2011-2012, +2,427bp in 2021). The 2026-12-24 report was read from top to bottom.
 
 Seen in the build (method behaviour, not tuned):
