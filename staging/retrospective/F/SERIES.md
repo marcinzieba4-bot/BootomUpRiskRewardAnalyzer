@@ -988,3 +988,10 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-23 | $11.60 | Ford Q2 2026 results | 2.85 | +0.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-10-30 | $12.25 | Ford Q3 2026 results | 2.85 | -0.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-06 | $12.44 | Ford Q3 2026 results | 2.85 | -0.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $11.91 | Ford Q3 2026 results | 2.85 | +0.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $11.17 | Ford Q3 2026 results | 2.85 | +0.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $12.33 | Ford Q3 2026 results | 2.85 | -0.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $11.98 | Ford Q3 2026 results | 2.85 | +0.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $11.67 | Ford Q3 2026 results | 2.85 | +0.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $11.86 | Ford Q3 2026 results | 2.85 | +0.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $12.75 | Ford Q3 2026 results | 2.85 | -0.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

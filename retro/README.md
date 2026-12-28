@@ -16483,6 +16483,51 @@ Judgement calls that could carry hindsight (beyond the 2008-2018 lists):
   before (withdrawals: WMT, LOW, SHW and CAT; preliminary results: SHW; the year less the nine months: the 2022 series), and none was tuned on
   an outcome.
 
+### F 2026 (gap fill): no new fact, seven dates on the Q3 2026 print
+
+```bash
+python3 retro/build_f.py --weekly 2026-11-09 2026-12-27                     # 7 dates, 2026-11-13 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-06. EDGAR lists three 8-Ks and fifteen Forms 4 (not read) on Ford's CIK (37996) from
+2026-11-07 to 2026-12-28; no 10-Q, 10-K or monthly sales 8-K. The three 8-Ks and their exhibits were read in full. None states an EPS, revenue,
+margin or adjusted EBIT figure or outlook, or a dividend, so no fact, code or rule changed and there is no generator:
+
+- **8-K of 2026-11-17** (Items 5.02 and 7.01, accepted 09:17 ET, before the open): John Lawler, vice chair, retires on 2027-01-01 and is not
+  replaced. An officer 8-K adds nothing. Unlike the four outlook 8-Ks of 2022-2025, its release repeats no guidance, so there is no quote to record.
+- **8-K of 2026-12-01** (Item 2.05, accepted 06:02 ET, before the open): vehicle production at Cologne Niehl ends in June 2028. Ford "expects to
+  record pre-tax special item charges of up to $2.2 billion, including about $500 million in 2026 and the majority of the remaining amount in
+  2027". These are expected charges, not reported figures, and special items are outside the company's adjusted EPS and adjusted EBIT, so they
+  touch no input (the rule for the Item 2.05 8-Ks of "F 2019-2021" and the EV charges of 2024-2025). The filing does not mention the 2026 outlook.
+- **8-K of 2026-12-15** (Items 1.01 and 2.03, accepted 09:58 ET, during the session): the second amendment to the term loan agreement of
+  2025-07-28 keeps commitments at $3.0 billion, available to 2027-04-30 instead of 2026-12-31, and moves the maturity to 2029-12-31. A
+  credit-facility 8-K adds nothing.
+- **Facts in force on all seven dates:** the Q3 2026 print and its outlook (2026-10-29), the FY2025 vintage and EV wording (2026-02-11), the
+  regular dividend of $0.15 a quarter.
+- **Anachronism list:** unchanged; no new product or company name enters a model.
+
+Checks: the 984 dates of 2008-2026-11-06 rebuild byte for byte. `retro_tool run` passes on all seven, without warnings. The firewall changes
+none of the 984 models before 2026-11-07 and none of the 991 before 2026-12-28. With no new fact there is nothing to verify word for word or to
+control, and no new figure to look for in earlier dates, so `verbatim.py`, `controls.py` and that grep were not run; `forward_refs` from
+2026-11-07 had no fact to scan. `selftext` from 2026-10-29 (the Q3 2026 print): 0 misses. `leak_scan` over all 991 models exits non-zero on 38 hits
+in 1,005,415 pairs, all in 2010-2023 models and all read: each is Ford's own close, 52-week high or low close, or (185.0, four dates of 2018)
+its 90th-percentile P/E, sharing digits with a later figure. The seven new dates have none.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all seven,** as on every 2026 date before, and RICH in all eight robustness variants. $11.17-12.75 is 10.2-11.7x
+  FY25's $1.09 (the 74th-81st percentile), 105-134% over a 5x floor ($5.45). Ratio B is infinite: the price is above the BULL price ($11)
+  on every date, by about 15 cents on 2026-11-20 ($11.17, the lowest close of the 52 weeks).
+- **Only the price moves.** BASE and BULL stay -2.1%/yr (Q3 2026 revenue -2.0%), BEAR $1, BASE $8, XBULL $77, the proxy composite 2.85; the
+  adjusted gap runs from -0.09 to +0.11.
+- **On 2026-12-24:** $12.75, 11.7x, RICH, AVOID, Ratio B infinite, EPP floor $5.45.
+
+**An older defect, found and left** (text only): the outlook quote of the Q3 2026 print stops at a decimal point, "Ford now expects full-year
+adjusted EBIT between $10". The release reads "between $10.5 billion and $11 billion". The nine models from 2026-10-30 show the cut quote in the
+guide line and in catalyst 3; no input reads it. Correcting it would rewrite two earlier models, so it was reported to the coordinator first.
+
+Judgement calls that could carry hindsight: none new; the seven dates inherit the 2022-2026 calls, above all the company's adjusted EPS over GAAP
+and FY25's $1.09 as the anchor until the Q4 2026 print.
+
 ## SO (Southern Company): the twenty-first ticker, in staging, 2008-2026
 
 The SO series is built apart from the other twenty and shares nothing with them but the machinery: its own fact sheet
