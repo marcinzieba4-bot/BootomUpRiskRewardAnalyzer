@@ -986,3 +986,12 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-09 | $278.34 | Union Pacific Corporation Q2 2026 results | 3.05 | -0.21 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-10-16 | $289.04 | Union Pacific Corporation Q2 2026 results | 3.05 | -0.39 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-10-23 | $292.87 | Union Pacific Corporation Q3 2026 results | 3.10 | -0.31 | 1.64x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-10-30 | $304.00 | Union Pacific Corporation Q3 2026 results | 3.10 | -0.54 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-06 | $290.16 | Union Pacific Corporation Q3 2026 results | 3.10 | -0.24 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-13 | $302.44 | Union Pacific Corporation Q3 2026 results | 3.10 | -0.49 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-20 | $287.29 | Union Pacific Corporation Q3 2026 results | 3.10 | -0.17 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-11-27 | $297.89 | Union Pacific Corporation Q3 2026 results | 3.10 | -0.37 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-12-04 | $302.24 | Union Pacific Corporation Q3 2026 results | 3.10 | -0.46 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-11 | $286.60 | Union Pacific Corporation Q3 2026 results | 3.10 | -0.14 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-18 | $281.92 | Union Pacific Corporation Q3 2026 results | 3.10 | -0.04 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-24 | $290.10 | Union Pacific Corporation Q3 2026 results | 3.10 | -0.21 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |

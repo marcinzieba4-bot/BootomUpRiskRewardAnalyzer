@@ -948,6 +948,35 @@ Seen in the build (method behaviour, not tuned):
   +18.8%/yr. So the class read FAIR on five dates from 2026-09-18 at 23.5-25.1x (the 92nd-98th percentile). This is
   the 2022 pattern again.
 
+### UNP 2026 (gap fill): no new filing, nine dates on the Q3 2026 print
+
+```bash
+python3 retro/build_unp.py --weekly 2026-10-26 2026-12-27                   # 9 dates, 2026-10-30 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-10-23. EDGAR lists eight filings on Union Pacific's CIK (100885) from 2026-10-24
+to 2026-12-28, all Forms 4 (2026-11-12 to 2026-12-11): no 8-K, 10-Q, 10-K or Rule 425 filing (the last 425 is of 2025-11-12). Norfolk
+Southern's CIK (702165), where merger papers could also be listed, has only Forms 4 in the same weeks. So no fact, generator, code or
+rule changed: the fact sheet is the one of 2026-10-23, and the UNP 2024-2026 rules apply as written. All nine dates stand on the
+Q3 2026 print and its guide in words (2026-10-22), the FY2025 vintage and the $1.42 dividend; only prices and the statistics
+computed from them move.
+
+Checks: all 982 dates of 2008-2026-10-23 rebuild byte for byte (and the nine new ones). `retro_tool run` passes on all nine; its one
+warning is the year 2027 in the company's own guide words ("through 2027"), as on 2026-10-23. The firewall changes none of the 982 and
+991 models before 2026-10-24 and 2026-12-28. With no new fact there is nothing for `verbatim.py`, `controls.py`, `selftext.py` or the grep
+for new figures to check, and `leak_scan` and `forward_refs` find no fact dated in the gap. Over the whole sheet `leak_scan` has 50 hits,
+all on earlier dates and all computed from facts already public: 536.8 (FY07's 268.4M shares after the 2008 split) and 20.93 (FY11
+revenue plus 7%). `forward_refs` lists 20 forward dates in earlier facts, such as buyback end dates, split dates and guide years.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on four dates, FAIR and WATCHLIST on five.** The class alternates with the price alone: RICH on 2026-10-30, 2026-11-13,
+  2026-11-27 and 2026-12-04 at 25.5-26.1x FY25's $11.66 (the 99th-100th percentile, Ratio B 1.79-2.16x); FAIR on 2026-11-06,
+  2026-11-20 and 2026-12-11 to 2026-12-24 at 24.2-24.9x (the 93rd-97th percentile, Ratio B 1.24-1.53x).
+- **The scenarios barely move:** BASE stays +18.8%/yr on Q3 2026's +15% freight revenue (fuel surcharges included), the proxy composite
+  3.10 and the EPP floor $198 (17x). On 2026-12-24 the price is $290.10, 46% above the floor, with Ratio B 1.49x.
+
+Judgement calls that could carry hindsight: none new. The nine dates inherit the UNP 2024-2026 calls.
+
 ## LOW (Lowe's): the third ticker, in staging
 
 The LOW series is built apart from ACN and UNP and shares nothing with them but the machinery: its own fact sheet
