@@ -764,3 +764,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $641.69 | - | 1.65 | -0.41 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-11-20 | $560.84 | - | 1.65 | -0.06 | 0.84x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-11-27 | $628.96 | - | 1.65 | -0.35 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-04 | $625.70 | - | 1.65 | -0.34 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-11 | $687.34 | - | 1.65 | -0.65 | 1.54x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-12-18 | $712.46 | - | 1.65 | -0.75 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $736.89 | - | 1.65 | -0.84 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
