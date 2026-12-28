@@ -214,7 +214,7 @@ EPP_TODAY_EPS   = 1.09   # FY2026E: no EPS guide in numbers, FY25's $1.09 (compa
 EPS_LABEL       = "FY2026E: no EPS guide in numbers, FY25's $1.09 (company adjusted) stands"
 FWD_GUIDE       = (-2.0, -2.0)   # no revenue guide: the latest quarter's revenue growth, as reported
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no Q4 2026 revenue guide, Q3 2026 revenue as reported', 'Q3 2026', 'Q3 revenue'
-GUIDE_TEXT      = "FY26: no EPS, revenue or margin guide in numbers (BASE takes Q3 2026 revenue growth); full-year outlook (Q3 2026 release, 2026-10-29): 'Ford now expects full-year adjusted EBIT between $10' (display only: method r2 has no EBIT input)"
+GUIDE_TEXT      = "FY26: no EPS, revenue or margin guide in numbers (BASE takes Q3 2026 revenue growth); full-year outlook (Q3 2026 release, 2026-10-29): 'Ford now expects full-year adjusted EBIT between $10.5 billion and $11 billion' (display only: method r2 has no EBIT input)"
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 3.6
 FY_REVENUE_B    = 183.52
@@ -231,7 +231,7 @@ THEME_FACTORS   = [('Electrified vehicles of its own: Ford sells them as well', 
 THEME_SIGNAL_NAME    = "EV shift: net effect on Ford's profit pool"
 THEME_SIGNAL_TRIGGER = 'Demand moves from larger combustion-engine vehicles to less profitable ones faster than Ford adapts'
 THEME_SUMMARY        = 'EV is live and company-acknowledged; no dated evidence ties the multiple to it'
-CATALYST_3      = "(3) The FY26 adjusted EBIT outlook — 'Ford now expects full-year adjusted EBIT between $10' (Q3 2026 release; display only): no EPS or revenue guide"
+CATALYST_3      = "(3) The FY26 adjusted EBIT outlook — 'Ford now expects full-year adjusted EBIT between $10.5 billion and $11 billion' (Q3 2026 release; display only): no EPS or revenue guide"
 CATALYST_4      = '(4) Ford Credit EBT — +27.3% in Q3 2026 ($803M): credit losses, lease residuals and funding costs'
 
 # ═════════════════════════════════════════════════════════════════════════════
