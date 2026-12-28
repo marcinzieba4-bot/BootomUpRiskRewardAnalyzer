@@ -1023,6 +1023,20 @@
    "title": "Lowe's Q2 2026 results infographic and non-GAAP reconciliation (8-K ex.99.2)",
    "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000113/exhibit992-081926.htm",
    "supports": "Q2 2026 gross margin '-77 basis points vs. LY' and '-80 basis points vs. LY ADJ. GROSS MARGIN' (33.84% in Q2 2025); adjusted operating margin 14.04%, '-62 basis points vs. LY' (14.66% in Q2 2025; GAAP 13.67%); adjusted diluted EPS $4.40"
+  },
+  "L169": {
+   "published": "2026-11-18",
+   "filed": "2026-11-18 08:45 ET (before the open)",
+   "title": "Lowe's Q3 2026 results (8-K ex.99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000126/exhibit991-10302026.htm",
+   "supports": "Q3 2026 results (diluted EPS $2.98, adjusted $3.10, excluding $96 million of ADG and FBM intangible asset amortization; both include a $0.34 positive impact from IEEPA tariff refunds; total sales +9.3%, comparable sales +1.8%; 1,762 stores, 197.0 million square feet) and the Fiscal Year 2026 Outlook: total sales of approximately $92.5 billion, comparable sales up approximately 0.5%, operating margin of approximately 11.1%, adjusted operating margin of approximately 11.5%, net interest expense of approximately $1.5 billion, effective tax rate of approximately 24.5%, diluted EPS of approximately $11.75, adjusted diluted EPS of approximately $12.25, capital expenditures of up to $2.5 billion"
+  },
+  "L170": {
+   "published": "2026-11-18",
+   "filed": "2026-11-18 08:45 ET (before the open)",
+   "title": "Lowe's Q3 2026 results infographic and non-GAAP reconciliation (8-K ex.99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000126/exhibit992-10302026.htm",
+   "supports": "Q3 2026 gross margin '-124 basis points vs. LY'; adjusted operating margin 11.74%, '-67 basis points vs. LY' (12.41% in Q3 2025; GAAP 11.32%, '-60 basis points vs. LY'); adjusted diluted EPS $3.10"
   }
  },
  "history_vintages": [
@@ -8633,6 +8647,52 @@
    "cash_return_text": "repurchases $0.37B year to date (cash flow statement)",
    "eps_note": "adjusted diluted EPS $4.40 against an adjusted $4.33, as the company published them (GAAP $4.27 and $4.27); 'Both diluted EPS and adjusted diluted EPS1 include an $0.11 benefit from IEEPA tariff refunds.'; sales +8.3%, derived (the release gives no percentage), including FBM and ADG",
    "one_off_note": "the company recognized $96 million in pre-tax expenses associated with the acquisitions of Foundation Building Materials (FBM) and Artisan Design Group (ADG)"
+  },
+  {
+   "quarter": "Q3 FY26",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-11-18",
+   "source": "L169",
+   "extra_sources": [
+    "L170"
+   ],
+   "release": "Nov 18",
+   "release_time": "'For 6:00 a.m. ET Release', before the open (8-K accepted 08:45 ET)",
+   "period_end": "2026-10-30",
+   "sales_b": 22.756,
+   "sales_pct": 9.3,
+   "comps_pct": 1.8,
+   "gross_margin": 32.95,
+   "gross_margin_bp": -124,
+   "gross_margin_note": "32.95% vs 34.19% of sales a year earlier (the release's percent-of-sales column; '-124 basis points vs. LY' in the earnings 8-K's infographic)",
+   "margins": {
+    "operating margin": [
+     11.74,
+     -67
+    ],
+    "EBIT margin": [
+     11.32,
+     -60
+    ]
+   },
+   "margins_note": "operating margin adjusted, 11.74% against the prior year's adjusted 12.41% (-67bp), as the earnings 8-K's infographic and reconciliation publish them, excluding $96 million of ADG and FBM intangible asset amortization (GAAP 11.32%, -60bp); EBIT margin GAAP, no adjusted figure published: pre-tax + interest (9.74 + 1.58 = 11.32% vs 10.23 + 1.69 = 11.92%)",
+   "inventory_pct": 6.6,
+   "inventory_gap_pp": -2.7,
+   "inventory_note": "merchandise inventory $18,312M vs $17,183M a year earlier (+6.6%), against net sales +9.3%",
+   "eps_q": 3.1,
+   "eps_q_prior": 3.06,
+   "diluted_shares_m": 560.0,
+   "cash_b": 3.735,
+   "stores": 1762,
+   "sq_ft_m": 197.0,
+   "sq_ft_pct": null,
+   "dividend_q": 1.25,
+   "outlook_short": "We just delivered our sixth consecutive quarter of positive comp sales driven by continued growth across Pro, Online and Home Services.",
+   "next_print": "Q4 FY26 print (late February)",
+   "cash_return_text": "repurchases $0.37B year to date (cash flow statement)",
+   "eps_note": "adjusted diluted EPS $3.10 against an adjusted $3.06, as the company published them (GAAP $2.98 and $2.88); 'Both diluted EPS and adjusted diluted EPS1 include a $0.34 positive impact from IEEPA tariff refunds.'; sales +9.3%, as the release states it, including FBM and ADG",
+   "one_off_note": "In the third quarter of fiscal 2026, the Company recognized pre-tax expenses of $96 million consisting of intangible asset amortization related to the acquisitions of Artisan Design Group and Foundation Building Materials"
   }
  ],
  "guides": [
@@ -11227,6 +11287,34 @@
    "margin_def": "operating margin",
    "op_margin_guide_quote": "Adjusted1 operating income as a percentage of sales (adjusted operating margin) of 11.6%",
    "op_margin_guide_note": "adjusted, excluding the ADG and FBM intangible asset amortization, an expected 40 basis points (GAAP 11.2%, previously 11.2% to 11.4%); includes the tariff refunds recognized in the second quarter",
+   "tax_rate_guide": 24.5
+  },
+  {
+   "fy": 2026,
+   "published": "2026-11-18",
+   "source": "L169",
+   "doc": "Q3 FY26 release",
+   "eps_guide": [
+    12.25,
+    12.25
+   ],
+   "eps_guide_note": "unchanged; adjusted diluted EPS, excluding the ADG and FBM intangible asset amortization, an expected $0.50 after tax (GAAP approximately $11.75); 'The company is updating its outlook for fiscal year 2026 to reflect operational results for the first three quarters of the year as well as current demand trends and cost pressures across the business.'",
+   "rev_guide_usd_b": [
+    92.5,
+    92.5
+   ],
+   "rev_guide_note": "previously $92.0 billion; no percentage stated",
+   "comps_guide": [
+    0.5,
+    0.5
+   ],
+   "op_margin_guide_pct": [
+    11.5,
+    11.5
+   ],
+   "margin_def": "operating margin",
+   "op_margin_guide_quote": "Adjusted1 operating income as a percentage of sales (adjusted operating margin) of approximately 11.5%",
+   "op_margin_guide_note": "previously 11.6%; adjusted, excluding the ADG and FBM intangible asset amortization, an expected 40 basis points (GAAP 11.1%, previously 11.2%); net interest expense of approximately $1.5 billion has no field",
    "tax_rate_guide": 24.5
   }
  ],

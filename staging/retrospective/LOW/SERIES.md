@@ -986,3 +986,12 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-09 | $186.00 | Lowe's Q2 2026 results | 1.50 | -0.06 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-10-16 | $197.38 | Lowe's Q2 2026 results | 1.50 | -0.30 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-10-23 | $198.68 | Lowe's Q2 2026 results | 1.50 | -0.33 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $209.07 | Lowe's Q2 2026 results | 1.50 | -0.54 | 0.62x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-11-06 | $224.55 | Lowe's Q2 2026 results | 1.50 | -0.84 | 0.93x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $227.73 | Lowe's Q2 2026 results | 1.50 | -0.91 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-19 | $219.14 | Lowe's Q3 2026 results | 1.65 | -0.58 | 0.81x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-11-27 | $236.46 | Lowe's Q3 2026 results | 1.65 | -0.95 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $239.53 | Lowe's Q3 2026 results | 1.65 | -1.03 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $228.63 | Lowe's Q3 2026 results | 1.65 | -0.77 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-12-18 | $218.20 | Lowe's Q3 2026 results | 1.65 | -0.56 | 0.79x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-12-24 | $219.40 | Lowe's Q3 2026 results | 1.65 | -0.58 | 0.81x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
