@@ -12031,6 +12031,48 @@ Judgement calls that could carry hindsight:
 - the revenue ranges read on the last full year, acquisitions in (31 classes without the ranges);
 - the signals and DURABLE, as in 2008-2021.
 
+### PFE 2026 (gap fill): the 2027 guidance of 2026-12-15
+
+```bash
+python3 -I retro/generators/pfe/gen_pfe_2027guide.py RELEASE_ROWS CHECKLIST   # appends the source and the FY2027 guide
+python3 retro/build_pfe.py --weekly 2026-11-09 2026-12-27                     # 7 dates, 2026-11-13 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-04. EDGAR lists five filings on Pfizer's CIK
+from 2026-11-05 to 2026-12-28: a 13F, three Forms 4 (none of them read) and the 8-K of 2026-12-15. The 8-K accepted 2026-11-03 16:19 ET
+(after the close, so dated 2026-11-04; Item 5.02, the interim chief financial officer elected to the post) was read again: adds nothing.
+No code changed and no rule changed; the PFE
+2022-2026 rules apply as written:
+
+- **The guide (8-K of 2026-12-15, Item 7.01, accepted 07:05 ET, before the open; source PF118):** 2027 revenues of $58.0-61.0B and
+  adjusted diluted EPS of $2.70-2.90, against $62.0-64.0B and $2.95-3.05 for 2026: 5.6% lower revenues at the midpoints, with "a negative
+  year-over-year revenue impact of approximately $5.0 billion from certain products experiencing loss of exclusivity". No reported EPS
+  guide, in the same policy words as before. A next-year guide is inert until that year's Q4 print makes it current (the 8-Ks of
+  2023-12-13, 2024-12-17 and 2025-12-16), so **no model to 2026-12-24 shows it**; the Q4 2026 release will restate every field.
+- **2026 reaffirmed,** in numbers equal to the Q3 2026 release's: adds nothing (the 8-K of 2024-12-17, which reaffirmed 2024 in the same
+  table, was read the same way). The generator refuses to run if the two differ.
+- **Dividend** unchanged: no filing of the gap states a rate. No new print and no new vintage; DURABLE, risk 2, no theme.
+- **Anachronism list:** Starna Therapeutics (a licensing partner; first in any filing in the 8-K of 2026-12-15, EDGAR full-text search).
+
+Checks: `verbatim.py` 10/10. The 985 dates of 2008 to 2026-11-04 rebuild byte for byte. `retro_tool run` passes on all seven; its only
+warning is "2070" (the pre-tax margin signal's XBULL threshold). Controls: the new guide's revenue range, adjusted EPS range, policy
+words and source title, each altered, and the guide removed, change no date (inert, as designed); relabelled as a 2026 guide it changes
+exactly 2026-12-18 and 2026-12-24, so its date gates it; the Q3 2026 release's range changes 2026-11-04 to 2026-12-24 and neither
+earlier date tested (2026-10-23, 2026-10-30). The firewall changes none of the 985, 990 and 992 models before 2026-11-05, 2026-12-15
+and 2026-12-28. `leak_scan` on the new dates 0 hits in 20 pairs; on all 992 dates 117 hits, each read: 104 are the stock's own prices
+(close, 52-week low or high) and 13 the midpoint of the FY2012 revenue guide, $58.50B, all in models of 2008-2017 and none a token of the new source.
+`forward_refs` 0, `selftext` 0 misses in 4 tokens. A grep of every date for the new figures finds only "58.0-61.0B" in the 15 models of
+2023-10-20 to 2024-01-26, where it is Pfizer's own 2023 range.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all seven,** as on every date since the Q3 2025 print; seven of the eight robustness variants agree. Only the price
+  moves: $28.89 on 2026-11-13, $25.79 on 2026-12-18, $26.71 on 2026-12-24, 19.0-21.2x FY25's $1.36 (the 48th-70th percentile).
+- **Ratio B falls from 24.6x to 4.8-9.0x** (5.99x on 2026-12-24) as the price moves away from a BULL price of $31-32. The EPP floor stays
+  $23.12, with the price 11.5-25.0% above it. BASE +1.4%/yr (the 2026 range), the proxy composite 2.00.
+
+Judgement calls that could carry hindsight: none new. The seven dates inherit the PFE 2022-2026 calls: GAAP EPS with no reported guide
+(FY25's $1.36 stands for 2026), the revenue ranges read on the last full year, 2023 excluded and 2025 kept, DURABLE.
+
 ## CMCSA (Comcast): the sixteenth ticker, in staging
 
 The CMCSA series is built apart from ACN, UNP, LOW, AAPL, NKE, AVGO, PEP, MSFT, XOM, SHW, WMT, RCL, MAR, BKR and PFE and shares nothing

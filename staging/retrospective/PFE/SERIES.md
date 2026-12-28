@@ -989,3 +989,10 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-23 | $30.03 | Pfizer Q2 2026 results | 2.00 | -0.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-10-30 | $30.52 | Pfizer Q2 2026 results | 2.00 | -0.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-11-04 | $30.79 | Pfizer Q3 2026 results | 2.00 | -0.21 | 24.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $28.89 | Pfizer Q3 2026 results | 2.00 | -0.13 | 8.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $27.40 | Pfizer Q3 2026 results | 2.00 | -0.04 | 5.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $28.52 | Pfizer Q3 2026 results | 2.00 | -0.11 | 7.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $28.86 | Pfizer Q3 2026 results | 2.00 | -0.13 | 8.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $27.82 | Pfizer Q3 2026 results | 2.00 | -0.08 | 6.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $25.79 | Pfizer Q3 2026 results | 2.00 | +0.06 | 4.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $26.71 | Pfizer Q3 2026 results | 2.00 | +0.00 | 5.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
