@@ -987,3 +987,11 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-16 | $37.13 | NIKE Q1 FY27 results | 2.20 | -0.16 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-10-23 | $37.30 | NIKE Q1 FY27 results | 2.20 | -0.17 | 3.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-10-30 | $38.67 | NIKE Q1 FY27 results | 2.20 | -0.27 | 4.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-06 | $38.59 | NIKE Q1 FY27 results | 2.20 | -0.27 | 3.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $37.99 | NIKE Q1 FY27 results | 2.20 | -0.22 | 3.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $32.92 | NIKE Q1 FY27 results | 2.20 | +0.11 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-11-27 | $37.32 | NIKE Q1 FY27 results | 2.20 | -0.17 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $34.74 | NIKE Q1 FY27 results | 2.20 | +0.00 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $34.16 | NIKE Q1 FY27 results | 2.20 | +0.04 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $31.75 | NIKE Q2 FY27 results | 1.85 | -0.28 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-24 | $33.29 | NIKE Q2 FY27 results | 1.85 | -0.35 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
