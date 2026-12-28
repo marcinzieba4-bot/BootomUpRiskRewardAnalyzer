@@ -27144,7 +27144,7 @@ firewall changes none of the 986, 989 and 991 models before 2026-11-21, 2026-12-
 33 pairs; on all 991 dates 72 hits, each read, none a token of the new source: 58 are the stock's own prices (close, 52-week low or high),
 2 a trading-day count (2517) and 12 the FY2021 guide's own midpoint, $17.15. `forward_refs` 0; `selftext` 0 misses in 8 tokens once the
 source-id prefix "UH" is allowed (its only miss). A grep of every date finds "$19.40", "20.75", "UH138" and "2027 outlook" only on the two
-last dates, "22.30" and "$457" on none, and 19.4 and 23.50 earlier only as other figures (P/E percentiles, a cost ratio, 2010 values).
+last dates, "22.30" and "$457" on none, and 19.4 and 23.50 earlier only as other figures (P/E percentiles, a cost ratio change, a 2010 52-week low).
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP and BUY on all five, as on 2026-11-20.** The price is $351.41, $362.16, $341.69, $347.28 and $350.35: 18.8x, 19.4x and 18.3x
