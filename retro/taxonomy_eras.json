@@ -2492,6 +2492,11 @@
     "note": "a Pfizer business (research and development services for biotech companies); first in a Pfizer filing in its Q1 2023 earnings 8-K (accepted 2023-05-02 08:05 ET, before the open), EDGAR full-text search"
    },
    {
+    "term": "Starna Therapeutics",
+    "first_seen": "2026-12-15",
+    "note": "a company Pfizer licenses from; first in any filing in Pfizer's 8-K of its 2027 guidance (accepted 2026-12-15 07:05 ET, before the open), EDGAR full-text search over all filers"
+   },
+   {
     "term": "Xfinity",
     "first_seen": "2010-02-23",
     "note": "Comcast's consumer brand for its cable services; first in a Comcast filing in its FY2009 10-K (accepted 2010-02-23 15:47 ET, during the session), EDGAR full-text search"

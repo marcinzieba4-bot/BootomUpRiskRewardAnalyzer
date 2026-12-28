@@ -1,5 +1,5 @@
 {
- "_doc": "Point-in-time fact sheet for PFE retrospectives (retro/build_pfe.py). Every value is tied to a source and becomes visible only on or after that source's 'published' date. A filing accepted after the 16:00 ET close is dated the next trading day ('filed' keeps the acceptance time, US Eastern; EDGAR gives only the filing date before 2003); the earnings 8-Ks of 2007-2009 were accepted before the open or during the session on their release days. The builder uses the latest history vintage published by AS_OF, the prints published by AS_OF that report a fiscal year after that history (a Q4 print reports the year just ended and extends the history until the 10-K), the guides for the current fiscal year (each field from the latest guide that states it) and the latest declared dividend. Pfizer's fiscal year is the calendar year (subsidiaries outside the U.S. close on November 30). EPS is GAAP diluted EPS from continuing operations; the company's adjusted EPS removes purchase-accounting amortization, which recurs, so it is shown and never used. 2003 is excluded and the history starts with 2004. Guides: reported diluted EPS ranges (the current-FY EPS) and revenue ranges in dollars, read as growth on the last full year in the history; Pfizer guides no quarter and no operating or pre-tax margin. A print's growth and margins are derived from the raw figures of its release ('raw', $ millions; the builder re-derives and checks them), each against the year-ago quarter as the same release shows it. Rule T's raw figures are in 'rule_t'. No later fact enters through this file: every source's published date bounds its use. From 2010: a Q4 print may restate the year before it on a new basis ('restates': its EPS and revenues from continuing operations), which replaces that year from the print until a 10-K vintage published after it carries the year; the reported diluted EPS guide is used as published, discontinued operations included where the guide includes them (the only EPS line Pfizer guides). From 2014: a guide may withdraw named fields of its year ('withdrawn', with 'withdrawn_quote': the Q1 2014 release voids the 2014 reported EPS guide; the Q2 2016 release ends GAAP guidance other than revenues), and a guide given under that policy says so ('eps_none'); a print may be reissued ('reissued': the 8-K of 2016-02-16 reissues the Q4 2015 GAAP results), whose figures replace the print's from the reissue's date; each 10-K vintage holds the ten years to its own year. From 2018: Pfizer gives no reported EPS guide (each guide's 'eps_none' quotes the policy), so the last full year in the history stands as current-year EPS; the 2020-11-16 distribution of Upjohn (Viatris) is in 'distributions' (Yahoo books it as a split; its factor is undone, prices stay as traded, the MAR rule); the FY2020 10-K restates 2016 to a loss, which takes the history and the P/E window with it (the 2003 rule). From 2022: a year may leave the EPS history as reported but excluded ('excluded_note' on its Q4 print's 'fy_actual', which carries no EPS; 'eps_excluded' on the vintages after): 2023, whose reported EPS is under half the EPS without its acquisition-related items and certain significant items, is excluded as the latest year at its Q4 print and stays a gap in the history after (the NKE, AVGO and XOM encoding); its revenue and shares stay. Guides may come from 8-Ks between releases (2023-10-13, 2023-12-13, 2024-12-17, 2025-12-16), each dated by its acceptance.",
+ "_doc": "Point-in-time fact sheet for PFE retrospectives (retro/build_pfe.py). Every value is tied to a source and becomes visible only on or after that source's 'published' date. A filing accepted after the 16:00 ET close is dated the next trading day ('filed' keeps the acceptance time, US Eastern; EDGAR gives only the filing date before 2003); the earnings 8-Ks of 2007-2009 were accepted before the open or during the session on their release days. The builder uses the latest history vintage published by AS_OF, the prints published by AS_OF that report a fiscal year after that history (a Q4 print reports the year just ended and extends the history until the 10-K), the guides for the current fiscal year (each field from the latest guide that states it) and the latest declared dividend. Pfizer's fiscal year is the calendar year (subsidiaries outside the U.S. close on November 30). EPS is GAAP diluted EPS from continuing operations; the company's adjusted EPS removes purchase-accounting amortization, which recurs, so it is shown and never used. 2003 is excluded and the history starts with 2004. Guides: reported diluted EPS ranges (the current-FY EPS) and revenue ranges in dollars, read as growth on the last full year in the history; Pfizer guides no quarter and no operating or pre-tax margin. A print's growth and margins are derived from the raw figures of its release ('raw', $ millions; the builder re-derives and checks them), each against the year-ago quarter as the same release shows it. Rule T's raw figures are in 'rule_t'. No later fact enters through this file: every source's published date bounds its use. From 2010: a Q4 print may restate the year before it on a new basis ('restates': its EPS and revenues from continuing operations), which replaces that year from the print until a 10-K vintage published after it carries the year; the reported diluted EPS guide is used as published, discontinued operations included where the guide includes them (the only EPS line Pfizer guides). From 2014: a guide may withdraw named fields of its year ('withdrawn', with 'withdrawn_quote': the Q1 2014 release voids the 2014 reported EPS guide; the Q2 2016 release ends GAAP guidance other than revenues), and a guide given under that policy says so ('eps_none'); a print may be reissued ('reissued': the 8-K of 2016-02-16 reissues the Q4 2015 GAAP results), whose figures replace the print's from the reissue's date; each 10-K vintage holds the ten years to its own year. From 2018: Pfizer gives no reported EPS guide (each guide's 'eps_none' quotes the policy), so the last full year in the history stands as current-year EPS; the 2020-11-16 distribution of Upjohn (Viatris) is in 'distributions' (Yahoo books it as a split; its factor is undone, prices stay as traded, the MAR rule); the FY2020 10-K restates 2016 to a loss, which takes the history and the P/E window with it (the 2003 rule). From 2022: a year may leave the EPS history as reported but excluded ('excluded_note' on its Q4 print's 'fy_actual', which carries no EPS; 'eps_excluded' on the vintages after): 2023, whose reported EPS is under half the EPS without its acquisition-related items and certain significant items, is excluded as the latest year at its Q4 print and stays a gap in the history after (the NKE, AVGO and XOM encoding); its revenue and shares stay. Guides may come from 8-Ks between releases (2023-10-13, 2023-12-13, 2024-12-17, 2025-12-16, 2026-12-15), each dated by its acceptance.",
  "ticker": "PFE",
  "sources": {
   "PF1": {
@@ -820,6 +820,13 @@
    "title": "Pfizer Q3 2026 results (8-K, Exhibit 99)",
    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-9272026xex99.htm",
    "supports": "third-quarter 2026 statement of income and revenues by U.S. and international; 2026 guidance"
+  },
+  "PF118": {
+   "published": "2026-12-15",
+   "filed": "2026-12-15 07:05 ET (before the open)",
+   "title": "Pfizer 8-K of 2026-12-15: 2027 guidance; 2026 guidance reaffirmed",
+   "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/pfe-12152026xexh99.htm",
+   "supports": "2027 revenue and adjusted EPS ranges"
   }
  },
  "history_vintages": [
@@ -8246,6 +8253,22 @@
    "eps_adj": [
     2.95,
     3.05
+   ],
+   "eps_none": "does not provide guidance for U.S. generally accepted accounting principles (GAAP) Reported financial measures (other than revenues)"
+  },
+  {
+   "fy": 2027,
+   "published": "2026-12-15",
+   "source": "PF118",
+   "doc": "8-K of 2026-12-15",
+   "rev_guide_usd_b": [
+    58.0,
+    61.0
+   ],
+   "rev_label": "revenues",
+   "eps_adj": [
+    2.7,
+    2.9
    ],
    "eps_none": "does not provide guidance for U.S. generally accepted accounting principles (GAAP) Reported financial measures (other than revenues)"
   }
