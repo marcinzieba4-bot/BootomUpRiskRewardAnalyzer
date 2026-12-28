@@ -17521,7 +17521,7 @@ The hindsight results for 2018-2021 are in `staging/retrospective/SO/FINDINGS.md
 254 weekly dates, 2022-01-07 to 2026-11-13, on the same fact sheet, builder, engine and method (r2), with the 1997-2006 rule-T thresholds
 frozen. Built on 2026-11-17 at the owner's request ("Do 2022-2026"), after the 2008-2021 dates had been scored; their findings were not
 read for any decision below, each of which applies a rule that existed before. The last date is 2026-11-13: the price data end on
-2026-11-16, inside an unfinished week.
+2026-11-16, inside an unfinished week. The series now runs to 2026-12-24 ("SO 2026 (gap fill)").
 
 ```bash
 python3 retro/build_so.py --weekly 2022-01-01 2026-11-15                    # 254 dates, 2022-01-07 .. 2026-11-13
@@ -17622,6 +17622,54 @@ Judgement calls that could carry hindsight:
   signals and DURABLE, risk 2 (25 classes at BEAR, 3 at XBULL).
 
 The hindsight results for 2022-2026 are in `staging/retrospective/SO/FINDINGS.md`: hypotheses, never inputs.
+
+### SO 2026 (gap fill): no new fact, six more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_so.py --weekly 2026-11-16 2026-12-27                   # 6 dates, 2026-11-20 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-13. EDGAR's submissions index for Southern Company (CIK 92122, every page) lists, after
+that day's close, an 8-K, an 8-A12B and an NYSE certification, all of 2026-11-17, besides Forms 4 and 144 (not read). No fact, code or rule
+changed (`retro/facts/SO.json` is untouched), so there is no generator:
+
+- **The 8-K of 2026-11-17** (Item 8.01, accepted 14:16 ET, during market hours) reports the sale of 40,000,000 2026 Series A Corporate Units
+  at $50 each (35,000,000 and the over-allotment option in full). Each unit is a contract to buy common shares by December 15, 2029, and
+  interests in two remarketable senior notes due 2031 and 2034; the distributions are 8.625% a year. Adds nothing: no common share is issued
+  now, and the model takes its share counts only from reported annual and quarterly averages, so any dilution (the treasury stock method,
+  until settlement) enters when a print or 10-K reports it. No guide, no restated figure and no common dividend declaration; the purchase
+  contract's "Reference Dividend" of "$0.76 per share per quarter" is the rate already held from the Q2 2026 10-Q (2026-07-30). The 8-K was
+  read in full; its exhibits (underwriting agreement, two indentures, purchase contract, two opinions) were searched for guidance,
+  dividends, share counts and earnings.
+- **The 8-A12B of 2026-11-17** (accepted 14:34 ET) registers those units on the NYSE, and the exchange's certification (15:24 ET) approves
+  the listing. Neither states a figure the model takes.
+- **Filed just before the gap, checked for the same offering:** the S-3ASR of 2026-11-10 (the Southern Investment Plan, 11,961,860 shares
+  registered for purchase under it, not issued), the preliminary prospectus supplement and the pricing term sheet of 2026-11-12, and the
+  final prospectus supplement of 2026-11-13 (accepted 15:20 ET). The term sheet settles each unit into 0.4326 to 0.5407 shares, so at most
+  about 21.6 million shares in 2029, against the 1,157 million average of Q3 2026. No guide or dividend declaration (the three long documents were
+  searched, not read in full), so the 2026-11-13 model stands.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged; no new name reaches a model.
+
+Checks: the 986 dates to 2026-11-13 rebuild byte for byte. `retro_tool run` passes on all six, with one warning each: the year 2027, which
+is the FY2025 10-K's own sentence on mine monitoring "expected to continue through 2027". The firewall changes none of the 986 models before
+2026-11-14 and none of the 992 before 2026-12-28, with no planted text. With no new fact, `verbatim.py`, the controls and the grep of
+earlier dates for new figures have nothing to test and were not run; `forward_refs` and `selftext` from 2026-11-14 had no fact to scan.
+`leak_scan` over all 992 models exits non-zero on 397 hits in 1,117,430 pairs, none in the new dates and none a leak, the three coincidences
+of "SO 2022-2026": "1207" in the FY2007 10-K's file name (365 models), the 52-week low of $33.16 (31) and the close of $33.93 (1).
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all six,** as on every date since 2023-04-28. Label QUALITY, PRICED FOR PERFECTION; 7 of 8 robustness variants stay
+  RICH, and the eighth (multiples one band richer) reads CHEAP on three dates and FAIR on three.
+- **Only the price moves:** $91.78-95.82, 21.3-22.3x FY25's $4.30 (the 68th-84th percentile), 26-31% over the 17x floor of $73. BEAR stays
+  $25, BASE $108-109 (+11.4%/yr), BULL $116 and XBULL $186, the proxy composite 3.40; Ratio B is 2.76-3.51x and the adjusted gap +0.52 to
+  +0.70.
+- **The gap reads UNDERVALUED beside a RICH class:** the strong Q3 2026 signals lift the model's composite over the market's, while the
+  BULL price leaves an upside of only about a third of the BEAR downside (the tier follows Ratio B).
+- **On 2026-12-24:** $94.38, 21.9x, RICH, AVOID, Ratio B 3.21x, EPP floor $73 (the price 29% above it).
+
+Judgement calls that could carry hindsight: none new; the six dates inherit the SO 2022-2026 calls (above all no FY2026 guide in any filing,
+which keeps FY25's $4.30 as the current-year EPS, and the repowering depreciation read as a one-off).
 
 ## CTVA (Corteva): the twenty-second ticker, in staging, from its 2019 listing
 

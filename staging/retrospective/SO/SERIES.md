@@ -990,3 +990,9 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-30 | $93.71 | Southern Company Q2 2026 results | 3.05 | -0.14 | 6.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-11-06 | $92.34 | Southern Company Q3 2026 results | 3.40 | +0.66 | 2.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-11-13 | $93.59 | Southern Company Q3 2026 results | 3.40 | +0.60 | 3.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $93.13 | Southern Company Q3 2026 results | 3.40 | +0.62 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $95.04 | Southern Company Q3 2026 results | 3.40 | +0.54 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $95.82 | Southern Company Q3 2026 results | 3.40 | +0.52 | 3.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $92.47 | Southern Company Q3 2026 results | 3.40 | +0.66 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $91.78 | Southern Company Q3 2026 results | 3.40 | +0.70 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $94.38 | Southern Company Q3 2026 results | 3.40 | +0.56 | 3.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
