@@ -960,6 +960,13 @@
    "title": "UnitedHealth Group Q3 2026 earnings release (8-K, Exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000255/earningsrelease3q26unh.htm",
    "supports": "Q3 2026 print; FY2026 guide"
+  },
+  "UH138": {
+   "published": "2026-12-16",
+   "filed": "2026-12-15 16:15 ET, after the close",
+   "title": "UnitedHealth Group 8-K of 2026-12-15 (Item 7.01: updated 2026 outlook, 2027 outlook)",
+   "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
+   "supports": "FY2026 EPS guide; FY2027 guide (bounds)"
   }
  },
  "history_vintages": [
@@ -10524,6 +10531,34 @@
    ],
    "eps_bound": "at least $19.50",
    "note": "the EPS outlook is a one-sided bound ('At Least $19.50'), no field (the CAT rule): the $18.45-18.95 range stands; no revenue or margin figure: the ~5.5% margin stands"
+  },
+  {
+   "fy": 2026,
+   "published": "2026-12-16",
+   "source": "UH138",
+   "doc": "8-K of 2026-12-15",
+   "quotes": [
+    "The Company will discuss its projected 2026 results at the summit and now expects 2026 net earnings of ~$19.40 per share and adjusted net earnings of ~$20.75 per share.",
+    "Diluted earnings per share | ~$19.40 | >$22.30"
+   ],
+   "eps_guide": [
+    19.4,
+    19.4
+   ],
+   "eps_guide_note": "as published (GAAP): '~$19.40' read as the level; the adjusted ~$20.75 also excludes the amortization of acquisition-related intangible assets, which recurs, and the filing's other adjustments: not used",
+   "note": "no 2026 revenue or margin figure: the ~5.5% margin stands"
+  },
+  {
+   "fy": 2027,
+   "published": "2026-12-16",
+   "source": "UH138",
+   "doc": "8-K of 2026-12-15",
+   "quotes": [
+    "The Company will also introduce its 2027 outlook, which includes revenues greater than $457 billion, net earnings greater than $22.30 per share and adjusted net earnings greater than $23.50 per share.",
+    "Diluted earnings per share | ~$19.40 | >$22.30"
+   ],
+   "eps_bound": "greater than $22.30",
+   "note": "revenues ('greater than $457 billion') and EPS ('greater than $22.30', GAAP; adjusted 'greater than $23.50') are one-sided bounds, no field (the CAT rule); no margin figure"
   }
  ],
  "dividends": [
