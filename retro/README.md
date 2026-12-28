@@ -48143,6 +48143,47 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/INTC/FINDINGS.md`: hypotheses, never inputs.
 
+### INTC 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_intc.py --weekly 2026-11-30 2026-12-27                  # 4 dates, 2026-12-04 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-27. EDGAR's submissions index for Intel (CIK 50863, the only one the series uses)
+lists no filing of any form from the close of 2026-11-27 to 2026-12-28; its newest entry is a 13F-HR of 2026-11-16. No fact, code or rule
+changed, so there is no generator; the INTC 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-30), its Q4 2026 revenue guide ($15.0-16.0 billion), the FY2025 10-K
+  vintage and no dividend (suspended from the Q2 2024 release). The print's 12 statement and balance sheet rows and the guide's row were
+  matched again to the release; neither the release nor the Q3 10-Q uses the word dividend.
+- **The Q4 2026 outlook's other GAAP figures** (gross margin 37.1%, EPS $0.10, operating expenses of about $4.9 billion for the quarter and
+  $22.6 billion for the year) are for one quarter or a component, so no fiscal-year EPS or operating margin guide exists, as before.
+- **Weeks:** Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged; no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 988 models before 2026-11-30 and none of the 992 before 2026-12-28, with no planted text (each cutoff in its
+own copy of the checkout). With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the
+controls and that grep were not run; `forward_refs` and `selftext` from 2026-11-28 had no fact to scan. `leak_scan` on the new dates has no
+later fact to test (0 pairs). Over all 992 models, run in four parts, it exits non-zero on 429 hits in 2,813,146 pairs. A script placed
+every hit in its model, and each is the date's own market data sharing its digits with a later figure: 131 trading-day counts in the
+P/E-window comment (125 of them 2516), 49 closes, 72 lowest closes and 177 52-week highs or lows. One new model and its report were read
+from top to bottom (2026-12-24): no sentence contradicts a quoted fact.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all four,** as on every date since 2024-01-26. FY24 and FY25 are losses, so FY23's $0.40 stays the anchor, and the
+  price ($58.51, $54.65, $58.80, $57.07) is 137-147x it against a 13.6x median (the 92nd percentile).
+- **Ratio B is infinite on all four:** the price is above the BULL scenario ($13.88-14.72). BEAR stays $0.20 and BASE $7.07; XBULL is
+  $110-115. The proxy composite stays 3.35 and the EPP floor 14x and $5.60 (the price 876-950% above it).
+- **BULL drifts up without news** ($13.83 on 2026-11-27, $14.72 on 2026-12-24): as days of late 2016 at 16-18x leave the ten-year window
+  and days above 125x enter it, the 75th percentile rises from 26.6x to 28.3x.
+- **Robustness:** 8 of 8 variants are RICH and AVOID on every date.
+- **On 2026-12-24:** $57.07, 142.7x, RICH, AVOID, Ratio B infinite, adjusted gap -0.34.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the INTC 2022-2026 calls. The loss rule decides the class.
+The first three quarters of 2026 add up to a loss (diluted EPS $(0.73), $(2.16) and $0.60), so unless the fourth outweighs it FY2026 will be a
+third excluded year and the $0.40 will stay after the Q4 2026 print.
+
 ## AMD (Advanced Micro Devices, Inc.): the fifty-ninth ticker, in staging, 2008-2009
 
 The AMD series is built apart from the other fifty-eight and shares nothing with them but the machinery: its own fact sheet
