@@ -61832,7 +61832,7 @@ Judgement calls that could carry hindsight:
   on the FY2025 10-K's stablecoin words and FIUSD, GLP1 and the others out of scope, and DURABLE on the 10-Ks' words: labels only (tested
   above: no class).
 
-## CEG (Constellation Energy Corporation): the eighty-second ticker, in staging, built from 2024-02-28 (to 2026-12-11; 2008-2023 requested from its 2022 listing: every date to 2024-02-23 refused)
+## CEG (Constellation Energy Corporation): the eighty-second ticker, in staging, built from 2024-02-28 (to 2026-12-24; 2008-2023 requested from its 2022 listing: every date to 2024-02-23 refused)
 
 The CEG series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/CEG.json`, generated from the filings by `retro/generators/ceg/gen_ceg.py`), builder (`retro/build_ceg.py`, a gate that
@@ -62144,6 +62144,58 @@ Judgement calls that could carry hindsight (the builder knows what Constellation
 
 The outcomes (`retro_tool.py outcome`, run serially after the above was committed and pushed) and `staging/retrospective/CEG/FINDINGS.md`
 are hindsight labels, never inputs: 42 dates (2024) have a two-year horizon, 92 more a one-year horizon only.
+
+### CEG 2026 (gap fill): no new fact, two dates on the Q3 2026 print
+
+```bash
+python3 retro/build_ceg.py --weekly 2026-12-14 2026-12-27                   # 2 dates, 2026-12-18 and 2026-12-24
+python3 retro/build_ceg.py --gate-md                                        # GATE.md
+```
+
+Built on 2026-12-28, to close the weeks after 2026-12-11. EDGAR's submissions index for Constellation Energy Corporation (CIK 1868275, the
+only one the series uses) lists three filings from the close of 2026-12-11 to 2026-12-28: an 8-K and two Forms 144 (the last two not read).
+There is no 10-Q or 10-K. No fact or rule changed, so there is no generator; the CEG 2024-2026 rules apply as written:
+
+- **The 8-K adds nothing** (Item 8.01, accepted 2026-12-22 17:19 ET, after the close, so dated 2026-12-23). It was read in full: the company's
+  power plants in the PJM market cleared 18,625 MW in the capacity auction for the 2029-2030 planning year, at a price of 338 in every zone,
+  with effect from 2029-06-01. It has no EPS, revenue or margin guide, no dividend and no restated figure. The model takes no capacity
+  volume or price, and turning them into revenue would need a rule that does not exist.
+- **The 8-K/A of 2026-12-11** (Item 5.02, accepted 09:33 ET, during the session) was public before the last built date's close. It was read
+  too and adds nothing: a director's two committee seats.
+- **Facts in force on both dates:** the Q3 2026 print (2026-11-09), the FY2025 vintage (2026-02-24), FY25's GAAP EPS of $7.40 and the $0.4265
+  quarterly dividend (the Q4 2025 release). The Q3 2026 release was searched again: it declares no dividend.
+- **Weeks:** Christmas Day closes the last week on Thursday 2026-12-24.
+- **`GATE.md`** now lists the dates to 2026-12-24 (its range in the builder ends on 2026-12-27; no model depends on it). Both new dates pass
+  the gate, and no earlier line changed.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 146 dates of 2024-02-28 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, without warnings. The firewall
+changes none of the 146 and 148 models before 2026-12-14 and 2026-12-28, plants no text in them and changes none of the 989 and 991 gate
+results. At 2026-12-28 no weekly date follows the plant, so the gate's own control has nothing to move and the tool exits 1 by design, as at
+2026-12-12 in the 2024-2026 batch. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`,
+the controls and that grep were not run; `forward_refs` and `selftext` from 2026-12-12 had no fact to scan. `leak_scan` over all 148
+models: 0 hits in 27,441 pairs, positive control 148 of 148.
+
+Seen in the build (method behaviour, not tuned):
+- **FAIR on both dates, from CHEAP on 2026-12-11; BUY throughout.** Only the price moves: +21% in the first week, +24% over the gap. The
+  8-K of the auction came after most of the rise, and no other company filing falls in it.
+
+| Date | Close | P/E (percentile) | Ratio B | Adjusted gap | Against the EPP floor of $133.20 | Class |
+|---|---|---|---|---|---|---|
+| 2026-12-11 | $225.93 | 30.5x (54th) | 0.45x | +1.52 | +70% | CHEAP |
+| 2026-12-18 | $273.67 | 37.0x (68th) | 0.65x | +1.14 | +105% | FAIR |
+| 2026-12-24 | $280.65 | 37.9x (71st) | 0.68x | +1.10 | +111% | FAIR |
+
+- **One line decides the class.** CHEAP needs the price at or below twice the EPP floor, $266.40; every other CHEAP test still passes. The
+  2026-11-10 date was FAIR for the same reason ($267.76).
+- **The scenarios barely move:** BEAR $44, BASE $389-395, BULL $628-630, XBULL $707, the proxy composite 3.10.
+- **BUY rests on one growth figure.** BASE, BULL and XBULL all take +47.0%/yr, from Q3 2026 revenue of +45.4%, which includes Calpine,
+  acquired in January 2026. It is the rule's reading of the figures as published, not organic growth.
+- **Robustness:** 8 of 8 variants keep CHEAP on 2026-12-11, 6 of 8 keep FAIR on the two new dates. With multiples one band cheaper both
+  read RICH and AVOID; with a floor 3 turns higher, CHEAP.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the CEG 2024-2026 calls, above all GAAP EPS rather than the
+company's adjusted operating earnings, and Calpine in the growth rate as published.
 
 ## VST (Vistra Energy Corp.): the eighty-first ticker, in staging, built from 2020-02-28 to 2026-12-11 (2008-2019: every date refused)
 
@@ -69781,7 +69833,7 @@ The hindsight results are in `staging/retrospective/SRE/FINDINGS.md` (2018-2021 
 
 The owner asked for 2022-2026 ("find newest code. do retrospective analysis for SRE, 2022-2026. same rules as before"); the code is the
 coordinating session's branch `claude/peaceful-goodall-nfkhoa` (3daeab1f99, "Merge SRE 2018-2021"); nothing else was merged in. This is
-SRE's last range. Built in a new session without opening the 2008-2021 outcomes or findings (`staging/retrospective/SRE/FINDINGS.md`,
+SRE's last range ("SRE 2026 (gap fill)" below takes it to 2026-12-24). Built in a new session without opening the 2008-2021 outcomes or findings (`staging/retrospective/SRE/FINDINGS.md`,
 `SERIES.md`, the `outcome.json` files); any SRE profile in `data/business_profiles.json`, `reports/*.json`, `scripts/quality_classify.py` and
 any signal model at the repository root are 2026 analyses and were not opened. The DUK, EXC and WEC batches built in parallel sessions are
 separate; PCG, EIX, AEP, D, KMI, WMB, WEC, MNST and NFLX were read for method encodings only. Every judgement call below was decided before any
@@ -69995,6 +70047,51 @@ Judgement calls that could carry hindsight:
   release and every 8-K's text was read.
 
 The hindsight results are in `staging/retrospective/SRE/FINDINGS.md` (2022-2026 section): hypotheses, never inputs.
+
+### SRE 2026 (gap fill): no new fact, two dates on the Q3 2026 print
+
+```bash
+python3 retro/build_sre.py --weekly 2026-12-14 2026-12-27                   # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-12-11. EDGAR's submissions index for Sempra (CIK 1032208, the only one the series uses)
+lists three filings from the close of 2026-12-11 to 2026-12-28: an 8-K, a Form 144 and a Form 4 (the last two not read). There is no 10-Q or
+10-K. No fact, code or rule changed, so there is no generator; the SRE 2022-2026 rules apply as written:
+
+- **The 8-K adds nothing** (Item 5.02, accepted 2026-12-15 16:16 ET, after the close, so dated 2026-12-16). It was read in full: the chief
+  legal counsel and corporate secretary retires and a successor is appointed, both effective 2027-03-01. It has no guide, dividend, restated
+  figure or segment change.
+- **Facts in force on both dates:** the Q3 2026 print and its GAAP EPS range of $7.41-8.41 (2026-11-05), the FY2025 vintage (2026-02-27) and
+  the $0.6575 quarterly dividend (the Q4 2025 release). The Q3 2026 release was searched again: it declares no dividend.
+- **Weeks:** Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, without warnings. The firewall
+changes none of the 989 and 991 models before 2026-12-14 and 2026-12-28, with no planted text. With no new fact there is nothing to verify
+word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-12-12 had no fact to scan. `leak_scan` over all 991 models finds 25 hits in 1,584,229 pairs, none in the new dates and all read: 14
+models of 2008 and 10 of 2015 print their own FY revenue ($10.76B, $11.21B), and 2020-10-02 its own close ($120.50), sharing digits with a
+later figure.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on both dates,** as on every date since the Q3 2026 print (2026-11-06); robustness 8 of 8. Only the price moves.
+
+| Date | Close | P/E (percentile) | Ratio B | Adjusted gap | Against the EPP floor of $126.56 |
+|---|---|---|---|---|---|
+| 2026-12-11 | $76.66 | 9.7x (0th) | 0.41x | +1.18 | -39% |
+| 2026-12-18 | $78.00 | 9.9x (1st) | 0.43x | +1.17 | -38% |
+| 2026-12-24 | $79.34 | 10.0x (2nd) | 0.45x | +1.15 | -37% |
+
+- **The low multiple rests on one-off gains.** FY26E's $7.91 includes the gain on the Ecogas sale and the expected gain on the SI Partners
+  sale, because no range excluding only them is published. The company's adjusted range, $4.80-5.30, is display only. At its $5.05 midpoint
+  the 2026-12-24 close would be 15.7x, still under the 19.4x median.
+- **The scenarios stand still:** BEAR $37, BASE $149, BULL $173, XBULL $295, the proxy composite 2.40.
+- **A fixed description is out of date** (left as it is, because earlier models carry it too): the FY2025 vintage's business line calls the
+  45% interest in SI Partners "pending" and Ecogas "being sold". Both sales have closed (8-K of 2026-11-12; Ecogas in Q3 2026). It is
+  display text and moves no number.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the SRE 2022-2026 calls, above all the GAAP range with the sale
+gains in it.
 
 ## EXC (Exelon Corporation): the eighty-fifth ticker, in staging, 2008-2009
 
