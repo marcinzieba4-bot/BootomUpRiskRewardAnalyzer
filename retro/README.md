@@ -25953,6 +25953,63 @@ Judgement calls that could carry hindsight:
 The hindsight results for 2022-2026 are in `staging/retrospective/LLY/FINDINGS.md` (computed after the firewall result was pushed):
 hypotheses, never inputs.
 
+### LLY 2026 (gap fill): the dividend of 2026-12-07, five dates on the Q3 2026 print
+
+```bash
+python3 -I retro/generators/lly/gen_lly_2026div.py EIGHTK_ROWS CHECKLIST   # appends the dividend (source LL134)
+python3 retro/build_lly.py --weekly 2026-11-23 2026-12-27                   # 5 dates, 2026-11-27 .. 2026-12-24
+for c in 2026-11-23 2026-12-07 2026-12-28; do python3 retro/tools/firewall.py $c LLY; done
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-20. EDGAR lists six filings on Eli Lilly's CIK (59478) from the close of 2026-11-20 to
+2026-12-28: five Forms 4 (not read) and one 8-K, read in full. There is no 10-Q or 10-K. No builder, engine or rule changed; the LLY
+2022-2026 rules apply as written:
+
+- **The 8-K (Item 8.01, accepted Monday 2026-12-07 12:38 ET, during the session) states a new dividend rate:** $1.99 a share for the first
+  quarter of 2027, "an increase of 15 percent from the prior quarterly dividend of $1.73 per share". It is a `dividends` fact, the rule since
+  2014 (the latest declared rate, from the first filing that states it), so $7.96 a year replaces $6.92 on the three dates from 2026-12-11.
+  Lilly's earlier December declarations entered later only because no filing stated the rate then: the 8-Ks of 2017-12-13 and 2022-12-13
+  gave a percentage alone. This one gives the rate. It is the first LLY rate from an 8-K other than an earnings release.
+- **The same 8-K's repurchase program gets no field:** up to $30 billion, to start when the "approximately $6 billion remaining" of the $15
+  billion program of December 2024 is used. The buyback term is the history's share count, and the buyback text comes from the releases and
+  the 10-Ks: the $5 billion program of the 8-K of 2013-10-03 entered with the Q3 2013 release, 20 days later. So `CAPITAL_RETURN` still
+  reads "the release reports no share repurchases", which is true of the Q3 2026 release; the program is named in the source line only.
+- **No guided number:** the 8-K has no EPS, revenue or margin guide. In force on all five dates: the Q3 2026 print and its FY2026 guide
+  (2026-10-29) and the FY2025 10-K (2026-02-12).
+- **Anachronism list:** unchanged, no new name.
+
+Checks: `verbatim.py` 5/5. The 987 dates of 2008-01-04 to 2026-11-20 rebuild byte for byte. `retro_tool run` passes on all five; the three from
+2026-12-11 draw the calendar-year warning on 2027, from the dividend quotation's own words. `controls.py`: altering the dividend changes exactly
+the three dates from 2026-12-11. The firewall changes none of the 987, 989 and 992 models before 2026-11-23, 2026-12-07 and 2026-12-28, and leaves
+no planted text. `forward_refs` 0 and `selftext` 0 misses, both from 2026-11-21. `leak_scan` over all 992 models lists 158 hits in 1,459,926 pairs,
+none from the new source: 145 are coincidences read in LLY 2022-2026, and 13 (2018-11-07 to 2019-02-01) are FY2018's own revenue guide midpoint of
+$24.40B, equal to Q3 2026's revenue rounded. In the models before 2026-12-11, `LL134`, "$30 billion" and the declaration's words appear nowhere,
+and 1.99 and 7.96 only as older ratios, scenario figures and probabilities.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-11-27 | $1,392.38 | 60.7x (81st) | 0.98x | +1.11 | FAIR | ACCUMULATE | 6 of 8 |
+| 2026-12-04 | $1,424.07 | 62.1x (81st) | 1.03x | +1.07 | RICH | ACCUMULATE | 6 of 8 |
+| 2026-12-11 | $1,374.86 | 59.9x (80th) | 0.93x | +1.14 | FAIR | ACCUMULATE | 5 of 8 |
+| 2026-12-18 | $1,315.00 | 57.3x (78th) | 0.82x | +1.23 | FAIR | ACCUMULATE | 6 of 8 |
+| 2026-12-24 | $1,349.81 | 58.8x (79th) | 0.88x | +1.18 | FAIR | ACCUMULATE | 6 of 8 |
+
+- **The class sits on one line.** The price is 112-130% above the $620 floor (27x FY25's $22.95). More than 100% above it a date cannot be CHEAP, and
+  it is RICH once Ratio B reaches 1.0, which only 2026-12-04 does.
+- **Only the price moves the class.** BEAR stays $365; BASE drifts from $1,755 to $1,764 and BULL from $2,446 to $2,470 with the window's
+  percentiles; BASE and BULL growth is +42.2%/yr and the proxy composite 3.25 throughout.
+- **The dividend changes little:** the conservative case's two-year dividends are $16.40 instead of $14.26, and the yield is 0.6%.
+
+How far each call moves the classes (the five dates rebuilt with one input changed; no outcome consulted):
+- the dividend left at $1.73: no class, no tier;
+- FY2026 at the company's non-GAAP midpoint ($35.50) instead of FY25's $22.95: all five CHEAP and BUY;
+- the dollar revenue guides ignored (BASE on the quarter's growth): 2026-11-27 FAIR to RICH (Ratio B 1.02x), no tier.
+
+Judgement calls that could carry hindsight: the repurchase program left without a field (no number in the model would move). The rest is
+inherited from LLY 2022-2026, above all FY2026 read as having no reported EPS guide, which decides the class on every one of these dates.
+
 ## UNH (UnitedHealth Group): the thirty-second ticker, in staging, 2008-2009
 
 The UNH series is built apart from the other thirty-one and shares nothing with them but the machinery: its own fact sheet
