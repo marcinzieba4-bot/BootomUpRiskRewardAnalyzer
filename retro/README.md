@@ -39836,6 +39836,48 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/NFLX/FINDINGS.md` (the 2022-2026 section): hypotheses, never inputs.
 
+### NFLX 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_nflx.py --weekly 2026-11-30 2026-12-27                  # 4 dates, 2026-12-04 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-27. EDGAR's submissions index for Netflix (CIK 1065280, the only one the series
+uses) lists ten filings from the close of 2026-11-27 to 2026-12-28, all Forms 4 accepted on 2026-12-02 (not read). There is no 8-K, 10-Q or
+10-K. No fact, code or rule changed, so there is no generator; the NFLX 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q3 2026 print, its Q4 2026 revenue point of $13,442M (+11.5%) and its FY2026 operating margin
+  target of 31.5% (all 2026-10-21), and the FY2025 10-K vintage (FY25's $2.53 stands, no EPS guide). No dividend.
+- **The last print is complete.** The Q3 2026 letter was searched again for its guides, and the Q3 2026 10-Q (accepted 2026-10-21 16:01 ET,
+  not read in the 2022-2026 part) for dividends, repurchase authorizations and its statement of operations: the same revenues, cost of
+  revenues, diluted EPS and shares as the letter, no dividend, and no authorization after April 2026.
+- **Splits:** none in the gap; the ten-for-one split of 2025-11-17 stays the latest, so each price is Yahoo's close as traded.
+- **Weeks:** three Fridays, then Thursday 2026-12-24, Christmas Day being closed.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, with the known false
+calendar-year warnings (the notes' and the credit facility's maturities and the gross margin's 2030.0bp line). The firewall changes none of
+the 988 models before 2026-11-30 and none of the 992 before 2026-12-28, with no planted text. With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext`
+from 2026-11-28 had no fact to scan. `leak_scan` on the new dates finds 0 hits, but no fact is dated after them, so it had 0 pairs to
+test. Over all 992 models (run in four date ranges at once) it exits non-zero on 109 hits in 2,871,615 pairs, all read and none a leak: 56
+are the date's own close or 52-week high or low, 15 its P/E percentiles or yearly P/E lows, and 38 a diluted share count already
+public, multiplied for a split (FY2013's, on 28 dates of 2015-2016; FY2024's, on 10 of 2025-2026), sharing their digits with a later figure.
+The report of 2026-12-24 and its model were read from top to bottom: no sentence contradicts a quoted guide.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all four,** as on every date since January 2022; all 8 robustness variants keep the class.
+- **Only the price moves:** $60.93 on 2026-11-27, then $57.98, $61.89, $61.53 and $65.59, 22.9x to 25.9x FY25's $2.53 (the 4th-8th percentile)
+  against a median of 47.6x falling to 47.2x. The proxy composite stays 2.15, the EPP floor 43x and $108.79, the adjusted gap +1.28 to +1.33.
+- **The scenarios drift with the window:** BEAR $54.85 to $54.25, BASE $167.55 to $166.14, BULL $535.86 to $532.10, XBULL $1,987 to $1,960.
+  The price is just above BEAR, so Ratio B is 0.01x-0.02x.
+- **On 2026-12-24:** $65.59, 25.9x, CHEAP, BUY, Ratio B 0.02x, the price 40% below the EPP floor.
+- **Two fixed sentences of the engine fit these prices badly, left as they are because earlier models carry them too:** part 4 says 25.9x
+  "is already near its 47x median" (it is about half of it), and part 5 calls Netflix "A subscription rental service".
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the NFLX 2022-2026 calls, above all the ten-year window that
+still holds the low-earnings years to 2018, which makes every date CHEAP.
+
 ## META (Facebook, Inc.): the forty-ninth ticker, in staging, from its 2012 listing (2012-05-18 to 2026-12-24 so far)
 
 The META series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
