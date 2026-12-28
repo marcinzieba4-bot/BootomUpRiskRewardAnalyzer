@@ -49742,7 +49742,8 @@ SERIES.md or FINDINGS.md. A full-data batch: on 2026-12-02 `www.sec.gov` and `da
 client name ("BottomUpRetro research-bot"), and EDGAR full-text search (`efts.sec.gov`) answered too. The fact sheet only gains facts:
 `gen_adbe_2226.py` appends to the 2008-2021 sheet that `gen_adbe.py`, `gen_adbe_1013.py`, `gen_adbe_1417.py` and `gen_adbe_1821.py`
 regenerate byte for byte, and asserts every earlier source, vintage, print, guide, one-off test, the fiscal calendar's earlier ends and the
-rule-T block unchanged. 256 weekly dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches), none refused; no
+rule-T block unchanged. 256 weekly dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches; the series now runs to 2026-12-24,
+"ADBE 2026 (gap fill)"), none refused; no
 Yahoo factor in the range (no split, no distribution), so every close is the price as traded.
 
 ```bash
@@ -49906,6 +49907,78 @@ Judgement calls that could carry hindsight:
 - the parts listed as not read (the posted prepared remarks and slides above all).
 
 The hindsight results are in `staging/retrospective/ADBE/FINDINGS.md`: hypotheses, never inputs.
+
+### ADBE 2026 (gap fill): the Q4 FY26 print, the Q1 FY27 and FY2027 targets
+
+```bash
+python3 retro/tools/edgar.py fetch 796343 DIR --from 2025-12-01 --to 2026-12-28 --forms 8-K 8-K/A 10-K
+python3 -I retro/generators/adbe/gen_adbe_fy26q4.py DIR                     # appends the print and the guide; --check compares
+python3 -I retro/tools/verbatim.py DIR/checklist_adbe_fy26q4.json           # 43/43
+python3 retro/build_adbe.py --weekly 2026-11-30 2026-12-27                  # 4 dates, 2026-12-04 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-27. EDGAR lists eight filings on CIK 796343 from the close of 2026-11-27 to
+2026-12-28: five Forms 4 and one Form 144 (not read), an 8-K/A and the earnings 8-K (both read in full). No rule and no builder or engine
+code changed. The new source is `AD139`:
+
+- **The print (Q4 FY26, dated 2026-12-10;** 8-K accepted Wednesday 2026-12-09 16:05 ET, after the close, so the week's date is Friday
+  2026-12-11): revenue $6,866M against $6,194M (+10.8%; +1.6% on the quarter), deferred revenue $7,452M against $7,030M (+6.0%), gross
+  margin 88.16% (-136bp), operating margin 35.22% (-129bp), R&D, sales and marketing and G&A +10.8% (-0.1pp against revenue), GAAP diluted
+  EPS $4.80 against $4.45. The year-ago columns match the Q4 FY25 print, and the year equals the nine months of the Q3 FY26 release plus the
+  quarter to $1M. Adobe has no dividend.
+- **The year (FY26)** joins the history until the FY2026 10-K ("expects to file in Jan. 2027"): GAAP EPS $18.27, revenue $26,642M (+12.1%),
+  operating margin 35.39%, 399M diluted shares; FY2016 leaves the ten years. No distortion: every special charge the release lists for the
+  year (goodwill $70M, a loss contingency $92M, acquisition-related $47M, restructuring $44M), with no tax relief, less the investment
+  gains, is 3.1% of the net income without them.
+- **The fiscal calendar** gains FY2026's end, 2026-11-27, from the release.
+- **The targets:** Q1 FY27 revenue $7.30-7.35B against Q1 FY26's $6,398M, +14.1% to +14.9%; FY2027 GAAP EPS $21.25-21.45, revenue
+  $27.90-28.10B (+4.7% to +5.5%; the segment bridge only), GAAP operating margin 35.5% (a guided step of +11bp from FY26's 35.39%).
+- **The 14-week quarter is used as published** (the Q1 FY21 precedent of "ADBE 2018-2021"): FY2027 has 53 weeks, the extra one in Q1, worth
+  "approximately $520 million". That is 8.1 points of the Q1 growth; without it the target is +6.0% to +6.8%. The note quotes the sentence.
+- **Words, display only:** ending ARR to grow "approximately 3%" in FY2027 (it grew 9.5% in FY26), Creativity subscription revenue
+  "relatively flat". No input takes them.
+- **Adds nothing:** the 8-K/A of 2026-12-01 (17:03 ET; Item 5.02: the pay letters of the new chief executive officer and of the executive
+  chair, the severance and change-of-control plans), and in the release the customer-group and Creativity, Productivity and CXO revenue
+  lines, ARR and RPO (no signal reads them) and the new subscription reporting from FY2027 (the bridge keeps the FY2025 10-K's segments).
+- **Anachronism list:** unchanged. The release names no new product; "CXO" is already in the FY2025 10-K and the Q2 FY26 release.
+
+Checks: `verbatim.py` 43/43. The 987 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte, and the generator's `--check` matches
+(`gen_adbe_2226.py --check`, written for a sheet that ends at Q3 FY26, no longer applies). `retro_tool run` passes on all four. Controls:
+`controls_adbe.py` over all 991 dates, 6 of 6 change exactly the three dates from 2026-12-11. A one-off script altered all 125 values
+of the print, guide, source, year end and one-off test, one at a time, over 99 dates (all of 2026, every twentieth before): 83 change
+exactly those three dates (36 of them because the builder's own checks then refuse the build); 42 change nothing: the kept rows, the
+one-off test, the period end, and the year end moved two weeks earlier. That year end is live: removed, it changes all three dates. The
+firewall changes none of the 987, 988 and 991 models before 2026-11-28, 2026-12-10 and 2026-12-28, with no planted text. `forward_refs` 0;
+`selftext` 2 misses in 65 tokens, both read: $27,900 (the release's "$27.90 billion" in $ millions) and $7,452.0M (its two deferred revenue
+lines added). `leak_scan` 0 hits in 80 pairs on the new dates; over all 991 it exits non-zero on 16 hits in 2,913,851 pairs, all read: each
+is that date's own close or a 52-week low close or high. A grep of the 988 models before 2026-12-10 for 32 new figures and phrases
+finds two: the close of 2011-02-18 ($35.39) and the Q4 FY20 release's own 53-week sentence. The model and report of 2026-12-11 were read from
+top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all four dates,** as on 2026-11-27, robustness 8 of 8. Label: COMPOUNDER AT LOW PRICE.
+
+| Date | Close | P/E (percentile) | Ratio B | Adjusted gap | Against the EPP floor |
+|---|---|---|---|---|---|
+| 2026-12-04 | $218.60 | 12.0x (1st) | -0.08x | +1.13 | -55% of $489.91 |
+| 2026-12-11 | $207.89 | 9.7x (0th) | -0.11x | +1.55 | -64% of $576.45 |
+| 2026-12-18 | $205.09 | 9.6x (0th) | -0.12x | +1.55 | -64% |
+| 2026-12-24 | $209.30 | 9.8x (0th) | -0.11x | +1.55 | -64% |
+
+- **BASE rises from +7.4% to +17.4%/yr on a print that guides slower growth.** The next-quarter rule carries the 14-week quarter forward as
+  a yearly rate, while the company's own FY2027 revenue target is +4.7% to +5.5%. Read BASE ($1,209) with that in mind.
+- **Ratio B below zero is not a measure of value.** The BEAR price ($301-349) stands above the close, so the model has no downside to divide
+  by. The EPP floor (27x, a median of yearly lows from 9.6x to 42x) and the 41x median rest on the multiples of earlier years.
+- **A fixed engine sentence is wrong** (not changed; it is in earlier reports too, 2026-11-27 included): "At 9.7x the multiple is already
+  near its 41x median".
+
+How far each call moves the classes (the four dates with one input changed; no outcome consulted): the Q1 FY27 target without the $520M week
+(BASE +9.3%), the FY2027 revenue target in its place (+8.0%; +6.0% without the week), no next-quarter target (nor the EPS target with it), no margin step, no FY2027 EPS
+target (FY26's $18.27), the non-GAAP EPS target, GENAI off the watch list, a five-year P/E window, every data signal at BEAR or at XBULL: none
+changes a class or a tier.
+
+Judgement calls that could carry hindsight: the 14-week quarter used as published (set by the FY2021 precedent; no class moves without it);
+the ARR and Creativity words kept as text. The rest are the ADBE 2022-2026 calls.
 
 ## PM (Philip Morris International Inc.): the sixtieth ticker, in staging, 2008-2009 (from its 2008 listing)
 
