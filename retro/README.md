@@ -2679,6 +2679,60 @@ Judgement calls that could carry hindsight:
 - DURABLE rather than CYCLICAL (the class label only), and GENAI as outside Apple's scope (AI named only as Apple's own features
   and their risks).
 
+### AAPL 2026 (gap fill): the Q4 FY26 print and the FY2026 10-K
+
+```bash
+python3 -I retro/generators/aapl/gen_aapl_fy26q4.py RELEASE TENK26 TENQ_Q3FY26 TENK20 CHECKLIST  # the print, the vintage
+python3 retro/build_aapl.py --weekly 2026-10-26 2026-12-27                   # 9 dates, 2026-10-30 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-10-23. Every 8-K, 10-K, prospectus and notice filed on Apple's CIK from
+2026-10-24 to 2026-12-28 was read (Forms 4 aside): the Q4 FY26 8-K (accepted Monday 2026-11-02 16:30 ET, after the close; dated
+2026-11-03), the FY2026 10-K (2026-11-03 08:05 ET, before the open; dated 2026-11-03), the notes offering (424B2s and FWP of
+2026-11-05 and 2026-11-06, the 8-K of 2026-11-09, Item 8.01: $7.5 billion of notes) and a Form 25 of 2026-11-09. No code changed
+and no rule changed; the AAPL 2024-2026 rules apply as written:
+
+- **The print (Q4 FY26, 2026-11-03):** net sales $114,477M against $102,466M (+11.7%), gross margin 47.89% (+71bp), operating margin
+  31.13% (-52bp), diluted EPS $2.10 against $1.85; Mac $10,792M (+23.7%), iPhone $57,583M (+17.5%). Q4 is checked as the year less
+  the Q3 10-Q's nine months (net sales, gross margin and operating income all match), and the release's year against the 10-K.
+- **Tariff refunds again:** gross margin 47.9% "including a favorable impact of approximately 1 percentage point from tariff
+  refunds", EPS $2.10 that "included a favorable impact of $0.05 from tariff refunds": impacts, not figures excluding them, so GAAP
+  stands and nothing is derived (the Q3 FY26 reading). FY26's $8.98 is GAAP.
+- **The FY2026 vintage (2026-11-03), ten years FY2017-FY2026:** FY24-FY26 from the 10-K's income statement (Item 6 reserved), FY17-
+  FY23 carried from the latest 10-K that reported each; FY24 keeps the company's $6.75 excluding the State Aid charge. First-year
+  diluted shares: FY17's 21,006,767K from the FY2020 10-K (on the 4-for-1 basis), so that source's description now also cites it
+  (313 models and analyses, 2020-10-30 to 2026-10-23, change only in that text; every report rebuilds byte-identical). The three
+  franchise phrases are word for word in the FY2026 10-K. Dividend $0.27 ("raised its quarterly dividend from $0.26 to $0.27 per
+  share beginning in May 2026"); no new repurchase program.
+- **The week of the print:** the release came on a Monday, so the print is dated Tuesday 2026-11-03 and the week's date is the first
+  trading day after it, Wednesday 2026-11-04 (the shared weekly rule); the 10-K is public by then.
+- **No theme.** The FY2026 10-K adds that Apple "also competes with a number of companies in the development and deployment of
+  artificial intelligence", that its offerings depend on compute capacity in constrained supply, and AI among trade controls. These
+  are a field Apple competes in and a cost; GENAI's scope (AI substituting the core product) names none of Apple's products. DURABLE,
+  risk 2.
+- **Anachronism list:** iPhone Duo and iPhone 18 Pro (first in a filing: the Q4 FY26 release, 2026-11-03, approx). No model of any
+  ticker contains either.
+- **Adds nothing:** the notes offering and the Form 25.
+
+Checks: `verbatim.py` 53/53. The 982 dates of 2008-2026-10-23 rebuild byte for byte apart from that source text. `retro_tool run`
+passes on all nine. Controls: the print's EPS and net sales growth and the vintage's FY26 EPS, groups and dividend note change
+exactly 2026-11-04 to 2026-12-24 and no earlier date; the Q4 full-year figures are replaced by the 10-K the same day (inert, as Q4
+FY24 and FY25), and the print's one-off note is documentation only. The firewall changes none of the 982 and 983 models before
+2026-10-24 and 2026-11-03. `leak_scan` 0 hits in 68 pairs, `forward_refs` 0; `selftext`'s 2 misses are the computed Mac-free net
+sales ($103,685M and $93,740M) in the note that shows the subtraction.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all nine.** 46.2x FY25's $7.46 on 2026-10-30 ($344.63, the 100th percentile), then 37.6-39.9x FY26's $8.98
+  ($337.76-358.54, the 98th-100th).
+- **The FY2026 vintage resets the scenarios:** BASE +15.7%/yr (Q4 FY26's +11.7% plus the buyback) instead of +20.7%; BULL the
+  FY17-FY26 CAGR, +16.3%/yr; BEAR FY19's -0.3%/yr; the EPP floor 20x on $8.98, $179.60 (from $149.20), with the price 88-100% above
+  it. Ratio B is `inf` on 3 of the 9 dates and 15.5-445.9x on the rest.
+- **The proxy composite falls from 2.35 to 2.00:** Q4 FY26's gross-margin change (+71bp) and net sales growth (+11.7%) read BASE,
+  where Q3 FY26's read BULL.
+
+Judgement calls that could carry hindsight: keeping GAAP through the Q4 FY26 tariff refunds (as in Q3), and reading the FY2026
+10-K's AI competition and compute statements as outside GENAI's scope; the rest are the AAPL 2024-2026 calls.
+
 ## NKE (NIKE): the fifth ticker, in staging
 
 The NKE series is built apart from ACN, UNP, LOW and AAPL and shares nothing with them but the machinery: its own fact sheet
@@ -19321,6 +19375,48 @@ Judgement calls that could carry hindsight:
 - the signals (86 classes at BEAR, 60 at XBULL), the AVGO and NVDA set reused under Micron's FY1998-FY2007 rule-T thresholds.
 
 The hindsight results are in `staging/retrospective/MU/FINDINGS.md`: hypotheses, never inputs.
+
+### MU 2026 (gap fill): the Q1 FY27 print and the Q2 FY27 guide
+
+```bash
+python3 -I retro/generators/mu/gen_mu_fy27q1.py RELEASE_ROWS TENQ_FY26Q1_ROWS CHECKLIST   # appends the print and the guide
+python3 retro/build_mu.py --weekly 2026-11-16 2026-12-27                     # 6 dates, 2026-11-20 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-13. Every filing on Micron's CIK from 2026-11-14 to 2026-12-28 was read:
+the Q1 FY27 8-K (Items 2.02 and 9.01, accepted 2026-12-17 16:02 ET, after the close; dated 2026-12-18), the Q1 FY27 10-Q (19:07 ET
+the same evening; dated 2026-12-18), the proxy, its supplements and the annual report to holders (2026-11-24 and 2026-12-23). No
+code changed and no rule changed; the frozen MU 2022-2026 rules apply as written:
+
+- **The print (Q1 FY27, 2026-12-18),** from the release's statements against the year-ago quarter in the same release: revenue
+  $63,613M against $13,643M (+366.3%; $54,229M the quarter before, +17.3%), gross margin 86.72% (+3,067.6bp), operating margin
+  82.94% (+3,796.8bp), R&D plus SG&A +59.1%, GAAP diluted EPS $41.19 against $4.60, diluted shares 1,146M. Inventories $10,993M
+  against $8,205M in the Q1 FY26 10-Q (+34.0%; the gap to revenue -332.3pp). Both quarters had 13 weeks (the 10-Q: "Fiscal year
+  2027 contains 52 weeks and fiscal year 2026 contained 53 weeks").
+- **The guide (Q2 FY27):** the Business Outlook's "Revenue | $68.0 billion ± $1.5 billion", read against Q2 FY26's $23,860M from its
+  own release (the NVDA level rule): +178.7% to +191.3%. Gross margin "Approximately 87%", operating expenses and EPS ($43.15 ±
+  $1.00 GAAP) are display only, as before. No fiscal-year EPS guide, so FY26's $74.33 stays the anchor (the rollover rule).
+- **Dividend** unchanged at $0.15 (declared 2026-12-17). The $36.00 billion increase to the repurchase authorization adds nothing
+  (no MU input for it), nor do the proxy (directors, pay, the stock purchase plan) and its supplement (a share-count correction).
+- **No new vintage:** the FY2026 10-K (2026-10-09) stands; CYCLICAL, risk 2.
+
+Checks: `verbatim.py` 22/22 (every row string, the dividend sentence, the outlook rows and the prior-year inventory row). The 985
+dates of 2008-2026-11-13 rebuild byte for byte. `retro_tool run` passes on all six; its only warning is the dividend's payment date
+in January 2027 (Micron's own words). Controls: the print's EPS, the guide's level (shifted $1 billion, growth recomputed) and its
+quote each change exactly 2026-12-18 and 2026-12-24 and no earlier date. The firewall changes none of the 985 and 989 models before
+2026-11-14 and 2026-12-18. `leak_scan` 0 hits in 320 pairs, `forward_refs` 0, `selftext` 0 misses in 33 tokens. A grep of every
+earlier MU date for the new figures finds only MU's own 52-week low of $41.19 in April 2021.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP on 3 dates, FAIR on 3; tier BUY on all six.** 2026-11-20 to 2026-12-04 read CHEAP ($594.51-727.08, 8.0-9.8x FY26's $74.33,
+  the 39th-47th percentile); 2026-12-11 to 2026-12-24 FAIR ($756.75-806.37, 10.2-10.8x, the 49th-51st). The EPP floor stays $371.65.
+- **BASE follows the quarter guide applied to the year:** +350.9%/yr EPS on the Q1 FY27 guide to 2026-12-11, +185.1%/yr on the Q2
+  FY27 guide from 2026-12-18, so Ratio B is 0.02-0.03x, then 0.08x. BEAR stays FY17-FY26's worst year (-57.0%/yr).
+- **The proxy composite is 3.70 before the print and 3.55 from it:** revenue growth, gross-margin change, opex gap and inventory gap
+  read XBULL, the operating-margin change BULL.
+
+Judgement calls that could carry hindsight: none new. The six dates inherit the MU 2022-2026 calls (GAAP EPS, the Business
+Outlook's revenue line as BASE, CYCLICAL from the FY2025 10-K, GENAI out of scope).
 
 ## GOOG (Google): the twenty-sixth ticker, in staging, 2008-2009
 
