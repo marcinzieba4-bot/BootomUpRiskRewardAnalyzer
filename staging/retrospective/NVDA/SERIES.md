@@ -988,3 +988,10 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-23 | $210.96 | NVIDIA Q2 FY27 results | 3.00 | +1.75 | 0.28x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-10-30 | $204.64 | NVIDIA Q2 FY27 results | 3.00 | +1.76 | 0.27x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-11-06 | $186.64 | NVIDIA Q2 FY27 results | 3.00 | +2.15 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $162.85 | NVIDIA Q2 FY27 results | 3.00 | +2.25 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-19 | $145.98 | NVIDIA Q3 FY27 results | 2.65 | +1.90 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $150.49 | NVIDIA Q3 FY27 results | 2.65 | +1.68 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $138.81 | NVIDIA Q3 FY27 results | 2.65 | +1.68 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $127.53 | NVIDIA Q3 FY27 results | 2.65 | +1.78 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $141.22 | NVIDIA Q3 FY27 results | 2.65 | +1.68 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $141.83 | NVIDIA Q3 FY27 results | 2.65 | +1.68 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
