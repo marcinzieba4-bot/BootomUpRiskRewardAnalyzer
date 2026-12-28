@@ -990,3 +990,8 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-06 | $365.02 | - | 2.00 | -0.56 | 1.63x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | - | - | - | - |
 | 2026-11-13 | $375.74 | - | 2.00 | -0.63 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-11-20 | $371.63 | - | 2.00 | -0.60 | 1.74x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-11-27 | $381.02 | - | 2.00 | -0.67 | 1.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $377.29 | - | 2.00 | -0.65 | 1.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $356.23 | - | 2.00 | -0.49 | 1.49x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-18 | $354.56 | - | 2.00 | -0.48 | 1.47x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-24 | $362.98 | - | 2.00 | -0.53 | 1.60x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | - | - | - | - |

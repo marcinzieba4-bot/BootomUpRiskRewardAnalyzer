@@ -24725,7 +24725,7 @@ for c in 2022-01-03 2022-02-02 2022-02-25 2022-04-27 2022-07-27 2022-07-29 2022-
 
 The range starts on Monday 2022-01-03 (2021-12-31, built with 2018-2021, is in ISO week 2021-W52) and ends with the week of 2026-11-16.
 The series was built on Saturday 2026-11-21, after Friday's close (Yahoo's last bar is stamped 2026-11-20 16:00:03 ET), so 2026-11-20 is a
-built date. The newest dates have no outcome yet.
+built date. The newest dates have no outcome yet. The series now runs to 2026-12-24 ("CB 2026 (gap fill)").
 
 What was read, and how (the session's model directly, no delegated transcription):
 - **Releases.** The 20 earnings releases of Q4 2021 to Q3 2026. From exhibit 99.1: the summary consolidated financial data, the quarter
@@ -24930,6 +24930,53 @@ Judgement calls that could carry hindsight:
 
 The 2022-2026 outcomes were computed only after the firewall passed. The hindsight results are in
 `staging/retrospective/CB/FINDINGS.md` ("2022-2026"): hypotheses, never inputs.
+
+### CB 2026 (gap fill): no new fact, five weekly dates on the Q3 2026 print
+
+```bash
+python3 retro/build_cb.py --weekly 2026-11-23 2026-12-27                    # 5 dates, 2026-11-27 .. 2026-12-24
+for c in 2026-11-21 2026-12-28; do python3 retro/tools/firewall.py $c CB; done
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-20. EDGAR lists one filing for Chubb Limited (CIK 896159) from the close of
+2026-11-20 to 2026-12-28 besides Forms 4 and 144 (not read). No fact, rule, builder or engine changed, so there is no generator:
+
+- **The 8-K of 2026-12-07** (Item 7.01, accepted 16:17 ET, after the close, so dated 2026-12-08; read whole, it has no exhibit) says
+  only that a slide presentation for investor meetings "on or after December 7, 2026" is being posted on the company's website. Adds
+  nothing: it states no figure, guide or dividend rate. The deck itself was not filed. It was not opened, as with the four decks of
+  2022-2025 ("CB 2022-2026"), and no figure from it is used.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged; no new name reaches a model.
+
+Checks: the 986 dates to 2026-11-20 rebuild byte for byte. `retro_tool run` passes on all five. The firewall changes none of the 986 models
+before 2026-11-21 and none of the 991 before 2026-12-28, with no planted text. With no new fact, `verbatim.py`, the controls and the grep of
+earlier dates for new figures have nothing to test and were not run; `forward_refs` and `selftext` from 2026-11-21 had no fact to scan.
+`leak_scan` over all 991 models exits non-zero on 26 hits in 2,081,491 pairs, all in 2008-2021 models and all read: eleven are the
+P/E window's trading-day count (1342 to 2329) and fifteen the stock's own close, 52-week low or 52-week high (55.75, 49.73, 89.88,
+121.90, 133.82, 188.59) sharing its digits with a later figure. One model.py was compared line by line with 2026-11-20's (only prices and
+price statistics differ) and one report.txt read whole: no sentence contradicts the facts.
+
+Seen in the build (method behaviour, not tuned):
+- **Only the price moves the call.** EPS stays FY25's $25.68 and BASE +2.0%/yr (Q3 2026 revenue +0.3%, less the net buyback). BEAR
+  $106.50, BASE $368.46, BULL $523.57, XBULL $890.40, the EPP floor $308.16 (12x) and the proxy composite 2.00 are the same on all five
+  dates as on 2026-11-20.
+
+  | Date | Price | P/E | Class | Tier | Ratio B | Adj gap | Robustness |
+  |---|---|---|---|---|---|---|---|
+  | 2026-11-20 (before) | $371.63 | 14.5x | RICH | WATCHLIST | 1.74x | -0.60 | 4 of 8 |
+  | 2026-11-27 | $381.02 | 14.8x | RICH | AVOID | 1.93x | -0.67 | 7 of 8 |
+  | 2026-12-04 | $377.29 | 14.7x | RICH | AVOID | 1.85x | -0.65 | 7 of 8 |
+  | 2026-12-11 | $356.23 | 13.9x | FAIR | WATCHLIST | 1.49x | -0.49 | 5 of 8 |
+  | 2026-12-18 | $354.56 | 13.8x | FAIR | WATCHLIST | 1.47x | -0.48 | 5 of 8 |
+  | 2026-12-24 | $362.98 | 14.1x | RICH | WATCHLIST | 1.60x | -0.53 | 3 of 8 |
+
+- **The last three classes sit on the line.** RICH and FAIR divide at an adjusted gap of -0.50, and these dates are at -0.49, -0.48 and
+  -0.53. On 2026-12-24 only 3 of the 8 variants say RICH, so by the engine's own test that class is not a firm call.
+- **The tier steps at Ratio B 1.75x:** AVOID on 2026-11-27 and 2026-12-04, WATCHLIST again from 2026-12-11.
+
+Judgement calls that could carry hindsight: the December deck left unopened (the existing practice for decks that are not filed); otherwise
+none new, the five dates inherit the CB 2022-2026 calls. The outcomes of 2026-11-20 to 2026-12-18 were computed after the checks above, with
+closes to 2026-12-24; 2026-12-24 has no later close and no outcome.
 
 ## LLY (Eli Lilly and Company): the thirty-first ticker, in staging, 2008-2009
 
