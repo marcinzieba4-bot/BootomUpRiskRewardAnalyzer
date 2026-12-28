@@ -74,8 +74,10 @@ ENGINE = os.path.join(HERE, "templates", "nke_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "NKE")
 # the guide fields this builder has an encoding for; any other field (a number) needs its encoding decided first
 # (eps_growth: an EPS guide stated as growth on the last full year, from the Q1 FY15 call; eps_guide: an EPS range for the
-# current year, its midpoint, from the Q1 FY27 release's outlook)
-GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "eps_growth", "eps_growth_note", "eps_guide", "eps_guide_note"}
+# current year, its midpoint, from the Q1 FY27 release's outlook; no_guide_text: the closing words of the guide line where the
+# outlook quotes a margin on a basis the margin signal does not use, from the Q2 FY27 release: text only)
+GUIDE_KEYS = {"fy", "published", "source", "doc", "words", "eps_growth", "eps_growth_note", "eps_guide", "eps_guide_note",
+              "no_guide_text"}
 # rule T, the engine's signal thresholds: (rule_t key, BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"futures": (-31, -13, 5, 12), "gross_margin": (-780, -360, 60, 250), "revenue": (-23, -8, 7, 15),
                      "inventory_gap": (46, 21, -4, -8), "pretax_margin": (-1520, -730, 70, 170)}
@@ -231,13 +233,14 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label, fwd_short, fwd_period = f"{latest['quarter']} revenue ex-currency", f"{latest['quarter'].split()[0]} rev ex-FX", latest["quarter"]
     if guides:
         g = guides[-1]
-        tail = (f"; {fy_now} EPS guide in numbers: {g_fig(eps_guides[-1])} ({eps_guides[-1]['doc']}); no {fy_now} revenue "
-                f"or margin guide in numbers" if eps_guides else f"; no {fy_now} revenue, EPS or margin guide in numbers")
+        no_guide = g.get("no_guide_text", f"no {fy_now} revenue or margin guide in numbers")
+        tail = (f"; {fy_now} EPS guide in numbers: {g_fig(eps_guides[-1])} ({eps_guides[-1]['doc']}); {no_guide}" if eps_guides else f"; no {fy_now} revenue, EPS or margin guide in numbers")
         guide_text = (f"{fy_now} outlook in words ({g['doc']}, display only): " + " ... ".join(f"'{w}'" for w in g["words"]) + tail)
     else:
         guide_text = f"{fy_now}: no outlook in scope yet; no {fy_now} revenue, EPS or margin guide in numbers"
     # no margin guide in any filing of the period: no guided step, and the margin signal uses the latest quarter
     margin_guided = False
+    no_margin = "no guide for the pre-tax margin" if guides and "no_guide_text" in guides[-1] else "no margin guide"
     fy_margin_base = h["prev_fy_pretax_margin"]
 
     # ── dividend: the latest declared rate ──
@@ -407,7 +410,7 @@ EPS_LABEL       = {R(eps_label)}
 FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in numbers: the latest quarter's revenue growth excluding currency changes
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
+MARGIN_GUIDED   = {margin_guided}   # False: {no_margin}, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.2f}
 FY_REVENUE_LABEL = {R(f"{fwd_label}, applied to the year (no {fy_now} revenue guide in numbers)")}

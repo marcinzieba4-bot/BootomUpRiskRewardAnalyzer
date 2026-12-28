@@ -7735,7 +7735,8 @@
     1.15,
     1.35
    ],
-   "eps_guide_note": "adjusted diluted EPS 'to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027'"
+   "eps_guide_note": "adjusted diluted EPS 'to be in the range of $1.15 to $1.35, which excludes approximately $0.15 of restructuring expenses related to Pace for fiscal 2027'",
+   "no_guide_text": "no FY27 revenue guide in numbers, and no guide for the pre-tax margin the signal uses"
   }
  ],
  "dividends": [

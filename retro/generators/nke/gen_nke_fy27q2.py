@@ -122,7 +122,8 @@ F["prints"].append({
 assert set(F["prints"][-1]) == set(q1)
 F["guides"].append({
     "fy": 2027, "published": "2026-12-18", "source": "N158", "doc": "Q2 FY27 release", "words": words,
-    "eps_guide": [1.15, 1.35], "eps_guide_note": f"adjusted diluted EPS '{rng}'"})
+    "eps_guide": [1.15, 1.35], "eps_guide_note": f"adjusted diluted EPS '{rng}'",
+    "no_guide_text": "no FY27 revenue guide in numbers, and no guide for the pre-tax margin the signal uses"})
 with open(FACTS, "w", encoding="utf-8") as fh:
     fh.write(json.dumps(F, indent=1, ensure_ascii=False))
 

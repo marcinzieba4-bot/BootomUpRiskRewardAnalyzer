@@ -3632,7 +3632,7 @@ Built on 2026-12-28, to close the weeks after 2026-10-30. EDGAR lists ten filing
 were read: the Q2 FY27 8-K (Items 2.02 and 9.01, accepted Thursday 2026-12-17 16:15 ET, after the close; dated 2026-12-18), the
 Investor Day 8-K (Item 7.01, 2026-11-17 09:01 ET, before the open), three 8-Ks under Item 5.02 (2026-11-09, 2026-11-19 and its
 8-K/A) and, in its opening and by a search for outlook words, the savings plan's 11-K (2026-11-23). The other four are Forms 3 and 4
-and a Schedule 13G. The Q2 FY27 10-Q was not yet filed. No code changed and no rule changed:
+and a Schedule 13G. The Q2 FY27 10-Q was not yet filed. No rule changed, and no code but one text field:
 
 - **The print (Q2 FY27, 2026-12-18):** revenues $11,023M against $12,427M (-11.3%; -11% excluding currency changes), gross margin
   40.81% (+21.8bp), pre-tax margin 7.19% (-84.5bp), inventories $7,473M (-3.3%; +8.0pp against revenue), diluted EPS $0.37 against
@@ -3645,8 +3645,10 @@ and a Schedule 13G. The Q2 FY27 10-Q was not yet filed. No code changed and no r
 - **An operating margin guide, display only.** Both releases add "an adjusted operating margin of approximately 6 percent". The NKE
   builder's margin is the GAAP pre-tax margin, and it has no field for any other: gross-margin guides in basis points have been
   display only since 2012. The guide is on another basis (before other income and expense and interest, and without the Pace charges)
-  and no filing read gives fiscal 2026 on that basis to step from. So there is no margin step, and the guide line's closing "no
-  FY27 revenue or margin guide in numbers" means the pre-tax margin, as it did beside the gross-margin guides.
+  and no filing read gives fiscal 2026 on that basis to step from. So there is no margin step.
+- **The guide line's closing words** on 2026-12-18 and 2026-12-24 come from a new text field on the guide, `no_guide_text` ("no FY27
+  revenue guide in numbers, and no guide for the pre-tax margin the signal uses"), because "no margin guide in numbers" would
+  contradict the quoted 6 percent. The builder reads it as text only: no input, class, tier or other date changes.
 - **The Investor Day adds nothing** (the ACN 2026-10-14 rule): it reaffirms the fiscal 2027 EPS range, and the 2031 framework (about $5
   billion of added revenue, an operating margin of 12-14%, adjusted EPS of $3.00 to $3.50) is a multi-year target (the LOW rule).
 - **Dividend** unchanged at $0.41 a quarter. **No new vintage:** the FY2026 10-K (2026-07-16) stands, with its ECOMMERCE watch.
