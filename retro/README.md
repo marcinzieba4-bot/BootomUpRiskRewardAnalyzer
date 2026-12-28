@@ -10246,6 +10246,45 @@ Judgement calls that could carry hindsight (beyond the earlier lists):
 - the anachronism terms chosen (ship, program and brand names); names first used before 2022 (Celebrity Beyond, Icon-class, Royal Beach
   Club, Evolution-class, Silver Muse) and Legend of the Seas (an earlier ship's name, used again) are not added, a choice left to the owner.
 
+### RCL 2026 (gap fill): no new fact, seven more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_rcl.py --weekly 2026-11-09 2026-12-27                   # 7 dates, 2026-11-13 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-06. EDGAR's index for Royal Caribbean (CIK 884887, every form) lists eight filings
+accepted after that day's close: six Forms 4 (2026-11-06 to 2026-12-18) and two Forms 144 (2026-11-09 and 2026-12-11), not read. There is
+no 8-K, 10-Q, 10-K, registration statement or proxy material. No fact, code or rule changed, so there is no generator and nothing is
+recorded as "adds nothing"; the RCL 2022-2026 rules apply as written:
+
+- **Facts in force on all seven dates:** the Q3 2026 print and its guides (2026-10-27: FY26 Adjusted EPS $17.85-17.95, Q4 2026 Net Yields
+  +4.2-4.7% at constant currency on capacity +5.0%), the FY2025 vintage and the dividend of $1.50 a quarter (both 2026-02-12). No filing
+  in the gap states another rate.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 984 dates of 2008-2026-11-06 rebuild byte for byte. `retro_tool run` passes on all seven, with the as-of price check and
+without warnings. The firewall changes none of the 984 models before 2026-11-07 and none of the 991 before 2026-12-28. With no new fact,
+`verbatim.py`, the controls and the grep of earlier dates for new figures have nothing to test and were not run; `forward_refs` and
+`selftext` from 2026-11-07 had no fact to scan. Run from 2026-10-27 instead, on the three facts of the Q3 2026 release, `forward_refs` finds
+none and `selftext` one miss, "APCD Approximately", a table label run together with its value in the older guide. `leak_scan` over all 991
+models exits non-zero on 25 hits in 2,498,016 pairs, all in 2008-2023 models and all read: 11 are a close, 52-week high or low or
+volatility of the time, and 14 (2009-07-30 to 2009-10-30) the -12.36% that the Q2 2009 release's own guide implies for Q3 2009, each
+sharing its digits with a later figure.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all seven,** as on 2026-10-28 and 2026-11-06: $296.48-330.94, 16.6-18.5x the FY26 guide's $17.90 (the 82nd-92nd
+  percentile). Robustness is 8 of 8 on four dates and 7 of 8 on 2026-11-20, 2026-11-27 and 2026-12-24.
+- **Only the price and its window move.** BASE stays +7.1%/yr, the proxy composite 2.20, the EPP floor 10x and $179 (the price is 66-85%
+  above it) and BEAR $197. As late 2016 leaves the ten-year window the median P/E goes from 13.8x to 14.0x, so BASE goes from $283 on
+  2026-11-06 to $287 and BULL from $351 to $355.
+- **Ratio B follows the price:** 1.76x at $296.48 (2026-11-20, under the 2.0 line, where the adjusted gap of -0.71, past -0.5, keeps the class RICH on its own)
+  to 6.07x at $330.94 (2026-12-11).
+- **On 2026-12-24:** $309.44, 17.3x, RICH, AVOID, Ratio B 2.47x, adjusted gap -0.78.
+
+Judgement calls that could carry hindsight: none new; the seven dates inherit the RCL 2022-2026 calls, above all the company's Adjusted
+EPS and FY2020-FY2022 left out of the history and the P/E window.
+
 ## MAR (Marriott International): the thirteenth ticker, in staging
 
 The MAR series is built apart from ACN, UNP, LOW, AAPL, NKE, AVGO, PEP, MSFT, XOM, SHW, WMT and RCL and shares nothing with them but the

@@ -988,3 +988,10 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-23 | $276.48 | Royal Caribbean Q2 2026 results | 2.00 | -0.73 | 1.11x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
 | 2026-10-28 | $298.30 | Royal Caribbean Q3 2026 results | 2.20 | -0.74 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-11-06 | $327.16 | Royal Caribbean Q3 2026 results | 2.20 | -0.90 | 5.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $323.27 | Royal Caribbean Q3 2026 results | 2.20 | -0.88 | 4.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $296.48 | Royal Caribbean Q3 2026 results | 2.20 | -0.71 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $315.35 | Royal Caribbean Q3 2026 results | 2.20 | -0.83 | 3.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $329.62 | Royal Caribbean Q3 2026 results | 2.20 | -0.91 | 5.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $330.94 | Royal Caribbean Q3 2026 results | 2.20 | -0.91 | 6.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $325.23 | Royal Caribbean Q3 2026 results | 2.20 | -0.88 | 4.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $309.44 | Royal Caribbean Q3 2026 results | 2.20 | -0.78 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
