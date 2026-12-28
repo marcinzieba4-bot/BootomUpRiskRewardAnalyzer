@@ -23684,7 +23684,7 @@ for c in 2022-02-09 2022-02-10 2022-05-04 2022-05-05 2022-06-02 2022-08-03 2022-
 
 The range starts on Monday 2022-01-03 (2021-12-31, built with 2018-2021, is in ISO week 2021-W52) and ends with the week of 2026-11-16:
 the series was built on 2026-11-20 after that day's close (Yahoo's last bar stamped 16:00:03 ET), so 2026-11-20 is a built date. The
-newest dates have no outcome yet.
+newest dates have no outcome yet. The series now runs to 2026-12-24 ("SPGI 2026 (gap fill)").
 
 Read, by the session's model directly with no delegated transcription: the 20 earnings releases of Q4 2021 to Q3 2026 (ex.99: the
 headlines and narrative, the outlook tables and paragraphs, return of capital and dividend paragraphs, the statements of income, the
@@ -23895,6 +23895,48 @@ Judgement calls that could carry hindsight:
   items were read.
 
 The hindsight results are in `staging/retrospective/SPGI/FINDINGS.md`: hypotheses, never inputs.
+
+### SPGI 2026 (gap fill): no new fact, five dates on the Q3 2026 print
+
+```bash
+python3 retro/build_spgi.py --weekly 2026-11-23 2026-12-27                  # 5 dates, 2026-11-27 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-20. EDGAR's submissions index for S&P Global (CIK 64040, the only one the series
+uses) lists one filing from the close of 2026-11-20 to 2026-12-28: a Form 4 accepted 2026-12-03 (not read). There is no 8-K, 10-Q or
+10-K. A second look through EDGAR's company browser and its full-text search failed (HTTP 403 and a server error), so the list rests on
+the index alone. No fact, code or rule changed, so there is no generator; the SPGI 2022-2026 rules apply as written:
+
+- **Facts in force on all five dates:** the Q3 2026 print (2026-10-27, before the open), the FY2025 10-K vintage, the FY2026
+  continuing-operations guide ($16.25-16.50 GAAP, revenue +7.4-8.4%, margin +310-335bp) and the $0.97 quarterly dividend.
+- **No filing in the gap states a dividend.** Yahoo's list, which no model reads for the rate, shows $0.97 going ex on 2026-11-25.
+- **The Mobility Global distribution** needs nothing new: every date is after 2026-07-01, so each price is Yahoo's close as traded, and the
+  window's days before it stay as traded by the existing `distributions` entry. No rule was added, in the builder or the outcome tool.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 986 dates of 2008-01-04 to 2026-11-20 rebuild byte for byte. `retro_tool run` passes on all five, without warnings. The
+firewall changes none of the 986 and 991 models before 2026-11-23 and 2026-12-28, with no planted text. With no new fact there is nothing
+to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` from
+2026-11-21 had no fact to scan and `selftext` no filing. `leak_scan` over all 991 models exits non-zero on 37 hits in 1,880,725 pairs, all
+in 2008-2020 models and all read: each is the date's own close or 52-week high or low, or the Q4 2009 print's own Information & Media
+revenue ($253.3M, in 13 models of 2010), sharing its digits with a later figure. One of the new reports was read from top to bottom
+(2026-12-24): no sentence contradicts a quoted guide.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP on 2026-11-27, 2026-12-11 and 2026-12-18, FAIR on 2026-12-04 and 2026-12-24; ACCUMULATE on all five** (CHEAP and BUY on
+  2026-11-20). Only the price moves: $439.57 on 2026-11-20, then $461.24, $469.16, $459.89, $461.33 and $470.15.
+- **The class sits on its threshold.** With the adjusted gap below +0.5 (+0.42 to +0.48), CHEAP needs Ratio B at 0.85x or less; it is 0.85x,
+  0.90x, 0.84x, 0.85x and 0.90x. The engine rounds Ratio B to two decimals first: unrounded, 2026-11-27 is 0.853x and would read FAIR. About
+  $461 a share separates the two classes, so these changes are not news about the company.
+- **The scenarios stand still:** BEAR $207-209, BASE $674, BULL $760, XBULL $1,222, the proxy composite 2.30, the EPP floor 23x and $377
+  (the price 22-25% above it), 28.1-28.7x against a 32.2x median (the 36th-38th percentile).
+- **Robustness:** 6, 4, 6, 6 and 4 of 8 variants keep the class. With multiples one band cheaper the tier is WATCHLIST on all five; one band
+  richer, BUY.
+- **On 2026-12-24:** $470.15, 28.7x, FAIR, ACCUMULATE, Ratio B 0.90x.
+
+Judgement calls that could carry hindsight: none new; the five dates inherit the SPGI 2022-2026 calls, above all GAAP EPS rather than the
+company's adjusted figures, and a history that still carries Mobility against a price without it.
 
 ## CB (ACE Limited, then Chubb Limited): the thirtieth ticker, in staging, 2008-2026
 

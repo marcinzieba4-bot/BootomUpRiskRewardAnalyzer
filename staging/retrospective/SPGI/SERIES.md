@@ -990,3 +990,8 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-06 | $467.80 | S&P Global Q3 2026 results | 2.30 | +0.43 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
 | 2026-11-13 | $473.59 | S&P Global Q3 2026 results | 2.30 | +0.40 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
 | 2026-11-20 | $439.57 | S&P Global Q3 2026 results | 2.30 | +0.59 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $461.24 | S&P Global Q3 2026 results | 2.30 | +0.48 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $469.16 | S&P Global Q3 2026 results | 2.30 | +0.43 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-12-11 | $459.89 | S&P Global Q3 2026 results | 2.30 | +0.48 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $461.33 | S&P Global Q3 2026 results | 2.30 | +0.48 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $470.15 | S&P Global Q3 2026 results | 2.30 | +0.42 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
