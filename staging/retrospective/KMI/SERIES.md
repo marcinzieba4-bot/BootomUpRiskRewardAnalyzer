@@ -728,3 +728,9 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-30 | $33.87 | Kinder Morgan, Inc. Q3 2026 results | 2.75 | -1.18 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-11-06 | $29.96 | Kinder Morgan, Inc. Q3 2026 results | 2.75 | -0.19 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-11-13 | $31.92 | Kinder Morgan, Inc. Q3 2026 results | 2.75 | -0.69 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-11-20 | $30.36 | Kinder Morgan, Inc. Q3 2026 results | 2.75 | -0.29 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-27 | $32.07 | Kinder Morgan, Inc. Q3 2026 results | 2.75 | -0.73 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-12-04 | $33.23 | Kinder Morgan, Inc. Q3 2026 results | 2.75 | -0.97 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $31.03 | Kinder Morgan, Inc. Q3 2026 results | 2.75 | -0.42 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-18 | $32.53 | Kinder Morgan, Inc. Q3 2026 results | 2.75 | -0.81 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $34.06 | Kinder Morgan, Inc. Q3 2026 results | 2.75 | -1.18 | 2.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

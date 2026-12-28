@@ -17826,6 +17826,7 @@ python3 retro/build_kmi.py --weekly 2013-01-14 2014-12-31                   # 10
 python3 retro/build_kmi.py --weekly 2015-01-01 2018-12-31                   # 210 dates, 2015-01-02 .. 2018-12-31 ("KMI 2015-2018")
 python3 retro/build_kmi.py --weekly 2019-01-01 2022-12-31                   # 209 dates, 2019-01-04 .. 2022-12-30 ("KMI 2019-2022")
 python3 retro/build_kmi.py --weekly 2023-01-01 2026-11-15                   # 202 dates, 2023-01-06 .. 2026-11-13 ("KMI 2023-2026")
+python3 retro/build_kmi.py --weekly 2026-11-16 2026-12-27                   # 6 dates, 2026-11-20 .. 2026-12-24 ("KMI 2026 (gap fill)")
 for d in staging/retrospective/KMI/20*/; do
   python3 retro/retro_tool.py --archive staging/retrospective run "$d"
   python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
@@ -18440,6 +18441,53 @@ Judgement calls that could carry hindsight:
 - the last date set by the build time (2026-11-13), and the website-only budgets and presentations left out.
 
 The hindsight results are in `staging/retrospective/KMI/FINDINGS.md`: hypotheses, never inputs.
+
+### KMI 2026 (gap fill): no new fact, six more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_kmi.py --weekly 2026-11-16 2026-12-27                   # 6 dates, 2026-11-20 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-13. Kinder Morgan, Inc. (CIK 1506307, the only registrant the series uses) was listed
+from 2026-11-13 to 2026-12-28: one 8-K, besides five Forms 4 and two Forms 144 (not read). No fact, rule or builder changed, so there is no
+generator:
+
+- **The 8-K of 2026-12-03** (Item 7.01, accepted 17:35 ET, after the close, so dated 2026-12-04; read in full, it has no exhibit) announces
+  KMI's part in an energy conference on 2026-12-09 and says the slides will be on its website. Adds nothing: it has no 2027 budget, dividend,
+  EPS, revenue or margin figure, and is the conference notice of the earlier Decembers ("Adds nothing" in "KMI 2019-2022" and "KMI
+  2023-2026"). The slides were not filed, so they were not read. A 2027 budget in it would have stayed inert until the Q4 2026 release makes
+  2027 the current year (the 2017-12-04 rule).
+- **In force throughout:** the Q3 2026 release (2026-10-22): FY2026E $1.392 ($3.1 billion of net income attributable to KMI over 2,227M
+  diluted shares), revenues +9.3%, the $1.19 dividend rate.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged; no new name reaches a model.
+
+Checks (before any outcome): the 724 dates to 2026-11-13 rebuild byte for byte. `retro_tool run` passes on all six. The firewall changes none
+of the 724 models before 2026-11-14, none of the 726 before 2026-12-04 and none of the 730 before 2026-12-28, with no planted text. With no
+new fact, `verbatim.py`, the controls and the grep of earlier dates for new figures have nothing to test and were not run; `forward_refs` and
+`selftext` from 2026-11-14 had no fact to scan. `leak_scan` over all 730 models exits non-zero on 47 hits in 749,880 pairs, all in 2013-2022
+models and all read: 26 are the Q1 2013 print's own share count (1.038 billion) in the 2013 models, the other 21 the date's own close (19),
+its lowest close of the year (1) or its 52-week low (1), which share their digits with a later figure. The 2026-12-24 model and report were
+read from top to bottom: no fixed sentence contradicts the quoted outlook.
+
+Seen in the build (method behaviour, not tuned):
+- **The price alone moves the class.** The scenarios hold still (BEAR $20, BASE $34, BULL $39, XBULL $46), as do the proxy composite (2.75),
+  the 20.3x median and the $22 EPP floor (16x):
+
+| Date | Price | P/E | Percentile | Class | Tier | Ratio B | Adjusted gap |
+|---|---|---|---|---|---|---|---|
+| 2026-11-20 | $30.36 | 21.8x | 69 | FAIR | WATCHLIST | 1.20x | -0.29 |
+| 2026-11-27 | $32.07 | 23.0x | 79 | RICH | WATCHLIST | 1.74x | -0.73 |
+| 2026-12-04 | $33.23 | 23.9x | 85 | RICH | AVOID | 2.29x | -0.97 |
+| 2026-12-11 | $31.03 | 22.3x | 72 | FAIR | WATCHLIST | 1.38x | -0.42 |
+| 2026-12-18 | $32.53 | 23.4x | 81 | RICH | AVOID | 1.94x | -0.81 |
+| 2026-12-24 | $34.06 | 24.5x | 90 | RICH | AVOID | 2.85x | -1.18 |
+
+- **Robustness:** the class agrees in 5 to 7 of the 8 variants, so the FAIR and RICH calls near $31-32 are close ones; at $34.06 it is 7 of 8.
+- **On 2026-12-24** the price is 53% above the EPP floor.
+
+Judgement calls that could carry hindsight: none new; the six dates inherit the "KMI 2023-2026" calls, the largest of them the signals, the
+GAAP EPS basis and the earnings-guide encoding.
 
 ## LMT (Lockheed Martin): the twenty-fourth ticker, in staging, 2008-2026
 
