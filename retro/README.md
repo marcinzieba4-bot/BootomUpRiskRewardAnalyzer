@@ -26845,7 +26845,8 @@ hypotheses, never inputs.
 
 ### UNH 2022-2026
 
-255 weekly dates, 2022-01-07 to 2026-11-20, on the same method, engine and rule-T thresholds. The range starts on the Monday after the
+255 weekly dates, 2022-01-07 to 2026-11-20 (the series now runs to 2026-12-24, "UNH 2026 (gap fill)"), on the same method, engine and
+rule-T thresholds. The range starts on the Monday after the
 last built week (2021-12-31). The last date is 2026-11-20: the series was built on Thursday 2026-11-26 (Thanksgiving), so the week of
 2026-11-23 is not complete and has no date (the V, JPM and LMT precedent; a rebuild after the close of 2026-11-27 adds it). The newest
 dates have no outcome yet. The fact sheet only gains facts: its 2008-2021 content is unchanged (the generator asserts every earlier
@@ -27107,6 +27108,56 @@ Judgement calls that could carry hindsight:
 
 The hindsight results for 2022-2026 are in `staging/retrospective/UNH/FINDINGS.md` (computed after the firewall result was pushed):
 hypotheses, never inputs.
+
+### UNH 2026 (gap fill): the 8-K of 2026-12-15, with 2026 EPS at ~$19.40 and a 2027 outlook in bounds
+
+```bash
+python3 -I retro/generators/unh/gen_unh_2026summit.py FILING_ROWS CHECKLIST   # appends UH138, the FY2026 guide and the FY2027 guide
+python3 retro/build_unh.py --weekly 2026-11-23 2026-12-27                     # 5 dates, 2026-11-27 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-20. EDGAR lists seventeen filings on UnitedHealth Group's CIK from the close of
+2026-11-20 to 2026-12-28: sixteen Forms 4 (not read) and one 8-K, read in full (it has no exhibit). There is no 10-Q or 10-K. No code and
+no rule changed; the UNH 2022-2026 rules apply as written:
+
+- **The 8-K (Item 7.01, accepted Tuesday 2026-12-15 16:15 ET, after the close, so dated 2026-12-16; source UH138)** precedes the 2026
+  Enterprise Summit and is the successor of the investor-conference outlook releases (2006 to 2024-12-03), so it is encoded as they were:
+  one guide for the current year and one for the next.
+- **2026: "now expects 2026 net earnings of ~$19.40 per share"** (GAAP; adjusted ~$20.75, not used). "~" is a level, as "approximately"
+  was in 2009, 2015 and 2016 and as "~5.5%" was for the 2026 margin. FY26E goes from $18.70, the midpoint of the Q2 2026 range, to $19.40
+  on 2026-12-18 and 2026-12-24. The Q3 2026 release's "At Least $19.50" was a bound with no field; the new GAAP level is $0.10 below that
+  bound, while the adjusted level is above its own ("At Least $20.50"). No 2026 revenue or margin figure: the ~5.5% margin stands.
+- **2027: revenues "greater than $457 billion", EPS "greater than $22.30"** (adjusted "greater than $23.50"): one-sided bounds, no field
+  (the CAT rule, as for 2026 in the Q4 2025 release). A next-year guide is also inert until that year is current, so no model shows a 2027
+  figure. If the Q4 2026 release states no range, FY26's EPS will stand for 2027 and BASE will take the latest quarter's revenue growth.
+- **Adds nothing:** cash flows from operations "greater than $25 billion" (no field), the reconciliation's divestiture and restructuring
+  items (components of the adjusted figure), the livestream notice. No dividend rate, repurchase figure or segment change is stated; the
+  rate stays $9.28 a year. The summit's meeting materials are on the website, not filed, and were not read.
+- **Anachronism list:** unchanged, no new product or company name.
+
+Checks: `verbatim.py` 5/5. The 986 dates of 2008 to 2026-11-20 rebuild byte for byte. `retro_tool run` passes on all five; its only
+warning, on the last two, is "2027", in the new source's title. Controls over 2026-10-02 to 2026-12-24: the 2026 level, its two notes and
+the source title, each altered, and the guide removed, change exactly 2026-12-18 and 2026-12-24; the 2027 bound and note altered, the 2027
+guide removed and its bounds planted as fields change no date (inert, as designed); relabelled as a 2026 guide it changes exactly the same
+two, so its date gates it. The shared `controls.py` has no control for UNH's guide fields (0 controls), so these ran from a script. The
+firewall changes none of the 986, 989 and 991 models before 2026-11-21, 2026-12-16 and 2026-12-28. `leak_scan` on the new dates 0 hits in
+33 pairs; on all 991 dates 72 hits, each read, none a token of the new source: 58 are the stock's own prices (close, 52-week low or high),
+2 a trading-day count (2517) and 12 the FY2021 guide's own midpoint, $17.15. `forward_refs` 0; `selftext` 0 misses in 8 tokens once the
+source-id prefix "UH" is allowed (its only miss). A grep of every date finds "$19.40", "20.75", "UH138" and "2027 outlook" only on the two
+last dates, "22.30" and "$457" on none, and 19.4 and 23.50 earlier only as other figures (P/E percentiles, a cost ratio, 2010 values).
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all five, as on 2026-11-20.** The price is $351.41, $362.16, $341.69, $347.28 and $350.35: 18.8x, 19.4x and 18.3x
+  $18.70, then 17.9x and 18.1x $19.40 (the 19th-32nd percentile; median 21.1x to 20.8x). Ratio B 0.68, 0.73, 0.63, 0.60 and 0.60.
+- **The new level lifts every scenario by 3.7% in EPS:** BEAR $132 to $137, BASE $596 to $612, BULL $675 to $701-704, XBULL $1,009 to
+  $1,047; the EPP floor (17x) goes from $317.90 to $329.80, with the price 5-14% above it. BASE and BULL +23.2%/yr, the proxy composite 2.30.
+- **Robustness:** 7, 7, 8, 8 and 8 of 8 variants keep the class; with multiples one band cheaper the tier is ACCUMULATE on all five.
+- **How far the calls move it** (the last two dates, no outcome consulted): the 8-K read as adding nothing, or the adjusted $20.75 used,
+  leaves BUY and CHEAP; **without the ~5.5% margin step both read WATCHLIST and FAIR** (Ratio B 1.17-1.19). The call rests on that guided
+  step from FY25's 4.24%, not on the new filing.
+
+Judgement calls that could carry hindsight: "~$19.40" read as a level (no class or tier moves). The five dates inherit the UNH 2022-2026
+calls, above all GAAP EPS, the bounds with no field and the 2026 margin step.
 
 ## CRM (salesforce.com): the thirty-third ticker, in staging, 2008-2009
 
