@@ -10487,6 +10487,37 @@ Judgement calls that could carry hindsight (beyond the earlier lists):
 - the anachronism terms chosen (Marriott-created brand names; Homes & Villas by Marriott, first used in 2019, is left to the owner);
 - DURABLE rather than CYCLICAL (the class label only).
 
+### MAR 2026 (gap fill): seven weeks without a new fact
+
+```bash
+python3 retro/build_mar.py --weekly 2026-11-09 2026-12-27                    # 7 dates, 2026-11-13 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-03. EDGAR's index of Marriott's CIK lists 27 filings from 2026-11-04 to
+2026-12-28, all of them Forms 4 and 144: no 8-K, 10-Q, 10-K, prospectus or proxy paper. So there is no new fact, no generator and no
+change to the fact sheet, the builder or `taxonomy_eras.json`; the Q3 2026 print and guide (2026-11-02) and the FY2025 10-K stay in force.
+
+- **Dividend: $0.73 a quarter stands.** The Q3 2026 10-Q (accepted 2026-11-02 07:44 ET) lists the declarations of February, May and August
+  2026, the last "$0.73 per share declared on August 6, 2026". Marriott usually declares again in November, but no company filing since then
+  states it, so nothing is entered; the next filing to state it is normally the 10-K. Yahoo's list has $0.73 with ex-date 2026-11-19, the
+  same rate; the models do not read it.
+
+Checks: the 991 dates of 2008 to 2026-11-03 rebuild byte for byte. `retro_tool run` passes on all seven, with no warning. The firewall changes
+none of the 991 models before 2026-11-04 and none of the 998 before 2026-12-28, and leaves no planted text. `leak_scan` on the 52 dates of 2026:
+0 hits in 4,688 pairs. `selftext` on the facts from November 2026: 0 misses in 77 tokens. `forward_refs` on the same facts prints four lines, all
+the "Q4 2026" column of the company's own outlook table in the guide of 2026-11-02. With no new fact there was nothing to check word for word, no
+control to run and no new figure to search earlier dates for.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all seven, 7 of 8 robust,** as on 2026-11-03. The price ($402.97-423.16) is 33.3-35.0x the FY26 guide's $12.105, the
+  78th-84th percentile of its own range, and 45-52% above the EPP floor, which stays $278.42 (23x).
+- **Only the price and its window move.** BASE stays +13.7%/yr, BULL +14.9%, BEAR -29.4% and the proxy composite 2.70. Ratio B runs from 3.45x
+  (2026-11-13) to 2.41x (2026-12-24): the price is lower, and the 75th-percentile P/E behind the BULL case rises from 32.0x to 32.6x as the
+  ten-year window moves on.
+
+Judgement calls that could carry hindsight: none new. The seven dates inherit the MAR 2022-2026 calls (the adjusted EPS guide as the current
+year's EPS, GAAP EPS in the history, the quarter fee guide as BASE, DURABLE).
+
 ## BKR (Baker Hughes): the fourteenth ticker, in staging
 
 The BKR series is built apart from ACN, UNP, LOW, AAPL, NKE, AVGO, PEP, MSFT, XOM, SHW, WMT, RCL and MAR and shares nothing with them but
