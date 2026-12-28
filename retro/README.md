@@ -6629,6 +6629,50 @@ Judgement calls that could carry hindsight:
 - CLOUD kept on the watch list in each 10-K's restructured wording (text only);
 - the signals, unchanged since 2008 and chosen by a builder who knows how 2024-2026 went; DURABLE (the class label only).
 
+### MSFT 2026 (gap fill): no new fact, eight dates to 2026-12-24
+
+```bash
+python3 retro/build_msft.py --weekly 2026-11-02 2026-12-27                   # 8 dates, 2026-11-06 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-10-30. No filing on Microsoft's CIK from 2026-10-31 to 2026-12-28 adds a fact, so
+the fact sheet, the builder and the engine are unchanged, there is no generator, and the MSFT 2024-2026 rules apply as written. Every
+filing in the gap except Forms 3, 4 and 144 was opened, with the notes offering's two papers from just before it (long legal exhibits
+were searched for guidance, dividends and splits, not read line by line):
+
+- **The notes offering:** $25.0 billion of floating and fixed rate notes due 2028-2066, priced on 2026-10-29. The preliminary prospectus
+  (424B2, 2026-10-29), the term sheet (FWP, 2026-10-30 06:01 ET), the final prospectus (424B2, 2026-11-02 07:00 ET) and the 8-K of
+  2026-11-04 (Item 8.01, accepted 16:01 ET, after the close, so public for 2026-11-05: the underwriting agreement, the supplemental
+  indenture and two legal opinions). Debt is no MSFT input, and none of the papers gives a guided number (the 2008-09-22 debt program
+  and AAPL notes rule).
+- **The board:** the 8-K of 2026-11-05 (Item 5.02, 06:01 ET: a director not standing for re-election), the proxy supplement of 2026-11-09,
+  and the 8-K of 2026-12-09 (Item 5.07, 16:11 ET: the votes of the 2026-12-08 annual meeting). No guide, dividend or share-count input.
+- **Two shareholders' notices** (PX14A6G, 2026-11-25 and 2026-12-07) on human-rights proposals: third parties' papers, not evidence for a theme.
+- **In force on all eight dates:** the Q1 FY27 print (2026-10-29) with its +19% growth excluding currency, the FY2026 10-K's vintage
+  (FY26 EPS $17.95), the $0.98 dividend; no quarter guide (the 8-K of 2026-09-02 guided Q1 FY27 only). A dividend declared in December
+  would enter with the Q2 FY27 10-Q, the first filing that would state it.
+
+Checks: all 991 models, the 983 of 2008 to 2026-10-30 included, rebuild byte for byte. `retro_tool run` passes on all eight with no warning. The
+firewall changes none of the 983 models before 2026-10-31 and none of the 991 before 2026-12-28. With no new fact there is nothing to
+control or to verify word for word: no `verbatim.py` checklist and no controls were run, and `leak_scan.py`, `forward_refs.py` and
+`selftext.py` from 2026-10-31 have nothing to test (0 later facts, 0 facts, 0 tokens); `leak_scan.py` over the 52 dates of 2026 has 0 hits
+in 5,839 pairs. No MSFT output holds the offering's size, a coupon, a director's name or the meeting's share count.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP on seven dates, FAIR on 2026-11-06; tier BUY and DURABLE, risk 2, on all eight.** Only the price and its own history move.
+  On 2026-11-06 ($530.61, 29.6x FY26's $17.95, the 68th percentile) the price stood 40.8% above the $376.95 EPP floor, past the 40%
+  line that costs 0.10 on the composite, and the gap fell to +0.27. CHEAP from 2026-11-13 ($523.88), then deeper with the price: $439.91
+  on 2026-12-11 (24.5x, the 31st percentile, 16.7% above the floor, Ratio B 0.15x).
+- **2026-12-24:** $466.63, CHEAP, BUY, the EPP floor $376.95 (the price 23.8% above it), Ratio B 0.24x, adjusted gap +0.96.
+- **The scenarios hardly move:** BASE +19.6%/yr, BULL +20.7%/yr, XBULL +29.5%/yr and BEAR flat throughout; BEAR $379-384, BASE $701-703,
+  BULL $806, XBULL $1,009. The proxy composite is 2.45 on every date; the verdict MODESTLY UNDERVALUED on the first two dates and
+  UNDERVALUED from 2026-11-20.
+- **Robustness:** the class holds on 3 of 8 variants on 2026-11-06 (the other five read CHEAP), 7 on 2026-11-13 and 8 from 2026-11-20;
+  the tier on 7, 7 and then 8.
+
+Judgement calls that could carry hindsight: reading the notes offering and the shareholders' notices as adding nothing (no model input
+exists for either); the rest are the MSFT 2024-2026 calls.
+
 ## XOM (ExxonMobil): the ninth ticker, in staging
 
 The XOM series is built apart from ACN, UNP, LOW, AAPL, NKE, AVGO, PEP and MSFT and shares nothing with them but the machinery: its own
