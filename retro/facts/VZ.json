@@ -2,7 +2,7 @@
   "_doc": "Verizon. USD millions and millions of diluted shares. Dated by EDGAR acceptance or board declaration.",
   "ticker": "VZ",
   "start": "2008-01-04",
-  "end": "2026-12-11",
+  "end": "2026-12-24",
   "kind": "DURABLE",
   "sources": {
     "MERGER": {

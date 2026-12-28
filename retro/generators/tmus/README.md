@@ -16,8 +16,8 @@ The [2013 Form 10-K](https://www.sec.gov/Archives/edgar/data/1283699/00012836991
 | 2010-01-04 to 2013-12-31 | 0 | 209 |
 | 2014-01-06 to 2017-12-29 | 98 | 110 |
 | 2018-01-01 to 2021-12-31 | 209 | 0 |
-| 2022-01-03 to 2026-12-11 | 258 | 0 |
-| **February 18, 2016 to December 11, 2026** | **565** | **424** |
+| 2022-01-03 to 2026-12-24 | 260 | 0 |
+| **February 18, 2016 to December 24, 2026** | **567** | **424** |
 
 ## Filing chronology
 
@@ -25,7 +25,7 @@ The generator selects Item 2.02 results from the SEC submissions index. For a re
 
 The filing date rule converts EDGAR acceptance to Eastern time. Releases accepted at or after 4 p.m. first enter the next trading day. This rule can lag an earlier press wire. An undated intraday time on the issuer dividend page also defers eligibility to the following trading day. Original announcement dates come from the release body. The September 2023 initial dividend and September 2024 increase use timed 8-Ks. Only declared common cash dividends enter the return calculation. Authorization amounts provide context. The share contribution uses observed weighted average diluted shares, including issuance.
 
-The screening universe for business updates and corrections spans May 1, 2013 through December 11, 2026. It includes 274 Forms 8-K and five 8-K amendments. The review searched filing and Exhibit 99 text for guidance, targets, expectations, reclassifications and restatements. Events with a material bearing on the modeled series or the explanation of management guidance are in the ledger. This filing-based approach can miss unfiled remarks.
+The screening universe for business updates and corrections spans May 1, 2013 through December 11, 2026. It includes 274 Forms 8-K and five 8-K amendments. The index adds no 8-K, 10-Q or 10-K from then to December 28, 2026. The review searched filing and Exhibit 99 text for guidance, targets, expectations, reclassifications and restatements. Events with a material bearing on the modeled series or the explanation of management guidance are in the ledger. This filing-based approach can miss unfiled remarks.
 
 | Date or period | Effect |
 | --- | --- |
@@ -99,11 +99,11 @@ python3 retro/build_tmus.py --out "$D/models" --weekly 2008-01-01 2009-12-31
 python3 retro/build_tmus.py --out "$D/models" --weekly 2010-01-04 2013-12-31
 python3 retro/build_tmus.py --out "$D/models" --weekly 2014-01-06 2017-12-29
 python3 retro/build_tmus.py --out "$D/models" --weekly 2018-01-01 2021-12-31
-python3 retro/build_tmus.py --out "$D/models" --weekly 2022-01-03 2026-12-11
+python3 retro/build_tmus.py --out "$D/models" --weekly 2022-01-03 2026-12-27
 python3 retro/tools/extended_review.py TMUS replay --cache retro/.cache
 python3 retro/tools/leak_scan.py TMUS
 ```
 
-The last two commands check the staged archive. When reviewing numeric matches, the market citation reports a count of eligible P/E observations. Counts such as 1,164 on August 16, 2019, 1,806 on March 4, 2022 and 1,927 on August 26, 2022 coincide with later accounting figures. They are reproducible using that day's price history and then-public EPS alone.
+The last two commands check the staged archive. For dates after 2026-12-11 the replay needs its final date range extended in memory, because `replay_staged.py` ends it there. When reviewing numeric matches, the market citation reports a count of eligible P/E observations. Counts such as 1,164 on August 16, 2019, 1,806 on March 4, 2022 and 1,927 on August 26, 2022 coincide with later accounting figures. They are reproducible using that day's price history and then-public EPS alone.
 
 The other 13 matches, July 28 through October 21, 2022, are the equipment revenue change of −$1,085 million. Both $4,130 million and the prior $5,215 million appear in the [July 27 financial supplement](https://www.sec.gov/Archives/edgar/data/1283699/000128369922000111/tmus06302022ex992.htm). The absolute difference happens to match a Q3 2026 tax figure. Rebuilding with all subsequent releases removed reproduces each change.

@@ -103,7 +103,7 @@ def market(as_of, prices, spx, eps, fy, *, current_eps=None):
 
 
 def build(as_of, facts, raw, spx, engine, out):
-    if as_of not in raw or as_of > "2026-12-11":
+    if as_of not in raw or as_of > "2026-12-24":
         raise ValueError(f"{as_of} is outside covered trading dates")
     if as_of < facts["first_eligible"]:
         raise ValueError(f"{as_of} predates the first qualifying annual earnings of TMUS")

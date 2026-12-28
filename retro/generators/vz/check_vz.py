@@ -150,7 +150,7 @@ def main():
     }
     folder = RETRO.parent / 'staging/retrospective/VZ'
     models = sorted(folder.glob('????-??-??/model.py'))
-    require(len(models) == 989, 'expected 989 weekly VZ models')
+    require(len(models) == 991, 'expected 991 weekly VZ models')
     for file in models:
         d = file.parent.name
         g = constants(file.read_text())

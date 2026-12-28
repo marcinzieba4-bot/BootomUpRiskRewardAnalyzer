@@ -132404,13 +132404,13 @@ The hindsight results are in `staging/retrospective/ALL/FINDINGS.md`: hypotheses
 
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
-The six series add 5,492 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
+The six series add 5,496 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
 
 | Series | First | Last | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | All | Findings | Two-year tests |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [TTWO](../staging/retrospective/TTWO/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [TTWO](../staging/retrospective/TTWO/FINDINGS.md) | [TTWO](../staging/retrospective/TTWO/DIAGNOSTICS.md) |
-| [TMUS](../staging/retrospective/TMUS/SERIES.md) | 2016-02-18 | 2026-12-11 | 0 | 0 | 98 | 209 | 258 | 565 | [TMUS](../staging/retrospective/TMUS/FINDINGS.md) | [TMUS](../staging/retrospective/TMUS/DIAGNOSTICS.md) |
-| [VZ](../staging/retrospective/VZ/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [VZ](../staging/retrospective/VZ/FINDINGS.md) | [VZ](../staging/retrospective/VZ/DIAGNOSTICS.md) |
+| [TMUS](../staging/retrospective/TMUS/SERIES.md) | 2016-02-18 | 2026-12-24 | 0 | 0 | 98 | 209 | 260 | 567 | [TMUS](../staging/retrospective/TMUS/FINDINGS.md) | [TMUS](../staging/retrospective/TMUS/DIAGNOSTICS.md) |
+| [VZ](../staging/retrospective/VZ/SERIES.md) | 2008-01-04 | 2026-12-24 | 105 | 209 | 208 | 209 | 260 | 991 | [VZ](../staging/retrospective/VZ/FINDINGS.md) | [VZ](../staging/retrospective/VZ/DIAGNOSTICS.md) |
 | [T](../staging/retrospective/T/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [T](../staging/retrospective/T/FINDINGS.md) | [T](../staging/retrospective/T/DIAGNOSTICS.md) |
 | [DTEGY](../staging/retrospective/DTEGY/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [DTEGY](../staging/retrospective/DTEGY/FINDINGS.md) | [DTEGY](../staging/retrospective/DTEGY/DIAGNOSTICS.md) |
 | [EA](../staging/retrospective/EA/SERIES.md) | 2008-01-04 | 2026-08-04 | 105 | 209 | 208 | 209 | 240 | 971 | [EA](../staging/retrospective/EA/FINDINGS.md) | [EA](../staging/retrospective/EA/DIAGNOSTICS.md) |
@@ -132433,7 +132433,7 @@ The issuer stresses test a five-year P/E, the last actual positive EPS in place 
 
 ### TMUS · T-Mobile US
 
-[Generator, sources, calibration and exact replay](generators/tmus/README.md). CIK 1283699 covers both MetroPCS and the combined issuer. The 2013 reverse acquisition made private T-Mobile USA the accounting acquirer. TMUS began NYSE trading May 1, 2013 and moved to Nasdaq October 27, 2015. No MetroPCS quote enters a multiple, return or volatility. The first two public fiscal years fail the exceptional-item screen. FY2013's $162m integration and restructuring costs exceeded $51m pretax income. FY2014's $840m spectrum gain exceeded $413m pretax income. No clean full-year EPS was found. FY2015 $0.82 became eligible February 17, 2016, giving **565 weeks, February 18, 2016 to December 11, 2026**. The five periods contribute 0, 0, 98, 209 and 258, leaving 424 ineligible weeks.
+[Generator, sources, calibration and exact replay](generators/tmus/README.md). CIK 1283699 covers both MetroPCS and the combined issuer. The 2013 reverse acquisition made private T-Mobile USA the accounting acquirer. TMUS began NYSE trading May 1, 2013 and moved to Nasdaq October 27, 2015. No MetroPCS quote enters a multiple, return or volatility. The first two public fiscal years fail the exceptional-item screen. FY2013's $162m integration and restructuring costs exceeded $51m pretax income. FY2014's $840m spectrum gain exceeded $413m pretax income. No clean full-year EPS was found. FY2015 $0.82 became eligible February 17, 2016, giving **567 weeks, February 18, 2016 to December 24, 2026**. The five periods contribute 0, 0, 98, 209 and 260, leaving 424 ineligible weeks.
 
 The sheet has 89 sources, 45 releases (Q3 2015 supplies the first sequential comparison), 18 historical vintages, 14 common dividend announcements and seven capital authorizations. Earnings come from 8-K Exhibit 99.2 as issued, with numeric (Core) Adjusted EBITDA guidance from Exhibit 99.1. Absent a consolidated revenue or EPS guide, BASE uses the latest reported total sales change. The April 2020 Sprint close withdrew standalone guidance. Q1 still excludes Sprint, Q2 onward includes it, and continuing diluted EPS excludes the disposed prepaid operation. The September 2025 UScellular estimates cover the acquired business. The 2026 target of $77B covers service revenue only. Acquisition effects remain in the growth and diluted-share signals.
 
@@ -132441,15 +132441,104 @@ Use published EPS excluding tax changes, spectrum and hurricane effects in FY201
 
 The sheet regenerates byte-for-byte, 967/967 checks verbatim. Independent validation matched 360/360 current and comparative revenue, operating income, diluted share and diluted continuing EPS values from original 10-Q and 10-K accessions. Forward references 0/214 dated facts, self-text 0 misses on 355 tokens. The Q1 2020 guide explicitly names Q2 2020. All seven program expiries are dates published by the issuer. Apparent leak-scan hits from trading-day counts include 1,164 on August 16, 2019, 1,806 on March 4, 2022 and 1,927 on August 26, 2022. The issuer-specific sensitivities test a five-year P/E window, reported FY2017, retaining FY2022, service growth for BASE and an account-churn proxy. The shortened window affects multiples only. The churn proxy deliberately tests the incompatible denominator. Two further checks substitute a rolling sum of quarterly EPS and remove growth extrapolation when Sprint appears on just one side of the sales comparison.
 
+### TMUS 2026 (gap fill): no new fact, two dates on the Q3 2026 report
+
+```bash
+python3 retro/build_tmus.py --weekly 2026-12-14 2026-12-27                  # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-12-11. EDGAR's submissions index for T-Mobile US (CIK 1283699, the only one the series uses)
+lists two filings from the close of 2026-12-11 to 2026-12-28: a Form 4 (2026-12-14) and a Form 144 (2026-12-23), not read. There is no 8-K,
+10-Q or 10-K. No fact or rule changed. The builder's last allowed date moves from 2026-12-11 to 2026-12-24 (one literal). The ledger and
+its generator are untouched.
+
+- **Facts in force on both dates:** the Q3 2026 report (dated 2026-10-29), the FY2025 10-K with its $9.72 EPS, the $1.17 quarterly dividend announced on
+  2026-12-03 and the $18.2 billion return authorization, which runs through 2026-12-31. No filing in the gap names a program for 2027.
+- **The last filings before the gap were read again.** The 8-K of 2026-12-07 (21:01 ET, dated 2026-12-08) reaffirms the 2026 guidance, which is in the ledger. It
+  also expects device subsidies and distribution spending to rise in 2027, without a figure, so that is no input. The 8-K of
+  2026-12-08 elects a director and adds nothing. T-Mobile's own page confirms the dividend.
+- **Weeks:** 2026-12-18 is a Friday. Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 565 dates of 2016-02-18 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both new dates, without warnings.
+`firewall.py` does not know TMUS, so the ticker's own replay stands in, with a planted test beside it:
+- `extended_review.py TMUS replay` rebuilds all 567 models byte for byte with every later fact and quote removed. Its controls alter one active value at
+  a time: all 44 quarterly, 17 annual and 14 dividend controls change the model. `audit` passes on 567. Both were run from a scratch wrapper,
+  because the shared tool's last date range ends on 2026-12-11 and it refuses later dates. The shared file is unchanged.
+- A scratch script planted absurd later facts in ten lists of the ledger and multiplied the later prices by ten, in memory. None of the 565 and 567
+  models before 2026-12-14 and 2026-12-28 changed and none held planted text. Planted before the last three dates, the same facts make the builder refuse them.
+- `leak_scan` exits non-zero on 16 hits in 466,607 pairs, none on a new date. They are the ones the [generator notes](generators/tmus/README.md) explain:
+  three counts of P/E observations and the $1,085 million fall in equipment revenue on 13 dates of 2022. `forward_refs` finds 0 in 214 facts.
+- The gap has no fact to verify word for word, control or grep for. `verbatim.py`, the generator and the full `selftext` were not run again, because the
+  ledger did not change. `selftext` from 2026-12-12 had no fact to scan.
+- One report was read from top to bottom (2026-12-24): no sentence contradicts a quoted guide or the price.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on both dates, as on 2026-12-11.** Only the price moves: $158.27, then $164.96 and $172.89. Ratio B rises from 0.41x to 0.45x and
+  0.50x, and the adjusted gap narrows from +1.36 to +1.31 and +1.25 (UNDERVALUED throughout).
+- **The price is still below the EPP floor** of 19x and $184.68: 11% below on 2026-12-18 and 6% on 2026-12-24 (14% on 2026-12-11).
+- **The scenarios barely move:** BEAR $58.81, BASE $225.34 then $224.29, BULL $401.52, XBULL $1,414.27, the proxy composite 2.55. The multiple is 17.0x and
+  17.8x against medians of 21.4x and 21.3x (the 6th and 12th percentile). The small steps come from old days leaving the ten-year window.
+- **Robustness:** 8 of 8 variants read CHEAP on both dates. The tier is BUY in 7 of 8. With multiples one band cheaper it is ACCUMULATE.
+- **On 2026-12-24:** $172.89, 17.8x, CHEAP, BUY, Ratio B 0.50x.
+
+Judgement calls that could carry hindsight: none new. The two dates inherit the TMUS calls, above all FY2022 excluded from the EPS history and
+the FY2020 and FY2021 EPS kept, which lift the upper multiples behind BULL and XBULL.
+
 ### VZ · Verizon Communications
 
-989 eligible observations from 2008-01-04 through 2026-12-11. The five windows contribute 105, 209, 208, 209 and 258. No missing eligible weeks. Q3 FY2007 through Q3 FY2026 are active reports, with Q2 FY2007 as the first sequential comparison. See the [Verizon ledger](generators/vz/README.md) for the source rebuild and the adjustments.
+991 eligible observations from 2008-01-04 through 2026-12-24. The five windows contribute 105, 209, 208, 209 and 260. No missing eligible weeks. Q3 FY2007 through Q3 FY2026 are active reports, with Q2 FY2007 as the first sequential comparison. See the [Verizon ledger](generators/vz/README.md) for the source rebuild and the adjustments.
 
 * The 490 EDGAR submission hashes cover 380 8-Ks, 16 amendments, 60 quarterly reports and 20 annual reports filed in 2007–26, plus 14 earlier submissions. Of 80 pre-open earnings releases, 78 supply the dated quarterly panel. Sixty-two annual vintages include comparative columns and in-year recasts. All 708 consolidated statement cells matched their later 10-Qs across 59 applicable quarters. Twenty 10-K risk profiles and 36 outlook entries include revisions and non-numeric targets. The IR declaration table supplies 77 dated rates from $0.43 through $0.7075. The verbatim check matched all 4,225 excerpts and normalized rows. Annual and interim statements keep USD millions and weighted diluted shares in millions. The early years use the post-merger combined history, including partial FY1997 data. Fiscal D&A comparisons begin a year later.
 * Rule T uses the most recent paired annual disclosure per field with FY1997–06 public before the first valuation. Nine comparisons each, eight for D&A. Bands in BEAR, BASE, BULL, XBULL order are sales growth −4/1/6/27%, D&A/revenue change 410/200/−20/−310 bp, interest/revenue change 220/90/−40/−80 bp, diluted share growth 8/4/1/−1%, operating margin change −660/−340/−10/680 bp. Retail churn and later postpaid phone net additions keep their own reported scopes as unscored context. DURABLE, risk 2. Streaming is monitored when live, initially by inference from delivery disclosures and later via explicit video substitution. There is no independent market read.
 * Verizon Wireless was consolidated with 45% minority ownership until the Vodafone purchase completed 2014-02-21. The 1,274,764,121 shares issued enter the reported weighted average. EPS multiplied by diluted shares divided by revenue approximates attributable net margin in the display check. The annual share trend can therefore drag BASE well after closing. The 2019 wireless/wireline regrouping takes effect at the published recast. Idearc, FairPoint and Frontier were distributions with no VZ share-count change. Undo Yahoo's distribution factors for pre-event historical valuation quotes and leave EPS in actual VZ units. Distinguish the April 2016 landline sale and January 2026 Frontier acquisition.
 * Earnings before special items where eligible, preserving separately published pension adjustments across GAAP recasts. FY2010 reported $0.90 until the January 28, 2011 filing date rule makes the $2.08 reconciliation available. FY2016 reported $3.21 until comparative $3.87 on January 23, 2018. FY2022 onward reported EPS since issuer adjustments also exclude recurring acquisition amortization. Retain the issuer basis for explicit adjusted EPS guidance. This creates a basis change and retains FY2023 impairment. Without numerical guidance use latest annual EPS and quarterly YoY revenue growth. Service-only targets and EBITDA margins do not supply consolidated sales growth or operating margins. Numerical consolidated revenue guides for FY2011, FY2014 and FY2015 use company scope and stated floors. The FY2015 July target excludes AOL.
 * The sensitivity helper tests five-year multiples, positive reported historical EPS while keeping numerical forward guidance, removal of both guide inputs, chart-style historical P/E without reversing past distributions, and later issuer EPS excluding acquisition amortization. None changes the current quote or pastes future adjustments into earlier dates. Two narrower comparisons isolate the EPS basis after the amortization change and the use of one-sided sales guidance.
+
+### VZ 2026 (gap fill): no new fact, two dates on the Q3 FY2026 report
+
+```bash
+python3 retro/build_vz.py --weekly 2026-12-14 2026-12-27                    # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-12-11. EDGAR's submissions index for Verizon (CIK 732712, the only one the series uses)
+lists seven filings from the close of 2026-12-11 to 2026-12-28, all Forms 4 accepted 2026-12-21 (not read). There is no 8-K, 10-Q or 10-K. No fact
+or rule changed. The end date of the series, which the builder checks, moves from 2026-12-11 to 2026-12-24 in the ledger (one line) and in
+`gen_vz.py` (three literals). No model holds it. `check_vz.py` now expects 991 models.
+
+- **Facts in force on both dates:** the Q3 FY2026 report (2026-10-26, before the open), the FY2025 10-K, adjusted EPS guidance of $5.04-5.06
+  and the $0.7075 quarterly dividend declared on 2026-12-03. The report was read again: its guide, 406,000 phone net additions and dividend are in the ledger.
+- **The 2026-12-03 dividend** is missing from the issuer's history page as served on 2026-12-28 (76 of the ledger's 77 declarations). Verizon's own
+  [release of that day](https://www.verizon.com/about/news/verizon-declares-quarterly-dividend-december-3-2026) states it: "70.75 cents per
+  outstanding share". The ledger is right and unchanged. A regeneration needs that row restored in the saved page.
+- **Weeks:** 2026-12-18 is a Friday. Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both new dates, without warnings.
+`firewall.py` does not know VZ, so the ticker's own replay stands in, with a planted test beside it:
+- `extended_review.py VZ replay` rebuilds all 991 models byte for byte with every later fact and quote removed. Its controls alter one active value at a
+  time: all 77 quarterly, 48 annual and 77 dividend controls change the model. `audit` passes on 991. Both were run from a scratch wrapper,
+  because the shared tool's last date range ends on 2026-12-11 and it refuses later dates. The shared file is unchanged.
+- A scratch script planted absurd later facts in eight lists of the ledger and multiplied the later prices by ten, in memory. None of the 989 and 991
+  models before 2026-12-14 and 2026-12-28 changed and none held planted text. Planted before the last three dates, the same facts make the builder refuse them.
+- `check_vz.py` passes on 991 models. `leak_scan` finds 0 hits in 1,097,068 pairs and `forward_refs` 0 in 669 facts.
+- All 490 filings of the manifest were downloaded again and match their hashes. `gen_vz.py` then regenerates the ledger byte for byte (with the
+  dividend row above restored), and `verbatim.py` finds 4,225 of 4,225 strings. These cover the old facts: the gap has none to verify, control or grep for.
+- `selftext` over the 208 filings that supply facts: 11 flags in 453 tokens, all editorial words or fragments such as “EPS. Service”, none a figure or a date. The
+  run used a low-memory copy of the script (the shared one exhausted this session's memory on the full corpus).
+- One report was read from top to bottom (2026-12-24): no sentence contradicts the guide or the price.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on both dates, as on 2026-12-11.** Only the price moves: $47.93, then $50.11 and $51.29. Ratio B rises from 2.35x to 2.94x and
+  3.36x, and the adjusted gap falls from -0.07 to -0.24 and -0.35 (FAIRLY VALUED, then MODESTLY OVERVALUED).
+- **The scenarios stand still:** BEAR $13.86, BASE $55.73, BULL $62.44, XBULL $97.73, the proxy composite 2.45, the EPP floor 9x and $45.45 (the
+  price 10% and 13% above it). The multiple is 9.9x and 10.2x against a 10.8x median (the 24th and 32nd percentile).
+- **Robustness:** 8 of 8 variants read RICH on both dates (7 of 8 on 2026-12-11), and all 8 read AVOID on both.
+- **The two EPS bases agree:** on FY2025's reported $4.06 instead of the $5.05 guidance midpoint, both dates are RICH and AVOID too (12.3x and 12.6x).
+- **On 2026-12-24:** $51.29, 10.2x, RICH, AVOID, Ratio B 3.36x.
+
+Judgement calls that could carry hindsight: none new. The two dates inherit the VZ calls, above all adjusted guidance against a history of
+reported EPS from FY2022.
 
 ### T · AT&T
 
