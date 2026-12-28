@@ -29947,6 +29947,55 @@ Judgement calls that could carry hindsight:
 
 The hindsight results for 2022-2026 are in `staging/retrospective/NEE/FINDINGS.md` ("2022-2026"): hypotheses, never inputs.
 
+### NEE 2026 (gap fill): no new fact, five more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_nee.py --weekly 2026-11-23 2026-12-27                   # 5 dates, 2026-11-27 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-20. Both registrants of the combined filings were listed from the close of 2026-11-20
+to 2026-12-28: NextEra Energy (CIK 753308) has two 8-Ks, four 425s and three Forms 4 (not read); Florida Power & Light (37634) has the
+same two 8-Ks and its bond offering's prospectus supplements and term sheets. There is no 10-Q, 10-K, Item 2.02 or Item 7.01 filing. No fact,
+code or rule changed, so there is no generator; the NEE 2022-2026 rules apply as written:
+
+- **The two 8-Ks add nothing** (Item 8.01, accepted 2026-12-02 15:55 ET and 2026-12-04 13:14 ET, both during the session; read in full with
+  their exhibits, counsel's opinions). Each reports a sale of debt by FPL: $218,037,000 of floating rate notes due 2076, then $2,500
+  million of first mortgage bonds (5.75% due 2036, 6.30% due 2056, 6.40% due 2066). No guide, dividend rate or restated figure.
+- **The four 425s on the Dominion merger add nothing** (read with their pictures; no pro forma figure, guided number or dividend in any). Two
+  of 2026-12-08 (accepted 18:49 ET, dated 2026-12-09, and 2026-12-09 09:02 ET, before the open) announce the South Carolina settlement:
+  $499 million of "shareholder-funded customer benefits", owed only if the merger closes. Two of 2026-12-17 (accepted 17:27 and 17:29 ET, dated
+  2026-12-18) are an employee newsletter and a press reply. The merger has not closed, so the 2022-2026 rule (nothing of Dominion until
+  it does) stands. The newsletter dates the antitrust waiting period's end 2026-11-18, and expects the Virginia decision by 2027-01-11 and
+  the South Carolina one by 2027-01-29.
+- **FPL's offering documents add nothing:** two 424B2s of 2026-12-01, a 424B5 and two term sheets of 2026-11-30. The term sheets were read; the
+  prospectus supplements were searched for guidance, earnings, dividends and the merger. Their capitalization table "as adjusted" for the
+  bonds is a pro forma balance sheet, which no field takes.
+- **Just before the gap:** four 425s accepted 2026-11-16 to 2026-11-19 and a 424B5 of 2026-11-20 were public by the last built close.
+  Their text was read or searched now and holds nothing the model takes, so no earlier date changes. The earlier 425s of 2026 remain
+  unread, as in the 2022-2026 part.
+- **Dividend** unchanged at $0.6232 a quarter (the FY2025 10-K); no filing of the gap states a rate.
+- **Anachronism list:** unchanged; no new name reaches a model.
+
+Checks: the 986 dates of 2008-01-04 to 2026-11-20 rebuild byte for byte. `retro_tool run` passes on all five; its only warning is the known
+false one, "2070" (the FY2025 diluted shares, 2,070.6 million). The firewall changes none of the 986 models before 2026-11-23 and none of
+the 991 before 2026-12-28, with no planted text. With no new fact, `verbatim.py`, the controls and the grep of earlier dates for new
+figures have nothing to test and were not run; `forward_refs` and `selftext` from 2026-11-21 had no fact to scan. `leak_scan` on the new dates
+finds 0 hits, but no fact is dated after them, so it had 0 pairs to test. Over all 991 models it exits non-zero on 17 hits in 1,421,243
+pairs, all read: each is the date's own full-year revenue estimate, computed from facts already public, that shares its digits with a later
+reported revenue ($15.32B on 4 dates of January 2008, $15.71B less 2.5%; $16.73B on 13 dates of April to July 2018, $17.195B less 2.7%).
+
+Seen in the build (method behaviour, not tuned):
+- **FAIR on all five,** as since the Q3 2026 print, on a thin margin: 4 or 5 of 8 robustness variants agree. One band richer multiples or
+  a +0.30 structural read makes it CHEAP, one band cheaper makes it RICH.
+- **Only the price moves:** $84.95, $87.44, $80.04, $82.24 and $83.95, 24.3-26.5x FY25's $3.30 (the 50th-60th percentile) against a
+  24.2-24.3x median. The proxy composite stays 2.65 and the EPP floor 19x and $62.70.
+- **The tier turns with Ratio B:** WATCHLIST on 2026-11-27 and 2026-12-04 (1.12x and 1.21x), ACCUMULATE on the last three (0.97x, 1.04x,
+  1.09x), as on 2026-11-20 (1.07x). The line is 1.10x, so the last date's ACCUMULATE is close to it.
+- **On 2026-12-24:** $83.95, 25.4x, FAIR, ACCUMULATE, Ratio B 1.09x, adjusted gap +0.37, the price 34% above the EPP floor.
+
+Judgement calls that could carry hindsight: none new; the five dates inherit the NEE 2022-2026 calls, above all GAAP EPS rather than the
+company's adjusted figure (121 classes there) and the Dominion merger read as adding nothing until it closes.
+
 ## NEM (Newmont Mining Corporation): the thirty-sixth ticker, in staging, 2008-2009
 
 The NEM series is built apart from the other thirty-five and shares nothing with them but the machinery: its own fact sheet

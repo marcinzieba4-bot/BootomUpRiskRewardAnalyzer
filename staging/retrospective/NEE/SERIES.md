@@ -990,3 +990,8 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-06 | $86.95 | NextEra Energy Q3 2026 results | 2.65 | +0.31 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
 | 2026-11-13 | $85.12 | NextEra Energy Q3 2026 results | 2.65 | +0.35 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
 | 2026-11-20 | $83.45 | NextEra Energy Q3 2026 results | 2.65 | +0.37 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-11-27 | $84.95 | NextEra Energy Q3 2026 results | 2.65 | +0.35 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-04 | $87.44 | NextEra Energy Q3 2026 results | 2.65 | +0.31 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-11 | $80.04 | NextEra Energy Q3 2026 results | 2.65 | +0.46 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-12-18 | $82.24 | NextEra Energy Q3 2026 results | 2.65 | +0.40 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-12-24 | $83.95 | NextEra Energy Q3 2026 results | 2.65 | +0.37 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
