@@ -4494,6 +4494,61 @@ Judgement calls that could carry hindsight:
 - the builder had read the 2017-2020 and 2021-2023 hindsight findings before this range was built. Every 2024-2026 encoding above
   applies a rule that existed before (the split encodings follow the AAPL builder), and none was tuned on an outcome.
 
+### AVGO 2026 (gap fill): the Q4 FY26 print, the Q1 FY27 guide and the FY2026 10-K
+
+```bash
+python3 -I retro/generators/avgo/gen_avgo_fy26q4.py RELEASE FORM8K TENK26 Q3FY26 Q1FY26 CHECKLIST  # the print, guide, dividend, vintage, event
+python3 retro/build_avgo.py --weekly 2026-11-02 2026-12-27                   # 8 dates, 2026-11-06 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-10-30. EDGAR lists two filings on Broadcom's CIK (1730168) from 2026-10-31 to
+2026-12-28 apart from Forms 4 and 144: the Q4 FY26 8-K and the FY2026 10-K; the two former CIKs (1649338, 1441634) list none. No code
+changed and no rule changed; the AVGO 2024-2026 rules apply as written:
+
+- **The print (Q4 FY26):** 8-K accepted Wednesday 2026-12-09 16:17 ET, after the close, so dated 2026-12-10, and the week's date is
+  Friday 2026-12-11. Net revenue $35,442M against $18,015M (+96.7%, +19.8% on the quarter before), gross margin 67.67% (-31.9bp),
+  operating margin 54.84% (+1,316bp), R&D and SG&A -2.3%, inventories $5,733M against $2,270M (+152.6%, 55.8pp faster than revenue),
+  diluted EPS $3.22 against $1.74. The four FY2026 prints add up to the year (revenue and operating income).
+- **The guide (Q1 FY27):** "approximately $38.7 billion", +100.4% on Q1 FY26's $19,311M. The non-GAAP operating income percentage is
+  display only (the 2009 rule), so there is still no margin step. The tables now label the row "Revenue", not "Net revenue".
+- **The dividend:** $0.72 a quarter from $0.65 (Item 8.01 and the release). The new $20 billion repurchase authorization is text only.
+- **FY2026 kept at GAAP $9.31.** Its listed items ($380M of restructuring, a $161M loss on debt extinguishment, $173M of investment
+  losses, a $315M excise tax benefit) are fractions of its $45,466M net income (the AAPL FY2003 test and its mirror).
+- **The FY2026 vintage** (10-K accepted 2026-12-16 16:55 ET, dated 2026-12-17), ten years FY2017-FY2026: FY24-FY26 from its
+  statements, the earlier years from the latest 10-K that reported each. FY2016, the loss that was the first of the ten, leaves, so no
+  first year is excluded; FY2018 and FY2024 stay excluded. The fiscal year ended 2026-11-01, the Sunday closest to October 31.
+- **The 10-K's wording.** DURABLE, risk 2, in its words: "a global infrastructure technology leader", "highly cyclical", "undergoing
+  profound change due to AI". CLOUD stays on the watch list with narrower wording: "hyperscale computing and related AI services" may
+  hurt sales of "our non-AI semiconductor products for use in enterprise data centers".
+- **GENAI stays off the list.** The 10-K adds that "we expect the advancement of AI to affect the industry and markets in which we
+  compete" (infrastructure software) and that "AI advances into our markets". Neither says that AI substitutes a product.
+- **Adds nothing:** the guarantees on leased AI racks (residual value guarantees capped at $43 billion and $29 billion, a loan
+  commitment of up to $15.7 billion; no guided number) and $130.5 billion of purchase commitments.
+
+Checks: `verbatim.py` 60/60. All 900 models of 2009-08-07 to 2026-10-30 rebuild byte for byte. `retro_tool run` passes on all eight
+(its warning on "2027" is the release's own "fiscal year 2027"). Controls: `controls.py` 5 of 5, and ten more by hand (guide,
+inventory, full-year EPS and pre-tax margin; the vintage's revenue, shares, groups, dividend and tax rate; the CLOUD wording): each
+changes dates from its release on and none before. A full-year figure of the print changes 2026-12-11 only, because the 10-K replaces
+it. The firewall changes no file at 2026-10-31, 2026-12-10, 2026-12-17 and 2026-12-28 (900, 905, 906 and 908 dates). `forward_refs`
+0; `leak_scan` from 2024 has 3 hits, a price and two trading-day counts; `selftext` has 14 misses, all words of older 10-Ks carried
+from the FY2025 vintage. A grep of the dates before 2026-12-10 for the new figures finds two breakeven EPS values of 2013 and 2015.
+
+Seen in the build (method behaviour, not tuned):
+- **BUY on all eight, CHEAP on six, FAIR on two** (2026-11-13 and 2026-12-04). To 2026-12-04 no fact changed and only the price moved
+  the class: CHEAP needs a price no more than 100% above the EPP floor ($157.41, 33x FY25's $4.77), and it stood 87-120% above.
+- **The Q4 print moves the EPS anchor from $4.77 to $9.31.** The multiple falls from 66.5x (85th percentile) to 37.7x (48th) while the
+  price rises from $317.18 to $350.80; the floor becomes $288.61 (31x), with the price 22-38% above it: CHEAP on the last three dates.
+- **BASE and BULL are both +98.8%/yr for two years,** the Q1 FY27 guide less the net share change. Ratio B (0.12-0.16x), the adjusted
+  gap (+1.83 to +1.93) and the conservative +245% to +292% rest on that doubling being repeated; BEAR is -2.0%/yr at 19.4x.
+- **The proxy composite falls from 3.20 to 2.70:** the gross margin change slips to BASE and the inventory gap to BEAR.
+
+How far each call moves the classes (the eight dates rebuilt with one encoding changed; no outcome consulted): FY2018 at GAAP $28.48
+changes three classes (CHEAP to FAIR on 2026-11-06, 2026-11-20 and 2026-11-27); FY2024 at GAAP $1.29 and BASE on the latest quarter's
+growth instead of the guides change none. No tier changes in any of them.
+
+Judgement calls that could carry hindsight: reading the new AI sentences as outside GENAI's scope (text only), and the FY2018
+exclusion, carried from 2017-2020; the rest are the AVGO 2024-2026 calls.
+
 ## PEP (PepsiCo): the seventh ticker, in staging
 
 The PEP series is built apart from ACN, UNP, LOW, AAPL, NKE and AVGO and shares nothing with them but the machinery: its own

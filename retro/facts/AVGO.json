@@ -874,6 +874,20 @@
    "title": "Broadcom Inc. Q3 FY26 results (8-K, exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
    "supports": "Q3 FY26 (quarter ended August 2, 2026) statement of operations with Q3 FY25, balance sheet, diluted EPS and shares; the dividends paid; the fourth-quarter outlook (revenue of approximately $34.8 billion)"
+  },
+  "V125": {
+   "published": "2026-12-10",
+   "filed": "2026-12-09 16:17 ET (after the close)",
+   "title": "Broadcom Inc. Q4 FY26 and FY2026 results (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
+   "supports": "Q4 FY26 (quarter ended November 1, 2026) and FY2026 statements of operations, balance sheet, diluted EPS and shares; the dividends paid and the common dividend raised to $0.72; a new share repurchase authorization of up to $20 billion; the FY2026 restructuring, loss on debt extinguishment, losses on investments and excise tax benefit (reconciliation); the first-quarter outlook (revenue of approximately $38.7 billion)"
+  },
+  "V126": {
+   "published": "2026-12-17",
+   "filed": "2026-12-16 16:55 ET (after the close)",
+   "title": "Broadcom Inc. FY2026 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+   "supports": "FY2024-FY2026 statements of operations with diluted EPS from continuing operations and diluted shares (Item 6 reserved); FY2025-FY2026 net revenue by segment; cash flows; the FY2026 provision for income taxes ($6,789M); the dividend declared on December 7, 2026; business, competition and cyclicality wording; the shift to cloud-based IT named as a risk"
   }
  },
  "history_vintages": [
@@ -2590,6 +2604,115 @@
     ]
    ],
    "groups_basis": "FY25 net revenue by segment (FY2025 10-K)"
+  },
+  {
+   "published": "2026-12-17",
+   "sources": [
+    "V126",
+    "V121",
+    "V116",
+    "V111",
+    "V106",
+    "V101",
+    "V95",
+    "V1",
+    "V2",
+    "V3",
+    "V124"
+   ],
+   "company": "Broadcom Inc.",
+   "fy_label": "FY26",
+   "why": "Broadcom: 'We are a global infrastructure technology leader that designs, develops and supplies a broad range of semiconductor and semiconductor-based solutions and infrastructure software solutions', 'We have two reportable segments: semiconductor solutions and infrastructure software', and 'we operate a primarily outsourced manufacturing business model' (its own FY2026 10-K); 'The markets in which we participate are highly competitive', 'The semiconductor industry is highly cyclical', and 'The semiconductor industry is undergoing profound change due to AI': a cyclical and competitive risk, not an obsolescence one",
+   "fiscal_year_ends": {
+    "2024": "2024-11-03",
+    "2025": "2025-11-02",
+    "2026": "2026-11-01"
+   },
+   "eps_first_excluded": {},
+   "eps_normalized": {
+    "2017": 4.03,
+    "2019": 6.46,
+    "2020": 6.33,
+    "2021": 15.0,
+    "2022": 2.65,
+    "2023": 3.3,
+    "2025": 4.77,
+    "2026": 9.31
+   },
+   "eps_published": {
+    "2017": "2020-12-21",
+    "2019": "2021-12-20",
+    "2020": "2022-12-19",
+    "2021": "2023-12-15"
+   },
+   "eps_excluded": {
+    "2018": "FY18: $28.48 per diluted share from continuing operations, inflated by one-off tax benefits the FY2018 10-K lists: the 2017 Tax Reform Act's provisional benefit of $7,278M and the redomiciliation's tax benefits of $1,162M less a $167M provision ($8,273M), more than the year's $12,629M income from continuing operations without them ($4,356M); no published EPS excluding only them",
+    "2024": "FY24: $1.29 per diluted share from continuing operations after a one-time discrete non-cash tax provision of $4.5 billion from an intra-group transfer of certain IP rights, $1,787M of restructuring and other charges, $549M of acquisition-related costs and a $157M loss on debt extinguishment, together more than its $6,168M income from continuing operations; no published EPS excluding only them"
+   },
+   "revenue_usd_b": {
+    "2017": 17.636,
+    "2018": 20.848,
+    "2019": 22.597,
+    "2020": 23.888,
+    "2021": 27.45,
+    "2022": 33.203,
+    "2023": 35.819,
+    "2024": 51.574,
+    "2025": 63.887,
+    "2026": 106.531
+   },
+   "diluted_shares_m": {
+    "2017": 421,
+    "2018": 431,
+    "2019": 419,
+    "2020": 421,
+    "2021": 429,
+    "2022": 4232,
+    "2023": 4272,
+    "2024": 4778,
+    "2025": 4853,
+    "2026": 4883
+   },
+   "shares_published": {
+    "2017": "2020-12-21",
+    "2018": "2020-12-21",
+    "2019": "2021-12-20",
+    "2020": "2022-12-19",
+    "2021": "2023-12-15"
+   },
+   "pe_window_start": "2016-10-31",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 51.39,
+   "prev_fy_op_margin_note": "FY26 operating income $54,742M / net revenue $106,531M (FY2026 10-K)",
+   "prev_fy_pretax_margin": 49.05,
+   "prev_fy_pretax_margin_note": "FY26 income from continuing operations before income taxes $52,255M / $106,531M (FY2026 10-K)",
+   "prev_fy_gross_margin": 68.54,
+   "prev_fy_sales_growth": 66.7,
+   "tax_rate": 0.13,
+   "tax_note": "FY26 provision for income taxes $6,789M / income from continuing operations before income taxes $52,255M (FY2026 10-K)",
+   "fcf_b": 45.281,
+   "fcf_label": "FY26",
+   "fcf_note": "net cash provided by operating activities $47,239M less purchases of property, plant and equipment $1,958M",
+   "prev_q_sales_pct": 85.5,
+   "prev_q_label": "Q3 FY26",
+   "prev_q_source": "V124",
+   "dividend_annual": 2.88,
+   "dividend_note": "$0.72 quarterly, declared on December 7, 2026 (FY2026 10-K)",
+   "business_line": "semiconductor and infrastructure software solutions: semiconductor solutions and infrastructure software (CA from November 5, 2018, the Symantec enterprise security business from November 4, 2019, VMware from November 22, 2023) segments",
+   "normalization": "diluted EPS from continuing operations (LSI's Flash and Axxia businesses discontinued from FY2014); the ten years FY17-FY26, every year from the latest 10-K that reports it (no 10-K from FY2021 gives five-year selected data: FY19 comes from the FY2021 10-K's statements of operations, FY20 from the FY2022 10-K's, FY21 from the FY2023 10-K's, FY22 from the FY2024 10-K's, FY23 from the FY2025 10-K's, FY24-FY26 from the FY2026 10-K's and the earlier years from the 10-Ks that reported them); FY22-FY26 are on the basis of the 10-for-1 split of July 2024 as the FY2024, FY2025 and FY2026 10-Ks report them, the earlier years as published (divided by 10 from the split's effective date); FY17 = GAAP $4.03 from continuing operations (net $4.02), the 10-K's figure after a $110M fourth-quarter litigation settlement the Q4 FY17 release did not include ($4.28 there); its listed items, a $166M loss on debt extinguishment, $180M of restructuring, impairment and disposal charges, $122M of litigation settlements and $4M of inventory step-up, are a fraction of its $1,790M income from continuing operations (the AAPL FY2003 test); FY18 ($28.48 from continuing operations, net $28.44) is a distorted year: one-off tax benefits the FY2018 10-K lists, the 2017 Tax Reform Act's provisional benefit of $7,278M and the redomiciliation's tax benefits of $1,162M less a $167M provision ($8,273M), exceed the year's $12,629M income from continuing operations without them ($4,356M) (the AAPL FY2002 test, mirrored for one-off benefits); no published EPS excluding only them: it leaves the EPS history and its own days leave the P/E window; FY19 = GAAP $6.46 from continuing operations (net $6.43), attributable to common stock after $29M of preferred dividends; its listed items (restructuring and acquisition-related costs with CA, a $510M benefit from income taxes) are a fraction of its $2,736M income from continuing operations; FY20 = GAAP $6.33 from continuing operations, attributable to common stock after $297M of preferred dividends; its listed items (restructuring with the Symantec enterprise security business, a $518M benefit from income taxes) are a fraction of its $2,961M income from continuing operations; FY21 = GAAP $15.00 from continuing operations, attributable to common stock after $299M of preferred dividends; its listed items ($148M of restructuring, impairment and disposal charges, a loss on debt extinguishment, $99M of gains on investments) are a fraction of its $6,736M income from continuing operations; FY22 = GAAP $2.65 (the FY2024 10-K, after the split; $26.53 before it), attributable to common stock after $272M of preferred dividends; its listed items ($57M of restructuring, impairment and disposal charges, a $169M loss on investments, a loss on debt extinguishment) are a fraction of its $11,495M net income; FY23 = GAAP $3.30 (the FY2024 10-K, after the split; $32.98 before it); its listed items ($244M of restructuring and other charges, acquisition-related costs) are a fraction of its $14,082M net income; FY24 ($1.29 from continuing operations, net $1.23) is a distorted year with no published adjusted figure: its listed items, a one-time discrete non-cash tax provision of $4.5 billion from an intra-group transfer of certain IP rights (the Q3 FY24 release), $1,787M of restructuring and other charges, $549M of acquisition-related costs and a $157M loss on debt extinguishment (VMware), exceed the year's $6,168M income from continuing operations (the AAPL FY2002 test; the FY2024 10-K puts the transfer at 39.6 points of the year's 37.8% effective tax rate), so it leaves the EPS history and its own days leave the P/E window; FY25 = GAAP $4.77 from continuing operations; its listed items (a one-time discrete non-cash tax benefit of $2.1 billion from lapses of statutes of limitations, $591M of restructuring and other charges, acquisition-related costs, a loss on debt extinguishment) are a fraction of its $23,126M income from continuing operations; FY26 = GAAP $9.31 from continuing operations (no discontinued operations); its listed items ($380M of restructuring and other charges, a $161M loss on debt extinguishment, $173M of losses on investments, $2M of acquisition-related costs and a $315M excise tax benefit) are a fraction of its $45,466M net income",
+   "groups": [
+    [
+     "Semiconductor solutions",
+     74.897,
+     103.2
+    ],
+    [
+     "Infrastructure software",
+     31.634,
+     17.0
+    ]
+   ],
+   "groups_basis": "FY26 net revenue by segment (FY2026 10-K)"
   }
  ],
  "prints": [
@@ -6354,6 +6477,68 @@
    "shares_note": "diluted shares 4,887M in Q3 FY26",
    "next_print": "Q4 FY26 print",
    "cash_return_text": "$0.65 a share paid on June 30, 2026 ($3.1 billion); long-term debt $57,167M at August 2, 2026"
+  },
+  {
+   "quarter": "Q4 FY26",
+   "fy": 2026,
+   "q": 4,
+   "published": "2026-12-10",
+   "source": "V125",
+   "release": "Dec 9",
+   "release_time": "after the close on Dec 9: accepted 16:17 ET; public before the open of the next trading day",
+   "period_end": "2026-11-01",
+   "raw": {
+    "sales_m": 35442,
+    "sales_prior_m": 18015,
+    "sales_prev_q_m": 29591,
+    "cogs_m": 11457,
+    "cogs_prior_m": 5766,
+    "rd_m": 2971,
+    "rd_prior_m": 2981,
+    "sga_m": 1023,
+    "sga_prior_m": 1107,
+    "op_income_m": 19436,
+    "op_income_prior_m": 7508,
+    "inventory_m": 5733,
+    "inventory_prior_m": 2270
+   },
+   "sales_b": 35.442,
+   "sales_pct": 96.7,
+   "seq_pct": 19.8,
+   "gross_margin": 67.67,
+   "gross_margin_bp": -31.9,
+   "op_margin": 54.84,
+   "op_margin_bp": 1316.3,
+   "opex_pct": -2.3,
+   "opex_gap_pp": -99.0,
+   "inventory_b": 5.733,
+   "inventory_pct": 152.6,
+   "inventory_gap_pp": 55.8,
+   "inventory_note": "inventory $5,733M (November 1, 2026) vs $2,270M (November 2, 2025)",
+   "eps_q": 3.22,
+   "eps_q_prior": 1.74,
+   "diluted_shares_m": 4882,
+   "cash_b": 28.624,
+   "ltd_b": 57.223,
+   "sales_note": "net revenue $35,442M vs $18,015M: 'Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period'",
+   "eps_note": "diluted EPS $3.22 vs $1.74 (net income per share; no discontinued operations)",
+   "shares_note": "diluted shares 4,882M in Q4 FY26",
+   "next_print": "Q1 FY27 print",
+   "cash_return_text": "$0.65 a share paid on September 30, 2026 ($3.1 billion); the common dividend raised by 11 percent to $0.72; a new share repurchase authorization of up to $20 billion; long-term debt $57,223M at November 1, 2026",
+   "fy_actual": {
+    "fy": 2026,
+    "fy_label": "FY26",
+    "eps_normalized": 9.31,
+    "revenue_usd_b": 106.531,
+    "diluted_shares_m": 4883,
+    "op_margin": 51.39,
+    "op_margin_note": "FY26 operating income $54,742M / net revenue $106,531M (Q4 FY26 release)",
+    "pretax_margin": 49.05,
+    "pretax_margin_note": "FY26 income before income taxes $52,255M / $106,531M (Q4 FY26 release)",
+    "gross_margin": 68.54,
+    "sales_growth": 66.7,
+    "normalization_note": "FY26 from the Q4 FY26 release: GAAP $9.31; its listed items ($380M of restructuring and other charges, a $161M loss on debt extinguishment, $173M of losses on investments, $2M of acquisition-related costs and a $315M excise tax benefit) are a fraction of its $45,466M net income (the AAPL FY2003 test and its mirror)"
+   }
   }
  ],
  "guides": [
@@ -8191,6 +8376,27 @@
    ],
    "quote": "Fourth quarter revenue guidance of approximately $34.8 billion",
    "display": "approximately $34.8 billion, 'an increase of 93 percent from the prior year period'; non-GAAP operating income approximately 66 percent of projected revenue (non-GAAP)"
+  },
+  {
+   "fy": 2027,
+   "published": "2026-12-10",
+   "source": "V125",
+   "doc": "Q4 FY26 release",
+   "quarter": "Q1 FY27",
+   "level_stated": true,
+   "level_m": [
+    38700.0,
+    38700.0
+   ],
+   "prior_label": "Q1 FY26",
+   "prior_sales_m": 19311,
+   "prior_source": "V122",
+   "yoy_pct": [
+    100.4,
+    100.4
+   ],
+   "quote": "First quarter fiscal year 2027 revenue guidance of approximately $38.7 billion",
+   "display": "approximately $38.7 billion, 'an increase of 100 percent from the prior year period'; non-GAAP operating income approximately 66 percent of projected revenue (non-GAAP)"
   }
  ],
  "dividends": [
@@ -8403,6 +8609,12 @@
    "source": "V120",
    "quarterly": 0.65,
    "note": "$0.65 quarterly, raised by 10 percent, announced on December 11, 2025 with the Q4 FY25 results (8-K)"
+  },
+  {
+   "published": "2026-12-10",
+   "source": "V125",
+   "quarterly": 0.72,
+   "note": "$0.72 quarterly, raised by 11 percent, announced on December 9, 2026 with the Q4 FY26 results (8-K)"
   }
  ],
  "events": [
@@ -8513,6 +8725,17 @@
    "doc": "FY2025 10-K",
    "risk_quote": "the shift to cloud-based IT solutions and services, such as hyperscale computing, which may adversely affect the timing and volume of sales of our semiconductor products for use in enterprise data centers",
    "risk_short": "'the shift to cloud-based IT solutions and services, such as hyperscale computing' may hurt its sales into enterprise data centers",
+   "offering": "it sells into data centers itself: 'We offer a broad set of Ethernet switching and routing products that are optimized for enterprise and AI data center, service provider and enterprise networks'",
+   "offering_short": "data-center Ethernet switching and routing"
+  },
+  {
+   "id": "V126",
+   "published": "2026-12-17",
+   "theme": "CLOUD",
+   "kind": "cloud_company_acknowledged",
+   "doc": "FY2026 10-K",
+   "risk_quote": "the shift to cloud-based IT solutions and services, such as hyperscale computing and related AI services, which may adversely affect the timing and volume of sales of our non-AI semiconductor products for use in enterprise data centers",
+   "risk_short": "'the shift to cloud-based IT solutions and services, such as hyperscale computing and related AI services' may hurt its non-AI semiconductor sales into enterprise data centers",
    "offering": "it sells into data centers itself: 'We offer a broad set of Ethernet switching and routing products that are optimized for enterprise and AI data center, service provider and enterprise networks'",
    "offering_short": "data-center Ethernet switching and routing"
   }
