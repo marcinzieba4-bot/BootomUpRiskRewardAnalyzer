@@ -54,7 +54,7 @@ SIGNATURE = ('filed', 'accepted_utc', 'form', 'accession', 'items', 'url', 'sha2
 
 def selected_filings(root):
     for date, stamp, form, acc, items, path in catalog(root):
-        if date > '2026-12-11':
+        if date > '2026-12-24':
             continue
         if form.startswith('10-K'):
             if date < '2001':
@@ -133,7 +133,7 @@ def dividend_table(root):
         if len(values) != 5 or not re.fullmatch(r'\d{1,2}/\d{1,2}/\d{4}', values[0]):
             continue
         day = datetime.strptime(values[0], '%m/%d/%Y').date().isoformat()
-        if '2007-12' <= day <= '2026-12-11':
+        if '2007-12' <= day <= '2026-12-24':
             rates.append((day, number(values[-1])))
     return sorted(set(rates))
 
@@ -161,7 +161,7 @@ def main():
         _doc='Verizon. USD millions and millions of diluted shares. Dated by EDGAR acceptance or board declaration.',
         ticker='VZ',
         start='2008-01-04',
-        end='2026-12-11',
+        end='2026-12-24',
         kind='DURABLE',
         sources={},
         calibration=[],
