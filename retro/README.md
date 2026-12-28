@@ -31002,6 +31002,46 @@ Judgement calls that could carry hindsight:
 The hindsight results for 2022-2026 are in `staging/retrospective/LYB/FINDINGS.md` ("LYB 2022-2026"), computed after the firewall
 result was pushed: hypotheses, never inputs.
 
+### LYB 2026 (gap fill): no new fact, five dates on the Q3 2026 print
+
+```bash
+python3 retro/build_lyb.py --weekly 2026-11-23 2026-12-27                   # 5 dates, 2026-11-27 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-20. EDGAR lists four filings on LyondellBasell's CIK from the close of 2026-11-20
+to 2026-12-28: three Forms 4 (not read) and one 8-K. There is no 10-Q or 10-K. No fact, code or rule changed; the LYB 2022-2026 rules
+apply as written:
+
+- **The 8-K adds nothing** (Item 5.02, accepted Friday 2026-11-20 16:18 ET, after the close, so dated 2026-11-23). It was read in full with
+  its Exhibit 10.1. It states one-time retention awards: $2,000,000 in cash for the head of Olefins and Polyolefins, payable after
+  2027-12-31, and restricted stock units with a target value of $750,000 for the chief financial officer. The reason given is retention
+  "during the Company's ongoing portfolio transformation". It has no guide, dividend rate, restated figure or segment change.
+- **No filing declares the fourth quarter's dividend.** The rate in force stays $0.69 a quarter (the FY2025 10-K). Yahoo's list, which no
+  model reads for the rate, shows $0.69 going ex on 2026-11-30.
+- **Facts in force on all five dates:** the Q3 2026 print (2026-10-30), the FY2025 vintage (2026-02-20) and the $0.69 dividend.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 773 dates of 2012-02-10 to 2026-11-20 rebuild byte for byte. `retro_tool run` passes on all five, without warnings. The
+firewall changes none of the 773 and 778 models before 2026-11-23 and 2026-12-28. With no new fact there is nothing to verify word for
+word, nothing to control and no new figure to grep for, so `verbatim.py` and the controls were not run; `forward_refs` and `selftext` from
+2026-11-21 had no fact to scan. `leak_scan` over all 778 models exits non-zero on 1 hit in 707,364 pairs, read: the 2012-06-15 model's
+38.94 is LYB's own close that day.
+
+Seen in the build (method behaviour, not tuned):
+- **FAIR and WATCHLIST on 2026-11-27 and 2026-12-04, as on 2026-11-20; CHEAP and ACCUMULATE on the last three.** Only the price moves:
+  $57.77 and $55.38, then $47.41, $46.99 and $47.13. Ratio B falls from 1.39x on 2026-12-04 to 0.95x on 2026-12-11, past the 1.25x at
+  which an adjusted gap of 0.5 or more reads CHEAP (the gap is +0.84).
+- **The scenarios stand still:** BEAR $6, BASE $53, BULL $91, XBULL $255, BASE and BULL +13.0%/yr, the proxy composite 2.85, the EPP
+  floor 7x and $31. The price is 53-88% above that floor.
+- **CHEAP comes from the asymmetry, not the multiple:** 10.7-10.8x FY24's $4.39 is above the 9.4x median (the 57th percentile). The
+  anchor is two years old, because FY2025 is a loss and excluded.
+- **Robustness:** 7, 6, 7, 7 and 7 of 8 variants keep the class. The tier is less firm: with multiples one band cheaper it is AVOID on
+  all five.
+- **On 2026-12-24:** $47.13, 10.7x, CHEAP, ACCUMULATE, Ratio B 0.94x.
+
+Judgement calls that could carry hindsight: none new; the five dates inherit the LYB 2022-2026 calls, above all GAAP EPS rather than the
+company's figure excluding identified items, and FY2025 excluded as a GAAP loss.
+
 ## CHTR (Charter Communications): the thirty-eighth ticker, in staging, built from 2019-02-01 (to 2026-11-20 so far)
 
 The CHTR series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

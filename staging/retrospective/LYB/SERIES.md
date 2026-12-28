@@ -777,3 +777,8 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-06 | $60.72 | LyondellBasell Industries N.V. Q3 2026 results | 2.85 | +0.51 | 1.81x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-11-13 | $64.43 | LyondellBasell Industries N.V. Q3 2026 results | 2.85 | +0.32 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-20 | $55.84 | LyondellBasell Industries N.V. Q3 2026 results | 2.85 | +0.63 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-27 | $57.77 | LyondellBasell Industries N.V. Q3 2026 results | 2.85 | +0.59 | 1.56x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-04 | $55.38 | LyondellBasell Industries N.V. Q3 2026 results | 2.85 | +0.65 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-11 | $47.41 | LyondellBasell Industries N.V. Q3 2026 results | 2.85 | +0.84 | 0.95x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $46.99 | LyondellBasell Industries N.V. Q3 2026 results | 2.85 | +0.85 | 0.93x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $47.13 | LyondellBasell Industries N.V. Q3 2026 results | 2.85 | +0.85 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
