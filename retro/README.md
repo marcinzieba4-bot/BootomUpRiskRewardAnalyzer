@@ -7321,6 +7321,44 @@ Judgement calls that could carry hindsight (in addition to the earlier XOM lists
 - the Middle East supplement of 2026-04-08, the Corporate Plan notices and the capex ranges read as adding nothing;
 - the re-file kept to the end of the range: the method has no rule that ends one (label only).
 
+### XOM 2026 (gap fill): no new fact, eight more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_xom.py --weekly 2026-11-02 2026-12-27                   # 8 dates, 2026-11-06 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-10-30. Both registrants were listed from 2026-10-31 to 2026-12-28. The old CIK
+(34088) has nothing after 2026-10-27; the successor's (2115436) has two filings besides Forms 4 and 13G. No fact, code or rule changed
+(`retro/facts/XOM.json` is the file of 2026-11-05), so there is no generator:
+
+- **The Q3 2026 10-Q** (accepted Monday 2026-11-02 12:41 ET, during the session; read in full, its exhibits on pay plans, conduct and
+  insider trading searched for dividends and guidance) repeats every figure the print uses: total revenues and other income $113,164M
+  against $85,294M, income before income taxes $21,236M against $10,932M, EPS $3.72 against $1.76, 4,140M shares, cash $12,153M. It also
+  prints the year-ago quarter's volumes that the release leaves out (4,769 koebd, 5,692 kbd, 5,520 kt), the same as those the print takes
+  from the Q3 2025 release. It states dividends paid ($1.03) and no new declared rate, so the $1.07 of the Q3 2026 release stands. Its
+  capital plan ("in the range of $27 billion to $29 billion in 2026") and the $20 billion of share repurchases expected in 2027 are no
+  input (the rule of "XOM 2024-2026").
+- **The additional proxy material** (DEFA14A, accepted 2026-11-12 10:56 ET): screenshots of the web pages for individual shareholders and
+  the Voluntary Retail Voting Program. Adds nothing.
+- **No Corporate Plan 8-K** was filed in the gap (2024 and 2025 had one each); a plan published only on the website is not a filing and
+  was not looked for.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+
+Checks: the 983 dates of 2008-2026-10-30 rebuild byte for byte. `retro_tool run` passes on all eight. The firewall changes none of the 983
+models before 2026-10-31 and none of the 991 before 2026-12-28. With no new fact, `verbatim.py`, the controls and the grep of earlier dates
+for new figures have nothing to test and were not run; `forward_refs` had no fact to scan. `leak_scan` over all 991 models: 10 hits, each
+XOM's own close or 52-week high with the digits of a later figure (such as 83.08 in February 2022). `selftext` from 2026-10-30: 2 misses,
+the months in the older print's `next_print` label.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all eight,** as on 2026-10-30: $152.54-170.59, 21.8-24.4x FY25's $6.99 (the 82nd-87th percentile). Label
+  TRANSITION-EXPOSED, NOT CHEAP; robustness 7 of 8, and 6 of 8 on 2026-12-11.
+- **Only the price moves.** BASE stays +32.4%/yr ($191), BULL $219, BEAR $12, the proxy composite 2.45 and the EPP floor $91. The price falls
+  from $187.25 on 2026-10-30, so Ratio B goes from 5.52x to 2.11-3.28x (2.52x at $160.16 on 2026-12-24) and the adjusted gap from -0.42 to
+  -0.08 to +0.15.
+
+Judgement calls that could carry hindsight: none new; the eight dates inherit the XOM 2024-2026 calls.
+
 ## SHW (Sherwin-Williams): the tenth ticker, in staging
 
 The SHW series is built apart from ACN, UNP, LOW, AAPL, NKE, AVGO, PEP, MSFT and XOM and shares nothing with them but the machinery:
