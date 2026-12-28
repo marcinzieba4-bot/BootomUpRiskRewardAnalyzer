@@ -904,3 +904,11 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-16 | $328.75 | Broadcom Inc. Q3 FY26 results | 3.20 | +1.60 | 0.37x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-10-23 | $321.68 | Broadcom Inc. Q3 FY26 results | 3.20 | +1.61 | 0.36x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-10-30 | $326.08 | Broadcom Inc. Q3 FY26 results | 3.20 | +1.60 | 0.36x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-11-06 | $293.69 | Broadcom Inc. Q3 FY26 results | 3.20 | +1.78 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $347.01 | Broadcom Inc. Q3 FY26 results | 3.20 | +1.56 | 0.40x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | - | - | - | - |
+| 2026-11-20 | $304.41 | Broadcom Inc. Q3 FY26 results | 3.20 | +1.75 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $312.34 | Broadcom Inc. Q3 FY26 results | 3.20 | +1.74 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $317.18 | Broadcom Inc. Q3 FY26 results | 3.20 | +1.63 | 0.33x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-11 | $350.80 | Broadcom Inc. Q4 FY26 and FY2026 results | 2.70 | +1.93 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $391.05 | Broadcom Inc. Q4 FY26 and FY2026 results | 2.70 | +1.85 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $398.38 | Broadcom Inc. Q4 FY26 and FY2026 results | 2.70 | +1.83 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
