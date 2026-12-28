@@ -24903,8 +24903,8 @@ Built on 2026-12-28, to close the weeks after 2026-11-20. EDGAR lists one filing
 Checks: the 986 dates to 2026-11-20 rebuild byte for byte. `retro_tool run` passes on all five. The firewall changes none of the 986 models
 before 2026-11-21 and none of the 991 before 2026-12-28, with no planted text. With no new fact, `verbatim.py`, the controls and the grep of
 earlier dates for new figures have nothing to test and were not run; `forward_refs` and `selftext` from 2026-11-21 had no fact to scan.
-`leak_scan` over all 991 models exits non-zero on 26 hits in 2,081,491 pairs, all in 2008-2021 models and all read: twelve are the
-P/E window's trading-day count (1342 to 2329) and fourteen the stock's own close, 52-week low or 52-week high (55.75, 49.73, 89.88,
+`leak_scan` over all 991 models exits non-zero on 26 hits in 2,081,491 pairs, all in 2008-2021 models and all read: eleven are the
+P/E window's trading-day count (1342 to 2329) and fifteen the stock's own close, 52-week low or 52-week high (55.75, 49.73, 89.88,
 121.90, 133.82, 188.59) sharing its digits with a later figure. One model.py was compared line by line with 2026-11-20's (only prices and
 price statistics differ) and one report.txt read whole: no sentence contradicts the facts.
 
