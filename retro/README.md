@@ -57882,7 +57882,7 @@ Judgement calls that could carry hindsight:
 
 ## GS (Goldman Sachs)
 
-The Goldman Sachs series contains **988 weekly models** built from the dated, archive-limited facts in `retro/facts/GS.json`. Source availability determines which releases and complete statement bundles each model can use. The reduced coverage applies to all six ranges, including early snapshots that display only the house methodology label.
+The Goldman Sachs series contains **991 weekly models** built from the dated, archive-limited facts in `retro/facts/GS.json`. Source availability determines which releases and complete statement bundles each model can use. The reduced coverage applies to all six ranges, including early snapshots that display only the house methodology label.
 
 | First model | Last model | Weekly models |
 |---|---|---:|
@@ -57891,7 +57891,7 @@ The Goldman Sachs series contains **988 weekly models** built from the dated, ar
 | 2014-01-10 | 2017-12-29 | 208 |
 | 2018-01-05 | 2018-12-31 | 53 |
 | 2019-01-11 | 2021-12-31 | 156 |
-| 2022-01-07 | 2026-12-04 | 257 |
+| 2022-01-07 | 2026-12-24 | 260 |
 
 **Sources and timing.** Preserved original annual and quarterly filings supply the early statement history. Archived release evidence establishes some earlier announcement dates and EPS figures, while full 8-K exhibits and a complete guidance inventory remain unavailable for portions of the series. The model uses the latest complete dated statement bundle and records separately sourced earlier earnings disclosures at their own availability dates. The later batches also use CompanyFacts observations matched to original filing accessions and dated release extracts. The source ledger retains effective availability dates. Where the available filings provide no verified numeric company-wide guidance, the growth input uses the latest verified year-over-year net revenue change. When the comparison quarter has nonpositive revenue, it uses the comparable year-to-date change from the same filing. [Original filing mirror](https://github.com/mrafayaleem/equity-portfolio-prediction/tree/99c174c9aa57664f99d25ab067eeb605cf04dc76/data) [Original-accession CompanyFacts archive](https://github.com/SkeieDK/finance-archive/tree/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982)
 
@@ -57905,11 +57905,52 @@ python3 retro/build_gs.py --provisional --out "$gs_scratch/models" 2008-01-04
 python3 retro/retro_tool.py --archive "$gs_scratch/validation-index" run "$gs_scratch/models/2008-01-04"
 ```
 
-All 988 snapshots passed the standard point-in-time run with closing-price checks and zero recorded warnings. In the final regression, the extended builder reproduced all 731 prior models byte for byte. All 257 new models also rebuilt byte for byte after observations and market data later than their individual as-of dates were removed.
+All 988 snapshots to 2026-12-04 passed the standard point-in-time run with closing-price checks and zero recorded warnings. In the final regression, the extended builder reproduced all 731 prior models byte for byte. All 257 new models also rebuilt byte for byte after observations and market data later than their individual as-of dates were removed.
 
 **Outcome labels.** The separate outcome run used Yahoo Finance daily closes and cash dividends for GS and SPY through 2026-12-08. It includes a 6-month, 1-year, 2-year or 3-year result only when that horizon had fully elapsed by the data cutoff. The within-two-year path ends at the earlier of the two-year date and the last observed close. This leaves 104 paths partially observed, including 26 snapshots with no completed horizon. These outcome files are hindsight labels.
 
 The [series table](../staging/retrospective/GS/SERIES.md) shows the complete dated print used by each model and the available outcome horizons.
+
+### GS 2026 (gap fill): no new fact, three dates on the Q3 FY26 print
+
+```bash
+python3 retro/build_gs.py --provisional --out <scratch>/models --weekly 2026-12-07 2026-12-27    # 3 dates, 2026-12-11 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-12-04, in a scratch folder and copied into the archive once checked. The
+reduced-coverage labels stand. EDGAR's submissions index for The Goldman Sachs Group, Inc. (CIK 886982) shows no 8-K, 10-Q, 10-K, proxy or
+Form 4 from the close of 2026-12-04 to 2026-12-28: only 424B2 and FWP structured-note supplements (not read) and twelve Form 424B3s.
+
+- **The twelve 424B3s add nothing** (eleven on 2026-12-22, one on 2026-12-23): each is a December 2026 index supplement to GS Finance Corp.'s
+  notes. Their openings were read and their full text searched for dividend, net revenue, earnings and guidance statements, with no hit.
+- **The one change in the fact sheet is its `end`,** from 2026-12-04 to 2026-12-24: the builder refuses any date past it. It is a range
+  bound, not a fact; no source, rule or code changed.
+- **Facts in force on all three dates:** the Q3 FY26 10-Q (2026-11-03), the FY2025 10-K vintage (2026-02-26) and the $5.00 quarterly
+  dividend. The print was compared again with the 8-K of 2026-10-13: income statement rows, EPS, diluted shares, assets and equity agree. That
+  release and the 10-Q declare the same $5.00, so no dividend was missed.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: `firewall.py` and `controls.py` do not support this builder, so the section's own replay was used. The 988 dates of 2008-01-04 to
+2026-12-04 rebuild byte for byte; all 991 models rebuild byte for byte with every fact and price after their own date removed; and with a false
+print, vintage, dividend, EPS notice and prices planted from 2026-11-03, 2026-12-07 and 2026-12-28, none of the 983, 988 and 991 earlier models
+changes. `retro_tool run` passes on all three. With no new fact there is nothing to verify word for word, to control or to grep for, so
+those were not run; `forward_refs` and `selftext` from 2026-12-05 had no fact to scan. `leak_scan`, run over the 988 earlier models, exits
+non-zero on 436 hits in 1,576,568 pairs (the three new ones, scanned apart, have none). All were sorted by token and read: digits inside the archive URLs and file hashes, a shared URL prefix,
+and the decimals of two computed margin changes (-5,192bp in 2011-2012, +2,427bp in 2021). The 2026-12-24 report was read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+- **FAIR on 2026-12-11, RICH on 2026-12-18 and 2026-12-24, AVOID on all three** (RICH and AVOID on 2026-12-04). Only the price moves: $819.50,
+  then $792.53, $822.92 and $819.19. Ratio B is 1.85x, 2.07x and 2.00x.
+- **The class sits on its threshold.** RICH starts at Ratio B 2.0x, about $819.40 a share on 2026-12-24. The engine rounds Ratio B to two
+  decimals first: unrounded, 2026-12-24 is 1.998x and would read FAIR. These changes are not news about the company.
+- **The scenarios stand still:** BEAR $11.59, BASE $885, BULL $1,215-1,223, XBULL $3,905, the proxy composite 2.60, the EPP floor 9x and
+  $461.88 (the price 72-78% above it), 15.4-16.0x FY25's $51.32 against an 11.0x median (the 77th-80th percentile).
+- **Robustness:** 5, 6 and 6 of 8 variants keep the class. With multiples one band richer the tier is ACCUMULATE on all three.
+- **On 2026-12-24:** $819.19, 16.0x, RICH, AVOID, Ratio B 2.00x.
+
+Judgement calls that could carry hindsight: none new; the three dates inherit the series' own, above all the 10-Q rather than the release as
+the print, and quarterly net revenue growth in place of a guide. `SERIES.md` keeps its own results column, so its three rows were added to it
+by hand from `retro_tool series`.
 
 ## BAC (Bank of America)
 
@@ -61235,7 +61276,7 @@ The hindsight results are in `staging/retrospective/C/FINDINGS.md`: hypotheses, 
 ### C 2022-2026: five 10-K vintages and two reclassifications as published, FY2025 at the company's figure excluding its two notable items, no guide in any filing, Friday prints during the session, CRYPTO on the watch list, the last date 2026-12-11
 
 258 weekly dates, 2022-01-07 to 2026-12-11 (52, 52, 52, 52, 50), added to the 731 of 2008-2021 at the owner's request ("same rules as
-before"). C's last range: no later session extends it. The method is still r2, the engine and its rule-T thresholds are unchanged, and the
+before"). C's last full range (the gap fill below adds two dates). The method is still r2, the engine and its rule-T thresholds are unchanged, and the
 batch was built in a new session without opening the earlier C outcomes or findings (`staging/retrospective/C/FINDINGS.md`, `SERIES.md`
 and the `outcome.json` files of 2008-2021 were not read; none is an input). The code is the newest branch (`claude/gifted-tesla-lvade2` at
 8ba6de12ee, "Merge C 2018-2021"), built on with nothing else merged in. The range starts on 2022-01-03, the Monday after the last built
@@ -61447,6 +61488,45 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed above as not read: a guide in an unread part of a 10-K or 10-Q would be missed.
 
 The hindsight results are in `staging/retrospective/C/FINDINGS.md`: hypotheses, never inputs.
+
+### C 2026 (gap fill): no new fact, two dates on the Q3 2026 print
+
+```bash
+python3 retro/build_c.py --weekly 2026-12-14 2026-12-27                     # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-12-11. EDGAR's submissions index for Citigroup (CIK 831001, the only one the series
+uses) shows no 8-K, 10-Q, 10-K, proxy or Form 4 from the close of 2026-12-11 to 2026-12-28: only 424B2 and FWP structured-note supplements
+(not read) and three Form 424B3s. No fact, code or rule changed, so there is no generator; the C 2022-2026 rules apply as written:
+
+- **The three 424B3s add nothing** (2026-12-16, 2026-12-21 and 2026-12-23): amended pricing supplements for Citigroup Global Markets
+  Holdings' notes, changing an issue price, dates and an underwriting fee. Their openings were read and their full text searched for
+  dividend, revenue, net income and guidance statements, with no hit on Citigroup's results.
+- **The 8-K just before the gap adds nothing** (Item 5.02, accepted 2026-12-10 17:16 ET, so dated 2026-12-11): a director elected from
+  2027-02-01. It was read again here.
+- **Facts in force on both dates:** the Q3 2026 print (2026-10-13), the FY2025 10-K vintage (2026-02-23) and the $0.67 quarterly dividend. The
+  Q3 2026 10-Q (accepted 2026-11-05) states the same rate as declared for the fourth quarter ("on October 19, 2026, declared common dividends of
+  $0.67 per share"), so no dividend was missed.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, with the known warning on each (the
+diluted share counts 2,049.4 and 2,099.0 million read as years). The firewall changes none of the 989 and 991 models before 2026-12-14 and
+2026-12-28, with no planted text. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`,
+`controls.py` and that grep were not run; `forward_refs` and `selftext` from 2026-12-12 had no fact to scan. `leak_scan`, run over all 991
+models in four date ranges, exits non-zero on 399 hits in 2,404,478 pairs, sorted by token and read: 370 are the digits 3547 in the file name
+of the Q4 2008 supplement's URL, 7 are trading-day counts of the P/E window, and 22 are C's own closes, lows and 52-week highs and lows. The
+2026-12-24 report was read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on both dates,** as on 2026-12-11. Only the price moves: $107.68, then $110.44 and $112.22. Ratio B rises from 6.37x to 8.16x
+  and 9.86x as the price nears the BULL case, and the adjusted gap falls from -0.60 to -0.65 and -0.78.
+- **The scenarios stand still:** BEAR $17.73, BASE $105.56, BULL $121.80, XBULL $224.80, BASE and BULL +12.8%/yr, the proxy composite 2.45, the
+  EPP floor 7x and $55.79. The price passes twice that floor on 2026-12-24 (98%, then 101% above it).
+- **Robustness:** 8 of 8 variants keep RICH and AVOID on both dates.
+- **On 2026-12-24:** $112.22, 14.1x FY25's $7.97 against a 10.4x median (the 89th percentile), RICH, AVOID, Ratio B 9.86x.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the C 2022-2026 calls, above all FY2023 kept at GAAP and FY2025 at
+the company's figure excluding its two notable items.
 
 ## FISV (Fiserv, Inc.): the seventy-sixth ticker, in staging, 2008-2009
 
