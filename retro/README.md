@@ -8693,6 +8693,49 @@ Judgement calls that could carry hindsight (in addition to the 2008-2023 lists, 
 - **The Paint Stores Group's store count replacing The Americas Group's.** Display only.
 - **The refreshed price cache.** It changes no earlier model, and the new dates read the close of 2026-11-06.
 
+### SHW 2026 (gap fill): no new fact, seven dates on the Q3 2026 print
+
+```bash
+python3 retro/build_shw.py --weekly 2026-11-09 2026-12-27                   # 7 dates, 2026-11-13 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-06. EDGAR lists two filings on Sherwin-Williams' CIK from that day's close to
+2026-12-28: a Form 4 (2026-11-06 16:06 ET, not read) and one 8-K. There is no 10-Q, 10-K or earnings release. No fact, code or rule
+changed; the SHW 2024-2026 rules apply as written:
+
+- **The 8-K of 2026-11-30 adds nothing** (accepted 14:04 ET, during market hours; Items 1.01, 2.03 and 9.01). It reports a credit agreement
+  with JPMorgan Chase Bank, N.A., London Branch: "$150,000,000 of commitments available for borrowing and issuing letters of credit, which
+  mature on December 20, 2031". It gives no guide, dividend rate, restated figure or segment change, and no input reads debt capacity (the
+  rule for the earlier credit-facility 8-Ks). The 8-K was read in full; the agreement (Exhibit 4.1) by its contents, a search for guides,
+  dividends, earnings, net sales, acquisitions and splits, its dollar amounts, and its financial definitions, representations and covenants.
+- **A litigation carve-out in the agreement, noted only.** Its "Material Adverse Effect" leaves out "any public nuisance claim in the State
+  of California" up to $1,150,000,000 of payments. That is a contract term, not a charge or a reserve, and it feeds no input.
+- **Facts in force on all seven dates:** the Q3 2026 print and its FY2026 guide of $11.85-12.15 adjusted (2026-10-27), the FY2025 vintage
+  (2026-02-19), the dividend of $0.80 a quarter. Fiscal 2026 ends on December 31, so every date is still in it.
+- **The price cache is on the same share basis.** It was fetched new on 2026-12-28, before the open; its last bar is 2026-12-24. Yahoo lists
+  no split after 2021-04-01, the close of 2026-11-06 is the $344.10 of the committed model, and all 984 earlier models rebuild from it.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 984 dates of 2008-01-04 to 2026-11-06 rebuild byte for byte. `retro_tool run` passes on all seven, without warnings. The
+firewall changes none of the 984 and 991 models before 2026-11-07 and 2026-12-28. With no new fact there is nothing to verify word for
+word, nothing to control and no new figure to grep for, so `verbatim.py` and `controls.py` were not run; `forward_refs` and `selftext` from
+2026-11-07 had no fact to scan. `leak_scan` over all 991 models exits non-zero on 56 hits in 1,552,150 pairs, none in the new models. They
+are six figures, all read: each is a number of its own time that shares its digits with a later margin or guide bound (the 52-week low
+50.77 in 2008, the closes 46.03 in 2009 and 259.60 in 2015, the $11.88B revenue estimate of 2016-2017, and the guide midpoints $19.05 of
+2018 and $11.25 of 2024-2025).
+
+Seen in the build (method behaviour, not tuned):
+- **RICH on all seven,** as on 2026-11-06. Only the price moves: $339.74-363.24, 28.3-30.3x FY2026's $12.00 (the 63rd-80th percentile).
+  The adjusted gap is -0.79 to -1.16 and Ratio B 0.89-1.44x.
+- **Tier:** WATCHLIST on 2026-11-27, 2026-12-04 and 2026-12-11 (Ratio B 1.44x, 1.42x and 1.14x), ACCUMULATE on the other four.
+- **Robustness:** 5 to 7 of 8 variants keep RICH (5 on 2026-11-20). The variant with multiples one band richer reads FAIR on every date.
+- **The scenarios stand almost still:** BEAR -0.5%/yr ($248-249), BASE +9.3%/yr ($383-385), BULL +11.5%/yr ($443), the proxy composite
+  2.10, the EPP floor 20x and $240, with the price 42-51% above it. The median P/E goes from 26.7x to 26.9x as late 2016 leaves the window.
+- **On 2026-12-24:** $346.83, 28.9x (the 67th percentile), RICH, ACCUMULATE, Ratio B 1.02x, adjusted gap -0.91, 6 of 8 variants RICH.
+
+Judgement calls that could carry hindsight: none new; the seven dates inherit the SHW 2024-2026 calls, above all the company's adjusted
+EPS (FY2026 at $12.00, against a GAAP guide of $10.92-11.22).
+
 ## WMT (Wal-Mart Stores): the eleventh ticker, in staging
 
 The WMT series is built apart from ACN, UNP, LOW, AAPL, NKE, AVGO, PEP, MSFT, XOM and SHW and shares nothing with them but the
