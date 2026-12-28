@@ -987,3 +987,11 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-16 | $131.49 | PepsiCo Q3 2026 results | 2.35 | +0.25 | 1.79x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
 | 2026-10-23 | $135.77 | PepsiCo Q3 2026 results | 2.35 | +0.15 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-10-30 | $137.34 | PepsiCo Q3 2026 results | 2.35 | +0.12 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-06 | $141.34 | PepsiCo Q3 2026 results | 2.35 | +0.01 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $145.44 | PepsiCo Q3 2026 results | 2.35 | -0.13 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $140.54 | PepsiCo Q3 2026 results | 2.35 | +0.04 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $144.60 | PepsiCo Q3 2026 results | 2.35 | -0.10 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $138.17 | PepsiCo Q3 2026 results | 2.35 | +0.10 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $133.97 | PepsiCo Q3 2026 results | 2.35 | +0.19 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-12-18 | $139.37 | PepsiCo Q3 2026 results | 2.35 | +0.07 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $141.93 | PepsiCo Q3 2026 results | 2.35 | -0.01 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
