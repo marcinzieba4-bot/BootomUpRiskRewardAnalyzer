@@ -757,6 +757,13 @@
    "title": "Salesforce Q2 FY27 results (8-K ex. 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm",
    "supports": "Q2 FY27 statements of operations, balance sheet and unearned revenue; the outlook"
+  },
+  "CR109": {
+   "published": "2026-12-03",
+   "filed": "accepted 2026-12-02 16:06 ET (after the close)",
+   "title": "Salesforce Q3 FY27 results (8-K ex. 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+   "supports": "Q3 FY27 statements of operations, balance sheet and unearned revenue; the outlook"
   }
  },
  "listing": {
@@ -10315,6 +10322,85 @@
    "next_print": "Q3 FY27 print (December)",
    "full_data": true,
    "note": "restructuring $94M vs $4M a year earlier, a separately stated operating line outside the opex signal; 'During the three months ended July 31, 2026 and 2025, gains on strategic investments impacted GAAP diluted net income per share by $2.43 and $0.00' (display)"
+  },
+  {
+   "quarter": "Q3 FY27",
+   "fy": 2027,
+   "q": 3,
+   "published": "2026-12-03",
+   "source": "CR109",
+   "release": "Dec 2",
+   "release_time": "after the close on Dec 2: 8-K accepted 2026-12-02 16:06 ET; public before the open of the next trading day 2026-12-03",
+   "period_end": "2026-10-31",
+   "raw": {
+    "sub_k": 11100000.0,
+    "sub_prior_k": 9726000.0,
+    "sales_k": 11630000.0,
+    "sales_prior_k": 10259000.0,
+    "gross_profit_k": 9049000.0,
+    "gross_profit_prior_k": 8004000.0,
+    "rd_k": 1704000.0,
+    "rd_prior_k": 1433000.0,
+    "ms_k": 3865000.0,
+    "ms_prior_k": 3456000.0,
+    "ga_k": 752000.0,
+    "ga_prior_k": 667000.0,
+    "op_income_k": 2657000.0,
+    "op_income_prior_k": 2188000.0,
+    "deferred_k": 17040000.0,
+    "deferred_prior_k": 14996000.0,
+    "sales_prev_q_k": 11345000.0
+   },
+   "rows": {
+    "sub": "Subscription and support | 11,100 | 9,726 | 32,513 | 28,713",
+    "sales": "Total revenues | 11,630 | 10,259 | 34,108 | 30,324",
+    "gp": "Gross profit | 9,049 | 8,004 | 26,308 | 23,562",
+    "rd": "Research and development | 1,704 | 1,433 | 5,018 | 4,374",
+    "ms": "Sales and marketing | 3,865 | 3,456 | 11,493 | 10,328",
+    "ga": "General and administrative | 752 | 667 | 2,217 | 2,098",
+    "op": "Income from operations | 2,657 | 2,188 | 7,335 | 6,462",
+    "eps": "Diluted net income per share (3) | 2.47 | 2.19 | 9.15 | 5.73",
+    "shares": "Shares used in computing diluted net income per share | 823 | 952 | 838 | 962",
+    "deferred": "Unearned revenue, end of period | 17,040 | 14,996 | 17,040 | 14,996",
+    "deferred_hdr": "2026 | 2025 | 2026 | 2025",
+    "cash": "Cash and cash equivalents | 6,624 | 7,327; Marketable securities | 702 | 2,238",
+    "notes": [
+     "Debt, current | 0 | 4,000",
+     "Noncurrent debt | 39,295 | 10,439",
+     "Restructuring | 71 | 260 | 245 | 300"
+    ]
+   },
+   "sales_prev_q_row": {
+    "source": "CR108",
+    "row": "Total revenues | 11,345 | 10,236 | 22,478 | 20,065"
+   },
+   "extra_sources": [
+    "CR108"
+   ],
+   "sales_b": 11.63,
+   "sales_pct": 13.4,
+   "seq_pct": 2.5,
+   "sub_pct": 14.1,
+   "deferred_b": 17.04,
+   "deferred_pct": 13.6,
+   "gross_margin": 77.81,
+   "gross_margin_bp": -21.2,
+   "op_margin": 22.85,
+   "op_margin_bp": 151.8,
+   "opex_pct": 13.8,
+   "opex_gap_pp": 0.4,
+   "eps_q": 2.47,
+   "eps_q_prior": 2.19,
+   "diluted_shares_m": 823.0,
+   "cash_b": 7.326,
+   "sales_note": "revenues $11,630M vs $10,259M a year earlier, $11,345M the quarter before; subscription and support $11,100M vs $9,726M",
+   "deferred_note": "unearned revenue $17,040M at the quarter end vs $14,996M a year earlier (the release's unearned revenue roll-forward; the balance sheet's current liability)",
+   "eps_note": "GAAP diluted EPS $2.47 vs $2.19; the release's non-GAAP EPS also excludes stock-based compensation and the amortization of purchased intangibles, which recur, so it is not used",
+   "debt_note": "debt $39.295B (noncurrent debt $39,295M; the balance sheet)",
+   "shares_note": "diluted shares 823M",
+   "next_print": "Q4 FY27 print (February)",
+   "full_data": true,
+   "note": "restructuring $71M vs $260M a year earlier, a separately stated operating line outside the opex signal; 'During the three months ended October 31, 2026 and 2025, gains on strategic investments impacted GAAP diluted net income per share by $0.45 and $0.21' (display)"
   }
  ],
  "guides": [
@@ -11991,6 +12077,45 @@
    "margin_quote": "Operating margin | 20.1% | 34.3%",
    "display": "'Diluted net income per share | $1.81 - $1.83 | $3.42 - $3.44' (Q3 FY27 GAAP EPS)",
    "full_data": true
+  },
+  {
+   "fy": 2027,
+   "published": "2026-12-03",
+   "source": "CR109",
+   "doc": "Q3 FY27 release",
+   "quarter": "Q4 FY27",
+   "level_stated": true,
+   "level_m": [
+    12140.0,
+    12290.0
+   ],
+   "prior_label": "Q4 FY26",
+   "prior_sales_m": 11201.0,
+   "prior_source": "CR105",
+   "prior_row": "Total revenues | 11,201 | 9,993 | 41,525 | 37,895",
+   "yoy_pct": [
+    8.4,
+    9.7
+   ],
+   "quote": "Revenue | $12.14 - $12.29 billion | N/A",
+   "rev_guide_usd_b": [
+    46.25,
+    46.4
+   ],
+   "rev_quote": "Revenue | $46.25 - $46.40 billion | N/A",
+   "eps_guide": [
+    10.63,
+    10.65
+   ],
+   "eps_quote": "Diluted net income per share | $10.63 - $10.65 | $17.31 - $17.33",
+   "eps_guide_note": "GAAP diluted EPS",
+   "op_margin_guide_pct": [
+    20.0,
+    20.0
+   ],
+   "margin_quote": "Operating margin | 20.0% | 34.3%",
+   "display": "'Diluted net income per share | $1.42 - $1.44 | $3.39 - $3.41' (Q4 FY27 GAAP EPS)",
+   "full_data": true
   }
  ],
  "dividends": [
@@ -12616,6 +12741,6 @@
   "first_unread": "2013-02-25",
   "note": "from 2013-02-25, the first trading day after the first filing of the batch that was not read (the 8-K of 2013-02-22, item 8.01, accepted after the close), the fact sheet holds only what SEC's XBRL company facts carry: the 10-Q and 10-K statements, each dated by its filing. salesforce.com's earnings releases (and their guidance), its other 8-Ks and the 10-Ks' text are not in it: SEC refused this session's downloads of the filing documents. The earlier facts are unchanged",
   "full_from": "2022-01-01",
-  "full_note": "from 2022-01-01 the batch reads the filings themselves again (SEC's www.sec.gov served them to a generic client name): every fact with 'full_data' true (CR77-CR108: the earnings releases from Q4 FY21, the FY2020-FY2026 10-Ks, the Q1 FY26 10-Q and the 8-K of 2022-04-04) is read only on dates from that day, and on those dates the reduced-data vintages and prints (CR39-CR76) give way to them; the 2013-2021 models keep the reduced reading"
+  "full_note": "from 2022-01-01 the batch reads the filings themselves again (SEC's www.sec.gov served them to a generic client name): every fact with 'full_data' true (CR77-CR109: the earnings releases from Q4 FY21, the FY2020-FY2026 10-Ks, the Q1 FY26 10-Q and the 8-K of 2022-04-04) is read only on dates from that day, and on those dates the reduced-data vintages and prints (CR39-CR76) give way to them; the 2013-2021 models keep the reduced reading"
  }
 }

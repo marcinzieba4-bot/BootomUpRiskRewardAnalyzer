@@ -28445,7 +28445,8 @@ hypotheses, never inputs, and labels of the reduced information set.
 2022-2026 ("find newest code. do retrospective analysis for CRM, 2022-2026. same rules as before"). The newest code was the branch with
 CRM 2008-2021 (its commit "CRM retrospective: hindsight outcomes and findings for 2018-2021", 2026-11-27), every other retro branch being
 its ancestor, and this branch was fast-forwarded to it. The series was built on Friday 2026-11-27 before the close (Yahoo's last bar is
-2026-11-25), so the week of 2026-11-23 has no date (the UNH precedent; a rebuild after that day's close adds it). The newest dates have no
+2026-11-25), so the week of 2026-11-23 has no date
+(the UNH precedent; added on 2026-12-28, "CRM 2026 (gap fill)", which runs to 2026-12-24). The newest dates have no
 outcome yet.
 
 ```bash
@@ -28649,6 +28650,79 @@ Judgement calls that could carry hindsight:
 
 The hindsight results for 2022-2026 are in `staging/retrospective/CRM/FINDINGS.md`, computed after the firewall result was pushed:
 hypotheses, never inputs.
+
+### CRM 2026 (gap fill): the Q3 FY27 print, the Q4 FY27 and FY27 guides
+
+```bash
+python3 -I retro/generators/crm/gen_crm_fy27q3.py RELEASE_ROWS TENQ_ROWS PRIOR_RELEASE_ROWS CHECKLIST   # appends the print and the guide
+python3 retro/build_crm.py --weekly 2026-11-23 2026-12-27                   # 5 dates, 2026-11-27 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-20. EDGAR lists 24 filings on CIK 1108524 from the close of 2026-11-20 to 2026-12-28.
+Four are not Forms 4 or 144 (the other 20, not read): the 8-K, the 10-Q, an S-8 and an S-3ASR. The release was read in full; the 10-Q by
+its statements, dividends, acquisitions, subsequent events and MD&A, its risk factors and controls by a search; the two registration
+statements by a search for guidance, offering and acquisition words. No rule and no builder or engine code changed:
+
+- **The print (Q3 FY27, dated 2026-12-03;** 8-K accepted Wednesday 2026-12-02 16:06 ET, after the close, so the week's date is Friday
+  2026-12-04): revenues $11,630M against $10,259M (+13.4%; +2.5% on the quarter), subscription and support +14.1%, unearned revenue
+  $17,040M against $14,996M (+13.6%), gross margin 77.81% (-21bp), operating margin 22.85% (+152bp), R&D, sales and marketing and G&A
+  +13.8% (+0.4pp against revenue), GAAP diluted EPS $2.47 against $2.19. The year-ago quarter matches the Q3 FY26 print and the nine
+  months equal the three quarters to the $1M rounding. $470M of the revenue is Informatica's (it recurs: the InStranet rule).
+- **The guides:** Q4 FY27 revenue $12.14-12.29B against Q4 FY26's $11,201M, +8.4% to +9.7% (the Q3 guide was +11.3% to +12.1%: Informatica
+  is in the year-ago quarter from November 2025). FY27 GAAP EPS $10.63-10.65 (from $10.21-10.25), GAAP operating margin 20.0% (from 20.1%),
+  a guided step of -6bp from FY26's 20.06%; revenue $46.25-46.40B (from $46.1-46.4B; the segment bridge only). The EPS guide includes the
+  gains on strategic investments already booked, $3.33 a share in nine months: the published figure stands, as in the earlier FY27 guides.
+- **The 10-Q adds nothing** (accepted 2026-12-02 18:25 ET). Every row the print takes from the release stands in it word for word (the
+  generator asserts all 15), and the dividend is still $0.44. It gives no outlook. Its subsequent events change no reported figure or
+  guided number: Listen Labs bought (about $1.9 billion), Cresta to be bought (about $2.7 billion, closing in the first quarter of fiscal
+  2028), and the holding in Anthropic measured at market prices after that company's listing on 2026-11-19. The last will move Q4's GAAP
+  EPS, which the guide assumes away ("assumes no change to the value of our strategic investment portfolio").
+- **Also adds nothing:** the S-8 (101,756 shares for the plan of Rune Technologies, bought on 2026-12-01) and the S-3ASR (a shelf
+  registration of debt and equity: no amount, guide or restated figure).
+- **No new vintage:** the FY2026 10-K stands; DURABLE, risk 2, GENAI on the watch list in its words. The new source is `CR109`.
+- **Anachronism list:** Salesforce Intelligence, first in a Salesforce filing in this release (EDGAR full-text search). No model contains
+  it. AIforce, first in the Q2 FY27 release (8-K of 2026-08-26), is not on the list either; no model contains it, and it was left out
+  because it predates the gap.
+
+Checks: `verbatim.py` 57/57. The 987 dates of 2008-01-04 to 2026-11-20 rebuild byte for byte, by their explicit list: the range commands
+above and in the earlier parts would today give 2021-12-02 for the week of 2021-12-03, because the full-data Q3 FY22 print was added to the
+sheet after those dates were built. `retro_tool run` passes on all five. Controls: 41 values of the new print, guide and source, altered one
+at a time over all 992 dates: 39 change exactly the four dates from 2026-12-04; two change nothing (the quoted EPS and revenue guide rows,
+which no model prints). `controls.py` over 2026: 7 of 7 live, none changes an earlier date. The firewall changes none of the 987, 988 and 992
+models before 2026-11-23, 2026-12-03 and 2026-12-28, with no planted text. `forward_refs` 0; `selftext` 0 misses in 39 tokens. `leak_scan`
+0 hits in 66 pairs on the new dates; over all 992 it exits non-zero on 128 hits in 2,782,024 pairs. All were read, and one equals a new
+value: 151.8, the P/E median of 2021-11-12, not the new margin change in basis points. The others share digits with
+older facts (closes, 52-week marks, P/E percentiles, the FY11 cash) or are split-adjusted share counts of FY12 and FY13 that a later filing
+states on the new basis. A grep of the 988 models before 2026-12-03 for 32 new figures and phrases finds only the same digits in other facts
+(Q4 FY22's $7.326B of sales, the Q3 FY23 guide's +14.1%, Q4 FY25's 77.81% gross margin).
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all five dates,** as on 2026-11-20 and since 2023-03-03, robustness 8 of 8. Label: COMPOUNDER AT LOW PRICE.
+
+| Date | Close | P/E (percentile) | Ratio B | Adjusted gap | Against the EPP floor |
+|---|---|---|---|---|---|
+| 2026-11-27 | $198.21 | 19.4x (11th) | 0.00x | +0.95 | -46% of $368.28 |
+| 2026-12-04 | $180.23 | 16.9x (5th) | -0.01x | +0.73 | -53% of $383.04 |
+| 2026-12-11 | $164.55 | 15.5x (1st) | -0.03x | +0.73 | -57% |
+| 2026-12-18 | $157.66 | 14.8x (1st) | -0.03x | +0.73 | -59% |
+| 2026-12-24 | $156.67 | 14.7x (1st) | -0.03x | +0.73 | -59% |
+
+- **Ratio B below zero is not a measure of value.** The BEAR price ($191.52-193.65: $10.64 at the 10th percentile of the P/E) stands above
+  the close, so the model has no downside to divide by. The EPP floor (36x, a median of yearly lows that includes 160x and 213x) is as
+  weak a guide: the stock has been under it throughout the gap. Both come from the thin, high-multiple history ("CRM 2022-2026").
+- **The print moves the inputs in two directions.** The higher EPS guide lifts the floor from $368.28 to $383.04; the slower next-quarter
+  guide and the margin step cut BASE growth from +8.5% to +5.3%/yr. The proxy composite stays at 1.60.
+- **A fixed engine sentence is wrong on 2026-12-04** (not changed; it is in 900 of the 992 reports). "The rally is in the multiple, not
+  the numbers." prints whenever the close is over 10% above its 52-week low. On that date the P/E is lower than at the June low, because
+  the EPS guide rose from $7.96 to $10.64 while the price rose 20%.
+
+How far each call moves the classes (the five dates with one input changed; no outcome consulted): no next-quarter guide, that guide at its
+lower end, no margin guide, the FY27 EPS guide left at $10.23 or stripped of the $3.33 of booked gains, GENAI off the watch list, and every
+data signal at BEAR or at XBULL (with no margin guide) change no class and no tier.
+
+Judgement calls that could carry hindsight: the published EPS guide used with the booked investment gains in it (no class moves without
+them); the Anthropic revaluation and the pending acquisitions left out, because no filing puts them in a guided number. The rest are the CRM
+2022-2026 calls.
 
 ## SCHW (The Charles Schwab Corporation): the thirty-fourth ticker, in staging, 2008-2009
 

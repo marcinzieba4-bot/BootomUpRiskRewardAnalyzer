@@ -4042,6 +4042,11 @@
     "note": "Salesforce's data platform name; first in a Salesforce filing in its 8-K of 2025-11-18 on the Informatica closing (accepted 16:16 ET, after the close); EDGAR full-text search, CIK 1108524"
    },
    {
+    "term": "Salesforce Intelligence",
+    "first_seen": "2026-12-03",
+    "note": "Salesforce's AI models offering; first in a Salesforce filing in its Q3 FY27 release (8-K accepted 2026-12-02 16:06 ET, after the close); EDGAR full-text search, CIK 1108524"
+   },
+   {
     "term": "NextEra Energy Resources",
     "first_seen": "2009-01-08",
     "note": "FPL Energy, LLC's new name ('On January 7, 2009, FPL Energy, LLC, an indirect wholly owned subsidiary of FPL Group, changed its name to NextEra Energy Resources, LLC.'); first in FPL Group's 8-K accepted 2009-01-07 16:15 ET, after the close, so it counts from the next trading day; EDGAR full-text search, CIK 753308"

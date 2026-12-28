@@ -991,3 +991,8 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-06 | $213.65 | Salesforce Q2 FY27 results | 1.60 | +0.95 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-11-13 | $217.84 | Salesforce Q2 FY27 results | 1.60 | +0.85 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-11-20 | $180.62 | Salesforce Q2 FY27 results | 1.60 | +0.73 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $198.21 | Salesforce Q2 FY27 results | 1.60 | +0.95 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $180.23 | Salesforce Q3 FY27 results | 1.60 | +0.73 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $164.55 | Salesforce Q3 FY27 results | 1.60 | +0.73 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $157.66 | Salesforce Q3 FY27 results | 1.60 | +0.73 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $156.67 | Salesforce Q3 FY27 results | 1.60 | +0.73 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
