@@ -987,3 +987,11 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-16 | $529.05 | Microsoft Q4 FY26 results | 2.45 | +0.14 | 0.56x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
 | 2026-10-23 | $524.51 | Microsoft Q4 FY26 results | 2.45 | +0.29 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-10-30 | $521.91 | Microsoft Q1 FY27 results | 2.45 | +0.46 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-06 | $530.61 | Microsoft Q1 FY27 results | 2.45 | +0.27 | 0.55x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | - | - |
+| 2026-11-13 | $523.88 | Microsoft Q1 FY27 results | 2.45 | +0.44 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $484.52 | Microsoft Q1 FY27 results | 2.45 | +0.84 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $492.85 | Microsoft Q1 FY27 results | 2.45 | +0.77 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $450.00 | Microsoft Q1 FY27 results | 2.45 | +1.06 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $439.91 | Microsoft Q1 FY27 results | 2.45 | +1.13 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $452.15 | Microsoft Q1 FY27 results | 2.45 | +1.05 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $466.63 | Microsoft Q1 FY27 results | 2.45 | +0.96 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
