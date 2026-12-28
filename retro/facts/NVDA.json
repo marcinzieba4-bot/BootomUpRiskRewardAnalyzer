@@ -1254,6 +1254,20 @@
    "title": "NVIDIA Q2 FY27 results (8-K)",
    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27pr.htm",
    "supports": "Q2 FY27 statements and balance sheet; the Q3 FY27 outlook"
+  },
+  "NV180": {
+   "published": "2025-11-20",
+   "filed": "accepted 2025-11-19 16:36 ET, after the close; dated the next trading day",
+   "title": "NVIDIA Q3 FY26 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+   "supports": "inventories at 2025-10-26, the year-ago quarter of Q3 FY27"
+  },
+  "NV181": {
+   "published": "2026-11-18",
+   "filed": "accepted 2026-11-17 16:20 ET, after the close; dated the next trading day",
+   "title": "NVIDIA Q3 FY27 results (8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+   "supports": "Q3 FY27 statements and balance sheet; the Q4 FY27 outlook"
   }
  },
  "listing": {
@@ -10824,6 +10838,89 @@
    "cash_return_text": "'During the second quarter of fiscal 2027, NVIDIA returned approximately $26.0 billion to shareholders in the form of shares repurchased and cash dividends.' (Q2 FY27 release)",
    "note": "cash, cash equivalents and marketable securities is the sum of the balance sheet's three lines (cash and cash equivalents, marketable debt securities, marketable equity securities), which for 2026-01-25 ($10,605M, $39,065M and $12,886M) equals the single line of the Q4 FY26 release ($62,556M)",
    "fy_actual": null
+  },
+  {
+   "quarter": "Q3 FY27",
+   "fy": 2027,
+   "q": 3,
+   "published": "2026-11-18",
+   "source": "NV181",
+   "release": "Nov 17",
+   "release_time": "after the close on Nov 17: 8-K accepted 2026-11-17 16:20 ET; public before the open of the next trading day",
+   "period_end": "2026-10-25",
+   "raw": {
+    "sales_k": 115844000.0,
+    "sales_prior_k": 57006000.0,
+    "sales_prev_q_k": 96221000.0,
+    "gross_profit_k": 86676000.0,
+    "gross_profit_prior_k": 41849000.0,
+    "rd_k": 7454000.0,
+    "rd_prior_k": 4705000.0,
+    "sga_k": 1702000.0,
+    "sga_prior_k": 1134000.0,
+    "op_income_k": 77520000.0,
+    "op_income_prior_k": 36010000.0,
+    "inventory_k": 39724000.0,
+    "inventory_prior_k": 19784000.0
+   },
+   "rows": {
+    "sales": "Revenue | 115,844 | 57,006 | 293,681 | 147,811",
+    "gp": "Gross profit | 86,676 | 41,849 | 219,976 | 102,370",
+    "rd": "Research and development | 7,454 | 4,705 | 20,829 | 12,985",
+    "sga": "Sales, general and administrative | 1,702 | 1,134 | 4,356 | 3,297",
+    "op": "Operating income | 77,520 | 36,010 | 194,791 | 86,088",
+    "eps": "Diluted | 2.70 | 1.30 | 7.55 | 3.14",
+    "shares": "Diluted | 24,186 | 24,483 | 24,287 | 24,542",
+    "inv": "Inventories | 39,724 | 21,403",
+    "cash": [
+     "Cash and cash equivalents | 29,089 | 10,605",
+     "Marketable debt securities | 24,423 | 39,065",
+     "Marketable equity securities | 44,219 | 12,886"
+    ],
+    "debt": [
+     "Long-term debt | 32,371 | 7,469",
+     "Short-term debt | — | 999"
+    ]
+   },
+   "rows_unit": "$ millions",
+   "inventory_prior_row": {
+    "source": "NV180",
+    "row": "Inventories | 19,784 | 10,080"
+   },
+   "sales_prev_q_row": {
+    "source": "NV179",
+    "row": "Revenue | 96,221 | 46,743 | 177,837 | 90,805"
+   },
+   "extra_sources": [
+    "NV180",
+    "NV179"
+   ],
+   "sales_b": 115.844,
+   "sales_pct": 103.2,
+   "seq_pct": 20.4,
+   "gross_margin": 74.82,
+   "gross_margin_bp": 141.0,
+   "op_margin": 66.92,
+   "op_margin_bp": 374.9,
+   "opex_pct": 56.8,
+   "opex_gap_pp": -46.4,
+   "inventory_b": 39.724,
+   "inventory_pct": 100.8,
+   "inventory_gap_pp": -2.4,
+   "eps_q": 2.7,
+   "eps_q_prior": 1.3,
+   "diluted_shares_m": 24186.0,
+   "cash_b": 97.731,
+   "ltd_b": 32.371,
+   "debt_note": "long-term debt $32,371M",
+   "sales_note": "revenue $115,844M vs $57,006M a year earlier, $96,221M the quarter before",
+   "inventory_note": "inventories $39,724M (2026-10-25) vs $19,784M a year earlier (Q3 FY26 10-Q)",
+   "eps_note": "GAAP diluted EPS $2.70 vs $1.30; from Q1 FY27 the release's non-GAAP figure includes stock-based compensation but still excludes acquisition-related costs, legal settlement costs and gains and losses from equity securities ('These reconciliations adjust the related GAAP financial measures to exclude acquisition-related and other costs, other, legal settlement costs, gains/losses from equity securities, net, certain other income and expense, and the associated tax impact of these items where applicable.'), and no fiscal-year figure on that basis is published, so it is not used",
+   "shares_note": "diluted shares 24,186.0M",
+   "next_print": "Q4 FY27 print (February)",
+   "cash_return_text": "'During the third quarter of fiscal 2027, NVIDIA returned $28.1 billion to shareholders in the form of shares repurchased and cash dividends.' (Q3 FY27 release)",
+   "note": "cash, cash equivalents and marketable securities is the sum of the balance sheet's three lines (cash and cash equivalents, marketable debt securities, marketable equity securities), which for 2026-01-25 ($10,605M, $39,065M and $12,886M) equals the single line of the Q4 FY26 release ($62,556M)",
+   "fy_actual": null
   }
  ],
  "guides": [
@@ -12559,6 +12656,29 @@
    ],
    "quote": "Revenue is expected to be $108.0 billion, plus or minus 2%.",
    "display": "'NVIDIA is not assuming any Data Center compute revenue from China in its outlook.'; 'GAAP and non-GAAP gross margins are expected to be 74.0%, plus or minus 50 basis points.'"
+  },
+  {
+   "fy": 2027,
+   "published": "2026-11-18",
+   "source": "NV181",
+   "doc": "Q3 FY27 release",
+   "quarter": "Q4 FY27",
+   "level_stated": true,
+   "level_center_m": 130000.0,
+   "level_pm_pct": 3.0,
+   "level_m": [
+    126100.0,
+    133900.0
+   ],
+   "prior_label": "Q4 FY26",
+   "prior_sales_m": 68127,
+   "prior_source": "NV176",
+   "yoy_pct": [
+    85.1,
+    96.5
+   ],
+   "quote": "Revenue is expected to be $130.0 billion, plus or minus 3%.",
+   "display": "'NVIDIA’s outlook for the fourth quarter of fiscal 2027, which includes an additional week' (the year-ago quarter had no additional week; the guide is used as published); 'NVIDIA is not assuming any Data Center compute revenue from China in its outlook.'; 'GAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%.'"
   }
  ],
  "dividends": [

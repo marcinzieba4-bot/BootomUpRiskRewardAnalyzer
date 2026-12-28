@@ -15984,7 +15984,8 @@ and annual figures agree, and the Q4 quarters, which XBRL gives only as the year
 by $1M (the release rounds its Q4 column on its own; the release's figure stands). Each source's date comes from EDGAR's acceptance
 time. Decided on 2026-11-13, before any 2022-2026 model was built or any 2022-2026 outcome computed:
 
-- **The last date is 2026-11-06,** the last complete week: the series was built on Friday 2026-11-13 before the open. The Q3 FY27
+- **The last date is 2026-11-06,** the last complete week: the series was built on Friday 2026-11-13 before the open. (It now runs to
+  2026-12-24, "NVDA 2026 (gap fill)".) The Q3 FY27
   release (due after 2026-11-13) is not in the range, and the newest dates have no outcome yet.
 - **Release timing.** Every earnings 8-K was accepted after the close (16:20-16:52 ET), each on a Wednesday but Q3 FY24 (Tuesday
   2023-11-21, before Thanksgiving), and is dated the next trading day; the week's date is the trading day after that (2022-02-18,
@@ -16161,6 +16162,72 @@ Judgement calls that could carry hindsight:
   from 2025-02-28);
 - the builder had read the 2008-2021 NVDA findings (hindsight) before this range was built. Every 2022-2026 encoding applies a rule that
   existed before, and none was tuned on an outcome.
+
+### NVDA 2026 (gap fill): the Q3 FY27 print and the Q4 FY27 outlook
+
+```bash
+python3 -I retro/generators/nvda/gen_nvda_fy27q3.py RELEASE_ROWS COMMENTARY_ROWS TENQ_ROWS PRIOR_TENQ_ROWS CHECKLIST   # appends the print and the guide
+python3 retro/build_nvda.py --weekly 2026-11-09 2026-12-27                  # 7 dates, 2026-11-13 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-06. EDGAR lists 27 filings on NVIDIA's CIK from 2026-11-06 to 2026-12-28. Six were
+read: four 8-Ks, the notice of late filing (NT 10-Q) and the 10-Q (its statements, notes and MD&A; the risk factors and controls by a
+search for outlook, restatement and control words). The other 21 are Forms 3, 4 and 144 and a 13F. No rule and no code changed:
+
+- **The print (Q3 FY27, dated 2026-11-18;** 8-K accepted Tuesday 2026-11-17 16:20 ET, after the close, so the week's date is 2026-11-19):
+  revenue $115,844M against $57,006M (+103.2%; +20.4% on the quarter), gross margin 74.82% (+141bp), operating margin 66.92% (+375bp),
+  R&D plus SG&A +56.8% (-46.4pp against revenue), inventories $39,724M against $19,784M (+100.8%; -2.4pp), GAAP diluted EPS $2.70 against
+  $1.30. The year-ago quarter matches the Q3 FY26 print and the nine months equal the three quarters to the $1M rounding. GAAP stands: the
+  non-GAAP $2.68 also excludes legal settlement costs from this release, and no fiscal-year figure on that basis is published. The $107
+  million settlement charge stays in SG&A (charges stay in as published).
+- **The guide (Q4 FY27):** "Revenue is expected to be $130.0 billion, plus or minus 3%.", $126,100M-133,900M against Q4 FY26's $68,127M:
+  +85.1% to +96.5%. The band is 3% where every guide since 2022 but the preliminary one had 2%. The quarter "includes an additional
+  week" (14 weeks against 13); the guide is used as published, the Q4 FY10 rule. The gross margin range (71.0% to 72.0%, against 74.82%
+  in Q3), operating expenses, tax rate and China sentence are display only; no margin step.
+- **The 10-Q adds nothing.** It was due on 2026-12-04, announced late that day (NT 10-Q accepted 16:45 ET) and accepted on 2026-12-09 at
+  16:41 ET (dated 2026-12-10). Every row the print takes from the release (income statement, EPS, shares, inventories, cash lines,
+  debt) stands in it word for word: the generator asserts all 13. It gives no revenue outlook. It does report an unrealized gain of $12.7
+  billion on one investment in November 2026: not a guided number, but it will be in Q4's GAAP EPS.
+- **What the method does not see: the governance events.** They change no figure the model takes, so by the frozen rules they add
+  nothing, and no NVDA model from 2026-11-13 on mentions them. The price does carry them.
+  - The chief executive resigned on 2026-11-11 (8-K of 2026-11-12) and was reinstated on 2026-11-22 (8-K of 2026-11-23).
+  - The NT 10-Q reports material weaknesses in internal control over financial reporting. It says that management's and the auditor's
+    conclusions on that control in the FY2026 10-K "should no longer be relied upon". The FY2026 vintage stands, because the same filing
+    says the weaknesses "did not result in a misstatement of NVIDIA's previously issued historical consolidated financial statements";
+    the 10-Q repeats this and adds the quarter's own statements.
+  - The 10-Q calls penalties over certain Taiwan deliveries "reasonably possible" and possibly "material", with no estimate.
+- **Also adds nothing:** the compensation 8-K (2026-12-09), the $150 billion added to the repurchase authorization in September 2026 (in
+  the release; not a guided number) and the $0.25 dividend, unchanged.
+- **No new vintage:** the FY2026 10-K stands; CYCLICAL, risk 2, empty watch list. The source ids are `NV180` (the Q3 FY26 10-Q, for the
+  year-ago inventories) and `NV181`.
+- **Anachronism list:** Rubin HPC and DSX POD, both first in an NVIDIA filing in this release (EDGAR full-text search). No model contains
+  them.
+
+Checks: `verbatim.py` 45/45. The 984 dates of 2008-01-04 to 2026-11-06 rebuild byte for byte. `retro_tool run` passes on all seven; its
+warning on 2027 is the release's own "fiscal 2027". Controls: 18 values of the new print, guide and sources, altered one at a time over
+all 991 dates, each change exactly the six dates from 2026-11-19; `controls.py` over 2026 changes no earlier date (6 of 7 live; the
+Q4 FY26 full-year revenue is inert, as before). The firewall changes none of the 984, 985 and 991 models before 2026-11-07, 2026-11-18 and
+2026-12-28. `forward_refs` 0, `selftext` 0 misses in 28 tokens (with the two earlier releases the print's notes quote). `leak_scan` 0 hits in
+74 pairs on the new dates; over all 991 it lists 269, none of them a value of the new facts. A grep of the 985 models before
+2026-11-18 for 38 new figures and phrases finds only the same digits in other figures (prices, returns, the Q2 FY25 guide's +103.2%, the
+Q4 FY09 quarter's -46.4%, the Q1 FY26 guide's 71.0% gross margin).
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all seven dates,** as on 2026-11-06, with all eight robustness variants agreeing. $127.53-162.85 is 26.0-33.2x FY26's
+  $4.90, the 11th-20th percentile of a 39.3-39.4x median; on 2026-11-06 it was $186.64, 38.1x and the 44th percentile.
+- **The price moved, the inputs hardly did.** Ratio B goes from 0.24 to 0.14-0.20. BASE goes from +90.1% to +91.4%/yr. BEAR (-55.8%/yr,
+  $23.62) and the floor ($98.00, 20x) do not change; the price stood 30-66% above the floor.
+- **The print lowers the proxy composite** from 3.00 to 2.65: the gross-margin change goes from BULL to BASE (+255bp, then +141bp) and the
+  opex gap from XBULL to BULL (-50.5pp, then -46.4pp).
+- **2026-12-24:** $141.83, 28.9x (the 14th percentile), Ratio B 0.16, 45% above the floor, adjusted gap +1.68.
+
+How far each call moves the classes (the seven dates with one input changed; no outcome consulted): the 14-week guide scaled to 13 weeks, the
+guide at its lower end, the guides unused, DURABLE, and every signal at BEAR or at XBULL change no class and no tier. BASE near
++90%/yr on $4.90 sets Ratio B, so none of these inputs can turn the call; the BASE growth rate has no cap (the NVDA 2022-2026 note).
+
+Judgement calls that could carry hindsight: the governance events left out of the inputs, by the rule that only a guided number or a
+reported figure counts (the model has no place for a control failure, so nothing here measures what that omission is worth); the 14-week
+guide used as published (no class moves). The rest are the NVDA 2022-2026 calls.
 
 ## F (Ford): the twentieth ticker, in staging, 2008-2026
 
