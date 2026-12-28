@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  NVDA  ·  NVIDIA Corporation  ·  $141.83  ·  RETROSPECTIVE as of 2026-12-24
+  Signal: ◉ BUY   Ratio B: 0.16x   Adj gap: +1.68  [UNDERVALUED]
+  Point-in-time: 21 sources, latest published 2026-12-24; latest print Q3 FY27 (Nov 17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2027E revenue, USD bn  →  FY2029E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2027E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Compute & Networking          $369.16  $369.16  $793.23    +0.00   +424.07
+    +66.5% revenue in FY26
+  Graphics                      $ 42.85  $42.85  $92.08    +0.00   +49.23
+    +57.0% revenue in FY26
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $412.01  $412.01  $885.31    +0.00   +473.30
+  FY2027E = FY26 $215.938B × (1 + 90.8%: the Q4 FY27 revenue guide (Q3 FY27 release), YoY, applied to the year (no FY27 revenue guide)); split pro rata to FY26 segment revenue (FY2026 10-K)
+  Q3 FY27 (Nov 17): revenue $115.844B +103.2% YoY (+20.4% QoQ); inventories +100.8%; R&D + SG&A +56.8%;
+  gross margin 74.82% (+141.0bp); operating margin 66.92% (+374.9bp); EPS $2.70 vs $1.30
+  Revenue: revenue $115,844M vs $57,006M a year earlier, $96,221M the quarter before; inventories $39,724M (2026-10-25) vs $19,784M a year earlier (Q3 FY26 10-Q); GAAP diluted EPS $2.70 vs $1.30; from Q1 FY27 the release's non-GAAP figure includes stock-based compensation but still excludes acquisition-related costs, legal settlement costs and gains and losses from equity securities ('These reconciliations adjust the related GAAP financial measures to exclude acquisition-related and other costs, other, legal settlement costs, gains/losses from equity securities, net, certain other income and expense, and the associated tax impact of these items where applicable.'), and no fiscal-year figure on that basis is published, so it is not used; diluted shares 24,186.0M; cash, cash equivalents and marketable securities is the sum of the balance sheet's three lines (cash and cash equivalents, marketable debt securities, marketable equity securities), which for 2026-01-25 ($10,605M, $39,065M and $12,886M) equals the single line of the Q4 FY26 release ($62,556M)
+  Q4 FY27 outlook (Q3 FY27 release): revenue $130,000.0M ±3%, i.e. $126,100.0M-$133,900.0M ('Revenue is expected to be $130.0 billion, plus or minus 3%.') against Q4 FY26's $68,127.0M: +85.1% to +96.5% YoY; display only: 'NVIDIA’s outlook for the fourth quarter of fiscal 2027, which includes an additional week' (the year-ago quarter had no additional week; the guide is used as published); 'NVIDIA is not assuming any Data Center compute revenue from China in its outlook.'; 'GAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%.'; no fiscal-year revenue, EPS or margin guide
+
+  FY2027E EPS check:  $412.010B × 65.5% pre-tax × (1−15.1%) ÷ 24.186B  =  $9.47  (FY2027E: no EPS guide in numbers, FY26's $4.90 stands)
+  FY2029E BEAR check: $412.010B × 65.5% ÷ 23.878B  =  $9.59  (scenario $0.96)
+  FY2029E BULL check: $885.310B × 65.9% ÷ 23.878B  =  $20.74  (scenario $17.96)
+  Every 1pp of pre-tax margin ≈ $0.145 EPS ≈ $5.68/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -43.0%    ≥-5.0%    ≥34.0%   ≥137.0%   +103.2%  ▲ BULL  ███░
+  Gross margin change                 -1760.0bp  ≥-770.0bp  ≥210.0bp  ≥720.0bp  +141.0bp  ◦ BASE  ██░░
+  Opex growth less revenue             +47.0pp   ≤22.0pp   ≤-2.0pp  ≤-47.0pp   -46.4pp  ▲ BULL  ███░
+  Inventory growth less revenue       +115.0pp   ≤66.0pp   ≤17.0pp  ≤-105.0pp    -2.4pp  ▲ BULL  ███░
+  Operating margin change             -2010.0bp  ≥-950.0bp  ≥120.0bp  ≥1280.0bp  +374.9bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $141.83 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj -0.10  →  Adj composite 2.90  →  Gap +1.68  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY26 revenue +65.5%, gross margin 71.1%; Q3 gross margin 74.82% (+141bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 28.9x FY27E vs a 39.3x 10-yr median (14th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q4 FY27 revenue guide (Q3 FY27 release) +85.1-96.5% vs a 52.7% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and marketable securities $97.731B, long-term debt $32,371M (Q3 FY27), FY26 free cash flow $96.676B (net cash provided by operating activities $102,718M less purchases related to property and equipment and intangible assets $6,042M), dividend $1.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                       +103.2%    -43.0%  -146.2%  PC demand and channel destocking cut …
+  Gross margin change                 +141.0bp  -1760.0bp  -1901.0bp  Price erosion, mix and product charge…
+  Opex growth less revenue             -46.4pp   +47.0pp  +93.4pp  R&D and SG&A do not come down with re…
+  Inventory growth less revenue         -2.4pp  +115.0pp  +117.4pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +374.9bp  -2010.0bp  -2384.9bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$290.57  (model)  /  $23.62 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: revenue went from +105.9% (Q2 FY27) to +103.2% YoY (Q3 FY27), +20.4% on the quarter before;
+  the bear case needs a downturn in gross margin (+141.0bp now)
+  and inventories (-2.4pp against revenue) giving way. A GPU downturn shows up in channel inventories and the next quarter's
+  revenue first; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.90  (FY2027E: no EPS guide in numbers, FY26's $4.90 stands)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2016 41.5x, 2017 19.8x, 2018 19.2x, 2019 19.3x, 2020 28.4x, 2021 30.1x, 2022 57.0x, 2023 16.1x, 2024 20.9x, 2025 19.2x, 2026 24.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $98.00/share
+  Current $141.83 vs Updated EPP $98.00:  +45%  ⚠ far above floor — large drawdown room
+  Bear $23.62 vs Updated EPP $98.00:  -76%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -5.0     -108.2   BASE floor (vs +103 now)
+  Gross margin change                         -770.0     -911.0   BASE floor (vs +141 now)
+  Opex growth less revenue                      22.0      +68.4   BASE floor (vs -46 now)
+  Inventory growth less revenue                 66.0      +68.4   BASE floor (vs -2 now)
+  Operating margin change                     -950.0    -1324.9   BASE floor (vs +375 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.90 × (1+89.4%)² = $17.58
+  At 39x P/E (conservative):  $685.80/share
+  + Cumul. dividends (2yr):  +$2.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $685.80  (▲543.97 from $141.83)
+  Conservative total return:  +385% over 2yr  = +192%/yr
+
+  At 28.9x the multiple is already near its 39x median, so the conservative
+  case is a growth question: breakeven at 39x needs FY2029E EPS of $3.58,
+  i.e. -14.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $118.25  –  $243.37  (at 19th pct of range)
+  Annual dividend:      $1.00/share  (yield 0.7%)
+  Realized vol:         53% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.45
+  1-sigma range (1yr):  $66.52  –  $217.14  ($141.83 ± 53%)
+  2-sigma range (1yr):  $-8.79  –  $292.45
+  ────────────────────────────────────────────────────────────
+  Bear $23.62 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A GPU maker in a cyclical industry: the stock is +19% off its December
+  low (52 weeks) while revenue went from +105.9% (Q2 FY27) to +103.2% YoY (Q3 FY27), +20.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.96   24.6x  $  23.62     6.7%     72.2%   -65.5pp  EPS -55.8%/yr (worst year FY17-FY26, capped at 0%); P/E to its 10th pct
+  BASE       17.96   39.3x  $ 705.83    23.5%     20.7%    +2.8pp  EPS +91.4%/yr (Q4 FY27 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL       17.96   49.3x  $ 885.43    58.7%      5.9%   +52.8pp  EPS +91.4%/yr (FY17-FY26 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      84.74   78.9x  $6,685.99    11.1%      1.1%   +10.0pp  EPS +315.9%/yr (best 2-yr run FY17-FY26, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,428.52  /  Market EV: $290.57  /  Current: $141.83
+  Conservative EV (2yr, ④): $685.80 + $2.06 divs = $687.86 total value
+  Downside (→ Bear $23.62): 83.3%   Upside (→ Bull $885.43): 524.3%   Ratio B 0.16x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $141.83 the market needs $187.57 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 2.90: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.16x     +45%    +1.68  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.09x     +45%    +1.68  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.21x     +45%    +1.68  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.15x     +45%    +1.90  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.17x     +45%    +1.68  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.16x     +45%    +1.98  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.16x     +26%    +1.78  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.16x     +45%    +1.68  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY27 print (February) — revenue against the Q4 FY27 revenue guide (Q3 FY27 release): +85.1-96.5% YoY
+  (2) Gross margin — +141.0bp in Q3 FY27: price erosion, mix and product charges, what must hold if revenue does not
+  (3) The Q4 FY27 guide — revenue $130,000.0M ±3%, i.e. $126,100.0M-$133,900.0M (+85.1% to +96.5% YoY): NVIDIA guides one quarter at a time, in revenue
+  (4) Inventories — +100.8% against revenue +103.2% in Q3 FY27 (-2.4pp): write-downs follow if orders slow
+  (5) Capital structure at 29x — 'During the third quarter of fiscal 2027, NVIDIA returned $28.1 billion to shareholders in the form of shares repurchased and cash dividends.' (Q3 FY27 release)
+  ◉ BUY  |  EPP floor $98.00  |  ADD below ~$599.96  |  TRIM above $885.43
+════════════════════════════════════════════════════════════════════════
+
