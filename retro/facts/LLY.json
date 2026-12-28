@@ -932,6 +932,13 @@
    "title": "Eli Lilly Q3 2026 earnings release (8-K, Exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/q326lillysalesandearningsp.htm",
    "supports": "Q3 2026: reported operating results (revenue $24,397M vs $17,601M, cost of sales, pre-tax income $8,406M vs $7,233M, diluted EPS $7.22 vs $6.21); growth 39%; U.S. and outside-U.S. revenue; FY2026 guide: non-GAAP EPS $35.00-36.00 only, revenue $91-92 billion"
+  },
+  "LL134": {
+   "published": "2026-12-07",
+   "filed": "2026-12-07 12:38 ET, during the session",
+   "title": "Eli Lilly 8-K of 2026-12-07: quarterly dividend declared",
+   "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+   "supports": "dividend: $1.99 a share quarterly, from $1.73; a new share repurchase program of up to $30 billion (no field: the buyback term is the history's share count)"
   }
  },
  "history_vintages": [
@@ -9895,6 +9902,12 @@
    "source": "LL70",
    "quarterly": 0.51,
    "note": "$0.51 quarterly ('The company announced a dividend for the first quarter of 2016 of $0.51 per share ... The annual indicated rate is now $2.04 per share.', Q4 2015 release)"
+  },
+  {
+   "published": "2026-12-07",
+   "source": "LL134",
+   "quarterly": 1.99,
+   "note": "$1.99 quarterly ('declared a quarterly cash dividend for the first quarter of 2027 of $1.99 per share on the Company's outstanding common stock, an increase of 15 percent from the prior quarterly dividend of $1.73 per share.', 8-K of 2026-12-07)"
   }
  ],
  "events": [],
