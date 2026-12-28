@@ -806,6 +806,13 @@
    "title": "Walmart Q2 FY2027 results (8-K, Exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000145/earningsreleasefy27q2.htm",
    "supports": "Q2 FY27 results; FY27 net sales +4-5% cc, adjusted EPS $2.80-2.87; Q3 net sales +3.0-3.75% cc, EPS $0.62-0.64; adjusted operating income"
+  },
+  "WM116": {
+   "published": "2026-11-19",
+   "filed": "2026-11-19 06:58 ET, before the open",
+   "title": "Walmart Q3 FY2027 results (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningsreleasefy27q3.htm",
+   "supports": "Q3 FY27 results; FY27 net sales +4.9-5.2% cc, adjusted EPS $2.84-2.89; adjusted operating income"
   }
  },
  "history_vintages": [
@@ -9045,6 +9052,71 @@
    "lc_basis": "derived",
    "currency_note": "currency exchange rate fluctuations of $1,526 million (favourable) (the release's constant-currency table)",
    "eps_note": "reported; the company's adjusted $0.81 excludes $0.12 of net losses on equity and other investments and an $0.11 benefit from a certain tax matter"
+  },
+  {
+   "quarter": "Q3 FY27",
+   "fy": 2027,
+   "q": 3,
+   "published": "2026-11-19",
+   "source": "WM116",
+   "release": "Nov 19",
+   "release_time": "before the open on Nov 19: 8-K accepted 06:58 ET",
+   "period_end": "2026-10-31",
+   "raw": {
+    "ns_m": 186757,
+    "ns_prior_m": 177769,
+    "other_m": 2078,
+    "other_prior_m": 1727,
+    "cogs_m": 141003,
+    "cogs_prior_m": 134706,
+    "sga_m": 40062,
+    "sga_prior_m": 38094,
+    "op_m": 7770,
+    "op_prior_m": 6696,
+    "inv_m": 70630,
+    "inv_prior_m": 65354,
+    "diluted_shares_m": 7952,
+    "op_oneoff_prior_m": -567
+   },
+   "sales_b": 186.757,
+   "sales_pct": 5.1,
+   "gross_margin": 24.5,
+   "gross_margin_bp": 27.5,
+   "op_margin": 4.16,
+   "op_margin_bp": 7.5,
+   "inventory_pct": 8.1,
+   "inventory_gap_pp": 3.0,
+   "comps_pct": null,
+   "comps_note": "not reported: the release's U.S. comparable sales table has no Total U.S. row, and no other filing gives the figure (the segments, with fuel first: Walmart U.S. | 3.4% | 4.6% | 2.9% | 4.5% | 0.5% | 0.1%; Sam’s Club U.S. | 9.7% | 2.6% | 4.9% | 3.8% | 4.8% | (1.2%))",
+   "op_margin_note": "against the year-ago quarter excluding $722 million of incremental non-cash share-based compensation expense and a $155 million reversal of a legal accrual (the release's adjusted operating income of $7,263 million for Q3 FY26)",
+   "segments": [
+    [
+     "Walmart U.S.",
+     124.969,
+     3.6
+    ],
+    [
+     "Walmart International",
+     35.876,
+     7.0
+    ],
+    [
+     "Sam's Club U.S.",
+     25.912,
+     10.0
+    ]
+   ],
+   "eps_q": 0.62,
+   "eps_q_prior": 0.77,
+   "diluted_shares_m": 7952,
+   "cash_b": 13.432,
+   "cash_return_text": "Purchase of Company stock $7,830M in the nine months",
+   "next_print": "Q4 FY27 print (mid-February)",
+   "lc_pct": 4.4,
+   "currency_m": 1216,
+   "lc_basis": "derived",
+   "currency_note": "currency exchange rate fluctuations of $1,216 million (favourable) (the release's constant-currency table)",
+   "eps_note": "reported; the company's adjusted $0.65 excludes $0.03 of net losses on equity and other investments; Walmart International: 'Timing of BBD negatively affected net sales growth by about 500 bps with a corresponding benefit expected in Q4' (BBD: Flipkart's Big Billion Days)"
   }
  ],
  "guides": [
@@ -10547,6 +10619,23 @@
      0.64
     ]
    }
+  },
+  {
+   "fy": 2027,
+   "published": "2026-11-19",
+   "source": "WM116",
+   "doc": "Q3 FY27 release",
+   "eps_guide": [
+    2.84,
+    2.89
+   ],
+   "eps_guide_note": "adjusted",
+   "rev_guide": [
+    4.9,
+    5.2
+   ],
+   "rev_basis": "at constant currency",
+   "rev_guide_note": "'Increase 4.9% to 5.2%'"
   }
  ],
  "dividends": [

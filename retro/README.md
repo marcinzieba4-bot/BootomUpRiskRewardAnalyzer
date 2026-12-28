@@ -9575,6 +9575,63 @@ Judgement calls that could carry hindsight (in addition to the earlier lists, wh
 - the pre-split FY25 guide used on its own basis and divided at the split, rather than the rounded post-split range the release also gives
   (a third of a cent).
 
+### WMT 2026 (gap fill): the Q3 FY27 print and the raised fiscal 2027 guide
+
+```bash
+python3 -I retro/generators/wmt/gen_wmt_fy27q3.py RELEASE_ROWS CHECKLIST   # appends the print and the guide (source WM116)
+python3 retro/build_wmt.py --weekly 2026-11-09 2026-12-27                   # 7 dates, 2026-11-13 .. 2026-12-24
+for c in 2026-11-09 2026-11-19 2026-12-28; do python3 retro/tools/firewall.py $c WMT; done
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-06. Every filing on Walmart's CIK from 2026-11-07 to 2026-12-28 was listed and read,
+except Forms 3, 4 and 144. No builder, engine or rule changed; the frozen WMT 2024-2026 rules apply as written:
+
+- **The print (Q3 FY27, 2026-11-19, before the open; 8-K accepted 06:58 ET):** net sales $186,757M against $177,769M (+5.1%; +4.4% at constant
+  currency, $1,216M of favourable currency), gross margin 24.50% (+27.5bp), operating margin 4.16% (+7.5bp), inventory $70,630M against
+  $65,354M (+8.1%, +3.0pp against sales), diluted EPS $0.62 against $0.77 (adjusted $0.65 and $0.62).
+- **Operating one-offs:** none in the quarter. The year-ago quarter leaves out the Q3 FY26 print's own two items ($722 million of share-based
+  compensation, less a $155 million legal reversal), which this release repeats. As reported the margin change is +39.4bp.
+- **Comparable sales** stay "n/r": the table again has no Total U.S. row (Walmart U.S. +3.4% and Sam's Club U.S. +9.7% with fuel, in the note).
+- **The guide:** fiscal 2027 net sales +4.9-5.2% at constant currency (from +4.0-5.0%) and adjusted EPS $2.84-2.89 (from $2.80-2.87).
+  No fourth-quarter guide, as after every Q3 print, so BASE takes the fiscal-year range. The guided growth in adjusted operating income (+8.0% to
+  +8.6%) is not a margin and has no field, as before.
+- **Flipkart's Big Billion Days** moved out of the quarter ("Timing of BBD negatively affected net sales growth by about 500 bps" for Walmart
+  International). The release gives no net sales figure without it, so growth stays as published, with the sentence in the note.
+- **Adds nothing:**
+  - the Q3 10-Q (accepted 2026-11-30 at 16:08 ET, so 2026-12-01): the release's figures again, the $0.99 dividend already in force, "No material
+    change in the risk factors", and calendar comparable sales for the two segments without a Total U.S. figure. It puts IEEPA tariff refunds at
+    about $0.1 billion for the quarter and $3.0 billion for the nine months, as a reduction of cost of sales. No company figure excludes them,
+    so they stay in;
+  - the shelf registration for debt (S-3ASR, accepted 2026-11-30 at 16:24 ET) and the Section 13(r) notice of the same day;
+  - the 8-K of 2026-11-16 (a new director).
+- **No new vintage:** the FY2026 10-K stands; DURABLE, risk 2, ECOMMERCE on the watch list.
+
+Checks: `verbatim.py` 42/42. The 984 dates of 2008-01-04 to 2026-11-06 rebuild byte for byte. `retro_tool run` passes on all seven.
+Controls: `controls.py` (the print's EPS) and 30 more in memory (23 print fields, 6 guide fields, the source text; the tool does not reach WMT's
+list-form guides) each change exactly the six dates from 2026-11-20. The firewall changes none of the 984, 985 and 991 models before 2026-11-09,
+2026-11-19 and 2026-12-28. `leak_scan` lists 502 hits in 2,082,004 pairs, all on models of 2008-2018 and all from older facts: the same 502 with
+the new facts taken out (458 are the phrase "at constant currency", the rest price-like figures such as 33.16). `forward_refs` 0. `selftext`
+first listed one term, "Total U.S." (the row the release does not have); with it allowed, 0 misses in 29 tokens. A grep of every earlier date for 21
+new figures and phrases finds only P/E percentiles of 24.5, the $1,216 million currency effect of Q3 FY19 and the Q3 FY26 print's own $7,263 million.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all seven dates, robustness 8 of 8 on each,** as on every date since January 2024. Ratio B is infinite throughout: the price
+  ($121.78-133.13) is above the BULL price ($87-90).
+- **The print lowers the signals and raises BASE.** The proxy composite falls from 2.55 to 1.70: the gross-margin and operating-margin changes go
+  from XBULL (+96.0bp and +56.1bp in Q2) to BASE, and the inventory gap from BASE (+0.8pp) to BEAR. The adjusted gap goes from -1.44 to -2.26.
+  BASE growth rises from +5.1% to +6.7%/yr, on the fiscal-year guide instead of the Q3 range of +3.0-3.75%.
+- **Two signals are near a line:** gross margin is 2.5bp and the operating margin 2.5bp short of BULL.
+- **The anchor** moves from $2.835 to $2.865; the EPP floor stays $54 (19x), BEAR goes from $48 to $49. The price is 124-145% above the floor.
+- **2026-12-24:** $124.71, 43.5x (the 96th percentile). The highest reading is 46.5x on 2026-11-27 (the 100th).
+
+How far each call moves the classes (the seven dates rebuilt with one input changed; no outcome consulted): none moves a class or a tier. Tried:
+the August guide left standing, the operating margin as reported, Walmart U.S. comparable sales in place of the missing figure, BASE on the
+quarter's +4.4%, and every signal at its BEAR or its XBULL value (adjusted gap -2.81 and -0.26).
+
+Judgement calls that could carry hindsight: none new. The seven dates inherit the 2024-2026 calls. One correction to that part's text, which
+changes no model: it says no filing names GLP-1 drugs, but the earnings presentations of 2026-08-20 and 2026-11-19 (8-K, Exhibit 99.2) do, as a
+tailwind to Walmart U.S. comparable sales. The GLP1 theme's scope is lost demand for snacks, beverages and devices, so it stays off the watch list.
+
 ## RCL (Royal Caribbean Cruises): the twelfth ticker, in staging
 
 The RCL series is built apart from ACN, UNP, LOW, AAPL, NKE, AVGO, PEP, MSFT, XOM, SHW and WMT and shares nothing with them but the
