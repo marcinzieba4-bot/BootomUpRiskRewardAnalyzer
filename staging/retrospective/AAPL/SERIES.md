@@ -986,3 +986,12 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-09 | $336.64 | Apple Q3 FY26 results | 2.35 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-10-16 | $343.46 | Apple Q3 FY26 results | 2.35 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-10-23 | $347.73 | Apple Q3 FY26 results | 2.35 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $344.63 | Apple Q3 FY26 results | 2.35 | -1.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-04 | $349.51 | Apple Q4 FY26 results | 2.00 | -1.48 | 445.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $356.27 | Apple Q4 FY26 results | 2.00 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $342.56 | Apple Q4 FY26 results | 2.00 | -1.42 | 28.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $358.54 | Apple Q4 FY26 results | 2.00 | -1.53 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $345.87 | Apple Q4 FY26 results | 2.00 | -1.44 | 41.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $338.65 | Apple Q4 FY26 results | 2.00 | -1.38 | 16.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $337.76 | Apple Q4 FY26 results | 2.00 | -1.37 | 15.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $345.67 | Apple Q4 FY26 results | 2.00 | -1.42 | 33.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

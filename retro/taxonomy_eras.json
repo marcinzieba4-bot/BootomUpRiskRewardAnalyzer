@@ -1066,6 +1066,18 @@
     "note": "first in a filing: the Q3 FY26 release (introduced at WWDC26)"
    },
    {
+    "term": "iPhone Duo",
+    "first_seen": "2026-11-03",
+    "approx": true,
+    "note": "first in a filing: the Q4 FY26 release (announced during that quarter)"
+   },
+   {
+    "term": "iPhone 18 Pro",
+    "first_seen": "2026-11-03",
+    "approx": true,
+    "note": "first in a filing: the Q4 FY26 release (announced during that quarter)"
+   },
+   {
     "term": "FuelBand",
     "first_seen": "2012-01-19",
     "note": "NIKE+ FuelBand, announced that day"

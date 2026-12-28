@@ -32,7 +32,7 @@ SOURCES = [
         "filed": "2020-10-29 18:06 ET (after the close)",
         "title": "Apple Inc. FY2020 10-K",
         "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
-        "supports": "selected financial data FY2016-FY2020 restated for the four-for-one split (total net sales, diluted EPS, diluted shares 17,528,214K in FY20 and 22,001,126K in FY16); income statement FY2018-FY2020; net sales by category FY2018-FY2020; cash flow; commercial paper $4,996M and term debt $8,773M current, $98,667M non-current; a one-time adjustment of U.S. foreign tax credits lowered the 2020 effective tax rate; competition and minority-market-share wording, no store count; quarterly dividend raised from $0.1925 to $0.205"
+        "supports": "selected financial data FY2016-FY2020 restated for the four-for-one split (total net sales, diluted EPS, diluted shares 17,528,214K in FY20, 21,006,767K in FY17 and 22,001,126K in FY16); income statement FY2018-FY2020; net sales by category FY2018-FY2020; cash flow; commercial paper $4,996M and term debt $8,773M current, $98,667M non-current; a one-time adjustment of U.S. foreign tax credits lowered the 2020 effective tax rate; competition and minority-market-share wording, no store count; quarterly dividend raised from $0.1925 to $0.205"
     },
     {
         "id": "A89",

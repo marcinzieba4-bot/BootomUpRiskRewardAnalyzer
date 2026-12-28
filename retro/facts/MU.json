@@ -1310,6 +1310,13 @@
    "title": "Micron FY2026 10-K",
    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
    "supports": "history FY2024-FY2026 (statements of operations; Item 6 reserved), segments, Items 1, 1A and 5"
+  },
+  "MU188": {
+   "published": "2026-12-18",
+   "filed": "accepted 2026-12-17 16:02 ET (after the 16:00 ET close)",
+   "title": "Micron Q1 FY27 results (8-K ex.99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "supports": "Q1 FY27 revenue, gross margin, SG&A, R&D, operating income, diluted EPS and shares against the year-ago quarter; inventories, cash and debt; Q2 FY27 guidance"
   }
  },
  "history_vintages": [
@@ -10375,6 +10382,80 @@
     "tax_note": "FY26 income tax $(14,761)M on pre-tax $99,671M",
     "normalization_note": "FY26 from the Q4 FY26 release: GAAP $74.33, kept: the company's adjustments total $1,789M against $84,969M of net income (reported EPS 0.98 times its non-GAAP $75.52, which also removes stock-based compensation, which recurs; including $500M of patent license charges and $511M of losses on debt prepayments ('Patent license charges | 500 | — | — | 500 | 57', 'Loss on debt prepayments | 9 | 325 | 9 | 511 | 59')): neither the AAPL FY2002 test nor its AVGO FY2018 mirror is met"
    }
+  },
+  {
+   "quarter": "Q1 FY27",
+   "fy": 2027,
+   "q": 1,
+   "published": "2026-12-18",
+   "source": "MU188",
+   "release": "Dec 17",
+   "release_time": "after the close on Dec 17: 8-K accepted 2026-12-17 16:02 ET; public before the open of the next trading day",
+   "period_end": "2026-12-03",
+   "raw": {
+    "sales_m": 63613.0,
+    "sales_prior_m": 13643.0,
+    "sales_prev_q_m": 54229.0,
+    "gross_profit_m": 55165.0,
+    "gross_profit_prior_m": 7646.0,
+    "rd_m": 1855.0,
+    "rd_prior_m": 1171.0,
+    "sga_m": 544.0,
+    "sga_prior_m": 337.0,
+    "op_income_m": 52763.0,
+    "op_income_prior_m": 6136.0,
+    "inventory_m": 10993.0,
+    "inventory_prior_m": 8205.0
+   },
+   "rows": {
+    "sales": "Revenue | 63,613 | 54,229 | 13,643",
+    "gp": "Gross margin | 55,165 | 47,047 | 7,646",
+    "sga": "Selling, general, and administrative | 544 | 859 | 337",
+    "rd": "Research and development | 1,855 | 1,913 | 1,171",
+    "op": "Operating income | 52,763 | 43,751 | 6,136",
+    "pt": "55,249 | 44,284 | 6,069",
+    "tax": "Income tax (provision) benefit | (8,038) | (6,583) | (829)",
+    "eps": "Diluted | 41.19 | 32.87 | 4.60",
+    "shares": "Diluted | 1,146 | 1,147 | 1,138",
+    "inv": "Inventories | 10,993 | 10,372",
+    "cash": "Cash and equivalents | 62,493 | 38,364",
+    "sti": "Short-term investments | 8,911 | 5,070",
+    "ltd": "Long-term debt | 4,388 | 4,688",
+    "cur": "Current debt | 356 | 491"
+   },
+   "inventory_prior_row": {
+    "source": "MU160",
+    "row": "Inventories | 8,205 | 8,355"
+   },
+   "extra_sources": [
+    "MU160"
+   ],
+   "sales_b": 63.613,
+   "sales_pct": 366.3,
+   "seq_pct": 17.3,
+   "gross_margin": 86.72,
+   "gross_margin_bp": 3067.6,
+   "op_margin": 82.94,
+   "op_margin_bp": 3796.8,
+   "opex_pct": 59.1,
+   "opex_gap_pp": -307.2,
+   "inventory_b": 10.993,
+   "inventory_pct": 34.0,
+   "inventory_gap_pp": -332.3,
+   "eps_q": 41.19,
+   "eps_q_prior": 4.6,
+   "diluted_shares_m": 1146.0,
+   "cash_b": 71.404,
+   "ltd_b": 4.388,
+   "debt_note": "long-term debt $4,388M and current debt $356M",
+   "sales_note": "revenue $63,613M vs $13,643M a year earlier, $54,229M the quarter before",
+   "inventory_note": "inventories $10,993M (2026-12-03) vs $8,205M a year earlier (Q1 FY26 10-Q)",
+   "eps_note": "GAAP diluted EPS $41.19 vs $4.60",
+   "shares_note": "diluted shares 1146.0M",
+   "next_print": "Q2 FY27 print (the quarter ends in early March)",
+   "cash_return_text": "'On December 17, 2026, Micron’s Board of Directors declared a quarterly dividend of $0.15 per share, payable in cash on January 13, 2027, to shareholders of record as of the close of business on December 28, 2026.' (Q1 FY27 results (8-K ex.99.1))",
+   "note": null,
+   "outlook_venue": "Further information regarding Micron’s business outlook is included in the prepared remarks and slides, which have been posted at investors.micron.com."
   }
  ],
  "guides": [
@@ -11396,6 +11477,29 @@
    ],
    "quote": "Revenue | $61.5 billion ± $1.5 billion | $61.5 billion ± $1.5 billion",
    "display": "GAAP (non-GAAP) gross margin Approximately 85.95% (Approximately 86.25%), operating expenses Approximately $2.31 billion (Approximately $2.06 billion), diluted EPS $37.84 ± $1.00 ($38.15 ± $1.00)"
+  },
+  {
+   "fy": 2027,
+   "published": "2026-12-18",
+   "source": "MU188",
+   "doc": "Q1 FY27 results (8-K ex.99.1, Business Outlook)",
+   "quarter": "Q2 FY27",
+   "level_stated": true,
+   "level_center_m": 68000.0,
+   "level_pm_m": 1500.0,
+   "level_m": [
+    66500.0,
+    69500.0
+   ],
+   "prior_label": "Q2 FY26",
+   "prior_sales_m": 23860.0,
+   "prior_source": "MU177",
+   "yoy_pct": [
+    178.7,
+    191.3
+   ],
+   "quote": "Revenue | $68.0 billion ± $1.5 billion | $68.0 billion ± $1.5 billion",
+   "display": "GAAP (non-GAAP) gross margin Approximately 87% (Approximately 87%), operating expenses Approximately $2.64 billion (Approximately $2.39 billion), diluted EPS $43.15 ± $1.00 ($43.50 ± $1.00)"
   }
  ],
  "dividends": [

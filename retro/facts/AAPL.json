@@ -672,7 +672,7 @@
    "filed": "2020-10-29 18:06 ET (after the close)",
    "title": "Apple Inc. FY2020 10-K",
    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
-   "supports": "selected financial data FY2016-FY2020 restated for the four-for-one split (total net sales, diluted EPS, diluted shares 17,528,214K in FY20 and 22,001,126K in FY16); income statement FY2018-FY2020; net sales by category FY2018-FY2020; cash flow; commercial paper $4,996M and term debt $8,773M current, $98,667M non-current; a one-time adjustment of U.S. foreign tax credits lowered the 2020 effective tax rate; competition and minority-market-share wording, no store count; quarterly dividend raised from $0.1925 to $0.205"
+   "supports": "selected financial data FY2016-FY2020 restated for the four-for-one split (total net sales, diluted EPS, diluted shares 17,528,214K in FY20, 21,006,767K in FY17 and 22,001,126K in FY16); income statement FY2018-FY2020; net sales by category FY2018-FY2020; cash flow; commercial paper $4,996M and term debt $8,773M current, $98,667M non-current; a one-time adjustment of U.S. foreign tax credits lowered the 2020 effective tax rate; competition and minority-market-share wording, no store count; quarterly dividend raised from $0.1925 to $0.205"
   },
   "A97": {
    "published": "2021-01-28",
@@ -883,6 +883,20 @@
    "title": "Apple Q3 FY26 results (8-K ex.99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000018/a8-kex991q3202606272026.htm",
    "supports": "Q3 FY26 income statement, balance sheet, cash flow; net sales by category (no unit sales, no data sheet); gross margin 50.1% including about 2 points and EPS $2.02 including $0.11 of tariff refunds (no figure excluding them); no guidance or outlook; dividend of $0.27 declared; webcast at 2:00 p.m. PT"
+  },
+  "A127": {
+   "published": "2026-11-03",
+   "filed": "2026-11-02 16:30 ET (after the close)",
+   "title": "Apple Q4 FY26 results (8-K ex.99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+   "supports": "Q4 FY26 income statement, balance sheet, cash flow; Q4 FY26 and FY26 statements; net sales by category (no unit sales, no data sheet); gross margin 47.9% including about 1 point and EPS $2.10 including $0.05 of tariff refunds (no figure excluding them); no guidance or outlook; dividend of $0.27 declared; webcast at 2:00 p.m. PT"
+  },
+  "A128": {
+   "published": "2026-11-03",
+   "filed": "2026-11-03 08:05 ET (before the open)",
+   "title": "Apple Inc. FY2026 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+   "supports": "Item 6 reserved; income statement FY2024-FY2026 (total net sales, diluted EPS, diluted shares 14,720,306K in FY26); net sales by category FY2024-FY2026; cash flow; commercial paper $1,997M and term debt $9,906M current, $68,208M non-current; fiscal 2026 spanned 52 weeks; competition and minority-market-share wording, no store count; artificial intelligence as features Apple builds, a field it competes in and a demand on compute capacity; quarterly dividend raised from $0.26 to $0.27"
   }
  },
  "history_vintages": [
@@ -3603,6 +3617,150 @@
     "2016": "2020-10-30"
    },
    "mac_units_note": "no Mac units: from Q1 FY19 Apple reports net sales by category only (FY2025 10-K)"
+  },
+  {
+   "published": "2026-11-03",
+   "sources": [
+    "A128",
+    "A127",
+    "A123",
+    "A122",
+    "A117",
+    "A118",
+    "A112",
+    "A106",
+    "A101",
+    "A96",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A126"
+   ],
+   "company": "Apple Inc.",
+   "fy_label": "FY26",
+   "why": "Apple: it 'designs and develops nearly the entire solution for its products, including the hardware, operating system, numerous software applications and related services', and has 'a minority market share in the global smartphone, personal computer, tablet and wearables markets' (its own FY2026 10-K, which gives no store count: 463 in the FY2015 10-K); the markets for its products and services 'are highly competitive and are characterized by aggressive price competition, downward pressure on gross margins': a margin risk, not an obsolescence one",
+   "fiscal_year_ends": {
+    "2017": "2017-09-30",
+    "2018": "2018-09-29",
+    "2019": "2019-09-28",
+    "2020": "2020-09-26",
+    "2021": "2021-09-25",
+    "2022": "2022-09-24",
+    "2023": "2023-09-30",
+    "2024": "2024-09-28",
+    "2025": "2025-09-27",
+    "2026": "2026-09-26"
+   },
+   "eps_gaap": {
+    "2017": 2.3,
+    "2018": 2.98,
+    "2019": 2.97,
+    "2020": 3.28,
+    "2021": 5.61,
+    "2022": 6.11,
+    "2023": 6.13,
+    "2024": 6.08,
+    "2025": 7.46,
+    "2026": 8.98
+   },
+   "eps_normalized": {
+    "2017": 2.3,
+    "2018": 2.98,
+    "2019": 2.97,
+    "2020": 3.28,
+    "2021": 5.61,
+    "2022": 6.11,
+    "2023": 6.13,
+    "2024": 6.75,
+    "2025": 7.46,
+    "2026": 8.98
+   },
+   "normalization": "diluted EPS as reported, each year from the latest 10-K that reports it (FY24-FY26 from the FY2026 10-K, FY23 from the FY2025 10-K, FY22 from the FY2024 10-K, FY21 from the FY2023 10-K, FY20 from the FY2022 10-K and FY19 from the FY2021 10-K, whose Items 6 are reserved: the years of each income statement; FY17-FY18 from the FY2020 10-K, restated for the 4-for-1 split), except FY24, which keeps the company's $6.75 excluding the one-time income tax charge of the State Aid decision (GAAP $6.08; the Q4 FY24 release, reconciled again in the Q4 FY25 release); no other company-published figure excluding a one-off: FY26 includes tariff refunds stated only as impacts, FY20 a one-time adjustment of U.S. foreign tax credits, FY18 the Tax Cuts and Jobs Act; FY23 and FY17 had 53 weeks, as published",
+   "revenue_usd_b": {
+    "2017": 229.234,
+    "2018": 265.595,
+    "2019": 260.174,
+    "2020": 274.515,
+    "2021": 365.817,
+    "2022": 394.328,
+    "2023": 383.285,
+    "2024": 391.035,
+    "2025": 416.161,
+    "2026": 478.834
+   },
+   "diluted_shares_m": {
+    "2017": 21006.767,
+    "2026": 14720.306
+   },
+   "pe_window_start": null,
+   "prev_fy_op_margin": 33.01,
+   "prev_fy_op_margin_note": "FY26 operating income $158,063M / net sales $478,834M (FY2026 10-K)",
+   "prev_fy_gross_margin": 48.79,
+   "prev_fy_sales_growth": 15.1,
+   "prev_fy_mac_units_k": null,
+   "prev_fy_mac_units_pct": null,
+   "other_income_b": 1.174,
+   "other_income_note": "FY26 total other income/(expense), net (FY2026 10-K)",
+   "tax_rate": 0.1699,
+   "tax_note": "FY26 effective rate: provision $27,062M / pre-tax income $159,237M (FY2026 10-K); no fiscal-year tax-rate guide",
+   "fcf_b": 136.056,
+   "fcf_label": "FY26",
+   "prev_q_mac_units_pct": null,
+   "prev_q_label": "Q3 FY26",
+   "prev_q_source": "A126",
+   "dividend_annual": 1.08,
+   "dividend_note": "$0.27 a quarter: 'raised its quarterly dividend from $0.26 to $0.27 per share beginning in May 2026' (FY2026 10-K)",
+   "cash_return_text": "$15.72B of dividends and $86.39B of repurchases in FY26, $78.11B of term debt and $2.00B of commercial paper (FY2026 10-K)",
+   "business_line": "iPhone, Mac, iPad, Wearables, Home and Accessories, and Services; no store count since FY15 (463)",
+   "margin_signal_name": "Operating margin change",
+   "groups": [
+    [
+     "iPhone",
+     254.098,
+     21.2
+    ],
+    [
+     "Services",
+     123.301,
+     13.0
+    ],
+    [
+     "Mac",
+     37.929,
+     12.5
+    ],
+    [
+     "Wearables, Home and Accessories",
+     35.577,
+     -0.3
+    ],
+    [
+     "iPad",
+     27.929,
+     -0.3
+    ]
+   ],
+   "groups_basis": "FY26 net sales by category (FY2026 10-K)",
+   "eps_published": {
+    "2017": "2020-10-30",
+    "2018": "2020-10-30",
+    "2019": "2021-10-29",
+    "2020": "2022-10-28",
+    "2021": "2023-11-03",
+    "2022": "2024-11-01",
+    "2023": "2025-10-31",
+    "2024": "2024-11-01"
+   },
+   "shares_published": {
+    "2017": "2020-10-30"
+   },
+   "mac_units_note": "no Mac units: from Q1 FY19 Apple reports net sales by category only (FY2026 10-K)"
   }
  ],
  "prints": [
@@ -7139,6 +7297,69 @@
    "outlook_short": null,
    "cash_return_text": "$11.78B of dividends and $62.09B of repurchases in the first nine months of FY26 (cash flow statement); $82.35B of term debt ($11.01B current) and $2.00B of commercial paper",
    "one_off_note": "gross margin 50.1% 'including a favorable impact of approximately 2 percentage points from tariff refunds', EPS $2.02 'included a favorable impact of $0.11 from tariff refunds': an impact, not a figure excluding them, so GAAP stands and nothing is derived"
+  },
+  {
+   "quarter": "Q4 FY26",
+   "fy": 2026,
+   "q": 4,
+   "published": "2026-11-03",
+   "source": "A127",
+   "release": "Nov 2",
+   "release_time": "after the close on Nov 2: 8-K accepted 16:30 ET; webcast at 2:00 p.m. PT; public before the open of the next trading day",
+   "period_end": "2026-09-26",
+   "sales_b": 114.477,
+   "sales_pct": 11.7,
+   "gross_margin": 47.89,
+   "gross_margin_bp": 71,
+   "gross_margin_note": "gross margin $54,820M / net sales $114,477M = 47.89% vs $48,341M / $102,466M = 47.18% in Q4 FY25",
+   "op_margin": 31.13,
+   "op_margin_bp": -52,
+   "op_margin_note": "operating income $35,631M / $114,477M = 31.13% vs $32,427M / $102,466M = 31.65%",
+   "mac_units_k": null,
+   "mac_units_pct": null,
+   "mac_note": "no Mac units: from Q1 FY19 the release reports net sales by category only",
+   "mac_sales_b": 10.792,
+   "non_mac_pct": 10.6,
+   "non_mac_note": "net sales less Mac net sales: $114,477M - $10,792M = $103,685M vs $102,466M - $8,726M = $93,740M",
+   "ipod_units_k": null,
+   "ipod_units_pct": null,
+   "iphone_units_k": null,
+   "eps_q": 2.1,
+   "eps_q_prior": 1.85,
+   "diluted_shares_m": 14630.318,
+   "cash_b": 56.722,
+   "cash_note": "cash and cash equivalents $36,305M + current marketable securities $20,417M",
+   "lt_securities_b": 80.213,
+   "lt_securities_note": "non-current marketable securities $80,213M",
+   "deferred_iphone_b": null,
+   "deferred_note": "none: under the accounting principles adopted retrospectively in Q1 FY10, iPhone and Apple TV revenue is recognized at sale",
+   "ipad_units_k": null,
+   "mac_sales_pct": 23.7,
+   "iphone_sales_pct": 17.5,
+   "units_note": "no unit sales: Mac net sales $10,792M vs $8,726M, iPhone $57,583M vs $49,025M (net sales by category)",
+   "next_print": "Q1 FY27 print (late January)",
+   "ipod_note": "no unit sales: from Q1 FY19 the release reports net sales by category only (no data sheet)",
+   "outlook_short": null,
+   "cash_return_text": "$15.72B of dividends and $86.39B of repurchases in FY26 (cash flow statement); $78.11B of term debt ($9.91B current) and $2.00B of commercial paper",
+   "fy_actual": {
+    "fy": 2026,
+    "fy_label": "FY26",
+    "eps_normalized": 8.98,
+    "revenue_usd_b": 478.834,
+    "diluted_shares_m": 14720.306,
+    "normalization_note": "FY26 = diluted EPS $8.98 as released; no one-off excluded (the tariff refunds are stated as impacts, with no figure excluding them)",
+    "op_margin": 33.01,
+    "op_margin_note": "FY26 operating income $158,063M / $478,834M (Q4 FY26 release)",
+    "gross_margin": 48.79,
+    "sales_growth": 15.1,
+    "mac_units_k": null,
+    "mac_units_pct": null,
+    "other_income_b": 1.174,
+    "tax_rate": 0.1699,
+    "tax_note": "FY26 effective rate: provision $27,062M / pre-tax income $159,237M; no fiscal-year tax-rate guide",
+    "fcf_b": 136.056
+   },
+   "one_off_note": "gross margin 47.9% 'including a favorable impact of approximately 1 percentage point from tariff refunds', EPS $2.10 'included a favorable impact of $0.05 from tariff refunds': an impact, not a figure excluding them, so GAAP stands and nothing is derived"
   }
  ],
  "guides": [

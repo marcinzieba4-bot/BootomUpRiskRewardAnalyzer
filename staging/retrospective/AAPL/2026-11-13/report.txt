@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  AAPL  ·  Apple Inc.  ·  $356.27  ·  RETROSPECTIVE as of 2026-11-13
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.53  [OVERVALUED]
+  Point-in-time: 25 sources, latest published 2026-11-13; latest print Q4 FY26 (Nov 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2027E net sales, USD bn  →  FY2029E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Product line                 FY2027E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  iPhone                    $   283.8  $ 283.8  $ 334.3      +0.0     +50.5
+    +21.2% net sales in FY26
+  Services                  $   137.7  $ 137.7  $ 162.2      +0.0     +24.5
+    +13.0% net sales in FY26
+  Mac                       $    42.4  $  42.4  $  49.9      +0.0      +7.5
+    +12.5% net sales in FY26
+  Wearables, Home and Acce  $    39.7  $  39.7  $  46.8      +0.0      +7.1
+    -0.3% net sales in FY26
+  iPad                      $    31.2  $  31.2  $  36.7      +0.0      +5.5
+    -0.3% net sales in FY26
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   534.8  $ 534.8  $ 629.9      +0.0     +95.1
+  FY2027E = FY26 $478.83B × (1 + 11.7%: no Q1 FY27 revenue guide, Q4 FY26 net sales, applied to the year (no FY27 revenue guide)); split pro rata to FY26 net sales by category (FY2026 10-K)
+  Q4 FY26 (Nov 2): net sales $114.48B +11.7%; no unit sales reported (Mac net sales +23.7%, iPhone net sales +17.5%);
+  gross margin 47.89% (+71bp); operating margin 31.13% (-52bp); EPS $2.10 vs $1.85; net sales other than Macs +10.6%
+  No iPhone or Apple TV subscription deferral at Q4 FY26: none: under the accounting principles adopted retrospectively in Q1 FY10, iPhone and Apple TV revenue is recognized at sale
+  FY27: no guide in scope; the Q4 FY26 release gives none
+
+  FY2027E EPS check:  ($534.8B × 33.0% + $1.17B other income) × (1−17.0%) ÷ 14.630B  =  $10.08  (FY2027E: no fiscal-year EPS guide, FY26's $8.98 stands $8.98)
+  FY2029E BEAR check: ($534.8B × 33.0% + other income) ÷ 13.475B  =  $10.95  (scenario $8.92)
+  FY2029E BULL check: ($629.9B × 33.4% + other income) ÷ 13.475B  =  $13.04  (scenario $12.15)
+  Every 1pp of operating margin ≈ $0.30 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Mac unit growth                    -78.0%  ≥-32.0%   ≥13.0%   ≥38.0%       n/r  ◦ BASE  ██░░
+  Gross margin change               -910.0bp  ≥-410.0bp  ≥90.0bp  ≥560.0bp   +71.0bp  ◦ BASE  ██░░
+  Net sales growth                   -82.0%  ≥-33.0%   ≥16.0%   ≥68.0%    +11.7%  ◦ BASE  ██░░
+  Net sales other than Macs growth   -67.0%  ≥-23.0%   ≥20.0%  ≥128.0%    +10.6%  ◦ BASE  ██░░
+  Operating margin change           -3090.0bp  ≥-1400.0bp  ≥290.0bp  ≥1950.0bp   -52.0bp  ◦ BASE  ██░░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.53 / 4.00  (back-solved from $356 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.00  →  Gap -1.53  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY26 net sales +15.1%, no Mac units: from Q1 FY19 Apple reports net sales by category only (FY2026 10-K); Q4 gross margin 47.89% (+71bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 39.7x FY27E vs a 24.7x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no Q1 FY27 revenue guide, Q4 FY26 net sales +11.7% vs a 6.4% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and short-term investments $56.72B plus $80.21B of long-term marketable securities, FY26 free cash flow $136.06B, $15.72B of dividends and $86.39B of repurchases in FY26 (cash flow statement); $78.11B of term debt ($9.91B current) and $2.00B of commercial paper  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Mac unit growth                        n/r    -78.0%     n/r  A PC demand recession stalls Mac shar…
+  Gross margin change                +71.0bp  -910.0bp  -981.0bp  Price cuts and component costs compre…
+  Net sales growth                    +11.7%    -82.0%  -93.7%  Consumer spending falls faster than n…
+  Net sales other than Macs growth    +10.6%    -67.0%  -77.6%  The iPod saturates before the iPhone …
+  Operating margin change            -52.0bp  -3090.0bp  -3038.0bp  Operating expenses grow into a sales …
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$184  (model)  /  $132 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Mac units are not reported; Mac net sales +23.7% (Q4 FY26);
+  the bear case needs a demand recession that gross margin (+71bp now)
+  and the iPod and iPhone no longer cover. A consumer-spending recession hits Mac and iPod demand first; the bear
+  needs it to reach gross margin and the iPhone ramp as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.98  (FY2027E: no fiscal-year EPS guide, FY26's $8.98 stands)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2016 11.5x, 2017 12.6x, 2018 12.4x, 2019 12.0x, 2020 17.1x, 2021 20.7x, 2022 20.6x, 2023 20.4x, 2024 24.4x, 2025 23.1x, 2026 27.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $180/share
+  Current $356 vs Updated EPP $180:  +98%  ⚠ far above floor — large drawdown room
+  Bear $132 vs Updated EPP $180:  -27%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Mac unit growth                            -32.0        n/r   BASE floor (not reported now)
+  Gross margin change                       -410.0     -481.0   BASE floor (vs +71 now)
+  Net sales growth                           -33.0      -44.7   BASE floor (vs +12 now)
+  Net sales other than Macs growth           -23.0      -33.6   BASE floor (vs +11 now)
+  Operating margin change                  -1400.0    -1348.0   BASE floor (vs -52 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.98 × (1+13.7%)² = $11.62
+  At 24x P/E (conservative):  $279/share
+  + Cumul. dividends (2yr):  +$2.22/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $279  (▼78 from $356)
+  Conservative total return:  -21% over 2yr  = -11%/yr
+
+  13.7% EPS growth is what is left once the premium multiple (39.7x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2029E EPS of $14.75,
+  i.e. 28.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $243.42  –  $360.83  (at 96th pct of range)
+  Annual dividend:      $1.08/share  (yield 0.3%)
+  Realized vol (1yr):   25% annualized
+  Beta vs broad market: 0.64
+  1-sigma range (1yr):  $267  –  $445  ($356 ± 25%)
+  2-sigma range (1yr):  $178  –  $534
+  ────────────────────────────────────────────────────────────
+  Bear $132 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A computer and consumer-electronics maker with a 0.6 beta: the stock is +44% off its March
+  low while Mac units are not reported; Mac net sales +23.7% (Q4 FY26).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        8.92  14.8x  $    132    17.6%      2.1%   +15.5pp  EPS -0.3%/yr (worst year FY17-FY26, capped at 0%); P/E to its 10th pct
+  BASE       12.03  24.7x  $    297    61.5%      7.3%   +54.1pp  EPS +15.7%/yr (Q4 FY26 sales + margin + buyback); P/E at its 10-yr median
+  BULL       12.15  28.8x  $    350    17.6%     25.6%    -8.0pp  EPS +16.3%/yr (FY17-FY26 CAGR); P/E holds its 75th pct
+  XBULL      16.96  32.4x  $    550     3.3%     65.0%   -61.7pp  EPS +37.4%/yr (best 2-yr run FY17-FY26); P/E at its 90th pct
+
+  Proxy EV (2yr): $286  /  Market EV: $472  /  Current: $356
+  Conservative EV (2yr, ④): $279 + $2.22 divs = $281 total value
+  Downside (→ Bear $132): 62.9%   Upside (→ Bull $350): -1.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $356 the market needs $471 in two years —
+  above the BULL case. That is a market composite of 3.53 against a model
+  read of 2.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +98%    -1.53  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     5.31x     +98%    -1.11  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +98%    -1.93  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         59.05x     +98%    -1.45  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +98%    -1.62  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +98%    -1.23  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +72%    -1.53  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +98%    -1.31  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY27 print (late January) — the next read on Mac net sales (+23.7% now; units not reported) and the next quarter's guide
+  (2) Gross margin — +71bp in Q4 FY26: pricing, mix and component costs, what must hold if units do not
+  (3) A Q1 FY27 guide — the Q4 FY26 release gives none
+  (4) iPhone and iPad — no unit sales reported in Q4 FY26: iPhone net sales +17.5%, net sales other than Macs +10.6%
+  (5) Capital return at 40x — an additional program to repurchase up to $100 billion, dividend raised 4% to $0.27 (Q2 FY26 release): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $180  |  ADD below ~$252  |  TRIM above $350
+════════════════════════════════════════════════════════════════════════
+

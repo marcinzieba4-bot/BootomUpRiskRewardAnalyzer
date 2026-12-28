@@ -989,3 +989,9 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-30 | $884.74 | Micron Q4 FY26 results | 3.70 | +2.49 | 0.03x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-11-06 | $690.00 | Micron Q4 FY26 results | 3.70 | +2.62 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-11-13 | $778.31 | Micron Q4 FY26 results | 3.70 | +2.50 | 0.03x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-11-20 | $594.51 | Micron Q4 FY26 results | 3.70 | +2.65 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $646.95 | Micron Q4 FY26 results | 3.70 | +2.64 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $727.08 | Micron Q4 FY26 results | 3.70 | +2.62 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $756.75 | Micron Q4 FY26 results | 3.70 | +2.51 | 0.03x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-18 | $806.37 | Micron Q1 FY27 results | 3.55 | +2.35 | 0.08x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-24 | $760.19 | Micron Q1 FY27 results | 3.55 | +2.36 | 0.08x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
