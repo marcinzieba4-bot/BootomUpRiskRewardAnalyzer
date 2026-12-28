@@ -412,3 +412,8 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-06 | $118.07 | - | 2.40 | +1.72 | -0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-11-13 | $138.39 | - | 2.40 | +1.77 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-11-20 | $128.73 | - | 2.40 | +1.77 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $153.87 | - | 2.40 | +1.72 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $150.29 | - | 2.40 | +1.72 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $175.76 | - | 2.40 | +1.72 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $183.91 | - | 2.40 | +1.72 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $184.47 | - | 2.40 | +1.72 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
