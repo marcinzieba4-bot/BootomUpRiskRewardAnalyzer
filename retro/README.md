@@ -5521,6 +5521,44 @@ Judgement calls that could carry hindsight:
   moves);
 - the signals, unchanged since 2008 and chosen by a builder who knows how 2024-2026 went; DURABLE (the class label only).
 
+### PEP 2026 (gap fill): no new fact, eight dates on the Q3 2026 print
+
+```bash
+python3 retro/build_pep.py --weekly 2026-11-02 2026-12-27                   # 8 dates, 2026-11-06 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-10-30. EDGAR lists 8 filings on PepsiCo's CIK from 2026-10-31 to 2026-12-28: a Form 3,
+six Forms 4 (not read) and one other, an S-3ASR (accepted Friday 2026-11-20 16:30 ET, after the close, so dated
+2026-11-23). There is no 8-K, 10-Q or 10-K. No fact, code or rule changed; the PEP 2024-2026 rules apply as written:
+
+- **The S-3ASR adds nothing.** It is a shelf registration of common stock, debt securities, warrants and units: no guide, dividend rate,
+  restated figure or segment change. Its business description is the FY2025 10-K's own sentence, and its one new number, 1,378,456,160
+  shares outstanding on 2026-10-31, is not an input (the models use diluted shares from the prints and the vintages). The front
+  matter was read in full; the risk factors on the debt, the terms of the securities and Part II by paragraph opening, with a search of
+  the whole text for guides, dividends, earnings, net revenue, splits, acquisitions, divestitures and weight-loss drugs.
+- **Facts in force on all eight dates:** the Q3 2026 print and its outlook (2026-10-08), the FY2025 vintage (2026-02-03), the dividend of
+  $1.48 a quarter (2026-07-09). Fiscal 2026 ends on Saturday 2026-12-26, so every date is still in it.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 983 dates of 2008-2026-10-30 rebuild byte for byte. `retro_tool run` passes on all eight, without warnings. The firewall
+changes none of the 983 and 991 models before 2026-10-31 and 2026-12-28. With no new fact there is nothing to verify word for word and
+nothing to control, so `verbatim.py` and `controls.py` were not run; `forward_refs` and `selftext` from 2026-10-31 had no fact to scan.
+`leak_scan` over all 991 models exits non-zero on 7 hits in 1,792,729 pairs, all in 2008-2014 models and all read: each is PEP's own
+price of the time (a close or a 52-week low) that shares its digits with a later gross margin or net revenue figure (54.56, 66.68, 91.85).
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all eight,** as on 2026-10-23 and 2026-10-30. Only the price moves: $133.97-145.44, 22.3-24.2x FY25's $6.00 (the
+  15th-30th percentile). RICH comes from the asymmetry, not the multiple: Ratio B is 1.93-2.88x, because BEAR is $43 (2019's -40.8%/yr) and
+  BULL only $181.
+- **2026-12-11 is borderline.** Ratio B (1.93x) is under the 2.0 line, and the adjusted gap of +0.19 is 0.01 short of the 0.2 that would
+  make it FAIR; 3 of 8 robustness variants agree there, 7 of 8 on the other dates.
+- **The scenarios stand still:** BASE and BULL +5.1%/yr, the proxy composite 2.35, the EPP floor 21x and $126, with the price 6.3-15.4%
+  above it.
+- **On 2026-12-24:** $141.93, 23.7x, RICH, AVOID, Ratio B 2.53x.
+
+Judgement calls that could carry hindsight: none new; the eight dates inherit the PEP 2024-2026 calls, above all the 2008 core rule
+(FY25 at GAAP $6.00, not the core $8.14).
+
 ## MSFT (Microsoft): the eighth ticker, in staging
 
 The MSFT series is built apart from ACN, UNP, LOW, AAPL, NKE, AVGO and PEP and shares nothing with them but the machinery: its own
