@@ -987,3 +987,11 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-16 | $178.98 | ExxonMobil Holdings Q2 2026 results | 2.50 | +0.11 | 2.29x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-10-23 | $183.21 | ExxonMobil Holdings Q2 2026 results | 2.50 | -0.04 | 2.49x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-10-30 | $187.25 | ExxonMobil Holdings Q3 2026 results | 2.45 | -0.42 | 5.52x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-06 | $165.87 | ExxonMobil Holdings Q3 2026 results | 2.45 | -0.02 | 2.90x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $170.59 | ExxonMobil Holdings Q3 2026 results | 2.45 | -0.08 | 3.28x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $159.99 | ExxonMobil Holdings Q3 2026 results | 2.45 | +0.06 | 2.51x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $160.18 | ExxonMobil Holdings Q3 2026 results | 2.45 | +0.05 | 2.52x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $162.30 | ExxonMobil Holdings Q3 2026 results | 2.45 | +0.02 | 2.65x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $152.54 | ExxonMobil Holdings Q3 2026 results | 2.45 | +0.15 | 2.11x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-18 | $154.31 | ExxonMobil Holdings Q3 2026 results | 2.45 | +0.13 | 2.20x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $160.16 | ExxonMobil Holdings Q3 2026 results | 2.45 | +0.05 | 2.52x | AVOID | TRANSITION-EXPOSED, NOT CHEAP (RICH) | 7/8 RICH | - | - | - | - |
