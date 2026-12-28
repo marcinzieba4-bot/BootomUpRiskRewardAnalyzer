@@ -15039,6 +15039,53 @@ Judgement calls that could carry hindsight:
 - the dividend rates read from the Q4 supplements and the Q1 2025 10-Q (no class);
 - the signals and DURABLE, as in 2008-2021 (86 classes at BEAR, 32 at XBULL).
 
+### BMY 2026 (gap fill): no new fact, seven dates on the Q3 2026 print
+
+```bash
+python3 retro/build_bmy.py --weekly 2026-11-09 2026-12-27                   # 7 dates, 2026-11-13 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-06. EDGAR lists four filings on Bristol-Myers Squibb's CIK from 2026-11-06 to
+2026-12-28: a Form 144 and a Form 4 of 2026-11-06 (not read) and two 8-Ks, both Item 5.02 and both read in full. There is no 10-Q, 10-K
+or registration statement. No fact, code or rule changed; the BMY 2022-2026 rules apply as written:
+
+- **The 8-K of 2026-11-23 adds nothing** (accepted 16:20 ET, after the close, so it would count from 2026-11-24). It announces a new chief
+  financial officer from 2027-03-01 and the pay for the post. Its press release says the company "today is reaffirming all components of its full year
+  2026 guidance reaffirmed on its third quarter earnings call on October 29, 2026": a reaffirmation without numbers, so the last numeric
+  guide stands (the ACN rule).
+- **The 8-K of 2026-12-04 adds nothing** (accepted 17:07 ET, after the close, so it would count from 2026-12-07): the pay of the head of
+  research and development from 2027-01-01.
+- **The dividend for 2027 is in no filing yet.** The company usually declares it in December, and the 2022-2026 batch took the rate from
+  the first filing that states it, four times of five the Q4 release. Neither 8-K mentions a dividend, so $0.63 a quarter ($2.52 a year, the Q4 2025
+  release) stands on all seven dates. Any December announcement outside EDGAR was not looked for and is not used.
+- **Facts in force on all seven dates:** the Q3 2026 print and its guide (2026-10-29), the FY2025 vintage (2026-02-11) and that dividend
+  (2026-02-05). Fiscal 2026 ends on 2026-12-31, so every date is still in it.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 985 dates of 2008-2026-11-06 rebuild byte for byte. `retro_tool run` passes on all seven, each with the warning of the
+2022-2026 batch (the diluted share counts 2,027M, 2,039M and 2,078M read as years). The firewall changes none of the 985 and 992 models
+before 2026-11-07 and 2026-12-28 and leaves no planted text. With no new fact there is nothing to verify word for word and nothing to
+control, so `verbatim.py` and `controls.py` were not run, and there is no new figure to search for in earlier dates; `forward_refs` and
+`selftext` from 2026-11-07 had no fact to scan. `leak_scan` finds nothing in the seven new models. Over all 992 it exits non-zero on 126
+hits in 1,398,368 pairs, all in models of 2008-06-13 to 2025-06-13, 15 distinct figures, all read: each is a close, a 52-week high or low,
+or the year's revenue (20.12, 22.85) from the facts then in force, sharing its digits with a later figure.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH on all seven dates,** as on every date since the Q1 2026 print. Only the price moves: $54.98-64.88, 15.9-18.8x FY25's $3.46 (the
+  30th-81st percentile of a window whose median is 17.1x). RICH comes from the adjusted gap (-0.93 to -1.65): BULL is only $67-68, because
+  the 2016-2025 EPS CAGR is +3.0%/yr, so the 15% hurdle asks for more than the bull case.
+- **The tier follows the price through Ratio B:** AVOID, WATCHLIST, AVOID, AVOID, AVOID, BUY, ACCUMULATE (3.60x, 1.44x, 2.40x, 8.43x,
+  1.82x, 0.66x, 0.91x). BUY beside RICH on 2026-12-18 is no contradiction in the method: BEAR ($47) is close below, but the upside to BULL
+  does not clear the hurdle.
+- **The scenarios stand still:** BEAR flat at $47, BASE +1.6%/yr at $61, the proxy composite 2.35, the EPP floor 15x and $52, with the
+  price 5.9-25.0% above it; the conservative two-year return is -1.3% to +16.4%.
+- **Robustness:** all eight variants agree on RICH on the first five dates, 6 of 8 on 2026-12-18 (CHEAP with richer multiples and with a
+  10% hurdle) and 7 of 8 on 2026-12-24 (FAIR with richer multiples).
+- **On 2026-12-24:** $56.53, 16.3x, RICH, ACCUMULATE, Ratio B 0.91x, 8.9% above the floor.
+
+Judgement calls that could carry hindsight: none new; the seven dates inherit the BMY 2022-2026 calls, above all GAAP EPS (FY25's $3.46
+standing for FY26E) rather than the company's non-GAAP $6.35-6.55, which moved RICH to CHEAP on 32 dates of 2026 in that batch's test.
+
 ## NVDA (NVIDIA): the nineteenth ticker, in staging
 
 The NVDA series is built apart from ACN, UNP, LOW, AAPL, NKE, AVGO, PEP, MSFT, XOM, SHW, WMT, RCL, MAR, BKR, PFE, CMCSA, CAT and BMY

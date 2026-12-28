@@ -989,3 +989,10 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-23 | $61.48 | Bristol Myers Squibb Q2 2026 results | 2.65 | -1.16 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-10-30 | $62.48 | Bristol Myers Squibb Q3 2026 results | 2.35 | -1.45 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-06 | $62.14 | Bristol Myers Squibb Q3 2026 results | 2.35 | -1.45 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $63.43 | Bristol Myers Squibb Q3 2026 results | 2.35 | -1.47 | 3.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $58.80 | Bristol Myers Squibb Q3 2026 results | 2.35 | -1.36 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $61.12 | Bristol Myers Squibb Q3 2026 results | 2.35 | -1.59 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $64.88 | Bristol Myers Squibb Q3 2026 results | 2.35 | -1.65 | 8.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $59.90 | Bristol Myers Squibb Q3 2026 results | 2.35 | -1.39 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $54.98 | Bristol Myers Squibb Q3 2026 results | 2.35 | -0.93 | 0.66x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-24 | $56.53 | Bristol Myers Squibb Q3 2026 results | 2.35 | -1.15 | 0.91x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
