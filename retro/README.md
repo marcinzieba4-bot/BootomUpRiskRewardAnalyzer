@@ -3747,6 +3747,68 @@ Judgement calls that could carry hindsight:
 - ECOMMERCE kept on the watch list on the FY2024-FY2026 wording (no class moves);
 - the signals, chosen by a builder who knows how 2024-2026 went; DURABLE rather than CYCLICAL (the class label only).
 
+### NKE 2026 (gap fill): the Q2 FY27 print and the reaffirmed fiscal 2027 range
+
+```bash
+python3 -I retro/generators/nke/gen_nke_fy27q2.py RELEASE_ROWS INVESTOR_DAY_ROWS CHECKLIST   # appends the print and the guide
+python3 retro/build_nke.py --weekly 2026-11-02 2026-12-27                   # 8 dates, 2026-11-06 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-10-30. EDGAR lists ten filings on NIKE's CIK from 2026-10-30 to 2026-12-28. Six
+were read: the Q2 FY27 8-K (Items 2.02 and 9.01, accepted Thursday 2026-12-17 16:15 ET, after the close; dated 2026-12-18), the
+Investor Day 8-K (Item 7.01, 2026-11-17 09:01 ET, before the open), three 8-Ks under Item 5.02 (2026-11-09, 2026-11-19 and its
+8-K/A) and, in its opening and by a search for outlook words, the savings plan's 11-K (2026-11-23). The other four are Forms 3 and 4
+and a Schedule 13G. The Q2 FY27 10-Q was not yet filed. No rule changed, and no code but one text field:
+
+- **The print (Q2 FY27, 2026-12-18):** revenues $11,023M against $12,427M (-11.3%; -11% excluding currency changes), gross margin
+  40.81% (+21.8bp), pre-tax margin 7.19% (-84.5bp), inventories $7,473M (-3.3%; +8.0pp against revenue), diluted EPS $0.37 against
+  $0.53. The year-ago quarter matches the Q2 FY26 print, and the six months equal Q1 plus Q2. EPS is GAAP: the release publishes no
+  adjusted figure for the quarter, and it gives the valuation allowance on deferred tax assets in China as a reason for the 31.5% tax
+  rate, with no figure excluding it.
+- **The guide, reaffirmed in numbers:** adjusted diluted EPS "to be in the range of $1.15 to $1.35, which excludes approximately $0.15
+  of restructuring expenses related to Pace for fiscal 2027". FY27E stays at the midpoint, $1.25. The release's outlook replaces the
+  Q1 FY27 words from 2026-12-18.
+- **An operating margin guide, display only.** Both releases add "an adjusted operating margin of approximately 6 percent". The NKE
+  builder's margin is the GAAP pre-tax margin, and it has no field for any other: gross-margin guides in basis points have been
+  display only since 2012. The guide is on another basis (before other income and expense and interest, and without the Pace charges)
+  and no filing read gives fiscal 2026 on that basis to step from. So there is no margin step.
+- **The guide line's closing words** on 2026-12-18 and 2026-12-24 come from a new text field on the guide, `no_guide_text` ("no FY27
+  revenue guide in numbers, and no guide for the pre-tax margin the signal uses"), because "no margin guide in numbers" would
+  contradict the quoted 6 percent. The builder reads it as text only: no input, class, tier or other date changes.
+- **The Investor Day adds nothing** (the ACN 2026-10-14 rule): it reaffirms the fiscal 2027 EPS range, and the 2031 framework (about $5
+  billion of added revenue, an operating margin of 12-14%, adjusted EPS of $3.00 to $3.50) is a multi-year target (the LOW rule).
+- **Dividend** unchanged at $0.41 a quarter. **No new vintage:** the FY2026 10-K (2026-07-16) stands, with its ECOMMERCE watch.
+- **Anachronism list:** Full Stride Ahead, the strategy named on 2026-11-17. No NKE model, fact sheet or template contains it.
+- **Adds nothing:** the chief accounting officer (2026-11-09), a director's resignation and a committee seat (2026-11-19), the 11-K.
+
+Checks: `verbatim.py` 26/26. The 983 dates of 2008-2026-10-30 rebuild byte for byte. `retro_tool run` passes on all eight; its
+warning on 2027 and 2031 is NIKE's own "fiscal 2027" and, for 2031, the digits of the 0.2031 tax rate. Controls: fourteen fields of the
+new print, guide and source, altered one at a time, each change exactly 2026-12-18 and 2026-12-24 (five over all 991 dates, nine over the
+dates from 2024). The firewall changes none of the 983, 989 and 991 models before 2026-10-31, 2026-12-18 and 2026-12-28.
+`forward_refs` 0, `selftext` 0 misses in 27 tokens. `leak_scan` finds 0 hits in 144 pairs on the new dates; over all 991 it lists 45 on
+earlier ones, all read and none a leak: a close of $44.67, a 52-week low of $45.93, a computed revenue base of $41.49B (13 dates) and
+FY2015's diluted shares after the 2015 split, 1,768.8M (30). A grep of the 989 models before 2026-12-18 for 25 new figures and
+phrases finds none.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on seven dates, FAIR and WATCHLIST on 2026-12-18.** $31.75-38.59, 25.4-30.9x the range's $1.25 (the 12th-36th
+  percentile). The class follows Ratio B, which falls with the price: 3.99 on 2026-11-06, 1.83 on 2026-11-20, 3.26 on 2026-11-27, 1.60 on
+  2026-12-18 ($31.75) and 1.91 on 2026-12-24 ($33.29). The print itself does not move Ratio B, which rests on BEAR and BULL.
+- **The print lowers BASE and the composite:** BASE -9.5%/yr (Q2's -11% plus the buyback) instead of -3.5%, and the proxy composite
+  1.85 instead of 2.20: revenue growth reads BEAR (below -8%) and the gross-margin change BASE instead of BULL. The adjusted gap
+  goes from +0.04 on 2026-12-11 to -0.28 and -0.35.
+- **The floor** stays $30 (24x $1.25); the price stood 6-29% above it. BEAR is $9, BULL $46.
+- **Robustness:** seven of eight variants agree on six dates; on 2026-11-20 three and on 2026-12-18 five.
+
+How far each call moves the classes (the eight dates with one input changed; no outcome consulted):
+- the FY27 range not used (FY26's $2.10 standing) would change all 8 classes and all 8 tiers, to CHEAP and BUY;
+- the 6% operating margin as a guided margin step from FY26's 8.41% pre-tax margin, from 2026-11-20 (BASE -43.7%, then -49.7%/yr), would
+  change 1 class (2026-12-18, FAIR to RICH) and no tier;
+- BASE on reported revenue growth would change none.
+
+Judgement calls that could carry hindsight: the operating margin guide kept display only (1 class) and the Investor Day's 2031 targets
+left out; the FY27 range at its midpoint (8 classes) and the rest are the NKE 2024-2026 calls.
+
 ## AVGO (Avago Technologies): the sixth ticker, in staging, from its 2009 listing
 
 The AVGO series is built apart from ACN, UNP, LOW, AAPL and NKE and shares nothing with them but the machinery: its own fact sheet
