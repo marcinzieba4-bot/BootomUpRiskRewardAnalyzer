@@ -131802,12 +131802,12 @@ The hindsight results are in `staging/retrospective/ALL/FINDINGS.md`: hypotheses
 
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
-The six series add 5,494 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
+The six series add 5,496 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
 
 | Series | First | Last | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | All | Findings | Two-year tests |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [TTWO](../staging/retrospective/TTWO/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [TTWO](../staging/retrospective/TTWO/FINDINGS.md) | [TTWO](../staging/retrospective/TTWO/DIAGNOSTICS.md) |
-| [TMUS](../staging/retrospective/TMUS/SERIES.md) | 2016-02-18 | 2026-12-11 | 0 | 0 | 98 | 209 | 258 | 565 | [TMUS](../staging/retrospective/TMUS/FINDINGS.md) | [TMUS](../staging/retrospective/TMUS/DIAGNOSTICS.md) |
+| [TMUS](../staging/retrospective/TMUS/SERIES.md) | 2016-02-18 | 2026-12-24 | 0 | 0 | 98 | 209 | 260 | 567 | [TMUS](../staging/retrospective/TMUS/FINDINGS.md) | [TMUS](../staging/retrospective/TMUS/DIAGNOSTICS.md) |
 | [VZ](../staging/retrospective/VZ/SERIES.md) | 2008-01-04 | 2026-12-24 | 105 | 209 | 208 | 209 | 260 | 991 | [VZ](../staging/retrospective/VZ/FINDINGS.md) | [VZ](../staging/retrospective/VZ/DIAGNOSTICS.md) |
 | [T](../staging/retrospective/T/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [T](../staging/retrospective/T/FINDINGS.md) | [T](../staging/retrospective/T/DIAGNOSTICS.md) |
 | [DTEGY](../staging/retrospective/DTEGY/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [DTEGY](../staging/retrospective/DTEGY/FINDINGS.md) | [DTEGY](../staging/retrospective/DTEGY/DIAGNOSTICS.md) |
@@ -131831,13 +131831,57 @@ The issuer stresses test a five-year P/E, the last actual positive EPS in place 
 
 ### TMUS · T-Mobile US
 
-[Generator, sources, calibration and exact replay](generators/tmus/README.md). CIK 1283699 covers both MetroPCS and the combined issuer. The 2013 reverse acquisition made private T-Mobile USA the accounting acquirer. TMUS began NYSE trading May 1, 2013 and moved to Nasdaq October 27, 2015. No MetroPCS quote enters a multiple, return or volatility. The first two public fiscal years fail the exceptional-item screen. FY2013's $162m integration and restructuring costs exceeded $51m pretax income. FY2014's $840m spectrum gain exceeded $413m pretax income. No clean full-year EPS was found. FY2015 $0.82 became eligible February 17, 2016, giving **565 weeks, February 18, 2016 to December 11, 2026**. The five periods contribute 0, 0, 98, 209 and 258, leaving 424 ineligible weeks.
+[Generator, sources, calibration and exact replay](generators/tmus/README.md). CIK 1283699 covers both MetroPCS and the combined issuer. The 2013 reverse acquisition made private T-Mobile USA the accounting acquirer. TMUS began NYSE trading May 1, 2013 and moved to Nasdaq October 27, 2015. No MetroPCS quote enters a multiple, return or volatility. The first two public fiscal years fail the exceptional-item screen. FY2013's $162m integration and restructuring costs exceeded $51m pretax income. FY2014's $840m spectrum gain exceeded $413m pretax income. No clean full-year EPS was found. FY2015 $0.82 became eligible February 17, 2016, giving **567 weeks, February 18, 2016 to December 24, 2026**. The five periods contribute 0, 0, 98, 209 and 260, leaving 424 ineligible weeks.
 
 The sheet has 89 sources, 45 releases (Q3 2015 supplies the first sequential comparison), 18 historical vintages, 14 common dividend announcements and seven capital authorizations. Earnings come from 8-K Exhibit 99.2 as issued, with numeric (Core) Adjusted EBITDA guidance from Exhibit 99.1. Absent a consolidated revenue or EPS guide, BASE uses the latest reported total sales change. The April 2020 Sprint close withdrew standalone guidance. Q1 still excludes Sprint, Q2 onward includes it, and continuing diluted EPS excludes the disposed prepaid operation. The September 2025 UScellular estimates cover the acquired business. The 2026 target of $77B covers service revenue only. Acquisition effects remain in the growth and diluted-share signals.
 
 Use published EPS excluding tax changes, spectrum and hurricane effects in FY2017 ($2.29 vs $5.20). FY2022's $3.7B after-tax merger charge alone exceeds $2.59B net income. Skip FY2022 in EPS and P/E, retain revenue and shares, and carry FY2021 $2.41 until the FY2023 release. FY2020 and FY2021 are close calls under the gross identified-charge screen and remain at GAAP continuing EPS. Rule T uses the FY2009–15 operating history available at the first qualifying print, with shorter cost and churn histories. Impairments widen margin bands. Service and total revenue growth, phone churn change, service costs relative to service revenue and operating margin change are the five signals. Account churn replaces phone churn in 2026 and the absent phone series scores BASE. Competition and leverage evidence from each annual filing supports DURABLE risk 2. Streaming can replace a video bundle while leaving the need for a network connection intact.
 
 The sheet regenerates byte-for-byte, 967/967 checks verbatim. Independent validation matched 360/360 current and comparative revenue, operating income, diluted share and diluted continuing EPS values from original 10-Q and 10-K accessions. Forward references 0/214 dated facts, self-text 0 misses on 355 tokens. The Q1 2020 guide explicitly names Q2 2020. All seven program expiries are dates published by the issuer. Apparent leak-scan hits from trading-day counts include 1,164 on August 16, 2019, 1,806 on March 4, 2022 and 1,927 on August 26, 2022. The issuer-specific sensitivities test a five-year P/E window, reported FY2017, retaining FY2022, service growth for BASE and an account-churn proxy. The shortened window affects multiples only. The churn proxy deliberately tests the incompatible denominator. Two further checks substitute a rolling sum of quarterly EPS and remove growth extrapolation when Sprint appears on just one side of the sales comparison.
+
+### TMUS 2026 (gap fill): no new fact, two dates on the Q3 2026 report
+
+```bash
+python3 retro/build_tmus.py --weekly 2026-12-14 2026-12-27                  # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-12-11. EDGAR's submissions index for T-Mobile US (CIK 1283699, the only one the series uses)
+lists two filings from the close of 2026-12-11 to 2026-12-28: a Form 4 (2026-12-14) and a Form 144 (2026-12-23), not read. There is no 8-K,
+10-Q or 10-K. No fact or rule changed. The builder's last allowed date moves from 2026-12-11 to 2026-12-24 (one literal). The ledger and
+its generator are untouched.
+
+- **Facts in force on both dates:** the Q3 2026 report (dated 2026-10-29), the FY2025 10-K with its $9.72 EPS, the $1.17 quarterly dividend announced on
+  2026-12-03 and the $18.2 billion return authorization, which runs through 2026-12-31. No filing in the gap names a program for 2027.
+- **The last filings before the gap were read again.** The 8-K of 2026-12-07 (21:01 ET, dated 2026-12-08) reaffirms the 2026 guidance, which is in the ledger. It
+  also expects device subsidies and distribution spending to rise in 2027, without a figure, so that is no input. The 8-K of
+  2026-12-08 elects a director and adds nothing. T-Mobile's own page confirms the dividend.
+- **Weeks:** 2026-12-18 is a Friday. Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 565 dates of 2016-02-18 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both new dates, without warnings.
+`firewall.py` does not know TMUS, so the ticker's own replay stands in, with a planted test beside it:
+- `extended_review.py TMUS replay` rebuilds all 567 models byte for byte with every later fact and quote removed. Its controls alter one active value at
+  a time: all 44 quarterly, 17 annual and 14 dividend controls change the model. `audit` passes on 567. Both were run from a scratch wrapper,
+  because the shared tool's last date range ends on 2026-12-11 and it refuses later dates. The shared file is unchanged.
+- A scratch script planted absurd later facts in ten lists of the ledger and multiplied the later prices by ten, in memory. None of the 565 and 567
+  models before 2026-12-14 and 2026-12-28 changed and none held planted text. Planted before the last three dates, the same facts make the builder refuse them.
+- `leak_scan` exits non-zero on 16 hits in 466,607 pairs, none on a new date. They are the ones the [generator notes](generators/tmus/README.md) explain:
+  three counts of P/E observations and the $1,085 million fall in equipment revenue on 13 dates of 2022. `forward_refs` finds 0 in 214 facts.
+- The gap has no fact to verify word for word, control or grep for. `verbatim.py`, the generator and the full `selftext` were not run again, because the
+  ledger did not change. `selftext` from 2026-12-12 had no fact to scan.
+- One report was read from top to bottom (2026-12-24): no sentence contradicts a quoted guide or the price.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on both dates, as on 2026-12-11.** Only the price moves: $158.27, then $164.96 and $172.89. Ratio B rises from 0.41x to 0.45x and
+  0.50x, and the adjusted gap narrows from +1.36 to +1.31 and +1.25 (UNDERVALUED throughout).
+- **The price is still below the EPP floor** of 19x and $184.68: 11% below on 2026-12-18 and 6% on 2026-12-24 (14% on 2026-12-11).
+- **The scenarios barely move:** BEAR $58.81, BASE $225.34 then $224.29, BULL $401.52, XBULL $1,414.27, the proxy composite 2.55. The multiple is 17.0x and
+  17.8x against medians of 21.4x and 21.3x (the 6th and 12th percentile). The small steps come from old days leaving the ten-year window.
+- **Robustness:** 8 of 8 variants read CHEAP on both dates. The tier is BUY in 7 of 8. With multiples one band cheaper it is ACCUMULATE.
+- **On 2026-12-24:** $172.89, 17.8x, CHEAP, BUY, Ratio B 0.50x.
+
+Judgement calls that could carry hindsight: none new. The two dates inherit the TMUS calls, above all FY2022 excluded from the EPS history and
+the FY2020 and FY2021 EPS kept, which lift the upper multiples behind BULL and XBULL.
 
 ### VZ · Verizon Communications
 
