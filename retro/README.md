@@ -1891,6 +1891,56 @@ Judgement calls that could carry hindsight:
 - taking each year's comparable sales from the Q4 infographics (text only), and leaving the acquired segment out of the
   segment bridge (display only).
 
+### LOW 2026 (gap fill): the Q3 FY26 print and the updated fiscal 2026 guide
+
+```bash
+python3 -I retro/generators/low/gen_low_fy26q3.py RELEASE_ROWS INFOGRAPHIC_ROWS CHECKLIST   # appends the print and the guide
+python3 retro/build_low.py --weekly 2026-10-26 2026-12-27                    # 9 dates, 2026-10-30 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-10-23. Every filing on Lowe's CIK from 2026-10-24 to 2026-12-28 was read, except
+Forms 4 and 144 and one Schedule 13G/A. No code changed and no rule changed; the frozen LOW 2024-2026 rules apply as written:
+
+- **The print (Q3 FY26, 2026-11-18, before the open; 8-K accepted 08:45 ET):** net sales $22,756M against $20,813M (+9.3%), comparable
+  sales +1.8%, gross margin 32.95% (-124bp), adjusted operating margin 11.74% against 12.41% (-67bp; GAAP 11.32%, -60bp), adjusted
+  diluted EPS $3.10 against $3.06 (GAAP $2.98 and $2.88). Inventory $18,312M against $17,183M (+6.6%, -2.7pp against sales). The
+  adjusted figures exclude $96 million of ADG and FBM intangible asset amortization, as in Q1 and Q2.
+- **The guide:** sales of approximately $92.5 billion (from $92.0 billion; +7.2% on FY25's $86.29 billion, read as a dollar level because
+  the release states no percentage, as in Q2), comparable sales +0.5% (from flat), adjusted operating margin 11.5% (from 11.6%; GAAP
+  11.1%), adjusted EPS $12.25 (unchanged; GAAP $11.75), tax rate 24.5%. The guided margin step from FY25's 12.11% is -61bp.
+- **Tariff refunds stay in.** The quarter's EPS includes $0.34 of IEEPA refunds on both bases, and no company figure excludes them (the
+  one-off rule, as for Q2's $0.11). The Q2 guide excluded "any potential additional tariff refunds in the second half of the year"; the
+  Q3 release says only that its outlook reflects "operational results for the first three quarters". The model keeps $12.25.
+- **Adds nothing:**
+  - the Q3 10-Q (accepted 2026-11-25 at 16:35 ET, so 2026-11-27): the release's figures again, the $1.25 dividend already in force from
+    2026-08-19, capital-expenditure guidance, and "no material changes" in the risk factors, so the ECOMMERCE event stands;
+  - the investor-conference 8-K of 2026-12-09 (before the open): it reaffirms the fiscal 2026 outlook without numbers and gives no
+    fiscal 2027 figure. The conference presentation is not in the filing (the 2024-12-11 rule);
+  - the officer and award 8-Ks of 2026-11-17, 2026-12-07 and 2026-12-15 (the last also a 401(k) blackout notice).
+- **No new vintage:** the FY2025 10-K stands; DURABLE, risk 2, ECOMMERCE on the watch list.
+
+Checks: `verbatim.py` 41/41. The 982 dates of 2008-01-04 to 2026-10-23 rebuild byte for byte. `retro_tool run` passes on all nine.
+Controls: `controls.py` (the print's EPS) and 12 more in memory (five guide fields, six print fields, one source text; the tool does not
+reach LOW's list-form guides) each change exactly the six dates from 2026-11-19 and no earlier date. The firewall changes none of the
+982, 985 and 991 models before 2026-10-26, 2026-11-18 and 2026-12-28. `leak_scan` 0 hits in 3,206 pairs, `forward_refs` 0. `selftext`
+first listed two words, both read: EBIT (a method term) and February (the expected month of the next print, the wording of the earlier
+Q3 print); with them allowed, 0 misses in 42 tokens. A grep of every earlier date for the new figures finds none of them, only the same
+digits in EPS and growth arithmetic of 2008-2025.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH on all nine dates,** after CHEAP on the eight to 2026-10-23. No new fact came with the change: the price rose from $198.68
+  (16.2x, the 25th percentile) to $209.07 on 2026-10-30 (17.1x, the 36th) and peaked at $239.53 on 2026-12-04 (19.6x, the 77th).
+- **Tier:** BUY on 2026-10-30, ACCUMULATE on 6 dates, WATCHLIST on 2026-11-27 and 2026-12-04 (Ratio B 1.26x and 1.37x).
+- **The print moves two inputs in opposite directions.** The proxy composite rises from 1.50 to 1.65, because the inventory gap goes from
+  +0.2pp (BASE) to -2.7pp (BULL). BASE growth falls from +7.4% to +7.1%/yr on the lower margin guide. Gross margin, sales growth and
+  the margin step read BEAR. BEAR (-8.4%/yr), BULL (+13.3%/yr) and the EPP floor ($184, 15x) do not change.
+- **2026-12-24:** $219.40, 17.9x (the 49th percentile), Ratio B 0.81x, adjusted gap -0.58. RICH is not a strong call here: only 4 of the
+  8 robustness variants on that date keep it, and 3 of 8 on 2026-10-30, 2026-11-19 and 2026-12-18.
+- **The GAAP figures** of the Q2 and Q3 guides would change no class (RICH throughout) and 5 of the 9 tiers, each one step lower.
+
+Judgement calls that could carry hindsight: none new. The nine dates inherit the 2024-2026 calls, above all the adjusted figures where a
+guide gives both bases, and refunds the company does not strip out staying in EPS.
+
 ## AAPL (Apple): the fourth ticker, in staging
 
 The AAPL series is built apart from ACN, UNP and LOW and shares nothing with them but the machinery: its own fact sheet
