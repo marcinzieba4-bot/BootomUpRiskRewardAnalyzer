@@ -907,3 +907,10 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-23 | $55.86 | - | 2.35 | +0.85 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-10-29 | $54.51 | - | 2.55 | +1.09 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-11-06 | $47.87 | - | 2.55 | +1.31 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $49.44 | - | 2.55 | +1.26 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $44.81 | - | 2.55 | +1.44 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $47.47 | - | 2.55 | +1.33 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $48.91 | - | 2.55 | +1.26 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $46.39 | - | 2.55 | +1.36 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $47.20 | - | 2.55 | +1.33 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $48.82 | - | 2.55 | +1.26 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |

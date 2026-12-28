@@ -10897,6 +10897,7 @@ python3 retro/build_bkr.py --weekly 2010-01-04 2013-12-31                   # 20
 python3 retro/build_bkr.py --weekly 2014-01-01 2017-06-30                   # 183 dates, 2014-01-03 .. 2017-06-30 ("BKR 2014-2017")
 python3 retro/build_bkr.py --weekly 2019-01-28 2021-12-31                   # 153 dates, 2019-02-01 .. 2021-12-31 ("BKR 2018-2021")
 python3 retro/build_bkr.py --weekly 2022-01-03 2026-11-06                   # 253 dates, 2022-01-07 .. 2026-11-06 ("BKR 2022-2026")
+python3 retro/build_bkr.py --weekly 2026-11-09 2026-12-27                   # 7 dates, 2026-11-13 .. 2026-12-24 ("BKR 2026 (gap fill)")
 for d in staging/retrospective/BKR/20*/; do
   python3 retro/retro_tool.py --archive staging/retrospective run "$d"
   python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
@@ -11623,6 +11624,58 @@ Judgement calls that could carry hindsight:
 - the fiscal-year revenue guide read from a conference presentation, with Chart in it (no class moves);
 - CYCLICAL and the themes, as before (text only);
 - the non-earnings 8-Ks read by their item text.
+
+### BKR 2026 (gap fill): no new fact, seven more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_bkr.py --weekly 2026-11-09 2026-12-27                   # 7 dates, 2026-11-13 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-06. Both registrants were listed from 2026-11-05 to 2026-12-28: Baker Hughes Company
+(CIK 1701605) has two 8-Ks and an S-3ASR besides Forms 4, a Form 144 and a Schedule 13G (not read); Baker Hughes Holdings LLC (808362) has
+only the same S-3ASR. No fact, code or rule changed, so there is no generator:
+
+- **The 8-K of 2026-11-20** (Item 8.01, accepted 16:15 ET, after the close, so dated Monday 2026-11-23) updates the Chart Industries
+  financial statements to June 30, 2026 and the pro forma statements of income. Adds nothing: pro forma figures (2025 revenue $31,647M and
+  $2.09 a diluted share, against $27,733M and $2.60 reported) are not the company's reported history, "for illustrative purposes only" in
+  its words, as with the first pro forma statements of 2026-10-01. Chart has been in the reported figures since the Q3 2026 release. The
+  8-K and the pro forma exhibit were read closely; Chart's own statements were searched for guidance, dividends and Baker Hughes.
+- **The S-3ASR** (accepted 2026-11-30 16:15 ET, dated 2026-12-01) is a shelf registration: no guide, dividend rate or restated figure.
+  Its business description was read; the terms of the securities and Part II were searched.
+- **The 8-K of 2026-12-14** (Items 7.01 and 8.01, accepted 06:30 ET, before the open; read with both exhibits) announces the sale of the
+  Subsea & Surface Pressure Systems business to Expro for $3.5 billion ($1.925 billion of it cash), to close in the second half of 2027.
+  A pending deal adds nothing (the rule already used for Chart): the business stays in revenue until it closes, no revenue figure is given
+  for it alone, and no guide is changed.
+- **An October guide that no filing states.** That presentation gives 2026 adjusted EBITDA of "~$5.3B" and a 17.8% margin at "the mid-point
+  of 2026 full-year guidance as of October 28, 2026", the day of the Q3 call. The September range's midpoint is $5,175M on $29,400M (17.6%),
+  so the guidance was evidently raised. Neither the Q3 2026 release nor its 10-Q gives the new range (both searched again), and the
+  presentation gives no revenue figure. Nothing is derived from two rounded figures, so $28,500-30,300M stands. Read as about $29.8B from
+  2026-12-14 (a test only), BASE would be +9.1%/yr instead of +7.7% on 2026-12-18 and 2026-12-24, with class, tier and Ratio B unchanged.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged; no new name reaches a model.
+
+Checks: the 903 dates to 2026-11-06 rebuild byte for byte. `retro_tool run` passes on all seven. The firewall changes none of the 903 models
+before 2026-11-07 and none of the 910 before 2026-12-28, with no planted text. With no new fact, `verbatim.py`, the controls and the grep of
+earlier dates for new figures have nothing to test and were not run; `forward_refs` and `selftext` from 2026-11-07 had no fact to scan.
+`leak_scan` over all 910 models exits non-zero on 42 hits in 1,493,350 pairs, all in 2008-2021 models and all read: each is the date's own
+close, 52-week high or fiscal-year revenue estimate that shares its digits with a later margin or tax rate (11.65, 11.72, 20.87, 22.32,
+24.27, 27.27).
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all seven,** as on 2026-11-06, robustness 8 of 8: $44.81-49.44, 17.2-19.0x FY25's $2.60, under a 21.5-21.7x median.
+  Label CYCLICAL, RISK PRICED IN.
+- **The scenarios barely move:** BEAR $37, BASE $65-66, BULL $134-136, the proxy composite 2.55; Ratio B 0.09-0.14x and the adjusted gap
+  +1.26 to +1.44 follow the price.
+- **The EPP floor steps from $44 to $42 on 2026-11-20:** the week's fall lowers 2026's own P/E low, and with it the median of the yearly
+  lows, from 17x to 16x rounded down.
+- **On 2026-12-24:** $48.82, 18.8x, CHEAP, BUY, Ratio B 0.14x, EPP floor $42 (the price 17% above it).
+- **The BULL price still rests on the gap in the history** (2018's $0.45 to 2025's $2.60, +28.5%/yr; "BKR 2022-2026"), so the low Ratio B
+  is weaker evidence than it looks.
+- **A stale fixed sentence, left alone:** catalysts (1) and (3) say no filing guides revenue, although the guide line above them quotes the
+  September range. It has been so since 2026-09-11; correcting it would change earlier models, so it is reported, not edited.
+
+Judgement calls that could carry hindsight: the October guidance left out (above); otherwise none new, the seven dates inherit the BKR
+2022-2026 calls.
 
 ## PFE (Pfizer): the fifteenth ticker, in staging
 
