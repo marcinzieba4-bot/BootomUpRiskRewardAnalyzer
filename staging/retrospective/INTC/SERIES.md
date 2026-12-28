@@ -992,3 +992,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $59.66 | Intel third-quarter 2026 results | 3.35 | -0.45 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-20 | $51.28 | Intel third-quarter 2026 results | 3.35 | -0.29 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-27 | $57.40 | Intel third-quarter 2026 results | 3.35 | -0.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $58.51 | Intel third-quarter 2026 results | 3.35 | -0.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $54.65 | Intel third-quarter 2026 results | 3.35 | -0.33 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $58.80 | Intel third-quarter 2026 results | 3.35 | -0.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $57.07 | Intel third-quarter 2026 results | 3.35 | -0.34 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
