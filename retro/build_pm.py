@@ -87,8 +87,8 @@ ENGINE = os.path.join(HERE, "templates", "pm_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PM")
 SYMBOL = "PM"
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
-               ("2022-01-01", "2026-11-27")]
-LAST_BUILT = "2026-11-27"   # the facts were read to the end of 2021: later dates need the next batch's facts first
+               ("2022-01-01", "2026-12-24")]
+LAST_BUILT = "2026-12-24"   # every filing was read to 2026-12-28: later dates need the next batch's facts first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"volume": (1, 2, 3, 6), "gross_margin": (-250, -100, 50, 180), "revenue": (-2, 4, 10, 14),
                      "opex_gap": (23, 11, -1, -3), "op_margin": (-410, -200, 10, 180)}
