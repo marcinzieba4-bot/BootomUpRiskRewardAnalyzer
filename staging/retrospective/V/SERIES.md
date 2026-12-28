@@ -894,3 +894,9 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-29 | $410.54 | Visa Inc. fiscal Q4 2026 results | 1.70 | -1.03 | 1.16x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-11-06 | $422.65 | Visa Inc. fiscal Q4 2026 results | 1.70 | -1.24 | 1.36x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-13 | $425.76 | Visa Inc. fiscal Q4 2026 results | 1.70 | -1.27 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $401.87 | Visa Inc. fiscal Q4 2026 results | 1.70 | -0.93 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $429.56 | Visa Inc. fiscal Q4 2026 results | 1.70 | -1.30 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $430.97 | Visa Inc. fiscal Q4 2026 results | 1.70 | -1.31 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $429.40 | Visa Inc. fiscal Q4 2026 results | 1.70 | -1.29 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $428.21 | Visa Inc. fiscal Q4 2026 results | 1.70 | -1.27 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $447.41 | Visa Inc. fiscal Q4 2026 results | 1.70 | -1.45 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
