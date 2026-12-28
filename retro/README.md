@@ -49065,6 +49065,55 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/AMD/FINDINGS.md`: hypotheses, never inputs.
 
+### AMD 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_amd.py --weekly 2026-11-30 2026-12-27                   # 4 dates, 2026-12-04 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-27. EDGAR's submissions index for AMD (CIK 2488, the only one the series uses)
+lists eight filings from the close of 2026-11-27 to 2026-12-28: one 8-K, four Forms 4 and three Forms 144 (the last two kinds not read).
+There is no 10-Q, 10-K, Item 2.02 or Item 7.01 filing. A second look through EDGAR's full-text search failed (a server error), so the list
+rests on the index alone. No fact, code or rule changed, so there is no generator; the AMD 2022-2026 rules apply as written:
+
+- **The 8-K of 2026-12-08 adds nothing** (Item 5.02, accepted 16:09 ET, after the close, so dated 2026-12-09; read in full, no exhibit
+  but the cover page data). Mark Papermaster becomes President and stays Chief Technology Officer; Forrest Norrod, the head of the
+  data center business, retires on 2027-09-16 and moves to an advisory role from 2026-12-08. No reported figure, guided number or
+  dividend.
+- **Two filings from the last built week add nothing either.** The 8-K of 2026-11-20 (Item 5.03, accepted 16:19 ET): amended bylaws, read
+  (the exhibit not). The S-3ASR, a form the 2022-2026 part did not fetch, of 2026-11-23 (accepted 16:15 ET) registers up to
+  336,934,324 shares for resale by their holders: the OpenAI and Meta warrants (160 million each, vesting on GPU purchases) and the
+  World Labs and Taalas acquisition shares. Its text was read in part and searched for dividends, guidance and recent developments; it
+  gives no result, guide or restated share count, and shares reach BASE only through a print's diluted count, as before.
+- **Facts in force on all four dates:** the Q3 2026 print (2026-11-04), its Q4 2026 revenue guide ("approximately $17 billion, plus or
+  minus 3%"), the FY2025 10-K vintage and no dividend. The print's 12 statement and balance sheet rows and the guide's sentence were
+  matched again to the release; the release and the Q3 10-Q declare no dividend.
+- **Weeks:** Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged; no new name reaches a model.
+
+Checks: the 987 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 987 models before 2026-11-30 and none of the 991 before 2026-12-28, with no planted text. With no new fact
+there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run;
+`forward_refs` and `selftext` from 2026-11-28 had no fact to scan. `leak_scan` on the new dates has no later fact to test (0 pairs). Over all
+991 models it exits non-zero on 34 hits in 2,321,454 pairs, all read: each is the date's own close, 52-week high or low, P/E percentile or
+trading-day count, sharing its digits with a later figure. One new model and its report were read from top to bottom (2026-12-24): no
+sentence contradicts a quoted fact.
+
+Seen in the build (method behaviour, not tuned):
+- **FAIR on 2026-12-04 and 2026-12-11, RICH on 2026-12-18 and 2026-12-24** (FAIR on 2026-11-27). Only the price moves: $424.54 on
+  2026-11-27, then $451.14, $420.28, $512.84 and $481.10.
+- **The line is Ratio B 0.90x:** the price is more than 200% above the EPP floor on every date (+437% to +555%), and there the classifier
+  reads RICH from 0.90x. Ratio B is 0.84x, 0.73x, 1.06x and 0.93x. About $473 a share separates the two classes on 2026-12-24.
+- **Tier:** ACCUMULATE, BUY, ACCUMULATE, ACCUMULATE (ACCUMULATE on 2026-11-27).
+- **The scenarios stand still:** BEAR $8.96, BASE $566-572, BULL $980-991, XBULL $4,318-4,320, the proxy composite 2.50, the EPP floor 30x and
+  $78.30, 161-197x FY25's $2.61 against an 87x median (the 79th-91st percentile).
+- **Robustness:** 7, 7, 7 and 6 of 8 variants keep the class. With multiples one band cheaper every date is RICH and AVOID; one band
+  richer, FAIR and BUY.
+- **On 2026-12-24:** $481.10, 184.3x, RICH, ACCUMULATE, Ratio B 0.93x, adjusted gap +0.38, the price 514% above the EPP floor.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the AMD 2022-2026 calls, above all GAAP EPS rather than the
+company's non-GAAP figure (106 classes there).
+
 ## ADBE (Adobe Systems Incorporated): the fifty-sixth ticker, in staging, 2008-2009
 
 The ADBE series is built apart from the other fifty-five and shares nothing with them but the machinery: its own fact sheet
