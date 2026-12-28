@@ -236,7 +236,7 @@ THEME_SIGNAL_NAME    = 'Disruption theme: none in scope'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme covers oilfield services and equipment'
 THEME_SUMMARY        = 'ENERGY_TRANSITION is live from 2015-12-12 but scoped to oil, gas and coal reserves and refining; no theme in scope has dated evidence'
 KEY_TRIGGER_TAIL     = "Customers' spending drives revenue, by the company's own account; the bear needs\n  that spending to fall, not only one quarter's orders."
-CATALYST_3      = '(3) A FY26 guide — none in numbers: no filing guides EPS, revenue or a margin; the Q2 2026 release on the work in hand: \'Remaining Performance Obligations ("RPO") in the second quarter of 2026 ended at $40.1 billion, an increase of $4.0 billion from the first quarter of 2026.\''
+CATALYST_3      = '(3) A FY26 guide — no EPS or margin guide in numbers; revenue is guided in the presentation of 2026-09-09; the Q2 2026 release on the work in hand: \'Remaining Performance Obligations ("RPO") in the second quarter of 2026 ended at $40.1 billion, an increase of $4.0 billion from the first quarter of 2026.\''
 CATALYST_4      = '(4) Capital expenditures — Capital expenditures, net of proceeds from disposal of assets, were $236 million for the second quarter of 2026, of which $135 million was for OFSE and $85 million was for IET.'
 
 # ═════════════════════════════════════════════════════════════════════════════
@@ -682,7 +682,7 @@ for name_, kw in VARIANTS:
 print()
 print("═" * W)
 print("  Key catalysts to watch (from the as-of date):")
-print(f"  (1) {NEXT_PRINT} — the next read on orders ({L['orders_pct']:+.1f}% now); no revenue or EPS guide to read it against")
+print(f"  (1) {NEXT_PRINT} — the next read on orders ({L['orders_pct']:+.1f}% now); no EPS guide to read it against; FY26 revenue is guided in the presentation of 2026-09-09")
 print(f"  (2) Gross margin — {L['gross_margin_bp']:+.1f}bp in {L['quarter']}: pricing, mix and productivity against costs")
 print(f"  {CATALYST_3}")
 print(f"  {CATALYST_4}")

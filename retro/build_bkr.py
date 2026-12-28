@@ -637,6 +637,10 @@ def build_bhge(as_of, facts, raw, spx, out):
     kind, pit_risk = "CYCLICAL", 2
     cat3 = (f"(3) A {fy_now} guide — none in numbers: no filing guides EPS, revenue or a margin; the {latest['quarter']} release on the "
             f"work in hand: '{latest['rpo_note']}'")
+    if gfy:                                        # a dollar revenue guide for the year is in force: the two catalysts must not deny it
+        guided = f"revenue is guided in the {gfy[-1]['doc']}"
+        cat3 = (f"(3) A {fy_now} guide — no EPS or margin guide in numbers; {guided}; the {latest['quarter']} release on the "
+                f"work in hand: '{latest['rpo_note']}'")
     cat4 = f"(4) Capital expenditures — {latest['capex_note']}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -770,6 +774,10 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    if gfy:                                        # catalyst (1) is the engine's own line: same words where no guide is in force
+        old = "no revenue or EPS guide to read it against"
+        assert engine.count(old) == 1, (as_of, "catalyst (1) moved in the engine")
+        engine = engine.replace(old, f"no EPS guide to read it against; {fy_now} {guided}")
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
