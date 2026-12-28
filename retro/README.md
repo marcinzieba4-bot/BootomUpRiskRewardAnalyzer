@@ -21272,6 +21272,64 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/GOOG/FINDINGS.md`: hypotheses, never inputs.
 
+### GOOG 2026 (gap fill): no new fact, six more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_goog.py --weekly 2026-11-16 2026-12-27                  # 6 dates, 2026-11-20 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-13. Both CIKs were listed to 2026-12-28. Alphabet Inc. (1652044) has the six filings
+below besides Forms 4 and 144 (not read); Google Inc. (1288776) has none since a Form 3 of 2026-07-14. Each of the six adds nothing, so no
+fact, rule or builder line changed and there is no generator:
+
+- **A Canadian-dollar note sale, four filings.** The preliminary prospectus supplement (424B5, accepted 2026-11-19 09:34 ET), the pricing
+  term sheet (FWP, 2026-11-20 06:01 ET), the final supplement (424B2, 2026-11-20 21:47 ET, so dated 2026-11-23) and the closing 8-K (Item
+  8.01, 2026-11-24 16:49 ET, so dated 2026-11-25): C$6 billion of senior notes due 2029, 2034, 2038 and 2066 at 4.100% to 6.000%, for
+  "General corporate purposes, which may include the repayment of outstanding debt." Debt offerings add nothing (the rule used for every
+  earlier note sale); the balance-sheet line stays at the Q3 2026 release's.
+- **The share count in the prospectus is older than the model's.** Both supplements attach the base prospectus of 2026-06-01, which gives
+  5,824 million Class A, 836 million Class B and 5,456 million Class C shares outstanding "As of March 31, 2026". The model takes diluted
+  shares, and its latest are the Q3 2026 release's 12,368.0M. The description of the share classes changes nothing: same three classes, no
+  split, no conversion. No revenue, EPS, margin or dividend figure for the common stock is in either supplement.
+- **The 8-A12B** (accepted 2026-11-20 16:42 ET, dated 2026-11-23) registers on Nasdaq seven series of notes due 2028 to 2045, sold under the
+  supplement of 2026-11-02 and closed with the 8-K of 2026-11-05 (already recorded as adding nothing). It is debt, not a new share class.
+  Nasdaq's certification of that listing (CERT, 2026-11-23) states the same seven series.
+- **How they were read:** the 8-K, the 8-A12B, the certification and the term sheet's terms closely; the supplements' summary, offering and
+  first risk factors closely, and the rest, with the forms of the notes, by searches for share counts, dividends, revenue, margins, capital
+  expenditure and guidance.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged; no new name reaches a model.
+
+Checks: the 985 dates to 2026-11-13 rebuild byte for byte. `retro_tool run` passes on all six, with no warning. The firewall changes none of
+the 985 models before 2026-11-16 and none of the 991 before 2026-12-28, with no planted text. With no new fact, `verbatim.py`, the controls
+and the grep of earlier dates for new figures have nothing to test and were not run; `forward_refs` and `selftext` from 2026-11-14 had no
+fact to scan. `leak_scan` over all 991 models exits non-zero on 519 hits in 3,077,803 pairs, none after 2023-01-27, six figures in all, each
+read on its own line of the model: 132.6 (325 hits) is the P/E window's maximum, computed from prices; 14.88, 664.61 and 677.618 (46 each,
+2014-2015) are earlier filings' EPS and share counts times the 2014 split, which the next 10-K then prints; 13741 and 13553 (28 each,
+2022-2023) are the whole-number parts of FY2014's 13,741.4M and FY2021's 13,553.48M shares, earlier filings' counts times the 2022 split.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E | Class | Tier | Ratio B | Adjusted gap | Above the floor | Robustness |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-13 (before) | $292.52 | 27.1x | FAIR | WATCHLIST | 1.14x | -0.14 | 50% | 7 of 8 |
+| 2026-11-20 | $264.00 | 24.4x | CHEAP | ACCUMULATE | 0.85x | +0.22 | 36% | 6 of 8 |
+| 2026-11-27 | $272.44 | 25.2x | FAIR | ACCUMULATE | 0.93x | +0.04 | 40% | 7 of 8 |
+| 2026-12-04 | $281.75 | 26.1x | FAIR | ACCUMULATE | 1.02x | -0.04 | 45% | 8 of 8 |
+| 2026-12-11 | $264.80 | 24.5x | FAIR | ACCUMULATE | 0.86x | +0.21 | 36% | 5 of 8 |
+| 2026-12-18 | $278.61 | 25.8x | FAIR | ACCUMULATE | 1.00x | -0.01 | 43% | 8 of 8 |
+| 2026-12-24 | $289.20 | 26.8x | FAIR | WATCHLIST | 1.11x | -0.12 | 49% | 7 of 8 |
+
+- **Only the price moves the calls.** The scenarios stand still: BEAR $82, BASE $420, BULL $476-478, XBULL $1,086, the proxy composite 1.80
+  and the EPP floor $194.40 (18x FY25's $10.80), against a 24.4x median.
+- **CHEAP on 2026-11-20 is a call on the line.** The class needs a Ratio B of 0.85x or less within 40% of the floor. That date has exactly
+  0.85x; 2026-12-11, at a price $0.80 higher, has 0.86x and is FAIR.
+- **Two sentences that disagree, left as they are** (reported to the coordinator). Catalyst (3) says "aggregate paid clicks and traffic
+  acquisition costs are in each release", while the revenue line of the same model says "the release gives no paid-click table". Both are in
+  360 models from 2020-02-05 on, the six here included. It is wording only: no number, class or tier depends on it.
+
+Judgement calls that could carry hindsight: none new; the six dates inherit the calls of "GOOG 2022-2026".
+
 ## JPM (JPMorgan Chase): the twenty-seventh ticker, in staging, 2008-2021
 
 The JPM series is built apart from the other twenty-six and shares nothing with them but the machinery: its own fact sheet

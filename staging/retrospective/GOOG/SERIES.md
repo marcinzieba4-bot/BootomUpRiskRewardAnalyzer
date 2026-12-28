@@ -989,3 +989,9 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-30 | $278.22 | Alphabet Q3 2026 results | 1.80 | -0.01 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | - | - | - | - |
 | 2026-11-06 | $283.93 | Alphabet Q3 2026 results | 1.80 | -0.05 | 1.03x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | - | - | - | - |
 | 2026-11-13 | $292.52 | Alphabet Q3 2026 results | 1.80 | -0.14 | 1.14x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-11-20 | $264.00 | Alphabet Q3 2026 results | 1.80 | +0.22 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $272.44 | Alphabet Q3 2026 results | 1.80 | +0.04 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-04 | $281.75 | Alphabet Q3 2026 results | 1.80 | -0.04 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | - | - | - | - |
+| 2026-12-11 | $264.80 | Alphabet Q3 2026 results | 1.80 | +0.21 | 0.86x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-18 | $278.61 | Alphabet Q3 2026 results | 1.80 | -0.01 | 1.00x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | - | - | - | - |
+| 2026-12-24 | $289.20 | Alphabet Q3 2026 results | 1.80 | -0.12 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
