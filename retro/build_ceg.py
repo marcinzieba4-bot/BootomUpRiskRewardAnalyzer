@@ -64,7 +64,7 @@ ENGINE = os.path.join(HERE, "templates", "ceg_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "CEG")
 SYMBOL = "CEG"
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
-               ("2022-01-01", "2023-12-31"), ("2024-01-01", "2026-12-11")]
+               ("2022-01-01", "2023-12-31"), ("2024-01-01", "2026-12-27")]
 MODEL_FROM = "2024-01-01"   # from here the weekly dates are the builder's (the earnings-week rule)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"gen": (-0.3, -0.1, 0.2, 0.4), "revenue": (-21, -7, 7, 24), "om": (27, 17, 8, -12),

@@ -62149,11 +62149,12 @@ are hindsight labels, never inputs: 42 dates (2024) have a two-year horizon, 92 
 
 ```bash
 python3 retro/build_ceg.py --weekly 2026-12-14 2026-12-27                   # 2 dates, 2026-12-18 and 2026-12-24
+python3 retro/build_ceg.py --gate-md                                        # GATE.md
 ```
 
 Built on 2026-12-28, to close the weeks after 2026-12-11. EDGAR's submissions index for Constellation Energy Corporation (CIK 1868275, the
 only one the series uses) lists three filings from the close of 2026-12-11 to 2026-12-28: an 8-K and two Forms 144 (the last two not read).
-There is no 10-Q or 10-K. No fact, code or rule changed, so there is no generator; the CEG 2024-2026 rules apply as written:
+There is no 10-Q or 10-K. No fact or rule changed, so there is no generator; the CEG 2024-2026 rules apply as written:
 
 - **The 8-K adds nothing** (Item 8.01, accepted 2026-12-22 17:19 ET, after the close, so dated 2026-12-23). It was read in full: the company's
   power plants in the PJM market cleared 18,625 MW in the capacity auction for the 2029-2030 planning year, at a price of 338 in every zone,
@@ -62164,8 +62165,8 @@ There is no 10-Q or 10-K. No fact, code or rule changed, so there is no generato
 - **Facts in force on both dates:** the Q3 2026 print (2026-11-09), the FY2025 vintage (2026-02-24), FY25's GAAP EPS of $7.40 and the $0.4265
   quarterly dividend (the Q4 2025 release). The Q3 2026 release was searched again: it declares no dividend.
 - **Weeks:** Christmas Day closes the last week on Thursday 2026-12-24.
-- **`GATE.md`** still ends at 2026-12-11, because its range is fixed in the builder, which this gap fill left unchanged. Both new dates pass
-  the gate.
+- **`GATE.md`** now lists the dates to 2026-12-24 (its range in the builder ends on 2026-12-27; no model depends on it). Both new dates pass
+  the gate, and no earlier line changed.
 - **Anachronism list:** unchanged, no new name.
 
 Checks: the 146 dates of 2024-02-28 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, without warnings. The firewall
