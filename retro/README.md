@@ -32017,28 +32017,40 @@ Judgement calls that could carry hindsight (the builder knows what Charter's ear
 
 Hindsight outcomes and findings, labelled as such, are in `staging/retrospective/CHTR/FINDINGS.md`: hypotheses, never inputs.
 
-### CHTR 2026 (gap fill): no new fact, five dates on the Q3 2026 print
+### CHTR 2026 (gap fill): five dates on the Q3 2026 print, no new filing, that print's capital expenditure outlook filled in
 
 ```bash
+python3 retro/tools/edgar.py fetch 1091667 <dir> --from 2026-11-06 --to 2026-11-06 --forms 8-K
+python3 -I retro/generators/chtr/gen_chtr_q3_2026_capex.py --filings <dir>  # retro/facts/CHTR.json, one display field
+python3 -I retro/tools/verbatim.py <dir>/checklist_chtr_q3_2026_capex.json  # 1/1
 python3 retro/build_chtr.py --weekly 2026-11-23 2026-12-27                  # 5 dates, 2026-11-27 .. 2026-12-24
+python3 retro/build_chtr.py --weekly 2026-11-02 2026-11-22                  # 3 earlier dates, text only
+python3 retro/build_chtr.py --gate-md                                       # GATE.md
 ```
 
 Built on 2026-12-28, to close the weeks after 2026-11-20. Every source of the fact sheet is on Charter's own CIK (1091667). EDGAR lists two
 filings there from the close of 2026-11-20 to 2026-12-28: a Form 4 (2026-12-02) and a Form 3/A (2026-12-16), neither read. There is no 8-K,
 10-Q or 10-K. The debt subsidiaries that co-file its releases, CCO Holdings LLC (1271833) and CCO Holdings Capital Corp (1271834), list
-nothing after 2026-11-06. No fact, code or rule changed; the CHTR 2022-2026 rules apply as written:
+nothing after 2026-11-06. No rule changed; the CHTR 2022-2026 rules apply as written:
 
 - **Facts in force on all five dates:** the Q3 2026 print (2026-11-06) and the FY2025 vintage (2026-01-30). No dividend.
 - **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
 - **Anachronism list:** unchanged, no new name.
-- **`GATE.md` is not rewritten.** It lists each batch's dates and still ends at 2026-11-20; the builder reports the five new dates as built,
-  none refused.
+- **The Q3 2026 print's capital expenditure outlook, missing until now** (2026-12-28, at the coordinator's request). The release of 2026-11-06
+  says "Charter expects pro forma full year 2026 capital expenditures, excluding transition capital expenditures, to total approximately
+  $13.0 billion." The 2022-2026 generator looks for "Charter currently expects", so the print was written without it, and the models said
+  the outlook "is in words". `gen_chtr_q3_2026_capex.py` fills the print's existing `capex_outlook` field with the whole sentence. The three
+  earlier dates on that print, 2026-11-06, 2026-11-13 and 2026-11-20, change with the five new ones, in two lines only: the guide line
+  quotes the outlook, and catalyst (3) reads "is a cost component". It is display only by the existing rule: no number, class or tier
+  moves, and their outcomes were not touched.
+- **`GATE.md`** now lists the dates to 2026-12-24 (its range in the builder ends on 2026-12-27; no model depends on it).
 
-Checks: the 408 dates of 2019-02-01 to 2026-11-20 rebuild byte for byte. `retro_tool run` passes on all five, without warnings. The
-firewall changes none of the 408 and 413 models before 2026-11-23 and 2026-12-28, plants no text in them and changes no gate refusal.
-`leak_scan` over all 413 models: 0 hits in 279,793 pairs, positive control 413 of 413. With no new fact there is nothing to verify word for
-word, nothing to control and no new figure to grep for, so `verbatim.py` and the controls were not run; `forward_refs` from 2026-11-21 had
-no fact to scan, and `selftext` stopped with "no dated filings", since none was downloaded for the gap.
+Checks: before the outlook was filled in, the 408 dates of 2019-02-01 to 2026-11-20 rebuilt byte for byte; with it, the 405 dates before
+2026-11-06 do. `verbatim` 1 of 1. The control (the outlook's figure altered) changes exactly the eight dates from 2026-11-06. `retro_tool run`
+passes on those eight, without warnings. The firewall changes none of the 405, 408 and 413 models before 2026-11-06, 2026-11-23 and
+2026-12-28, plants no text in them and changes no gate refusal. `leak_scan` over all 413 models: 0 hits in 280,198 pairs, positive control
+413 of 413. From 2026-11-06, `forward_refs` finds 0 in 2 facts and `selftext` 0 misses in 16 tokens. No model before 2026-11-06 holds
+"$13.0 billion".
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP and BUY on all five,** as on 2026-11-20, robustness 8 of 8, label COMPOUNDER AT LOW PRICE. Only the price moves: $128.73 on
@@ -32051,11 +32063,9 @@ Seen in the build (method behaviour, not tuned):
 - **On 2026-12-24:** $184.47, 5.1x, CHEAP, BUY, Ratio B -0.01x, EPP floor $362 (the price 49% below it).
 - **What the CHEAP reading rests on** is unchanged: a P/E window that starts in 2018, at multiples of 40x and more, and a Q3 2026 growth
   rate (+9.1%) that includes Cox from 2026-08-20.
-- **A fixed sentence that is wrong, not corrected here** (reported to the coordinator, because earlier models carry it). Catalyst (3) says
-  "the capital expenditure outlook is in words" whenever the latest print has no `capex_outlook`: 120 models from 2022-01-07 on, these five
-  included. The Q3 2026 release does give one in dollars, which its print does not record: "Charter expects pro forma full year 2026
-  capital expenditures, excluding transition capital expenditures, to total approximately $13.0 billion." It is a cost component, display
-  only by the existing rule, so no number, class or tier depends on it.
+- **The same omission in eight earlier prints, not corrected** (listed for the coordinator): Q3 2023, Q2 and Q3 2024, Q1 to Q3 2025, and Q1
+  and Q2 2026. Each of these releases gives a full-year capital expenditure figure in dollars ("now expects" or "continues to expect"),
+  while the models on them say the outlook "is in words". Display only there too.
 
 Judgement calls that could carry hindsight: none new; the five dates inherit the CHTR 2022-2026 calls, above all the history and P/E window
 starting in 2018.

@@ -116,7 +116,7 @@ EPP_TODAY_EPS   = 36.21   # FY2026E: no EPS guide in numbers, FY25's $36.21 (GAA
 EPS_LABEL       = "FY2026E: no EPS guide in numbers, FY25's $36.21 (GAAP) stands"
 FWD_GUIDE       = (9.14, 9.14)   # no revenue guide in numbers: the latest quarter's revenue growth as reported
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'no FY26 revenue guide in numbers, Q3 2026 revenues as reported', 'Q3 2026', 'Q3 revenues'
-GUIDE_TEXT      = 'FY26: no revenue, EPS or margin guide in numbers (BASE takes Q3 2026 revenue growth as reported)'
+GUIDE_TEXT      = "FY26: no revenue, EPS or margin guide in numbers (BASE takes Q3 2026 revenue growth as reported); capital expenditure outlook (a cost component, display only): 'Charter expects pro forma full year 2026 capital expenditures, excluding transition capital expenditures, to total approximately $13.0 billion.'"
 MARGIN_GUIDED   = False   # no margin guide: no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 23.57
 FY_REVENUE_B    = 59.78
@@ -134,7 +134,7 @@ THEME_SIGNAL_NAME    = 'Streaming: net effect on video demand'
 THEME_SIGNAL_TRIGGER = 'Online video takes video customers faster than Internet and mobile growth replaces them'
 THEME_SUMMARY        = 'streaming is live and company-acknowledged; no dated evidence ties the multiple to it'
 KEY_TRIGGER_TAIL     = 'Online video, fiber and wireless rivals are the competition the 10-K names;\n  Internet, mobile and business growth must cover the video losses.'
-CATALYST_3      = '(3) A FY26 revenue, EPS or margin guide in numbers — none in the filings (the capital expenditure outlook is in words)'
+CATALYST_3      = '(3) A FY26 revenue, EPS or margin guide in numbers — none in the filings (the capital expenditure outlook is a cost component)'
 CATALYST_4      = '(4) Capital intensity — purchases of property, plant and equipment 20.3% of revenues in Q3 2026 (-203.0bp): network, mobile and equipment spend against free cash flow'
 # ═════════════════════════════════════════════════════════════════════════════
 # ENGINE — identical in every retrospective; everything above is dated facts.
