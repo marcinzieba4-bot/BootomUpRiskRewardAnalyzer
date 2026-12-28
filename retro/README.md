@@ -43505,7 +43505,7 @@ Judgement calls that could carry hindsight:
 
 The owner asked for 2022-2026 ("find newest code. do retrospective analysis for TMO, 2022-2026. same rules as before"); the code is the
 branch `claude/determined-ramanujan-cxdmz3` (5b0e03dd, the TMO 2018-2021 merge), as the coordinating session named it; nothing else was
-merged in. AMGN, SYK and WMB were being built by other sessions at the same time. This is TMO's last range; the last date is 2026-11-27,
+merged in. AMGN, SYK and WMB were being built by other sessions at the same time. This is TMO's last range (it now runs to 2026-12-24, "TMO 2026 (gap fill)"); the last date is 2026-11-27,
 the last-date rule of the other 2022-2026 batches (WFC, PYPL, AXP, META, NFLX, MRNA). Built in a new session without opening the
 2008-2021 outcomes or findings (`staging/retrospective/TMO/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); any TMO profile in
 `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis and was not opened.
@@ -43705,6 +43705,46 @@ The hindsight results (256 outcomes, computed serially after one price-cache ref
 written without reading its 2008-2021 sections; `SERIES.md` is regenerated: hypotheses, never inputs. In brief (hindsight): TMO lagged
 SPY over two years on 148 of 152 dates of 2022-2024, so RICH hit 98 of 102 and CHEAP 0 of 36; the 2022 CHEAP calls stood on FY2021's GAAP
 EPS with the COVID-19 response revenue in, a peak, which is the call the labels point to first.
+
+### TMO 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_tmo.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c TMO; done
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-27. EDGAR lists nine filings on Thermo Fisher's CIK (97745) from the close of
+2026-11-27 to 2026-12-28: five Forms 144 and four Forms 4 (not read). There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so
+there is no generator; the TMO 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-21), the FY2025 10-K, FY25's GAAP EPS of $17.74 (no EPS guide is filed for
+  2026) and the $1.88 annual dividend. The print was compared with its release again and is complete; the Q3 2026 10-Q (2026-10-30) states the same
+  $0.47 a quarter.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 992 models (in four parts) lists 127 hits in 1,361,674 pairs, all read, none in a new
+model: 67 are the label "FY.. operating income on revenues, as reported" between a Q4 release and its 10-K, 6 the Q4 2007 and Q4 2008 releases'
+own organic growth text in the same weeks, 49 the model's own current-year revenue (the 2008, 2010 and 2013 guides), and 5 its 52-week low.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $705.92 | 39.8x (100th) | 4.97x | -0.82 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $671.34 | 37.8x (98th) | 3.10x | -0.72 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $712.39 | 40.2x (100th) | 5.52x | -0.84 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $728.27 | 41.1x (100th) | 7.45x | -0.88 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($683.04, RICH, AVOID) on. Only the price moves: 2026-12-24 is the highest close of its 52
+  weeks and the highest P/E of its ten-year window.
+- **The scenarios stand still:** BEAR $328, BASE $618-620, BULL $782, XBULL $1,381-1,388; the EPP floor is 25x and $443, with the price 51-64%
+  above it. The conservative case returns -13% to -20% over two years.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the TMO 2022-2026 calls, above all the last full year's GAAP EPS
+as the anchor while the company guides adjusted EPS, and only on its calls.
 
 ## AMGN (Amgen Inc.): the fifty-first ticker, in staging, 2008-2009
 
@@ -50649,8 +50689,8 @@ own range's end; they were not re-run, as the 2008-2021 filings were not downloa
 the 2008-2021 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files); the live `pm_signal_model.py`, any PM profile
 in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` were not read; no other ticker's facts entered (the
 other tickers of this batch, MNST, PG, SBUX, BMW and DOW, are separate, and Altria, named in PMI's filings for the 2022 IQOS agreement and
-the 2026 contract manufacturing arrangement, is never a source). PM now runs 2008-04-04 to 2026-11-27, 975 built dates (988 weekly dates,
-13 refused before the listing).
+the 2026 contract manufacturing arrangement, is never a source). PM ran 2008-04-04 to 2026-11-27 then, 975 built dates (988 weekly dates,
+13 refused before the listing); "PM 2026 (gap fill)" adds four.
 
 ```bash
 python3 retro/tools/edgar.py index 1413329 <dir>
@@ -50810,8 +50850,56 @@ Judgement calls that could carry hindsight:
   DURABLE with no registry theme covering tobacco regulation, heated tobacco or nicotine pouches;
 - the non-earnings 8-Ks read by their item text and exhibits for guided numbers only; the 10-Qs not read.
 
-**The series is complete.** `LAST_BUILT` is 2026-11-27 and the builder refuses later dates; a later date would need its own facts
-first (the Q3 2026 release is the last print read).
+**The series is complete** to 2026-11-27 (it now runs to 2026-12-24, "PM 2026 (gap fill)"). The builder refuses any date after `LAST_BUILT`;
+a later date needs its own facts first (the Q3 2026 release is the last print read).
+
+### PM 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 -I retro/generators/pm/gen_pm_2026dec.py FILINGS_DIR CHECKLIST      # records the three 8-Ks under adds_nothing
+python3 retro/build_pm.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+python3 retro/build_pm.py --gate-md                                         # GATE.md: 992 dates, 13 refused (all 2008)
+for c in 2026-11-30 2026-12-08 2026-12-10 2026-12-15 2026-12-28; do python3 retro/tools/firewall.py $c PM; done
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-27. EDGAR lists four filings on PMI's CIK (1413329) from the close of 2026-11-27 to
+2026-12-28: a Form 4 (not read) and three 8-Ks, each read in full with its exhibits. There is no 10-Q or 10-K. No rule changed; the PM
+2022-2026 rules apply as written. The three 8-Ks add nothing and join the sheet's `adds_nothing` list, which no model reads:
+
+- **2026-12-07 16:05 ET (dated 2026-12-08; Items 1.01, 2.03):** two revolving credit facilities ($2.0 billion and EUR 1.5 billion) extended by
+  a year, to 2032 and 2030.
+- **2026-12-10 11:38 ET (Item 7.01):** "today declared a regular quarterly dividend of $1.60 per common share", the rate in force since the
+  8-K of 2026-09-18. The generator requires the two to be equal.
+- **2026-12-14 16:06 ET (dated 2026-12-15; Item 5.02):** a director appointed from 2027-01-01.
+- **No forecast in any of them** (asserted: no "forecast", "guidance", "outlook", "reaffirm", "diluted EPS" or "share repurchase").
+- **Facts in force on all four dates:** the Q3 2026 print and its FY2026 forecast ($7.11-7.26 reported, net revenues +5% to 7% organic), the
+  FY2025 10-K and the $6.40 dividend. The Q3 2026 print was compared with its release again and is complete.
+- **Builder:** `LAST_BUILT` and the last gate range move to 2026-12-24, nothing else.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: `verbatim.py` 4/4. The 975 dates of 2008-04-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without
+warnings. With no fact that a model takes there is nothing to control, so `controls_pm.py` was not run. The firewall changes no refusal and
+none of the 975 to 979 models at the five cutoffs, with no planted text; at 2026-12-28 it exits 1 because its own gate control has no later
+price day to move (0 of 0), as at 2026-11-28 before. `forward_refs` 0 in 3 facts and `selftext` 0 misses in 4 tokens, both from 2026-11-28.
+`leak_scan` over all 979 models (in four parts) lists 86 hits in 2,199,475 pairs, all read: 70 are the date's own close or 52-week high or low,
+11 the window's own trading-day count, 4 the digits of an exhibit's file name in its URL, and 1 FY2007's net revenues as the Q4 2008 release
+reprints them. A grep of all models finds no trace of the three filings.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $190.62 | 26.5x (86th) | inf | -1.13 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $179.46 | 25.0x (80th) | 11.53x | -0.95 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $180.94 | 25.2x (80th) | 14.16x | -0.98 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $184.37 | 25.7x (82nd) | 22.33x | -1.02 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($187.80, RICH, AVOID) on. Only the price and the window move.
+- **The bull case ends at the price:** BEAR $81, BASE $151, BULL $187-189, XBULL $286, so Ratio B is infinite or very large and its size says
+  little. The EPP floor is 16x and $115, with the price 56-66% above it. The conservative case returns -15% to -20% over two years.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the PM 2022-2026 calls, above all GAAP EPS and the frozen
+2004-2007 signal thresholds.
 
 ## DOW (Dow Inc.): the sixty-fifth ticker, in staging, built from 2019-07-26 (to 2026-11-27 so far)
 
