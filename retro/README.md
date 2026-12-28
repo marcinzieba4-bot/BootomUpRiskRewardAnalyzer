@@ -14933,13 +14933,13 @@ Built on 2026-12-28, to close the weeks after 2026-11-06. EDGAR lists four filin
 or registration statement. No fact, code or rule changed; the BMY 2022-2026 rules apply as written:
 
 - **The 8-K of 2026-11-23 adds nothing** (accepted 16:20 ET, after the close, so it would count from 2026-11-24). It announces a new chief
-  financial officer from 2027-03-01 and his pay. Its press release says the company "today is reaffirming all components of its full year
+  financial officer from 2027-03-01 and the pay for the post. Its press release says the company "today is reaffirming all components of its full year
   2026 guidance reaffirmed on its third quarter earnings call on October 29, 2026": a reaffirmation without numbers, so the last numeric
   guide stands (the ACN rule).
 - **The 8-K of 2026-12-04 adds nothing** (accepted 17:07 ET, after the close, so it would count from 2026-12-07): the pay of the head of
   research and development from 2027-01-01.
-- **The dividend for 2027 is in no filing yet.** The company usually declares it in December, and the earlier years took the rate from the
-  first filing that states it, most often the Q4 release. Neither 8-K mentions a dividend, so $0.63 a quarter ($2.52 a year, the Q4 2025
+- **The dividend for 2027 is in no filing yet.** The company usually declares it in December, and the 2022-2026 batch took the rate from
+  the first filing that states it, four times of five the Q4 release. Neither 8-K mentions a dividend, so $0.63 a quarter ($2.52 a year, the Q4 2025
   release) stands on all seven dates. Any December announcement outside EDGAR was not looked for and is not used.
 - **Facts in force on all seven dates:** the Q3 2026 print and its guide (2026-10-29), the FY2025 vintage (2026-02-11) and that dividend
   (2026-02-05). Fiscal 2026 ends on 2026-12-31, so every date is still in it.
