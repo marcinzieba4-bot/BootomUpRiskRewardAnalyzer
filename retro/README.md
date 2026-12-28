@@ -43505,7 +43505,7 @@ Judgement calls that could carry hindsight:
 
 The owner asked for 2022-2026 ("find newest code. do retrospective analysis for TMO, 2022-2026. same rules as before"); the code is the
 branch `claude/determined-ramanujan-cxdmz3` (5b0e03dd, the TMO 2018-2021 merge), as the coordinating session named it; nothing else was
-merged in. AMGN, SYK and WMB were being built by other sessions at the same time. This is TMO's last range; the last date is 2026-11-27,
+merged in. AMGN, SYK and WMB were being built by other sessions at the same time. This is TMO's last range (it now runs to 2026-12-24, "TMO 2026 (gap fill)"); the last date is 2026-11-27,
 the last-date rule of the other 2022-2026 batches (WFC, PYPL, AXP, META, NFLX, MRNA). Built in a new session without opening the
 2008-2021 outcomes or findings (`staging/retrospective/TMO/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); any TMO profile in
 `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis and was not opened.
@@ -43705,6 +43705,46 @@ The hindsight results (256 outcomes, computed serially after one price-cache ref
 written without reading its 2008-2021 sections; `SERIES.md` is regenerated: hypotheses, never inputs. In brief (hindsight): TMO lagged
 SPY over two years on 148 of 152 dates of 2022-2024, so RICH hit 98 of 102 and CHEAP 0 of 36; the 2022 CHEAP calls stood on FY2021's GAAP
 EPS with the COVID-19 response revenue in, a peak, which is the call the labels point to first.
+
+### TMO 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_tmo.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c TMO; done
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-27. EDGAR lists nine filings on Thermo Fisher's CIK (97745) from the close of
+2026-11-27 to 2026-12-28: five Forms 144 and four Forms 4 (not read). There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so
+there is no generator; the TMO 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-21), the FY2025 10-K, FY25's GAAP EPS of $17.74 (no EPS guide is filed for
+  2026) and the $1.88 annual dividend. The print was compared with its release again and is complete; the Q3 2026 10-Q (2026-10-30) states the same
+  $0.47 a quarter.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 992 models (in four parts) lists 127 hits in 1,361,674 pairs, all read, none in a new
+model: 67 are the label "FY.. operating income on revenues, as reported" between a Q4 release and its 10-K, 6 the Q4 2007 and Q4 2008 releases'
+own organic growth text in the same weeks, 49 the model's own current-year revenue (the 2008, 2010 and 2013 guides), and 5 its 52-week low.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $705.92 | 39.8x (100th) | 4.97x | -0.82 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $671.34 | 37.8x (98th) | 3.10x | -0.72 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $712.39 | 40.2x (100th) | 5.52x | -0.84 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $728.27 | 41.1x (100th) | 7.45x | -0.88 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($683.04, RICH, AVOID) on. Only the price moves: 2026-12-24 is the highest close of its 52
+  weeks and the highest P/E of its ten-year window.
+- **The scenarios stand still:** BEAR $328, BASE $618-620, BULL $782, XBULL $1,381-1,388; the EPP floor is 25x and $443, with the price 51-64%
+  above it. The conservative case returns -13% to -20% over two years.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the TMO 2022-2026 calls, above all the last full year's GAAP EPS
+as the anchor while the company guides adjusted EPS, and only on its calls.
 
 ## AMGN (Amgen Inc.): the fifty-first ticker, in staging, 2008-2009
 
