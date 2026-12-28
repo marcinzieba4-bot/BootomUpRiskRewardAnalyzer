@@ -993,3 +993,5 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-27 | $666.96 | Mastercard Incorporated 8-K: Q3 2026 results | 2.15 | -0.97 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-04 | $668.06 | Mastercard Incorporated 8-K: Q3 2026 results | 2.15 | -0.97 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-11 | $661.33 | Mastercard Incorporated 8-K: Q3 2026 results | 2.15 | -0.92 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $654.80 | Mastercard Incorporated 8-K: Q3 2026 results | 2.15 | -0.88 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $685.49 | Mastercard Incorporated 8-K: Q3 2026 results | 2.15 | -1.04 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

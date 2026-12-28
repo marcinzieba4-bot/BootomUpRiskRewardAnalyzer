@@ -59247,7 +59247,52 @@ Judgement calls that could carry hindsight:
   items and exhibits for guided numbers only, the 10-Qs not read.
 
 **Complete.** This is KKR's last range (2011-02-24 to 2026-12-11, 826 built dates; 164 refused before the first full year of per-unit
-EPS). The builder refuses any date after 2026-12-11 (`LAST_BUILT`) and any fact kind it has no encoding for.
+EPS). The series now runs to 2026-12-24 ("KKR 2026 (gap fill)", 828 built dates). The builder refuses any date after 2026-12-24
+(`LAST_BUILT`) and any fact kind it has no encoding for.
+
+### KKR 2026 (gap fill): no new fact, two more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_kkr.py --weekly 2026-12-14 2026-12-27                   # 2 dates, 2026-12-18 and 2026-12-24
+python3 retro/build_kkr.py --gate-md                                        # GATE.md: 260 dates in the last range, none refused
+```
+
+Built on 2026-12-28, to close the weeks after 2026-12-11. EDGAR lists three filings on KKR's CIK (1404912) from the close of 2026-12-11 to
+2026-12-28: two Forms 4 (not read) and one S-3ASR. There is no 8-K, 10-Q or 10-K. No fact, rule or engine changed, so there is no
+generator; the KKR 2022-2026 rules apply as written:
+
+- **The S-3ASR adds nothing** (accepted Friday 2026-12-18 16:16 ET, after the close, so dated 2026-12-21; the prospectus and its exhibits
+  5.1, 23.1 and 107). It registers up to 5,813,265 shares of common stock, to be issued one for one to holders of restricted KKR Holdings
+  III units. That is not a share count of any period: such shares reach BASE through a later print's diluted count, as the exchanges
+  before them did. It states no guide, common dividend rate or restated figure. It repeats that the common stock moves to one vote a share
+  on the "Sunset Date", "no later than December 31, 2026", when the Series I preferred stock is cancelled: governance, text only.
+- **The builder's date bound moved.** `LAST_BUILT` and the last of `GATE_RANGES` go from 2026-12-11 to 2026-12-24, as the refusal message
+  asks once the filings are read. No other line of the builder changed.
+- **The Q3 2026 print was checked again as complete:** its fees, net income, diluted shares, fee related earnings, AUM and FPAUM, the
+  $0.195 dividend declared and the $500 million repurchase increase are all in the fact sheet as the release states them. The Q3 10-Q
+  (2026-11-09, after the close) was searched for a guide and a dividend sentence: it adds neither.
+- **Facts in force on both dates:** the Q3 2026 print (2026-11-09), the FY2025 vintage (2026-03-02), the $0.195 dividend and the
+  repurchase amendment of 2026-12-10.
+- **Anachronism list:** unchanged, no new name reaches a model.
+
+Checks: the 826 dates of 2011-02-24 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, without warnings. The firewall at
+2026-12-14, 2026-12-21 and 2026-12-28 changes no refusal and none of the 826, 827 and 828 earlier models, with no planted text (its gate
+control is vacuous, 0 of 0, as before). With no new fact there is nothing to verify word for word, to control or to grep for, so
+`verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-12-12 had no fact to scan. `leak_scan` over
+all 828 models exits non-zero on 38 hits in 1,322,258 pairs, none in the new dates and all read: 26 models of 2019-2020 print Q2 2019's
+own $527.7M of segment fees (Q3 2023's AUM is $527.7B), 11 of 2016 print Q4 2014's fee related earnings of $126.4M (Q1 2016's AUM is
+$126.4B), and 2025-07-03 prints its own close of $138.60 (FY2025's reconciliation sum is $138.6M). The new report of 2026-12-24 was read from top to bottom: no sentence contradicts a fact.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on both dates,** as on every date since the Q4 2023 print but for the 7 WATCHLIST dates of 2024-2025. Only the price
+  moves: $90.10 on 2026-12-11, then $92.24 and $94.18, 39.4x and 40.2x FY25's $2.34 against an 11.5x median.
+- **Ratio B rises with the price:** 3.05x, then 3.27x and 3.47x. The adjusted gap goes from +0.14 to +0.10 and +0.07.
+- **The scenarios stand still:** BEAR $8, BASE $27, BULL $118-119, XBULL $408, the proxy composite 3.15, the EPP floor 10x and $23.40.
+- **Robustness:** all 8 variants keep the class on both dates. With multiples one band richer the tier is WATCHLIST.
+- **On 2026-12-24:** $94.18, 40.2x, RICH, AVOID, Ratio B 3.47x, the price 302% above the EPP floor.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the KKR 2022-2026 calls, above all GAAP EPS rather than the
+company's distributable earnings or adjusted net income per adjusted share (104 classes there).
 
 ## MA (MasterCard Incorporated): the seventy-third ticker, in staging, 2008-2009
 
@@ -59957,7 +60002,8 @@ none refused, from the same fact sheet, builder and engine (thresholds unchanged
 range starts on 2022-01-03, the Monday after the last built week, and ends on 2026-12-11, the last complete week before the batch started
 on 2026-12-14 (the earlier 2022-2026 batches ended on 2026-11-27 for the same reason). The 2008-2021 sheet regenerates byte for byte from
 `gen_ma.py`, `gen_ma_1013.py`, `gen_ma_1417.py` and `gen_ma_1821.py`, and the 731 earlier models rebuild byte-identical (step 6). Yahoo's
-MA series has no factor after the 2014-01-22 split (checked on the price data to 2026-12-11).
+MA series has no factor after the 2014-01-22 split (checked on the price data to 2026-12-11). The series now runs to 2026-12-24, 991 dates
+("MA 2026 (gap fill)").
 
 ```bash
 python3 retro/tools/edgar.py fetch 1141391 <dir> --from 2009-12-01 --to 2026-12-14 --forms 8-K 10-Q 10-K 8-K/A 10-K/A
@@ -60115,6 +60161,44 @@ Judgement calls that could carry hindsight:
 - the last date set by the build date (2026-12-11), and the parts of the filings listed above as not read.
 
 The hindsight results are in `staging/retrospective/MA/FINDINGS.md` ("2022-2026"): hypotheses, never inputs.
+
+### MA 2026 (gap fill): no new fact, two more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_ma.py --weekly 2026-12-14 2026-12-27                    # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-12-11. EDGAR's index lists no filing of any kind on Mastercard's CIK (1141391, the only
+one the series uses) from the close of 2026-12-11 to 2026-12-28; the last is a Form 4 of 2026-12-04. No fact, code or rule changed, so
+there is no generator; the MA 2022-2026 rules apply as written:
+
+- **Facts in force on both dates:** the Q3 2026 print (2026-10-29, before the open), the FY2025 vintage (2026-02-11) and the $0.87 dividend.
+- **The Q3 2026 print was checked again as complete:** the fact sheet's net revenue, operating expenses, diluted EPS, receivables and
+  diluted shares are the release's. The Q3 10-Q (2026-10-29) states "Dividends declared per share | 0.87", the rate already in force.
+- **No filing states a new dividend.** The boards of December 2024 and December 2025 raised the rate, and each time the 10-K of the next
+  February was the first filing to state it. A December 2026 declaration, if there was one, enters the same way: the FY2026 10-K.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, without warnings. The firewall at
+2026-12-14 and 2026-12-28 changes none of the 989 and 991 earlier models, with no planted text. With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext`
+from 2026-12-12 had no fact to scan. `leak_scan` over all 991 models (in four date ranges) exits non-zero on 100 hits in 2,101,470 pairs,
+none after 2017 and all read. Each is a figure of the model's own date that shares its digits with a later one: trading-day counts of the
+P/E window on 32 dates, FY2007's 1,351.53 million diluted shares on 66 dates of 2014-2015, the 2014-10-03 close of $74.33 and the
+2017-07-21 52-week high of $130.20. The new report of 2026-12-24 was read from top to bottom: no sentence contradicts a fact.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on both dates,** as on 2026-11-27, 2026-12-04 and 2026-12-11. Only the price moves: $661.33 on 2026-12-11, then $654.80 and
+  $685.49, the top of its 52-week range; 39.6x and 41.5x FY25's $16.52 against a 33.5x median (the 83rd and 87th percentiles).
+- **Ratio B follows the price:** 2.11x, then 1.97x and 2.53x. The adjusted gap goes from -0.92 to -0.88 and -1.04.
+- **The scenarios stand still:** BEAR $296, BASE $747, BULL $837-840, XBULL $1,229, the proxy composite 2.15, the EPP floor 28x and $462.56.
+- **Robustness:** 7 of 8 variants keep the class on both dates. The exception is multiples one band richer, whose tier is ACCUMULATE on
+  2026-12-18 and WATCHLIST on 2026-12-24.
+- **On 2026-12-24:** $685.49, 41.5x, RICH, AVOID, Ratio B 2.53x, the price 48% above the EPP floor.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the MA 2022-2026 calls, above all FY2017-FY2018 at the
+company's figures beside GAAP from FY2019. The as-of columns of the last eleven rows of MA's `SERIES.md` (price, gap, tier, class; no
+outcome column) were seen after these two models were built and before they were committed; nothing was changed afterwards.
 
 ## C (Citigroup Inc.): the seventy-fifth ticker, in staging, 2008-2009
 

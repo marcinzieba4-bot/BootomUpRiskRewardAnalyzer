@@ -57,8 +57,8 @@ FACTS = os.path.join(HERE, "facts", "KKR.json")
 ENGINE = os.path.join(HERE, "templates", "kkr_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "KKR")
 SYMBOL = "KKR"
-GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-11")]
-LAST_BUILT = "2026-12-11"     # the fact sheet holds the filings to 2026-12-11 (KKR's last range): later dates need its extension first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-24")]
+LAST_BUILT = "2026-12-24"     # the fact sheet holds the filings to 2026-12-28, the last complete week read ("KKR 2026 (gap fill)"): later dates need its extension first
 TEN_YEARS_FROM = "2022-01-01"   # (2022-2026) the history holds the ten fiscal years to the latest one ("Adding dates"); earlier dates as built
 SUCCESSORS = {"KK77": "2018-07-02", "KK105": "2022-06-01"}   # the 2018 conversion and the 2022 Reorganization (text only)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
