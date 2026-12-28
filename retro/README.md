@@ -22238,6 +22238,49 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/JPM/FINDINGS.md`: hypotheses, never inputs.
 
+### JPM 2026 (gap fill): no new fact, six more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_jpm.py --weekly 2026-11-16 2026-12-27                   # 6 dates, 2026-11-20 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-13. EDGAR's list for CIK 19617 was read from the close of 2026-11-13 to 2026-12-28. No
+fact, rule, builder or engine changed, so there is no generator. Read, each adding nothing:
+
+- **The 8-K of 2026-11-17** (Item 5.02, accepted 08:00 ET, before the open; with its press release): Bregje de Best succeeds Jeremy Barnum as
+  Chief Financial Officer after the first-quarter 2027 report. An officer change alters no reported figure or guided number. The release names
+  the January and April earnings announcements and an Investor Day in February, without days.
+- **The DEFA14A of 2026-12-01** (accepted 06:24 ET, before the open): a voluntary investor voting program. Its text
+  and its twelve screenshots (enrollment emails and letters, websites) were read.
+- **The 8-K of 2026-12-07** (Item 5.02, accepted 16:16 ET, after the close, so dated 2026-12-08; with its press release): Paul Ryan joins the
+  Board.
+- **The 8-K of 2026-12-15** (Item 8.01, accepted 16:15 ET, after the close, so dated 2026-12-16; with its legal opinion): the closing of a
+  $3,000,000,000 offering of subordinated notes due 2037. A debt offering changes no input.
+- **Dividend:** none of these states a declared common dividend, so $1.65 a quarter stands (Q3 2026 supplement).
+- **Not opened, left out by form type:** the 424B2, 424B3 and FWP documents (about 2,900 since 2026-11-12, nearly all structured notes), and
+  the ownership forms (one Form 3, one Form 4, five Schedules 13G/A). A guide or dividend stated only in one of them would be missed.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged; no new name reaches a model.
+
+Checks: the 985 dates to 2026-11-13 rebuild byte for byte. `retro_tool run` passes on all six. The firewall changes none of the 985 models
+before 2026-11-14 and none of the 991 before 2026-12-28, with no planted text. With no new fact, `verbatim.py`, the controls and the grep of
+earlier dates for new figures have nothing to test and were not run; `forward_refs` and `selftext` from 2026-11-14 had no fact to scan.
+`leak_scan` over all 991 models exits non-zero on 86 hits in 2,214,966 pairs, none in the six new models. All were read, and each is a model's
+own number that shares its digits with a later figure: a close or 52-week high or low, the Q4 2009 credit cost change (-1101bp), or the
+trading-day count of the P/E window (1884, 2507, and 2515 on 47 dates).
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all six,** as on 2026-11-13, robustness 8 of 8: $302.90-322.96, 15.1-16.1x FY25's $20.02 against an 11.6x median (the
+  88th-95th percentile). Label QUALITY, PRICED FOR PERFECTION.
+- **Only the price moves.** BEAR $115.32, BASE $287.68, BULL $345.67, the proxy composite 2.35 and the EPP floor $180.18 (9x) are as before;
+  XBULL goes from $477.97 to $481.10 on 2026-11-27, when the window's 90th percentile rounds to 15.4x.
+- **Ratio B is finite again:** infinite on 2026-11-13 ($346.19, just above the BULL price), 5.56x on 2026-11-20 ($310.53), then 9.14x, 7.28x,
+  4.39x, 4.56x and 5.74x. The adjusted gap runs -1.05 to -1.25 (-1.50 before). Neither is near a change of tier.
+- **On 2026-12-24:** $311.50, 15.6x, RICH, AVOID, Ratio B 5.74x, EPP floor $180.18 (the price 73% above it).
+- **Next input:** the Q4 2026 print, in January 2027, moves the anchor from FY25's EPS to FY26's and replaces the quarter's signals.
+
+Judgement calls that could carry hindsight: none new; the six dates inherit the JPM 2022-2026 calls.
+
 ## V (Visa): the twenty-eighth ticker, in staging, 2008-2026 (from the Q4 FY09 print)
 
 The V series is built apart from the other twenty-seven and shares nothing with them but the machinery: its own fact sheet
