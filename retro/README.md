@@ -13875,7 +13875,7 @@ for c in 2023-01-01 2023-01-31 2023-02-15 2023-04-27 2023-05-03 2023-06-20 2023-
 
 The range starts on the Monday after the last built week, as the earlier ranges did, and has 201 dates. **The last date is 2026-11-06,**
 the last complete week: the series was built on Thursday 2026-11-12 before the open, so a rebuild after the close of 2026-11-13 adds the
-week of 2026-11-09. The newest dates have no two-year outcome yet.
+week of 2026-11-09. The newest dates have no two-year outcome yet. The series now runs to 2026-12-24 ("CAT 2026 (gap fill)").
 
 Read for the history: the statements of results, adjusted-profit reconciliations, the MD&A's sales by geographic region (external
 column), the statements of financial position and cash flow, and Items 1 and 1A of the FY2022-FY2025 10-Ks (Item 6 "[Reserved]" in each),
@@ -14027,6 +14027,41 @@ Judgement calls that could carry hindsight:
 - GENAI, EV and ENERGY_TRANSITION read as out of scope for an equipment, engine and turbine maker (text only);
 - the signals, chosen by a builder who knows the 2023 peak, the 2024-2025 slowdown and the 2026 recovery (82 classes at BEAR, 25 at
   XBULL).
+
+### CAT 2026 (gap fill): no new fact, seven weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_cat.py --weekly 2026-11-09 2026-12-27                   # 7 dates, 2026-11-13 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-06. EDGAR's submissions index for Caterpillar's CIK (18230, every page) lists four
+filings after that day's close, all Forms 4 (accepted 2026-11-13 and 2026-11-30, not read), and nothing else: no 8-K, 10-Q, 10-K or
+registration statement. EDGAR's separate quarterly index file, tried as a second listing, was refused (HTTP 403) and is not part of this
+check. No fact, code or rule changed (`retro/facts/CAT.json` is untouched), so there is no generator; the CAT 2023-2026 rules apply as written:
+
+- **Facts in force on all seven dates:** the Q3 2026 print (2026-10-29), the Q3 2026 10-Q's outlook words (2026-11-04), the FY2025 10-K
+  with the recast of 2026-03-27, and the dividend of $1.63 a quarter (2026-06-12). No filing of the gap states a dividend; a declaration
+  published only in a press release is not a filing and was not looked for.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+
+Checks: the 984 dates of 2008-2026-11-06 rebuild byte for byte. `retro_tool run` passes on all seven, without warnings. The firewall
+changes none of the 984 models before 2026-11-07 and none of the 991 before 2026-12-28, and leaves no planted text. With no new fact,
+`verbatim.py`, the controls and the grep of earlier dates for new figures have nothing to test and were not run; `forward_refs` and
+`selftext` from 2026-11-07 had no fact to scan. `leak_scan` over all 991 models exits non-zero on 70 hits in 1,476,962 pairs, none in the
+new dates and none a leak: 56 are "3475" inside the address of the release those 2012-2013 models cite (`a12-3475_1ex99d1.htm`), and 14 are
+the 15.80% operating margin of the Q3 2018 print in force on those dates.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on all seven,** as on every 2026 date before them, on 8 of 8 robustness variants each. Label TOO MUCH CYCLE RISK.
+- **Only the price moves:** $510.45-600.20, 26.8-31.5x FY25's $19.06 (the 87th-91st percentile), 106-142% over the 13x floor of $247.78.
+  BEAR stays $73, BASE $440 (+19.7%/yr) and BULL $570, the proxy composite 3.00; XBULL drifts from $1,838 to $1,876 with the window's
+  90th percentile.
+- **Ratio B flips on the BULL price.** It is infinite on the four dates above $570 (2026-11-13, 12-04, 12-18 and 12-24) and 7.35x, 59.17x
+  and 11.43x on the three below it (2026-11-20, 11-27 and 12-11). The adjusted gap is -0.06 to +0.14.
+- **On 2026-12-24:** $588.78, 30.9x, RICH, AVOID, Ratio B infinite, 138% over the floor.
+
+Judgement calls that could carry hindsight: none new; the seven dates inherit the CAT 2023-2026 calls, above all the outlook words read as
+no field, which keeps FY25's $19.06 as the current-year EPS.
 
 ## BMY (Bristol-Myers Squibb): the eighteenth ticker, in staging
 

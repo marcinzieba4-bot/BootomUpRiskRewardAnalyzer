@@ -988,3 +988,10 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-23 | $687.00 | Caterpillar 8-K: second-quarter 2026 results release | 3.00 | -0.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-10-30 | $622.75 | Caterpillar 8-K: third-quarter 2026 results release | 3.00 | -0.11 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-06 | $558.63 | Caterpillar 8-K: third-quarter 2026 results release | 3.00 | +0.01 | 42.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $600.20 | Caterpillar 8-K: third-quarter 2026 results release | 3.00 | -0.06 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $510.45 | Caterpillar 8-K: third-quarter 2026 results release | 3.00 | +0.14 | 7.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $561.74 | Caterpillar 8-K: third-quarter 2026 results release | 3.00 | +0.02 | 59.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $586.44 | Caterpillar 8-K: third-quarter 2026 results release | 3.00 | -0.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $530.00 | Caterpillar 8-K: third-quarter 2026 results release | 3.00 | +0.09 | 11.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $571.11 | Caterpillar 8-K: third-quarter 2026 results release | 3.00 | -0.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $588.78 | Caterpillar 8-K: third-quarter 2026 results release | 3.00 | -0.03 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
