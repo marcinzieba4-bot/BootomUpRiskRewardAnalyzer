@@ -1,7 +1,7 @@
 # GS retrospective series
 
 This series uses reduced archive-filing coverage. The results column shows the latest complete financial print used by the model.
-Market observations for outcome scoring end on December 8, 2026. A dash indicates a horizon or figure that is unavailable,
+Market observations for outcome scoring end on December 8, 2026 (December 24, 2026 for the dates from 2026-12-11). A dash indicates a horizon or figure that is unavailable,
 and the average over months 12–24 may use a partially observed window. [Methodology and sources](../../../retro/README.md#gs-goldman-sachs).
 
 Point-in-time columns use only information public on the as-of date. The last four columns are hindsight: 2-year total return incl. dividends, its excess vs SPY, the return to the average price over months 12-24 (endpoint-robust), and whether the price-state call held.
@@ -996,3 +996,6 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-20 | $790.69 | Q3 FY26 (2026-11-03) | 2.60 | +0.36 | 1.87x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
 | 2026-11-27 | $812.87 | Q3 FY26 (2026-11-03) | 2.60 | +0.31 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-04 | $819.50 | Q3 FY26 (2026-11-03) | 2.60 | +0.31 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-11 | $792.53 | Q3 FY26 (2026-11-03) | 2.60 | +0.36 | 1.85x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-18 | $822.92 | Q3 FY26 (2026-11-03) | 2.60 | +0.30 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-24 | $819.19 | Q3 FY26 (2026-11-03) | 2.60 | +0.31 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
