@@ -652,6 +652,13 @@
    "title": "Accenture plc annual report on Form 10-K for fiscal 2026",
    "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm",
    "supports": "income statement FY24-FY26 (revenues, diluted EPS, diluted shares 617.5M in FY26; no five-year selected data, Item 6 reserved); AI-enabled automation 'has led and may continue to lead to reduced demand for our services'; competitors include 'AI-native companies'; Digital Core 'helps clients reinvent their digital foundations'"
+  },
+  "S117": {
+   "published": "2026-12-17",
+   "filed": "accepted 2026-12-17 06:41 ET, before the open",
+   "title": "Accenture plc Q1 FY27 results (8-K ex.99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+   "supports": "Q1 FY27 revenues by type of work and industry group, bookings with local-currency growth, margin, EPS, cash, diluted shares; $1.71 quarterly dividend; FY27 and Q2 guidance (Q2 in local currency), EPS with and without the foreign-exchange impact; no AI bookings figure; released before the open"
   }
  },
  "history_vintages": [
@@ -9274,6 +9281,94 @@
     "bookings_record_note": "derived: $84.54B exceeds every earlier year in this fact sheet (previous high $81.2B, FY24, a company-stated record); the release does not use the word",
     "why": "Accenture: global consulting and managed-services leader across five industry groups with record bookings ($84.54B in FY26); discretionary consulting demand is cyclical, the franchise is not"
    }
+  },
+  {
+   "quarter": "Q1 FY27",
+   "published": "2026-12-17",
+   "source": "S117",
+   "release": "Dec 17",
+   "release_time": "before the open (8:00 a.m. ET call)",
+   "revenue_b": 19.44,
+   "revenue_lc": 5,
+   "consulting_lc": 5,
+   "managed_lc": 4,
+   "bookings_b": 21.45,
+   "bookings_lc": 4,
+   "bookings_lc_note": "stated in the release (+2% USD)",
+   "consulting_bookings_b": 10.79,
+   "consulting_revenue_b": 9.82,
+   "margin_label": "op margin",
+   "margin": 17.2,
+   "margin_bp": 20,
+   "margin_note": "vs Q1 FY26 17.0% excluding business optimization costs (15.3% GAAP)",
+   "groups_basis": "Q1 actuals by industry group",
+   "groups": [
+    [
+     "Products",
+     5.742,
+     1
+    ],
+    [
+     "Health & Public Service",
+     4.151,
+     10
+    ],
+    [
+     "Financial Services",
+     3.621,
+     2
+    ],
+    [
+     "Comms, Media & Tech",
+     3.313,
+     8
+    ],
+    [
+     "Resources",
+     2.61,
+     5
+    ]
+   ],
+   "eps_label": "EPS",
+   "fy_eps_guide": [
+    14.11,
+    14.53
+   ],
+   "fy_eps_guide_note": "lowered from $14.39-14.81 solely on the FX assumption (about $0.28 a share); GAAP; 1-4% above adjusted FY26 EPS; $14.39-14.81 excluding the FX impact",
+   "fy_rev_guide_lc": [
+    3,
+    6
+   ],
+   "fy_rev_guide_note": "unchanged",
+   "fy_fx": -2.0,
+   "fy_fx_note": "FY27 outlook now assumes about -2% FX vs FY26 (was flat)",
+   "fy_margin_guide": [
+    15.9,
+    16.1
+   ],
+   "fy_margin_guide_note": "unchanged; 10-30bp above the 15.8% adjusted FY26 margin (50-70bp above the 15.4% GAAP)",
+   "next_q": "Q2",
+   "next_q_guide_b": [
+    17.85,
+    18.5
+   ],
+   "next_q_guide_lc": [
+    2,
+    6
+   ],
+   "next_q_guide_note": "on a -3% FX assumption",
+   "next_print": "Q2 FY27 print (late March)",
+   "fcf_guide_b": [
+    11.0,
+    11.8
+   ],
+   "cash_b": 7.4,
+   "diluted_shares_m": 601.6,
+   "optimization": "",
+   "tax_rate": 0.255,
+   "cash_return_text": "$5.3B buyback authority",
+   "dividend_annual": 6.84,
+   "dividend_note": "$1.71 quarterly, declared 2026-12-17 (S117)"
   }
  ],
  "events": [

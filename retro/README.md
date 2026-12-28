@@ -290,8 +290,8 @@ in managed-services growth". From the FY23 10-K the builder applies that sentenc
   tried and dropped, because the outlet's own stories could not be retrieved reliably. Picking articles by hand
   would select with hindsight.
 
-The last date is 2026-10-22: the series was built on 2026-10-23 before that day's close. A rebuild after the close
-moves the week's date to 2026-10-23, so delete 2026-10-22 first. The newest date has no outcome yet.
+This range ends at 2026-10-22 (the series now runs to 2026-12-24, "ACN 2026 (gap fill)"): it was built on 2026-10-23 before that day's close. A rebuild after the close
+moves the week's date to 2026-10-23, so delete 2026-10-22 first.
 
 Judgement calls that could carry hindsight, all made before these dates were scored:
 - the 30th-percentile and 3% thresholds, and risk 3 for a re-filed date;
@@ -300,6 +300,53 @@ Judgement calls that could carry hindsight, all made before these dates were sco
 
 The ⑦ robustness block re-runs the verdict with one input moved at a time; a class
 that survives only one set of assumptions is not a call.
+
+### ACN 2026 (gap fill): the Q1 FY27 print
+
+```bash
+python3 -I retro/generators/acn/gen_acn_fy27q1.py RELEASE_ROWS TENQ_ROWS CHECKLIST   # appends the source and the print
+python3 retro/build_acn.py --weekly 2026-10-26 2026-12-27                   # 9 dates, 2026-10-30 .. 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-10-22. The filings on Accenture's CIK from 2026-10-23 to 2026-12-28 (Forms 4 and 144
+and a Schedule 13G aside) are the 8-K of 2026-12-07 (Item 5.02), the Q1 FY27 8-K (Items 2.02 and 9.01, accepted 2026-12-17 06:41 ET,
+before the open), the Q1 FY27 10-Q (06:43 ET the same day), the preliminary and definitive proxies, the proxy notice and the annual
+report to holders. The 8-Ks, the 10-Q, the notice and the annual report's shareholder letter were read; the two proxies (about 2,500 lines
+each) were compared with each other and searched for guidance, outlook, buyback and AI statements, not read line by line. No code
+changed and no rule changed:
+
+- **The print (Q1 FY27, 2026-12-17):** revenue $19.44B (+5% LC), consulting +5% LC, managed services +4% LC, bookings $21.45B (+4% LC,
+  as stated), operating margin 17.2% (+20bp against the 17.0% excluding business optimization costs that the release publishes for Q1
+  FY26; 15.3% GAAP), diluted shares 601.6M, cash $7.4B, dividend unchanged at $1.71. No AI bookings figure, as since Q2 FY26.
+- **The guide:** FY27 EPS $14.11-14.53, from $14.39-14.81, "solely due to updated FX assumption" (about -2%, was flat). The release also
+  gives $14.39-14.81 excluding the FX impact; the published guide with FX is used, as in every earlier print (Q1 FY17, Q1 FY12), and the
+  other figure is in the note. LC revenue growth 3-6%, margin 15.9-16.1%, tax rate and free cash flow are unchanged. Q2 FY27: $17.85-18.50B,
+  +2-6% LC. The generator checks the release's "As of October 1, 2026" column against the Q4 FY26 print.
+- **Adds nothing:** the 8-K of 2026-12-07 (the CEO-Americas dismissed for cause and replaced; "unrelated to Accenture's business
+  operations, client engagements or financial performance"), the 10-Q (its figures match the release; "no material changes to the risk
+  factors"; $4.5B of acquisitions, each immaterial, for which there is no input), the proxies and the annual report (FY26 figures already in
+  the 10-K). The FY2026 10-K (2026-10-16) stays the vintage and the source of the GENAI and CLOUD wording.
+- **The week of 2026-10-19** keeps 2026-10-22, built before that Friday's close; it was not moved to 2026-10-23.
+
+Checks: `verbatim.py` 40/40. The 982 dates of 2008-2026-10-22 rebuild byte for byte. `retro_tool run` passes on all nine. Controls:
+`controls.py` does not take ACN's builder, so a script in the session did the same in memory: 13 fields of the print and its source's
+title, one at a time over all 991 dates, each change exactly 2026-12-18 and 2026-12-24. The firewall changes none of the 982, 989 and 991
+models before 2026-10-23, 2026-12-17 and 2026-12-28. `leak_scan` has 0 hits from 2026-10-22 on; over the whole series it has 94, on dates
+from 2010 to 2025, none from the new print, all prices or computed midpoints that equal a later figure (12.67 is the midpoint of $12.55-12.79).
+`forward_refs` 0; `selftext`'s 2 misses are the sheet's short label "Comms" and the expected month of the next print. No earlier date
+holds the new figures.
+
+Seen in the build (method behaviour, not tuned):
+- **AI-FEAR BASKET (CHEAP) and BUY on all nine,** as on 2026-10-22: 15.1-17.8x FY27E EPS, the 6th-9th percentile. The GenAI re-file rests
+  on the multiple alone; managed-services growth of +4% LC is above the 3% line but in that signal's BEAR band.
+- **The print lowers the inputs, not the class:** the EPP floor goes from $277.40 to $272.08 (19x the lower EPS midpoint, $14.32 from $14.60)
+  and the proxy composite from 2.50 to 2.00 (consulting and total revenue from BULL to BASE, managed services from BASE to BEAR). BASE
+  stays +6.0%/yr: the Q2 guide has the same 2-6% as Q1's.
+- **Ratio B is negative on all nine** (-0.01x to -0.15x): the price is below the BEAR scenario price, whose 10th-percentile multiple slides from
+  18.3x to 17.7x as the cheap days enter the window.
+
+Judgement calls that could carry hindsight: using the EPS guide with FX (the earlier prints' reading; without FX the midpoint would stay
+$14.60). The rest are the calls of the July 2023 to October 2026 section.
 
 ## UNP (Union Pacific): the second ticker, in staging
 
