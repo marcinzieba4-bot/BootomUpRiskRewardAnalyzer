@@ -988,3 +988,10 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-10-23 | $337.06 | Sherwin-Williams Q2 2026 results | 2.80 | -0.06 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
 | 2026-10-28 | $320.80 | Sherwin-Williams Q3 2026 results | 2.10 | -0.29 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
 | 2026-11-06 | $344.10 | Sherwin-Williams Q3 2026 results | 2.10 | -0.88 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-13 | $349.89 | Sherwin-Williams Q3 2026 results | 2.10 | -0.97 | 1.09x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-11-20 | $339.74 | Sherwin-Williams Q3 2026 results | 2.10 | -0.79 | 0.89x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-11-27 | $363.24 | Sherwin-Williams Q3 2026 results | 2.10 | -1.16 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-04 | $362.50 | Sherwin-Williams Q3 2026 results | 2.10 | -1.15 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-11 | $351.96 | Sherwin-Williams Q3 2026 results | 2.10 | -1.00 | 1.14x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-18 | $340.77 | Sherwin-Williams Q3 2026 results | 2.10 | -0.81 | 0.90x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-24 | $346.83 | Sherwin-Williams Q3 2026 results | 2.10 | -0.91 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
