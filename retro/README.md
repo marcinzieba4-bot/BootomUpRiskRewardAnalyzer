@@ -60851,7 +60851,7 @@ The hindsight results are in `staging/retrospective/C/FINDINGS.md`: hypotheses, 
 ### C 2022-2026: five 10-K vintages and two reclassifications as published, FY2025 at the company's figure excluding its two notable items, no guide in any filing, Friday prints during the session, CRYPTO on the watch list, the last date 2026-12-11
 
 258 weekly dates, 2022-01-07 to 2026-12-11 (52, 52, 52, 52, 50), added to the 731 of 2008-2021 at the owner's request ("same rules as
-before"). C's last range: no later session extends it. The method is still r2, the engine and its rule-T thresholds are unchanged, and the
+before"). C's last full range (the gap fill below adds two dates). The method is still r2, the engine and its rule-T thresholds are unchanged, and the
 batch was built in a new session without opening the earlier C outcomes or findings (`staging/retrospective/C/FINDINGS.md`, `SERIES.md`
 and the `outcome.json` files of 2008-2021 were not read; none is an input). The code is the newest branch (`claude/gifted-tesla-lvade2` at
 8ba6de12ee, "Merge C 2018-2021"), built on with nothing else merged in. The range starts on 2022-01-03, the Monday after the last built
@@ -61063,6 +61063,45 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed above as not read: a guide in an unread part of a 10-K or 10-Q would be missed.
 
 The hindsight results are in `staging/retrospective/C/FINDINGS.md`: hypotheses, never inputs.
+
+### C 2026 (gap fill): no new fact, two dates on the Q3 2026 print
+
+```bash
+python3 retro/build_c.py --weekly 2026-12-14 2026-12-27                     # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-28, to close the weeks after 2026-12-11. EDGAR's submissions index for Citigroup (CIK 831001, the only one the series
+uses) shows no 8-K, 10-Q, 10-K, proxy or Form 4 from the close of 2026-12-11 to 2026-12-28: only 424B2 and FWP structured-note supplements
+(not read) and three Form 424B3s. No fact, code or rule changed, so there is no generator; the C 2022-2026 rules apply as written:
+
+- **The three 424B3s add nothing** (2026-12-16, 2026-12-21 and 2026-12-23): amended pricing supplements for Citigroup Global Markets
+  Holdings' notes, changing an issue price, dates and an underwriting fee. Their openings were read and their full text searched for
+  dividend, revenue, net income and guidance statements, with no hit on Citigroup's results.
+- **The 8-K just before the gap adds nothing** (Item 5.02, accepted 2026-12-10 17:16 ET, so dated 2026-12-11): a director elected from
+  2027-02-01. It was read again here.
+- **Facts in force on both dates:** the Q3 2026 print (2026-10-13), the FY2025 10-K vintage (2026-02-23) and the $0.67 quarterly dividend. The
+  Q3 2026 10-Q (accepted 2026-11-05) states the same rate as declared for the fourth quarter ("on October 19, 2026, declared common dividends of
+  $0.67 per share"), so no dividend was missed.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, with the known warning on each (the
+diluted share counts 2,049.4 and 2,099.0 million read as years). The firewall changes none of the 989 and 991 models before 2026-12-14 and
+2026-12-28, with no planted text. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`,
+`controls.py` and that grep were not run; `forward_refs` and `selftext` from 2026-12-12 had no fact to scan. `leak_scan`, run over all 991
+models in four date ranges, exits non-zero on 399 hits in 2,404,478 pairs, sorted by token and read: 370 are the digits 3547 in the file name
+of the Q4 2008 supplement's URL, 7 are trading-day counts of the P/E window, and 22 are C's own closes, lows and 52-week highs and lows. The
+2026-12-24 report was read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on both dates,** as on 2026-12-11. Only the price moves: $107.68, then $110.44 and $112.22. Ratio B rises from 6.37x to 8.16x
+  and 9.86x as the price nears the BULL case, and the adjusted gap falls from -0.60 to -0.65 and -0.78.
+- **The scenarios stand still:** BEAR $17.73, BASE $105.56, BULL $121.80, XBULL $224.80, BASE and BULL +12.8%/yr, the proxy composite 2.45, the
+  EPP floor 7x and $55.79. The price passes twice that floor on 2026-12-24 (98%, then 101% above it).
+- **Robustness:** 8 of 8 variants keep RICH and AVOID on both dates.
+- **On 2026-12-24:** $112.22, 14.1x FY25's $7.97 against a 10.4x median (the 89th percentile), RICH, AVOID, Ratio B 9.86x.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the C 2022-2026 calls, above all FY2023 kept at GAAP and FY2025 at
+the company's figure excluding its two notable items.
 
 ## FISV (Fiserv, Inc.): the seventy-sixth ticker, in staging, 2008-2009
 
