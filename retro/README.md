@@ -13154,8 +13154,8 @@ Judgement calls that could carry hindsight:
 
 ### CMCSA 2022-2026
 
-253 weekly dates, 2022-01-07 to 2026-11-06 (the last complete week before this section was written; the Q3 2026 print of 2026-10-22 is
-the last print), on the same method, engine and rule-T thresholds. The fact sheet only gains facts (its distribution record also gains
+253 weekly dates, 2022-01-07 to 2026-11-06 (the last complete week before this section was written; the series now runs to 2026-12-24,
+"CMCSA 2026 (gap fill)"; the Q3 2026 print of 2026-10-22 is the last print), on the same method, engine and rule-T thresholds. The fact sheet only gains facts (its distribution record also gains
 its filing as source; no model printed it before), and the 732 earlier models rebuild byte for byte after the builder changes below.
 
 ```bash
@@ -13268,6 +13268,47 @@ Judgement calls that could carry hindsight:
 - the Versant distribution read as in PFE (a price without Versant against FY25's EPS with it) and the 2026 growth as reported (no class
   moves either way);
 - the signals (49 classes at BEAR) and DURABLE, and STREAMING kept on the watch list (labels only).
+
+### CMCSA 2026 (gap fill): no new fact, seven more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_cmcsa.py --weekly 2026-11-09 2026-12-27                 # 7 dates, 2026-11-13 .. 2026-12-24
+for c in 2026-11-07 2026-12-21 2026-12-28; do python3 retro/tools/firewall.py $c CMCSA; done
+```
+
+Built on 2026-12-28, to close the weeks after 2026-11-06. EDGAR lists 15 filings on Comcast's CIK (1166691) from 2026-11-07 to 2026-12-28:
+12 Forms 4 and two Forms 144 (not read) and one other, a Form S-8. There is no 8-K, 10-Q or 10-K. The old CIK (22301, Comcast Holdings) has
+nothing after 2016. The Q3 2026 10-Q was filed on 2026-10-22, before the gap. No fact, code or rule changed
+(`retro/facts/CMCSA.json` is unchanged), so there is no generator:
+
+- **The S-8 adds nothing** (accepted Friday 2026-12-18 16:06 ET, after the close, so dated 2026-12-21). It registers $500 million of deferred
+  compensation obligations under the 2027 Deferred Compensation Plan: no guide, dividend rate, restated figure, segment or share count. Its
+  body, opinions, consent and fee table were read; the plan itself (Exhibit 4.1) was searched for dividends, earnings, guidance, splits,
+  spin-offs and repurchases, and every hit is plan wording. Its list of the 2026 8-Ks incorporated by reference ends with 2026-06-29.
+- **Share basis:** Yahoo's split list still ends with the Versant factor (1067:1000 on 2026-01-05), so every close in the gap is the price as
+  traded, on the basis of the dates from 2026-01-09. The builder undoes the factor for the days before 2026-01-05, as on 2026-11-06.
+- **Facts in force on all seven dates:** the Q3 2026 print (2026-10-22), the FY2025 vintage (2026-02-04), the dividend of $0.33 a quarter.
+- **Weeks:** 2026-11-27 is a Friday; Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 985 dates of 2008-2026-11-06 rebuild byte for byte. `retro_tool run` passes on all seven, without warnings. The firewall changes
+none of the 985, 991 and 992 models before 2026-11-07, 2026-12-21 and 2026-12-28. With no new fact there is nothing to verify word for word,
+nothing to control and no new figure to grep for, so `verbatim.py` and `controls.py` were not run; `forward_refs` and `selftext` from
+2026-11-07 had no fact to scan. `leak_scan` over all 992 models exits non-zero on 164 hits in 1,593,703 pairs, none in the seven new dates.
+Each was traced to its line: CMCSA's own close, 52-week high or low or lowest recent close of the time, or the year's revenue estimate,
+that shares its digits with a later figure. The one that looks like a leak is not: $37.94B on 2010-07-29 to 2010-10-22 equals FY2010's later
+actual, but is FY09's $35.756B times the Q2 2010 print's own +6.1%.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP and BUY on all seven,** as on 2026-11-06; robustness 8 of 8 on every date.
+- **Only the price moves:** $24.45-27.36, 4.5-5.1x FY25's $5.39 (the 3rd-8th percentile of its own range), 58-62% under the 12x floor ($65).
+  Ratio B is 0.06-0.09, the adjusted gap +1.10 and the proxy composite 1.75 throughout. The median P/E slips from 13.9x to 13.6x as the
+  late-2016 days leave the window.
+- **On 2026-12-24:** $27.36, 5.1x, CHEAP, BUY, Ratio B 0.09x.
+- **The multiple flatters:** FY25's $5.39 holds the $1.90 gain on the Hulu sale and a year of Versant, while the price is without Versant.
+
+Judgement calls that could carry hindsight: none new; the seven dates inherit the CMCSA 2022-2026 calls (2022 excluded, 2025 kept with the
+Hulu gain, GAAP EPS, the Versant reading, DURABLE with STREAMING on the watch list).
 
 ## CAT (Caterpillar): the seventeenth ticker, in staging
 
