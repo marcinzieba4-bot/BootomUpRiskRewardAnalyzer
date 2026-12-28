@@ -16491,7 +16491,7 @@ python3 retro/build_f.py --weekly 2026-11-09 2026-12-27                     # 7 
 
 Built on 2026-12-28, to close the weeks after 2026-11-06. EDGAR lists three 8-Ks and fifteen Forms 4 (not read) on Ford's CIK (37996) from
 2026-11-07 to 2026-12-28; no 10-Q, 10-K or monthly sales 8-K. The three 8-Ks and their exhibits were read in full. None states an EPS, revenue,
-margin or adjusted EBIT figure or outlook, or a dividend, so no fact, code or rule changed and there is no generator:
+margin or adjusted EBIT figure or outlook, or a dividend, so no fact was added, no code or rule changed and there is no generator:
 
 - **8-K of 2026-11-17** (Items 5.02 and 7.01, accepted 09:17 ET, before the open): John Lawler, vice chair, retires on 2027-01-01 and is not
   replaced. An officer 8-K adds nothing. Unlike the four outlook 8-Ks of 2022-2025, its release repeats no guidance, so there is no quote to record.
@@ -16521,9 +16521,9 @@ Seen in the build (method behaviour, not tuned):
   adjusted gap runs from -0.09 to +0.11.
 - **On 2026-12-24:** $12.75, 11.7x, RICH, AVOID, Ratio B infinite, EPP floor $5.45.
 
-**An older defect, found and left** (text only): the outlook quote of the Q3 2026 print stops at a decimal point, "Ford now expects full-year
-adjusted EBIT between $10". The release reads "between $10.5 billion and $11 billion". The nine models from 2026-10-30 show the cut quote in the
-guide line and in catalyst 3; no input reads it. Correcting it would rewrite two earlier models, so it was reported to the coordinator first.
+**Corrected on 2026-12-28** (text only), in the nine dates 2026-10-30, 2026-11-06 and the seven above: the Q3 2026 outlook quote was cut at a
+decimal point ("between $10"), so the guide line and catalyst 3 now give the release's full clause, "between $10.5 billion and $11 billion"; no
+input reads it, and no number, class or tier moved. The other 982 dates rebuild byte for byte.
 
 Judgement calls that could carry hindsight: none new; the seven dates inherit the 2022-2026 calls, above all the company's adjusted EPS over GAAP
 and FY25's $1.09 as the anchor until the Q4 2026 print.
