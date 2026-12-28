@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  CRM  ·  Salesforce, Inc.  ·  $157.66  ·  RETROSPECTIVE as of 2026-12-18
+  Signal: ◉ BUY   Ratio B: -0.03x   Adj gap: +0.73  [UNDERVALUED]
+  Point-in-time: 19 sources, latest published 2026-12-18; latest print Q3 FY27 (Dec 2)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2027E revenue, USD bn  →  FY2029E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2027E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                      $ 30.34  $30.34  $43.23    +0.00   +12.89
+    +8.2% revenue in FY26
+  Europe                        $ 11.17  $11.17  $15.92    +0.00    +4.75
+    +12.7% revenue in FY26
+  Asia Pacific                  $  4.81  $ 4.81  $ 6.86    +0.00    +2.05
+    +11.8% revenue in FY26
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 46.32  $46.32  $66.01    +0.00   +19.69
+  FY2027E = FY26 $41.525B × (1 + 11.6%: FY27 revenue guide midpoint ($46.25-46.40B, Q3 FY27 release)); split pro rata to FY26 revenues by geography (the FY2026 10-K), growth on the year before
+  Q3 FY27 (Dec 2): revenue $11.630B +13.4% YoY (+2.5% QoQ); subscription and support +14.1%; deferred revenue $17.040B +13.6%; R&D + M&S + G&A +13.8%;
+  gross margin 77.81% (-21.2bp); operating margin 22.85% (+151.8bp); EPS $2.47 vs $2.19
+  Revenue: revenues $11,630M vs $10,259M a year earlier, $11,345M the quarter before; subscription and support $11,100M vs $9,726M; unearned revenue $17,040M at the quarter end vs $14,996M a year earlier (the release's unearned revenue roll-forward; the balance sheet's current liability); GAAP diluted EPS $2.47 vs $2.19; the release's non-GAAP EPS also excludes stock-based compensation and the amortization of purchased intangibles, which recur, so it is not used; diluted shares 823M; restructuring $71M vs $260M a year earlier, a separately stated operating line outside the opex signal; 'During the three months ended October 31, 2026 and 2025, gains on strategic investments impacted GAAP diluted net income per share by $0.45 and $0.21' (display)
+  Q4 FY27 outlook: Q4 FY27 revenue $12,140-12,290M ('Revenue | $12.14 - $12.29 billion | N/A') against Q4 FY26's $11,201.0M: +8.4% to +9.7% YoY; display only: 'Diluted net income per share | $1.42 - $1.44 | $3.39 - $3.41' (Q4 FY27 GAAP EPS); FY27 guide (Q4 FY26 release, Q1 FY27 release, Q2 FY27 release, Q3 FY27 release): EPS $10.63-10.65 (Q3 FY27 release: GAAP diluted EPS); revenue $46.25-46.40B (Q3 FY27 release; the segment bridge only); GAAP operating margin 20% ('Operating margin | 20.0% | 34.3%', Q3 FY27 release), a guided step from FY26's 20.06%
+
+  FY2027E EPS check:  $46.320B × 22.9% pre-tax × (1−21.7%) ÷ 0.823B  =  $10.10  (FY2027E EPS, guide midpoint ($10.63-10.65, Q3 FY27 release))
+  FY2029E BEAR check: $46.320B × 22.9% ÷ 0.880B  =  $9.45  (scenario $10.64)
+  FY2029E BULL check: $66.010B × 23.3% ÷ 0.880B  =  $13.70  (scenario $21.25)
+  Every 1pp of pre-tax margin ≈ $0.441 EPS ≈ $19.43/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscription and support growth       +40.0%    ≥61.0%    ≥82.0%   ≥328.0%    +14.1%  ⚠ BEAR  █░░░
+  Deferred revenue growth               +43.0%    ≥68.0%    ≥93.0%   ≥169.0%    +13.6%  ⚠ BEAR  █░░░
+  Gross margin change                 -740.0bp  ≥-330.0bp   ≥70.0bp  ≥3600.0bp   -21.2bp  ◦ BASE  ██░░
+  Opex growth less revenue             +49.0pp   ≤12.0pp  ≤-24.0pp  ≤-305.0pp    +0.4pp  ◦ BASE  ██░░
+  Operating margin change             -2800.0bp  ≥-720.0bp  ≥1360.0bp  ≥48650.0bp    -6.0bp  ◦ BASE  ██░░
+  Generative AI: net effect on subscription seats    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $157.66 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.95  →  Gap +0.73  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY26 revenues +9.6%, subscription and support +10.4%, gross margin 77.7%; Q3 unearned revenue +13.6% YoY  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.8x FY27E vs a 44.1x 9.9-yr ex-FY17 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23 median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q4 FY27 revenue guide (Q3 FY27 release) +8.4-9.7% vs a 24.3% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $7.326B (Q3 FY27), debt $39.295B (noncurrent debt $39,295M; the balance sheet), FY26 free cash flow $14.402B (net cash provided by operating activities $14,996M less capital expenditures $594M (FY2026 10-K)), dividend $1.76 a year  (+0.30 × 15%  =  +0.045)
+    +  Generative AI: Salesforce builds AI agents into its own platform  (+0.20 × 10%  =  +0.020)
+    -  AI competition (FY2026 10-K): AI-native companies whose agents may bypass workflows or displace established user interfaces  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscription and support growth       +14.1%    +40.0%  +25.9%  New subscriptions and renewals slow: …
+  Deferred revenue growth               +13.6%    +43.0%  +29.4%  Billings slow ahead of revenue: the n…
+  Gross margin change                  -21.2bp  -740.0bp  -718.8bp  Data-center and service costs outgrow…
+  Opex growth less revenue              +0.4pp   +49.0pp  +48.6pp  Marketing and sales, R&D and G&A do n…
+  Operating margin change               -6.0bp  -2800.0bp  -2794.0bp  Operating leverage works in reverse
+  Generative AI: net effect on subscription seats    +2.0/4    +1.0/4  -1.0/4  Customers move work to AI-native comp…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$360.14  (model)  /  $192.58 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from +10.8% (Q2 FY27) to +13.4% YoY (Q3 FY27), +2.5% on the quarter before;
+  the bear case needs deferred revenue (+13.6% YoY now) and the operating
+  margin (+151.8bp now) giving way. A subscription slowdown shows up in deferred revenue first, then in
+  subscription and support revenue a few quarters later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $10.64  (FY2027E EPS, guide midpoint ($10.63-10.65, Q3 FY27 release))
+  Min viable P/E at panic:          36x  [median of calendar-year P/E lows: 2017 160.4x, 2018 213.1x, 2023 38.5x, 2024 34.3x, 2025 28.9x, 2026 14.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $383.04/share
+  Current $157.66 vs Updated EPP $383.04:  -59%  ✓ BELOW panic floor — deep-value zone
+  Bear $192.58 vs Updated EPP $383.04:  -50%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscription and support growth               61.0      +46.9   BASE floor (vs +14 now)
+  Deferred revenue growth                       68.0      +54.4   BASE floor (vs +14 now)
+  Gross margin change                         -330.0     -308.8   BASE floor (vs -21 now)
+  Opex growth less revenue                      12.0      +11.6   BASE floor (vs +0 now)
+  Operating margin change                     -720.0     -714.0   BASE floor (vs -6 now)
+  Generative AI: net effect on subscription seats             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $10.64 × (1+3.3%)² = $11.36
+  At 44x P/E (conservative):  $500.02/share
+  + Cumul. dividends (2yr):  +$3.63/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $500.02  (▲342.36 from $157.66)
+  Conservative total return:  +219% over 2yr  = +110%/yr
+
+  At 14.8x the multiple is already near its 44x median, so the conservative
+  case is a growth question: breakeven at 44x needs FY2029E EPS of $3.50,
+  i.e. -42.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $146.32  –  $269.11  (at 9th pct of range)
+  Annual dividend:      $1.76/share  (yield 1.1%)
+  Realized vol:         48% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.46
+  1-sigma range (1yr):  $82.14  –  $233.18  ($157.66 ± 48%)
+  2-sigma range (1yr):  $6.62  –  $308.70
+  ────────────────────────────────────────────────────────────
+  Bear $192.58 requires:  ~-0.5σ price move  (within normal vol range)
+  A subscription software company priced on its growth: the stock is +5% off its June
+  low (52 weeks) while revenue went from +10.8% (Q2 FY27) to +13.4% YoY (Q3 FY27), +2.5% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       10.64   18.1x  $ 192.58    44.8%     72.2%   -27.5pp  EPS +0.0%/yr (worst year FY18-FY26 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23, capped at 0%); P/E to its 10th pct
+  BASE       11.81   44.1x  $ 520.82    41.2%     20.7%   +20.5pp  EPS +5.3%/yr (Q4 FY27 guide YoY + margin + buyback); P/E at its 9.9-yr ex-FY17 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23 median
+  BULL       21.25   54.8x  $1,164.50    11.8%      5.9%    +5.9pp  EPS +41.3%/yr (FY18-FY26 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      21.25  185.4x  $3,939.75     2.2%      1.1%    +1.1pp  EPS +41.3%/yr (best 2-yr run FY18-FY26 ex-FY19 ex-FY20 ex-FY21 ex-FY22 ex-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $526.04  /  Market EV: $360.14  /  Current: $157.66
+  Conservative EV (2yr, ④): $500.02 + $3.63 divs = $503.64 total value
+  Downside (→ Bear $192.58): -22.1%   Upside (→ Bull $1164.50): 638.6%   Ratio B -0.03x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $157.66 the market needs $208.51 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 1.95: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.03x     -59%    +0.73  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.05x     -59%    +0.78  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.03x     -59%    +0.73  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.04x     -59%    +0.73  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.03x     -59%    +0.73  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.03x     -59%    +1.03  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.03x     -62%    +0.73  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.03x     -59%    +0.73  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 FY27 print (February) — revenue against the Q4 FY27 revenue guide (Q3 FY27 release): +8.4-9.7% YoY
+  (2) Deferred revenue — +13.6% YoY in Q3 FY27: billings run ahead of revenue, so they slow first
+  (3) The FY27 EPS guide — $10.63-10.65 GAAP (Q3 FY27 release)
+  (4) Operating expenses — R&D, marketing and sales and G&A +13.8% against revenue +13.4% in Q3 FY27 (+0.4pp): the cost of growth
+  (5) Capital structure at 15x — share repurchases: 'In February 2026, the Board authorized $50.0 billion in share repurchases under the Share Repurchase Program that replaced the previous remaining unpurchased authorization.' (FY2026 10-K)
+  ◉ BUY  |  EPP floor $383.04  |  ADD below ~$442.70  |  TRIM above $1,164.50
+════════════════════════════════════════════════════════════════════════
+
