@@ -143,7 +143,9 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   $13.0 billion capital expenditure outlook (eight models from 2026-11-06, text only). Open: eight earlier prints since 2022 state such an
   outlook that the sheet leaves empty (109 models say it is "in words"; wording only, left as is).
   CRM 5 dates, 992 in all: the Q3 FY27 print and the Q4 guide (8-K of 2026-12-02 after the close, dated 12-03, CR109,
-  `gen_crm_fy27q3.py`) raise FY27E EPS to $10.64; CHEAP and BUY on all.
+  `gen_crm_fy27q3.py`) raise FY27E EPS to $10.64, which includes $3.33 of investment gains already booked; CHEAP and BUY on all. Rebuild CRM
+  by date list, not range (2021-12-03 would come out as 2021-12-02). Open: "The rally is in the multiple, not the numbers." prints in 900
+  reports whenever the close is over 10% above its low, and is wrong on 2026-12-04 (wording only, left as is).
   LLY 5 dates, 992 in all: the 8-K of 2026-12-07 states the new $1.99 quarterly dividend (LL134, from 2026-12-11); its $30 billion repurchase
   program has no field (the 2013-10-03 precedent); FAIR but for RICH on 2026-12-04, ACCUMULATE on all; FY26 still rests on FY25's $22.95.
   NEE 5 dates, 991 in all: no new fact (FPL debt sales, four Dominion merger 425s; the merger has not closed); FAIR on all, WATCHLIST on
