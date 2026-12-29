@@ -65116,6 +65116,52 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/AEP/FINDINGS.md`: hypotheses, never inputs.
 
+### AEP 2026 (gap fill): no new fact, two dates on the Q3 2026 print
+
+```bash
+python3 retro/build_aep.py --weekly 2026-12-14 2026-12-27                    # 2 dates, 2026-12-18 and 2026-12-24
+for c in 2026-12-14 2026-12-28; do python3 retro/tools/firewall.py $c AEP; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists one filing on AEP's CIK (4904) from the close of 2026-12-11 to
+2026-12-29, read in full. There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no generator; the AEP 2022-2026 rules
+apply as written:
+
+- **Adds nothing:** the 424B3 of 2026-12-21 (15:37 ET), the prospectus of the Dividend Reinvestment and Direct Stock Purchase Plan
+  (10,000,000 shares, bought in the market or newly issued). It states no EPS, revenue or dividend figure. Its share count (544,397,352
+  outstanding on 2026-07-30) is no input: the models take the release's EPS share count. New shares reach the models only through later prints.
+- **Facts in force on both dates:** the Q3 2026 print, its 10-Q and the $0.95 quarterly dividend (all 2026-10-28), the FY2025 10-K
+  (2026-02-12) and FY25's GAAP EPS of $6.70. The print and the statement were compared with the release and the 10-Q again and are complete.
+- **The dividend stays at $3.80 a year, though the Q3 2026 10-Q also says the board "declared a quarterly dividend of $0.97 per share in
+  October 2026".** AEP's rule takes the dividends declared for the quarter, from the statement of changes in equity's footnote. The Q3 2024
+  and Q3 2025 10-Qs carry the same sentence ($0.93, $0.95), and the archive kept the quarter's rate then too ($0.88, $0.93). The rule is
+  therefore left alone. At $0.97 the two dates keep their class, tier, Ratio B and gap; two years of dividends are $7.99 instead of $7.83.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both; both warn on 2027 and 2028, the
+guidance years in the Q3 2026 release's quoted range, as since 2026-10-29. The firewall changes none of the 989 and 991 models before
+2026-12-14 and 2026-12-28, with no planted text. With no new fact there is nothing to verify word for word, to control or to grep for, so
+`verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-12-12 had no fact to scan. `leak_scan` over
+all 991 models (in four parts) exits non-zero on 60 hits in 1,781,138 pairs, all read, none in a new model: 47 are the model's own
+current-year revenue estimate, equal to a later figure (13.68, 14.15, 15.02, 15.56, 16.20), and 13 the "5.087" of 2025 read in AEP
+2022-2026. The model and report of 2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $124.00 | 18.5x (52nd) | 0.77x | +1.14 | CHEAP | ACCUMULATE | 8 of 8 |
+| 2026-12-24 | $126.73 | 18.9x (59th) | 0.87x | +0.99 | CHEAP | ACCUMULATE | 7 of 8 |
+
+- **The class holds, the tier drops from BUY to ACCUMULATE,** on price alone: $121.17 on 2026-12-11 (Ratio B 0.67x) was the only BUY of
+  the last weeks. BUY needs Ratio B under 0.75, about $123.5; WATCHLIST starts at 1.10, about $131.5.
+- **The scenarios stand still:** BEAR $88, BASE $157, BULL $171, XBULL $234; the EPP floor is 16x and $107, with the price 16% and 18% above
+  it. The conservative case returns +26% and +23% over two years.
+- **The anchor is due to move in February.** FY25's $6.70 includes the $480M FERC NOLC Order benefit. The Q3 2026 release puts 2026 GAAP
+  EPS at $6.11 to $6.41, counting only the items recorded to date (no forecast, so no input); the Q4 2026 print brings the actual year.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the AEP 2022-2026 calls, above all FY2025 kept at GAAP.
+
 ## D (Dominion Resources, Inc.): the seventy-ninth ticker, in staging, 2008-2009
 
 The D series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
