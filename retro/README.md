@@ -42489,7 +42489,7 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
 
-## MRNA (Moderna, Inc.): the fifty-fourth ticker, in staging, built from 2022-02-25 (to 2026-11-27 so far; 2008-2021: every date refused)
+## MRNA (Moderna, Inc.): the fifty-fourth ticker, in staging, built from 2022-02-25 (to 2026-12-24 so far; 2008-2021: every date refused)
 
 The MRNA series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/MRNA.json`, generated from the filings by `retro/generators/mrna/gen_mrna.py`), builder (`retro/build_mrna.py`, a gate that
@@ -42644,7 +42644,7 @@ retrospective analysis for MRNA, 2022-2026. same rules as before"); the newest c
 (`claude/determined-ramanujan-cxdmz3` at 31ded783, MRNA set up with no date built), checked out as the base with nothing else merged in, and
 this batch is on `claude/mrna-retro-2022-2026`. Of the 256 weekly dates from 2022-01-07 to 2026-11-27 (the last-date rule of the other
 2022-2026 batches, built after that day's early close), **249 are built (2022-02-25 to 2026-11-27) and 7 are refused** (2022-01-07 to
-2022-02-18): until the Q4 2021 release (2022-02-24, 07:16 ET, before the open) no filing holds a positive full year, so those dates keep the
+2022-02-18; the series now runs to 2026-12-24, "MRNA 2026 (gap fill)"): until the Q4 2021 release (2022-02-24, 07:16 ET, before the open) no filing holds a positive full year, so those dates keep the
 2008-2021 gate's refusal (the FY2020 10-K's losses; the nine months of 2021 not a year). The Q4 2021 release's FY2021 ($28.29 diluted) is the
 first anchor, and the first built date is 2022-02-25 (the earnings-week rule; the FY2021 10-K is public that morning, 08:07 ET). Yahoo's MRNA
 series records no split and no dividend to 2026-11-30, so the close is the price as traded on every date and nothing stops the series short
@@ -42788,6 +42788,54 @@ Judgement calls that could carry hindsight (the builder knows what Moderna's sal
 - the dollar guides read by line, and the January figures for the year just ended read as guides;
 - the history start at FY2021 for revenue and shares as well as EPS;
 - not adopting the trailing-twelve-month anchor (the owner's open call; it would only add 2021 dates, which this batch does not build).
+
+### MRNA 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_mrna.py --weekly 2026-11-30 2026-12-27                  # 4 dates, 2026-12-04 .. 2026-12-24
+python3 retro/build_mrna.py --gate-md                                       # GATE.md: the last range has 260 dates, 253 pass, 7 refused
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c MRNA; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists thirteen filings on Moderna's CIK (1682852, the only one the series uses)
+from the close of 2026-11-27 to 2026-12-29: twelve Forms 4 and one Form 144 (not read). There is no 8-K, 10-Q or 10-K. No fact, engine or rule changed,
+so there is no generator; `build_mrna.py` changes only in the end of its last gate range (and its docstring).
+
+- **Facts in force on all four dates:** the Q3 2026 print with its FY2026 guide of 15% to 25% revenue growth (both 2026-11-06), the FY2025 10-K,
+  and FY22's GAAP EPS of $20.12 (FY23 to FY25 are losses, excluded). No dividend.
+- **The last print is complete.** Its statement of operations, cash and guide were compared with the release again. The Q3 2026 10-Q (accepted
+  2026-11-06 16:06 ET) was searched for dividends and repurchases: none declared, none made in 2026. The 8-K of 2026-11-16 (the credit
+  agreement's lower margin and later maturity) leaves the $1.5 billion facility and $600 million loan the models quote as they are.
+- **Weeks:** three Fridays, then Thursday 2026-12-24, Christmas Day being closed.
+- **Anachronism list:** unchanged; no new name appears in the gap. mFLUSIVA and mCOFLU, both named in the Q3 2026 release, are not on it (for the
+  coordinator; no model names either).
+
+Checks: the 249 dates of 2022-02-25 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, with the known false
+calendar-year warning (the notes "due 2032"). The firewall changes none of the 249 models before 2026-11-30 and none of the 253 before
+2026-12-28, no refusal, and leaves no planted text; at 2026-12-28 it still exits 1, because no weekly date follows the plant and its gate control
+has nothing to move (0 of 0, as at 2026-11-28 in the 2022-2026 part). `leak_scan` over all 253 models exits 1 on the six hits already read there
+(each Q4 release's figure before its 10-K repeats it) and no other, in 57,765 pairs. With no new fact there is nothing to verify word for word,
+to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-11-28 had no
+fact to scan.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $253.34 | 12.6x (94th) | 10.54x | -1.50 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $235.11 | 11.7x (89th) | 5.27x | -1.17 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $240.76 | 12.0x (90th) | 5.79x | -1.24 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $250.86 | 12.5x (93rd) | 7.49x | -1.37 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($228.64, RICH, AVOID, Ratio B 4.70x) on. Only the price moves.
+- **The scenarios drift up with the window,** which takes in more days at 11-13x: BEAR stays $25, BASE $215 to $218, BULL $275 to $281, XBULL $357
+  to $363. The EPP floor is 3x and $60, with the price about four times as high. The conservative case returns -13% to -19% over two years.
+- **The anchor is a 2022 profit.** The P/E is on $20.12, a COVID-year figure, while 2026's first nine months are a loss of $(4.93) a share; the
+  model has no later positive year. RICH therefore understates how far the price stands from current earnings.
+- **Fixed sentences that fit badly, left because earlier models carry them too:** "The rally is in the multiple, not the numbers", while
+  revenue growth rose from +2.1% to +29.2%; and a one-sigma range that starts below zero, at 130% volatility.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the MRNA 2022-2026 calls, above all FY22's EPS as the anchor.
 
 ## TMO (Thermo Fisher Scientific Inc.): the fifty-second ticker, in staging, 2008-2009
 
