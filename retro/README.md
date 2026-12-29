@@ -38456,6 +38456,46 @@ Judgement calls that could carry hindsight:
 
 The hindsight results for 2022-2026 are in `staging/retrospective/MMM/FINDINGS.md`, "MMM 2022-2026 (hindsight)": hypotheses, never inputs.
 
+### MMM 2026 (gap fill): no filing at all, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_mmm.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c MMM; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists no filing of any form on 3M's CIK (66740) after 2026-11-09, so none from the
+close of 2026-11-27 to 2026-12-29. No fact, code or rule changed, so there is no generator; the MMM 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-20), the FY2025 10-K (2026-02-04), FY25's GAAP EPS of $6.00 (2026 is guided on
+  the company's adjusted basis only, $9.10-9.15: no field), the "~3 percent" adjusted organic sales growth guide and the $0.78 quarterly dividend.
+  The print was compared with its release again and is complete; the Q3 2026 10-Q states the same $0.78 for each of the first three quarters.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The firewall
+changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to verify word for
+word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-11-28 had no fact
+to scan. `leak_scan` over all 992 models (in four parts) lists 870 hits in 1,406,832 pairs, all read by figure, none in a new model: 845 are 1.196, the
+multiplier of Yahoo's later factor in the price text before 2024-03-08, 13 FY18E's midpoint of $10.45 and 6 the Q4 2007 and Q4 2008 prints' margin
+label, all three read in the earlier parts; the other 6 (2015-12-18 to 2016-01-22) are the models' own 2015 revenue of $32.14B from the guide then in
+force, equal to FY2019's net sales rounded.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $192.04 | 32.0x (100th) | infinite | -1.24 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $186.55 | 31.1x (99th) | infinite | -1.24 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $185.43 | 30.9x (99th) | infinite | -1.29 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $186.99 | 31.2x (99th) | infinite | -1.29 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($191.23, RICH, AVOID) on. The price is above the BULL scenario on every date, so there is no upside
+  even in the bull case and Ratio B is infinite.
+- **The scenarios stand still:** BEAR $49, BASE $132, BULL $156-157, XBULL $190-192; BASE and BULL growth is +4.5%/yr and the proxy composite 2.55
+  throughout. The EPP floor is 17x and $102, with the price 82-88% above it. The conservative case returns -29% to -31% over two years.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the MMM 2022-2026 calls, above all GAAP EPS from FY2022: FY25's $6.00
+anchors them while the company guides $9.10-9.15 on its adjusted basis.
+
 ## PYPL (PayPal Holdings, Inc.): the forty-seventh ticker, in staging, built from 2016-01-29 (to 2026-11-27 so far)
 
 The PYPL series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
