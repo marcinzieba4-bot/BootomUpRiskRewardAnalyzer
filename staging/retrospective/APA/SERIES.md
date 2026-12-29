@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $45.36 | APA Corporation Q3 2026 results | 2.60 | +0.23 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-11 | $39.98 | APA Corporation Q3 2026 results | 2.60 | +0.42 | 1.05x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
 | 2026-12-18 | $40.28 | APA Corporation Q3 2026 results | 2.60 | +0.41 | 1.06x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-24 | $41.91 | APA Corporation Q3 2026 results | 2.60 | +0.35 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |

@@ -216,6 +216,14 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   WFC 991 in all: only 424B2, FWP and Forms 4; RICH and AVOID on all.
   WM 991 in all: an 8-K/A on the next CEO's pay; RICH and AVOID on all; the floor steps from 23x to 24x on 2026-12-11 as December 2016 leaves the
   window. The 2027 dividend is in no filing yet.
+  Five more gap fills of 2026-12-29, one date each, 2026-12-24, 991 dates in all, on the same terms and with no new fact (retro/README.md, "<TICKER> 2026
+  (gap fill)", which also gives what each call rests on, by the ticker's own sensitivity script on the last two dates):
+  VLO RICH and AVOID on FY25's $10.61; CHEAP on the four latest quarters. `LAST_DATE` 2026-12-24.
+  BAX CHEAP and BUY on fiscal 2021's $2.01; RICH with fiscal 2023 kept or a P/E window of five years. A market composite below 1.25 is arbitrary within
+  1.00-1.25 in the frozen formula, in every engine that has it: up to 0.25 of noise in the adjusted gap.
+  OXY RICH and AVOID on the restated $1.67; FAIR on $2.21.
+  APA RICH, ACCUMULATE to WATCHLIST on price (Ratio B 1.13x); FAIR with FY2023 out.
+  DIS CHEAP and BUY; FAIR without the 53rd week in Q4 FY26's growth.
   Open, in many tickers' engines (wording only, left as is): "The rally is in the multiple, not the numbers." prints whenever the close is over 10%
   above its 52-week low, and "the multiple is already near its ... median" for any P/E up to 1.1 times the median. firewall.py exits 1 at a cutoff
   after a gated ticker's last date (empty gate control) although 0 files change. Parallel builds must not share a cold `retro/.cache/_GSPC.json`.
@@ -5344,7 +5352,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   latest quarter's revenue growth less the acquisitions' share growth. Two EPS figures for a quarter (Q1 2008, Q2 2009) are text only. Signals:
   throughput volumes, throughput margin and operating expense per barrel, revenue, pre-tax margin as reported; the regions are text. Q3 2009 takes
   its 10-Q's figures from 2009-11-06. 1999's $0.0625 makes BEAR $0 and XBULL thousands of dollars, so the class says little. CYCLICAL. The builder
-  refuses dates after 2026-12-18, guides, events and new themes until encoded. Method, checks and calls: retro/README.md, "VLO". FINDINGS.md and
+  refuses dates after 2026-12-24, guides, events and new themes until encoded. Method, checks and calls: retro/README.md, "VLO". FINDINGS.md and
   every outcome.json are hindsight.
   2010-2013 (209 dates to 2013-12-31, none refused; RICH 99, CHEAP 85, FAIR 25): FY2009 is a loss on the company's own figure ($0.10) and excluded with its days
   from 2010-01-28, so 2008's republished $5.35 stands until FY10's $1.62 (2011-01-27); 2010-2012 are GAAP ($1.62, $3.69, $3.75), no filing giving a figure without their items.
@@ -6829,7 +6837,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 316, FAIR 14, RICH 660.
 <!-- GD notes end -->
 <!-- BAX notes start -->
-  BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 990 weekly dates 2008-01-04 to 2026-12-18, none refused). Method and checks: `retro/README.md`, "BAX".
+  BAX (Baxter International Inc.; NYSE; CIK 10456; staging, 991 weekly dates 2008-01-04 to 2026-12-24, none refused). Method and checks: `retro/README.md`, "BAX".
   Fact sheet by `retro/generators/bax/gen_bax.py` (27 sources), builder and engine after MDT's. The fiscal year is the calendar year.
   EPS is the company's figure without the special items it lists, 1997 to 2008; the heparin recall stays in. Reported EPS moves 9 classes.
   Every release gives an EPS range for the year (its midpoint is the current EPS) and a sales range excluding currency for the next quarter (BASE).

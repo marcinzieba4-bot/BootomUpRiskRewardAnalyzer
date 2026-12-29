@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $54.56 | Occidental Q3 2026 results | 2.60 | -0.16 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-11 | $50.11 | Occidental Q3 2026 results | 2.60 | -0.01 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $50.14 | Occidental Q3 2026 results | 2.60 | -0.02 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $52.54 | Occidental Q3 2026 results | 2.60 | -0.09 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

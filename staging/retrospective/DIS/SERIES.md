@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $130.03 | The Walt Disney Company, Q4 and full-year fiscal 2026 results | 3.30 | +1.82 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-12-11 | $131.70 | The Walt Disney Company, Q4 and full-year fiscal 2026 results | 3.30 | +1.81 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-12-18 | $129.12 | The Walt Disney Company, Q4 and full-year fiscal 2026 results | 3.30 | +1.83 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $136.27 | The Walt Disney Company, Q4 and full-year fiscal 2026 results | 3.30 | +1.66 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |

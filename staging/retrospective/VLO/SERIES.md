@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $356.38 | Valero Q3 2026 results | 2.65 | +0.23 | 5.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $332.46 | Valero Q3 2026 results | 2.65 | +0.31 | 3.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $357.36 | Valero Q3 2026 results | 2.65 | +0.23 | 5.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $365.52 | Valero Q3 2026 results | 2.65 | +0.21 | 6.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

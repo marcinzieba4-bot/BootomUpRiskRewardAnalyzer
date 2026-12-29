@@ -95844,6 +95844,35 @@ This is OXY's last range. Later dates need the Q4 2026 release and the FY2026 10
 
 The hindsight results, with the section across all years, are in `staging/retrospective/OXY/FINDINGS.md`: hypotheses, never inputs.
 
+### OXY 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_oxy.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c OXY; done
+```
+
+Built on 2026-12-29, to close the week after 2026-12-18. For Occidental's CIK (797468) EDGAR lists no filing of any form from the close of 2026-12-18 to
+2026-12-28, by its submissions index and its daily indexes. There is no 8-K, 10-Q or 10-K, so there is no new fact and no generator, and no fact, code or rule changed.
+The OXY 2022-2026 rules apply as written.
+
+- **Facts in force:** the Q3 2026 print (2026-11-10), the FY2025 10-K, FY2025's restated $1.67 (from 2026-05-06) and the $0.28 quarterly dividend, which the Q3 2026 10-Q still states.
+- **What the call rests on:** RICH stands on the restated $1.67. With FY2025 kept at $2.21, OxyChem included, both dates are FAIR; with the mean of the usable years as current EPS both are CHEAP; the other 21 variants change neither.
+
+Checks: the 990 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date, without warnings. The firewall
+changes none of the 990 and 991 models before 2026-12-19 and 2026-12-28, with no planted text (each cutoff in its own copy of the checkout). The close equals
+a separate Yahoo download. `leak_scan` from 2026-06-25: 0 hits, positive control 27 of 27. With no new fact there is nothing to verify word for word, to
+control or to grep for, so `verbatim.py` and the controls were not run; `forward_refs` and `selftext` had no fact to scan. The variants named above are those of
+`sens_oxy_2022.py`, run on the last two dates only. The new date has
+no outcome yet: no later close is scored. One slip: before the build a command printed the first 260 characters of 2026-12-18's `outcome.json`; its horizons
+were empty, so no return was seen, and nothing was decided on it. No SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $50.14 | 30.0x (71st) | 2.14x | -0.02 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $52.54 | 31.5x (74th) | 2.50x | -0.09 | RICH | AVOID | 7 of 8 |
+
 <!-- end of OXY -->
 
 ## VLO (Valero Energy Corporation): the hundred-and-thirty-fifth ticker, in staging, 2008-2026
@@ -96489,6 +96518,36 @@ Judgement calls that could carry hindsight:
 `LAST_DATE` in the builder stops at 2026-12-18.
 
 The hindsight results are in `staging/retrospective/VLO/FINDINGS.md`: hypotheses, never inputs.
+
+### VLO 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_vlo.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c VLO; done
+```
+
+Built on 2026-12-29, to close the week after 2026-12-18. For Valero's CIK (1035002) EDGAR lists no filing of any form from the close of 2026-12-18 to
+2026-12-28, by its submissions index and its daily indexes. There is no 8-K, 10-Q or 10-K, so there is no new fact and no generator, and `LAST_DATE` in `build_vlo.py` moves from 2026-12-18 to 2026-12-24, because the builder refuses later dates; no other line of code, fact or rule changed.
+The VLO 2022-2026 rules apply as written.
+
+- **Facts in force:** the Q3 2026 print (2026-10-22), the FY2025 10-K with FY2025's $10.61, and the $1.20 quarterly dividend, which the Q3 2026 10-Q still states.
+- **What the call rests on:** RICH stands on FY2025's $10.61. With the four latest quarters as current EPS both dates are CHEAP; the other 13 variants change neither.
+- **The price is above BASE's $341,** and BULL's $418 is 14% away, so Ratio B rises from 5.81x to 6.87x on a 2% higher close.
+
+Checks: the 990 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date, without warnings. The firewall
+changes none of the 990 and 991 models before 2026-12-19 and 2026-12-28, with no planted text (each cutoff in its own copy of the checkout). The close equals
+a separate Yahoo download. `leak_scan` from 2026-06-25: 0 hits, positive control 27 of 27. With no new fact there is nothing to verify word for word, to
+control or to grep for, so `verbatim.py` and the controls were not run; `forward_refs` and `selftext` had no fact to scan. The variants named above are those of
+`sens_vlo_2022.py`, run on the last two dates only. The new date has
+no outcome yet: no later close is scored. One slip: before the build a command printed the first 260 characters of 2026-12-18's `outcome.json`; its horizons
+were empty, so no return was seen, and nothing was decided on it. No SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $357.36 | 33.7x (98th) | 5.81x | +0.23 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $365.52 | 34.5x (98th) | 6.87x | +0.21 | RICH | AVOID | 8 of 8 |
 
 <!-- end of VLO -->
 
@@ -120607,6 +120666,36 @@ refused.
 
 **The range is complete:** no later session follows. A later extension starts on 2026-12-21, with the hash of this sheet; from the Q1 fiscal 2027 release the segments are those of the 8-K of 2026-11-17, and Entertainment reports a line of linear networks and virtual distributors again.
 
+### DIS 2026 (gap fill): no new fact, one date on the Q4 FY26 print
+
+```bash
+python3 retro/build_dis.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c DIS; done
+```
+
+Built on 2026-12-29, to close the week after 2026-12-18. For Disney's CIK (1744489) EDGAR lists two Forms 4 of 2026-12-21 (not read) from the close of 2026-12-18 to
+2026-12-28, by its submissions index and its daily indexes. There is no 8-K, 10-Q or 10-K, so there is no new fact and no generator, and no fact, code or rule changed.
+The DIS 2022-2026 rules apply as written.
+
+- **Facts in force:** the Q4 FY26 print and the FY2026 10-K (2026-11-17) with fiscal 2026's $5.63, and the $2.00 annual dividend, declared with them (its first $1.00 went ex on 2026-12-16).
+- **What the call rests on:** CHEAP needs the extra week in Q4 FY26's revenue growth. Without it, or with the last four quarters' growth in BASE, both dates are FAIR, still with a BUY tier. With every data signal at BEAR the new date turns FAIR too, which 2026-12-18 did not. The other 22 variants change neither.
+- **The close is at the top of its 52-week range** ($136.27 against a high of $136.64).
+
+Checks: the 990 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date, 1 warning, read: the company's own words on fiscal 2027, in every model since the print. The firewall
+changes none of the 990 and 991 models before 2026-12-19 and 2026-12-28, with no planted text (each cutoff in its own copy of the checkout). The close equals
+a separate Yahoo download. `leak_scan` from 2026-06-25: 0 hits, positive control 27 of 27. With no new fact there is nothing to verify word for word, to
+control or to grep for, so `verbatim.py` and the controls were not run; `forward_refs` and `selftext` had no fact to scan. The variants named above are those of
+`sens_dis_2022.py`, run on the last two dates only. The new date has
+no outcome yet: no later close is scored. One slip: before the build a command printed the first 260 characters of 2026-12-18's `outcome.json`; its horizons
+were empty, so no return was seen, and nothing was decided on it. No SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $129.12 | 22.9x (62nd) | 0.36x | +1.83 | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $136.27 | 24.2x (63rd) | 0.41x | +1.66 | CHEAP | BUY | 7 of 8 |
+
 <!-- end of DIS -->
 
 ## AIG (American International Group, Inc.): the hundred-and-eighty-second ticker, in staging, 2008-2026
@@ -127496,6 +127585,36 @@ Judgement calls that could carry hindsight:
 
 The hindsight results of all years are in `staging/retrospective/APA/FINDINGS.md`: hypotheses, never inputs.
 
+### APA 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_apa.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c APA; done
+```
+
+Built on 2026-12-29, to close the week after 2026-12-18. For APA Corporation's CIK (1841666) EDGAR lists no filing of any form (nor any on Apache Corporation's CIK, 6769) from the close of 2026-12-18 to
+2026-12-28, by its submissions index and its daily indexes. There is no 8-K, 10-Q or 10-K, so there is no new fact and no generator, and no fact, code or rule changed.
+The APA 2022-2026 rules apply as written.
+
+- **Facts in force:** the Q3 2026 print (2026-11-04, the 10-Q from 11-05), the FY2025 10-K with FY2025's $3.99, and the $0.25 quarterly dividend, which the Q3 2026 10-Q states.
+- **The tier moves from ACCUMULATE to WATCHLIST on price alone:** Ratio B passes 1.10 (1.06x to 1.13x) on a 4% higher close.
+- **What the class rests on:** RICH becomes FAIR on both dates with FY2023 excluded (it is kept at 1.985 against a line of 2) or with FY2017 and FY2018 kept, at GAAP or at the company's figures. On revenue a diluted share only 2026-12-18 turns FAIR. The other 16 variants change neither.
+
+Checks: the 990 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date, without warnings. The firewall
+changes none of the 990 and 991 models before 2026-12-19 and 2026-12-28, with no planted text (each cutoff in its own copy of the checkout). The close equals
+a separate Yahoo download. `leak_scan` from 2026-06-25: 0 hits, positive control 27 of 27. With no new fact there is nothing to verify word for word, to
+control or to grep for, so `verbatim.py` and the controls were not run; `forward_refs` and `selftext` had no fact to scan. The variants named above are those of
+`sens_apa_2022.py`, run on the last two dates only. The new date has
+no outcome yet: no later close is scored. One slip: before the build a command printed the first 260 characters of 2026-12-18's `outcome.json`; its horizons
+were empty, so no return was seen, and nothing was decided on it. No SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $40.28 | 10.1x (76th) | 1.06x | +0.41 | RICH | ACCUMULATE | 6 of 8 |
+| 2026-12-24 | $41.91 | 10.5x (79th) | 1.13x | +0.35 | RICH | WATCHLIST | 6 of 8 |
+
 <!-- end of APA -->
 
 ## FDX (FedEx Corporation): the hundred-and-ninety-fourth ticker, in staging, 2008-2026
@@ -130490,6 +130609,36 @@ Positive controls (in memory): a print and guide moved to 2026-10-13 reach 2026-
 **Extending past 2026.** The Q4 FY26 release comes next. If fiscal 2026 passes the one-off test it becomes the anchor: the first nine months hold a gain of $195 million on notes bought back, so test the mirror as well. Fiscal 2017 leaves with the FY2027 vintage.
 
 The hindsight results are in `staging/retrospective/BAX/FINDINGS.md`, fifth part, with the section across all years: hypotheses, never inputs.
+
+### BAX 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+```bash
+python3 retro/build_bax.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c BAX; done
+```
+
+Built on 2026-12-29, to close the week after 2026-12-18. For Baxter's CIK (10456) EDGAR lists no filing of any form from the close of 2026-12-18 to
+2026-12-28, by its submissions index and its daily indexes. There is no 8-K, 10-Q or 10-K, so there is no new fact and no generator, and no fact, code or rule changed.
+The BAX 2022-2026 rules apply as written.
+
+- **Facts in force:** the Q3 FY26 print (2026-10-29), the FY2025 10-K, fiscal 2021's $2.01 and the $0.01 quarterly dividend, declared again on 2026-10-28 (Q3 10-Q).
+- **What the call rests on:** CHEAP stands on fiscal 2021's $2.01, now almost five years old. With fiscal 2023 kept at $0.36, or with a P/E window of three or five years, both dates are RICH; the other 19 variants change neither.
+- **The adjusted gap rises although the price does** (+1.76 to +1.80). `softmax_probs` gives the same weights for every composite from 1.00 to 1.25, so the expected price is flat there and the grid search returns any of them (1.10, then 1.06). The gap can carry up to 0.25 of such noise wherever the market composite is below 1.25. It decides nothing here; the rule is frozen and left as it is.
+
+Checks: the 990 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date, without warnings. The firewall
+changes none of the 990 and 991 models before 2026-12-19 and 2026-12-28, with no planted text (each cutoff in its own copy of the checkout). The close equals
+a separate Yahoo download. `leak_scan` from 2026-06-25: 0 hits, positive control 27 of 27. With no new fact there is nothing to verify word for word, to
+control or to grep for, so `verbatim.py` and the controls were not run; `forward_refs` and `selftext` had no fact to scan. The variants named above are those of
+`sens_bax_2022.py`, run on the last two dates only. The new date has
+no outcome yet: no later close is scored. One slip: before the build a command printed the first 260 characters of 2026-12-18's `outcome.json`; its horizons
+were empty, so no return was seen, and nothing was decided on it. No SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $25.75 | 12.8x (13th) | 0.16x | +1.76 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $26.43 | 13.1x (15th) | 0.17x | +1.80 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of BAX -->
 
