@@ -359,3 +359,5 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-27 | $122.65 | - | 2.40 | +1.26 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-04 | $129.05 | - | 2.40 | +1.22 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-11 | $125.45 | - | 2.40 | +1.23 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $139.86 | - | 2.40 | +1.15 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $148.74 | - | 2.40 | +0.96 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |

@@ -63698,7 +63698,7 @@ Seen in the build (method behaviour, not tuned):
 Judgement calls that could carry hindsight: none new; the two dates inherit the CEG 2024-2026 calls, above all GAAP EPS rather than the
 company's adjusted operating earnings, and Calpine in the growth rate as published.
 
-## VST (Vistra Energy Corp.): the eighty-first ticker, in staging, built from 2020-02-28 to 2026-12-11 (2008-2019: every date refused)
+## VST (Vistra Energy Corp.): the eighty-first ticker, in staging, built from 2020-02-28 to 2026-12-24 (2008-2019: every date refused)
 
 The VST series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/VST.json`, generated from Vistra Energy's own filings by `retro/generators/vst/gen_vst.py`), builder (`retro/build_vst.py`, a
@@ -64162,6 +64162,62 @@ and the data-center demand story):
 
 Built in a new session without opening any VST outcome, SERIES.md or FINDINGS.md before the models, validation, controls and firewall were
 final; the hindsight outcomes and the findings follow in their own commit.
+
+### VST 2026 (gap fill): no new fact, two more weeks on the Q3 2026 print, the Amazon agreement and the PJM auction read and not used
+
+```bash
+python3 retro/build_vst.py --weekly 2026-12-14 2026-12-27                   # 2 dates, 2026-12-18 and 2026-12-24
+python3 retro/build_vst.py --gate-md                                        # GATE.md: 156 dates in the last range, none refused
+for c in 2026-12-14 2026-12-21 2026-12-23 2026-12-28; do python3 retro/tools/firewall.py $c VST; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists four filings on Vistra's CIK (1692819) from the close of 2026-12-11 to
+2026-12-29: one Form 144 and one Form 4 (not read) and two 8-Ks, read in full. There is no 10-Q or 10-K. No fact, rule or engine changed, so
+there is no generator; the VST 2024-2026 rules apply as written:
+
+- **The 8-K of Monday 2026-12-21 (Item 7.01, 06:01 ET, before the open) adds nothing.** Vistra agreed "to supply Amazon with a total of
+  1,872 MW of carbon-free energy, capacity, and attributes from the Company’s Beaver Valley nuclear power plant" for 20 years, from January 1,
+  2027 and in full by January 1, 2029, and to study a 960 MW small modular reactor project there with X-energy and Amazon's funding. It
+  states no price, revenue, net income, EPS or guide. The Comanche Peak and Meta power purchase agreements were read the same way.
+- **The 8-K of Tuesday 2026-12-22 (Item 8.01, 17:16 ET, after the close, so dated 2026-12-23) adds nothing.** It gives the PJM capacity auction
+  for 2029/2030: about 12,529 MW cleared at $337.83 per megawatt-day. That is a price for a later planning year, not a revenue or
+  earnings guide, and the earlier auction results were read the same way. Multiplying it out would be a new rule.
+- **The builder's date bound moved.** The last of `GATE_RANGES` goes from 2026-12-11 to 2026-12-24, so that `GATE.md` lists the two dates. No
+  other line of the builder changed, and no earlier line of `GATE.md` but the last range's count.
+- **Facts in force on both dates:** the Q3 2026 print and its FY2026 net income range of $3,970-4,290M (2026-11-06), the 10-Q's EPS, shares and
+  $0.231 dividend (2026-11-09), and the FY2025 10-K (2026-02-27). The print was compared with its release and 10-Q again: every figure
+  a rule reads is entered as stated.
+- **Found and left as it is (text only):** catalyst (5) of each report calls "an additional $1.5 billion of share repurchases" the latest authorization,
+  from the release of 2024-02-28. The Q3 2024 and Q3 2025 releases each authorized $1.0 billion more and the Q3 2026 release $1.5 billion more, and
+  none is in the fact sheet. So the 110 models from 2024-11-08 to 2026-12-11 cite an old source. On the dates from 2026-11-06, the two new ones
+  included, the sentence is again word for word the latest release's, with the wrong source id. No number, class or tier reads it.
+- **Anachronism list:** unchanged, no new name reaches a model.
+
+Checks: the 355 models of 2020-02-28 to 2026-12-11 rebuild byte for byte, and every earlier refusal stands. `retro_tool run` passes on both,
+without warnings. The firewall at 2026-12-14, 2026-12-21, 2026-12-23 and 2026-12-28 changes no gate result and none of the 355, 356, 356 and 357
+earlier models, with no planted text. Its gate control works at 2026-12-14 (2 of 2 dates change); at the other three cutoffs no trading day
+follows the plant, so that control is vacuous (0 of 0) and the tool exits non-zero, as "VST 2024-2026" says of 2026-12-12. With no new fact there
+is nothing to verify word for word or to control, so `verbatim.py` and the controls were not run; `forward_refs` and `selftext` from
+2026-12-12 had no fact to scan. No model contains the two 8-Ks' names or figures. `leak_scan` over all 357 models exits non-zero on 17 hits in
+208,841 pairs, none in the new dates: the coincidences read in the two earlier parts ($17.37, and $1,890M on 16 dates). The new model and
+report of 2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $139.86 | 12.0x (31st) | 0.71x | +1.15 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $148.74 | 12.8x (39th) | 0.80x | +0.96 | CHEAP | ACCUMULATE | 8 of 8 |
+
+- **The tier falls on price alone:** BUY to ACCUMULATE on 2026-12-24, as Ratio B passes 0.75x. The stock is up 19% from 2026-12-11 ($125.45,
+  0.59x, CHEAP, BUY). The class does not change.
+- **The scenarios stand still:** BEAR $8, BASE $284, BULL $324-326, XBULL $1,601-1,604. BASE, BULL and XBULL share one growth rate, +34.0%/yr: Q3's
+  revenue growth of 27.7% plus the buyback.
+- **The EPP floor is 9x and $104.58.** The price goes from 20% above it to 34% and 42%; beyond 40% the engine takes 0.10 off the composite, on
+  2026-12-24 for the first time in the gap.
+
+Judgement calls that could carry hindsight: the two 8-Ks left out as facts (existing readings, applied by a builder who sees the stock rise
+over the same two weeks). The dates also inherit the VST 2024-2026 calls, above all the net income range read as an EPS guide (38 classes there).
 
 ## AEP (American Electric Power Company, Inc.): the seventy-eighth ticker, in staging, 2008-2009
 
