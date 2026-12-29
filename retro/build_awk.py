@@ -8,6 +8,7 @@ AWK (American Water Works Company, Inc.) retrospective builder: the buildability
     python3 retro/build_awk.py --weekly 2014-01-01 2017-12-31        # every date built (retro/README.md, "AWK 2014-2017")
     python3 retro/build_awk.py --weekly 2018-01-01 2021-12-31        # every date built (retro/README.md, "AWK 2018-2021")
     python3 retro/build_awk.py --weekly 2022-01-01 2026-11-27        # every date built (retro/README.md, "AWK 2022-2026")
+    python3 retro/build_awk.py --weekly 2026-11-30 2026-12-27        # 4 dates (retro/README.md, "AWK 2026 (gap fill)")
     python3 retro/build_awk.py --gate-md                             # rewrite staging/retrospective/AWK/GATE.md (every range)
     python3 retro/build_awk.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's AWK gate test)
     python3 retro/build_awk.py 2009-06-26                            # one date
@@ -68,8 +69,8 @@ ENGINE = os.path.join(HERE, "templates", "awk_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "AWK")
 SYMBOL = "AWK"
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
-               ("2022-01-01", "2026-11-27")]
-LAST_BUILT = "2026-11-27"     # the fact sheet holds the filings to 2026-11-27 (AWK's last range): later dates need its extension first
+               ("2022-01-01", "2026-12-24")]
+LAST_BUILT = "2026-12-24"     # every filing was read to 2026-12-29 (AWK's last range, with its gap fill): later dates need its extension first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sales": (-10, -2, 6, 7), "om_gap": (2, 1, 0, -4), "opm": (-420, -200, 20, 180), "int_gap": (11, 8, 5, -28),
                      "ptm": (-630, -260, 120, 610)}
