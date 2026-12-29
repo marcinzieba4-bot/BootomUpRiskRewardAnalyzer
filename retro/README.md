@@ -57880,6 +57880,53 @@ Judgement calls that could carry hindsight:
   the 10-Ks' words;
 - the parts of the filings listed as not read.
 
+### VMC 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/tools/edgar.py fetch 1396009 DIR --from 2026-10-25 --to 2026-12-29 --forms 8-K 8-K/A 10-Q 10-K
+python3 retro/build_vmc.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c VMC; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists ten filings on Vulcan's CIK (1396009) from the close of 2026-11-27
+to 2026-12-29: eight Forms 4 and one Form 144 (not read), and one 8-K (read in full with its exhibit). There is no 10-Q or 10-K. No
+fact, code or rule changed, so there is no generator; the VMC 2022-2026 rules apply as written:
+
+- **Adds nothing: the 8-K of 2026-12-11** (accepted 07:05 ET, before the open; Items 5.02 and 7.01). J. Thomas Hill retires as Executive
+  Chairman and director on 2026-12-31, "not due to any disagreement with the Company", and the chief executive officer, Ronnie A. Pruitt,
+  becomes Chairman. The press release under Item 7.01 announces the same change and states no guide, no figure for a year and no dividend.
+- **Facts in force on all four dates:** the Q3 2026 print and its net earnings guide (2026-10-29, $1,120M over 129.5M diluted shares,
+  $8.649), the FY2025 10-K and the $2.08 annual dividend. The print was compared with its release again and is complete; the Q3 2026 10-Q
+  (2026-10-29) states the same $0.52 a quarter. The release's words on 2027 give no number for revenue or earnings and were left out as before.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte (from the folder dates: one `--weekly` range over the whole
+history leaves out 2013-12-31, the end of an earlier range). `retro_tool run` passes on all four, without warnings. The firewall changes none
+of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to verify word for
+word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-11-28
+had no fact to scan. `leak_scan` over all 992 models (in two parts) exits non-zero on 201 hits in 1,789,509 pairs, all read, none in a new
+model: each is that date's own close, a 52-week high or low, or a statistic of its own P/E window that equals a later figure by chance.
+The report and the facts block of the 2026-12-24 model were read from top to bottom; that model differs from 2026-11-27's only in its dates and price statistics.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $292.15 | 33.8x (65th) | 1.35x | -0.57 | RICH | WATCHLIST | 4 of 8 |
+| 2026-12-11 | $288.11 | 33.3x (62nd) | 1.24x | -0.50 | RICH | WATCHLIST | 4 of 8 |
+| 2026-12-18 | $276.44 | 32.0x (51st) | 1.00x | -0.30 | FAIR | ACCUMULATE | 6 of 8 |
+| 2026-12-24 | $286.24 | 33.1x (60th) | 1.21x | -0.49 | FAIR | WATCHLIST | 5 of 8 |
+
+- **RICH turns FAIR on 2026-12-18 on price alone** (2026-11-27 was $295.05, RICH, WATCHLIST). The tier rises to ACCUMULATE for that one
+  date and falls back when the price recovers.
+- **The last FAIR is a borderline call:** RICH begins at an adjusted gap of -0.50, and 2026-12-24 stands at -0.49. A slightly higher close
+  would have kept it RICH, and 2 of the 8 robustness lines read RICH, one CHEAP.
+- **The scenarios stand still:** BEAR $175, BASE $252, BULL $378-379, XBULL $516-518; the EPP floor is 27x and $234, with the price 18-25%
+  above it. The conservative case returns -1.5% to -6.8% over two years.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the VMC 2022-2026 calls, above all the net earnings at the
+Projected Adjusted EBITDA midpoint read as a GAAP earnings guide.
+
 ## GS (Goldman Sachs)
 
 The Goldman Sachs series contains **991 weekly models** built from the dated, archive-limited facts in `retro/facts/GS.json`. Source availability determines which releases and complete statement bundles each model can use. The reduced coverage applies to all six ranges, including early snapshots that display only the house methodology label.
