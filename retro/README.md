@@ -53076,6 +53076,52 @@ Judgement calls that could carry hindsight:
 - GENAI, GLP1, STREAMING, ECOMMERCE and ENERGY_TRANSITION read as out of scope on the 10-Ks' words (the theme calls);
 - the signals and rule-T thresholds chosen in the 2008-2009 batch, and DURABLE.
 
+### PG 2026 (gap fill): no new fact, four dates on the Q1 FY27 print
+
+```bash
+python3 retro/build_pg.py --weekly 2026-11-30 2026-12-27                     # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c PG; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists 19 filings on P&G's CIK (80424) from the close of 2026-11-27 to 2026-12-29:
+17 Forms 4 (not read) and two Forms 11-K of 2026-12-04. There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no
+generator; the PG 2022-2026 rules apply as written:
+
+- **The two 11-Ks add nothing:** they are the annual reports of the Savings Plan and of the Commercial Company's Profit Sharing Retirement Plan
+  for the year to June 30, 2026: the plans' assets, contributions and holdings, with no figure of P&G's own results, guide or dividend rate.
+- **Facts in force on all four dates:** the Q1 FY27 print (2026-10-22) with its FY2027 ranges (core EPS growth 0-3% on $6.89, organic sales 1-3%,
+  net sales 2-4%), the FY2026 10-K and the $1.0885 quarterly dividend. The print's rows and its three guide quotations were found again in the
+  release; the 8-K of 2026-10-13 declares the same $1.0885.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four; each draws the calendar-year warning
+on 2027, from the release's own "fiscal 2027". The firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no
+planted text. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that
+grep were not run; `forward_refs` and `selftext` from 2026-11-28 had no fact to scan. `leak_scan` over all 992 models (in parts) lists 253
+hits in 2,250,647 pairs, all read, none in a new model: 187 are fiscal 2001's own diluted share count (2,811.2 million), 31 the guided operating
+margins of FY2008 (20.95% and 20.55%), 24 the FY2017 and FY2021 guides' own midpoints ($5.535 and $5.376), and 11 closing prices or a 52-week low.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $175.88 | 25.2x (88th) | 1.81x | -2.21 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $173.06 | 24.7x (82nd) | 1.44x | -2.21 | RICH | WATCHLIST | 8 of 8 |
+| 2026-12-18 | $174.28 | 24.9x (85th) | 1.59x | -2.21 | RICH | WATCHLIST | 8 of 8 |
+| 2026-12-24 | $176.49 | 25.2x (89th) | 1.91x | -2.21 | RICH | AVOID | 8 of 8 |
+
+- **The class stays RICH, as on 2026-11-27 ($172.86, WATCHLIST, 1.41x). The tier sits on one line:** Ratio B reaches 1.75x, where AVOID begins, at
+  about $175.5, so moves of 1-2% carry it over and back. Only the price moves it.
+- **The scenarios stand still:** BEAR $143, BASE $173-174, BULL $194, XBULL $222; the EPP floor is 20x and $140, with the price 24-26% above it. The
+  conservative case returns -1% to +1% over two years, dividends included.
+- **The adjusted gap is at its limit:** the 15% a year hurdle needs $229-233 in two years, above even XBULL, so the market composite is pinned at
+  3.80 and the gap does not move with the price.
+- **A fixed sentence:** "The rally is in the multiple, not the numbers." prints whenever the price is over 10% above the lowest close of the last
+  52 weeks, beside organic sales growth that went from 0% to +4%. Earlier models have it too; it was left.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the PG 2022-2026 calls, above all core EPS as the anchor and the
+fiscal-year organic range as BASE, and only on its calls.
+
 ## MNST (Hansen Natural Corporation): the sixty-first ticker, in staging, 2008-2009
 
 The MNST series is built apart from the other sixty and shares nothing with them but the machinery: its own fact sheet
@@ -53857,6 +53903,60 @@ Judgement calls that could carry hindsight, all made before any 2022-2026 outcom
 - **No guide**, the Q1 2025 year-to-date gross billings estimate included: BASE is the latest quarter every week.
 - **The ten-year window** (the frozen rule; a five-year one moves 30 classes) and the signal set (chosen in 2008-2009; 82-85 classes at
   BEAR or XBULL); FY2020 at the company's $2.37 (the 2018-2021 call; 9 classes).
+
+### MNST 2026 (gap fill): the investor meeting slides of 2026-12-01, four dates on the Q3 2026 print
+
+```bash
+python3 retro/tools/edgar.py fetch 865752 DIR --from 2025-12-01 --to 2026-12-29 --forms 8-K 10-Q 10-K 8-K/A
+python3 -I retro/generators/mnst/gen_mnst_2026slides.py EIGHTK_ROWS SLIDES_ROWS CHECKLIST   # appends the no-guide fact (source MN203)
+python3 -I retro/tools/verbatim.py CHECKLIST                                               # 5/5
+python3 retro/build_mnst.py --weekly 2026-11-30 2026-12-27                                 # 4 dates, 2026-12-04 .. 2026-12-24
+python3 retro/generators/mnst/controls_mnst.py --from 2026-12-01 --to 2026-12-28 --start 2026-10-01 --end 2026-12-27
+for c in 2026-11-30 2026-12-02 2026-12-28; do python3 retro/tools/firewall.py $c MNST; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists two filings on Monster's CIK (865752) from the close of 2026-11-27 to
+2026-12-29: a Form 4 (not read) and one 8-K. There is no 10-Q or 10-K. No builder, engine or rule changed; the MNST 2022-2026 rules apply as
+written:
+
+- **The 8-K (Item 7.01, accepted 2026-12-01 16:40 ET, after the close: counts from 2026-12-02) furnishes the slides of the investor meeting.**
+  It is a `no_guide` fact, as every earlier deck is. No number enters; the guide line of the four new models quotes it in place of the
+  2025-12-02 deck. The text of all 76 slides was read, and the pictures of the first 20 and last 16, the China slide among them.
+- **The deck gives no outlook for Monster.** Its forecasts are GlobalData's, of the energy drink category and of beverage markets, and China's
+  energy drink category in dollars ("Source: MEC annual shipments sales (2021-2025 actual, 2026 latest forecast)": the slide charts the market,
+  the reading of the 2025 deck). The rest is results to date, scanner data, 2027 product launches and distribution counts.
+- **GLP1 stays off the watch list:** the 8-K and its slides name no GLP-1 or weight-loss drug (asserted by the generator).
+- **Facts in force on all four dates:** the Q3 2026 print (2026-11-06; every stored row found again in the release or the 10-Q), the FY2025
+  10-K, FY25's GAAP EPS of $0.97 (no guide), no dividend.
+- **Anachronism list:** unchanged; the models quote none of the deck's product names.
+- `gen_mnst_2226.py --check` ends at 2026-11-27, so it now differs from the sheet by this one fact and its source.
+
+Checks: `verbatim.py` 5/5. The 987 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings.
+The control (the quotation changed) moves exactly the four dates from 2026-12-04. The firewall changes none of the 987, 987 and 991 models before
+2026-11-30, 2026-12-02 and 2026-12-28, with no planted text. `forward_refs` 0 and `selftext` 0 misses, both from 2026-11-28. `leak_scan` over all
+991 models (in four parts) lists 86 hits in 2,950,399 pairs, all read, none in a new model and none from the new source: 26 are closing prices
+or 52-week extremes, 36 the FY2009-FY2010 and FY2014-FY2015 share counts restated for a split already in force, 11 Q4 2011's share count
+likewise, and 13 the 2009 segment bridge's own revenue total. No model before 2026-12-02 names `MN203`, the accession number or the meeting.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $45.15 | 46.5x (97th) | 3.83x | -1.60 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $42.74 | 44.1x (92nd) | 2.50x | -1.30 | RICH | AVOID | 7 of 8 |
+| 2026-12-18 | $44.30 | 45.7x (96th) | 3.26x | -1.53 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $44.52 | 45.9x (96th) | 3.33x | -1.55 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($42.59, RICH, AVOID, 2.44x) on. Only the price moves.
+- **The scenarios stand still:** BEAR $20.80, BASE $47.13, BULL $51.51-51.65, XBULL $60.77-61.49; the EPP floor is 29x and $28.13, with the price
+  52-61% above it. The conservative case returns 0% to +6% over two years. On these scenarios the tier leaves AVOID below about $40.
+- **The one variant that disagrees:** on 2026-12-11, with multiples one band richer, the class is FAIR.
+- **The P/E stands on last year's EPS.** With no guide, FY26 keeps FY25's $0.97, while the first three quarters of 2026 already sum to $0.87
+  against $0.74. The Q4 2026 print (February) replaces it. The fixed sentence "The rally is in the multiple, not the numbers." rests on the same
+  anchor; earlier models have it too, and it was left.
+
+Judgement calls that could carry hindsight: the deck read as no outlook (text only: no number in the model could move). The rest is inherited from
+MNST 2022-2026, above all no guide in any filing, so that the latest quarter's +16.7% is BASE.
 
 ## SBUX (Starbucks Corporation): the sixty-third ticker, in staging, 2008-2009
 

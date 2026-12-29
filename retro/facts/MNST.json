@@ -1353,6 +1353,13 @@
    "title": "Monster Beverage Corporation 8-K of 2025-12-02 (Item 7.01): investor meeting slides",
    "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465925117647/0001104659-25-117647.txt",
    "supports": "no guide in numbers (display only)"
+  },
+  "MN203": {
+   "published": "2026-12-02",
+   "filed": "accepted 2026-12-01 16:40 ET, after the close: counts from 2026-12-02",
+   "title": "Monster Beverage Corporation 8-K of 2026-12-01 (Item 7.01): investor meeting slides",
+   "url": "https://www.sec.gov/Archives/edgar/data/865752/000110465926133389/0001104659-26-133389.txt",
+   "supports": "no guide in numbers (display only)"
   }
  },
  "listing": {
@@ -10529,6 +10536,13 @@
    "doc": "8-K of 2025-12-02",
    "quote": "A copy of the slides that will be used in the meeting is furnished as Exhibit 99.1 hereto.",
    "reading": "results to date, third-party forecasts of the energy drink category and markets (GlobalData), and China's energy drink category in dollars with 2025 'latest forecast' (the market, not Monster's sales), not a company outlook: no field"
+  },
+  {
+   "published": "2026-12-02",
+   "source": "MN203",
+   "doc": "8-K of 2026-12-01",
+   "quote": "A copy of the slides that will be used in the meeting is furnished as Exhibit 99.1 hereto.",
+   "reading": "results to date, third-party forecasts of the energy drink category and markets (GlobalData), and China's energy drink category in dollars with 2026 'latest forecast' (the market, not Monster's sales), not a company outlook: no field"
   }
  ],
  "dividends": [],
