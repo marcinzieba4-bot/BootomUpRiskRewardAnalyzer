@@ -932,3 +932,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $149.60 | American Water third quarter 2026 results | 2.05 | -0.02 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-11-20 | $149.53 | American Water third quarter 2026 results | 2.05 | -0.01 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-11-27 | $153.76 | American Water third quarter 2026 results | 2.05 | -0.14 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $157.04 | American Water third quarter 2026 results | 2.05 | -0.23 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $157.89 | American Water third quarter 2026 results | 2.05 | -0.24 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $153.86 | American Water third quarter 2026 results | 2.05 | -0.14 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $153.79 | American Water third quarter 2026 results | 2.05 | -0.14 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |

@@ -55161,10 +55161,65 @@ Judgement calls that could carry hindsight:
 - DURABLE with no theme covering a water utility; GENAI and GLP1 read on the absence of their words;
 - the signals and their rule-T thresholds, frozen from 2008.
 
-**The series is complete** to 2026-11-27 (AWK's last range). The builder refuses any date after `LAST_BUILT`; the merger with Essential
-Utilities, if it closes, would change the company's scope from its closing date.
+**The series is complete** to 2026-11-27, AWK's last range (it now runs to 2026-12-24, "AWK 2026 (gap fill)"). The builder refuses any date
+after `LAST_BUILT`; the merger with Essential Utilities, if it closes, would change the company's scope from its closing date.
 
 The hindsight results are in `staging/retrospective/AWK/FINDINGS.md` ("2022-2026"): hypotheses, never inputs.
+
+### AWK 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/tools/edgar.py --sleep 1 fetch 1410636 DIR --from 2026-10-28 --to 2026-12-31 --forms 8-K 8-K/A 425 10-Q   # after `index`
+python3 -I retro/generators/awk/gen_awk_2026dec.py DIR CHECKLIST             # records the four filings under adds_nothing
+python3 retro/build_awk.py --weekly 2026-11-30 2026-12-27                   # 4 dates, 2026-12-04 .. 2026-12-24
+python3 retro/build_awk.py --gate-md                                        # GATE.md: 992 dates, 60 refused (all before 2009-02-27)
+for c in 2026-11-30 2026-12-01 2026-12-17 2026-12-23 2026-12-28; do python3 retro/tools/firewall.py $c AWK; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists four filings on American Water's CIK (1410636) from the close of
+2026-11-27 to 2026-12-29, each read in full with its exhibits. There is no 10-Q, 10-K or Item 2.02 filing. No rule changed; the AWK 2022-2026
+rules apply as written. All four add nothing and join the sheet's `adds_nothing` list, which no model reads:
+
+- **2026-11-30 16:27 ET (dated 2026-12-01; 8-K, Item 8.01):** Illinois's final rate order, "a single increase of $75 million in annualized water
+  and wastewater system revenues". **The 8-K/A of 2026-12-01 08:39 ET** corrects that to $67 million, "solely to correct a typographical
+  error". One subsidiary's annualized revenue from 2027 is no guide for the company's revenue or EPS: every AWK rate case has been read so.
+- **2026-12-16 16:47 ET (dated 2026-12-17; 425):** New Jersey's regulator approves the merger with Essential Utilities, the fifth approval;
+  the settlements in Pennsylvania, North Carolina and Texas still need theirs. The merger stays pending, so it stays text (the 2022-2026
+  reading). The filing gives no pro forma, accretion or guided figure.
+- **2026-12-22 16:29 ET (dated 2026-12-23; 8-K, Item 8.01):** California's decision ($24 million in the 2027 test year) and Kentucky's order
+  ($8 million a year). As for Illinois.
+- **No guide or dividend in any of them** (asserted: no "guidance", "earnings per", "per diluted", "dividend", "accreti" or "pro forma").
+- **425s before the gap:** the 2022-2026 batch fetched 8-Ks, 10-Qs and 10-Ks only. The four 425s from 2026-10-28 to 2026-11-27 were
+  downloaded and searched for the same words: they hold none.
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-29), FY2026's $6.02-6.12 range of the Q3 2025 release (midpoint $6.07), the
+  FY2025 10-K and the $3.58 dividend. The Q3 2026 print was compared with its release again and is complete. That release declares $0.895 again, the
+  rate on the sheet since 2026-04-30 (the generator requires the two to be equal).
+- **Builder:** `LAST_BUILT` and the last gate range move to 2026-12-24, nothing else. **Anachronism list:** unchanged, no new name.
+
+Checks: `verbatim.py` 8/8. The 928 dates of 2009-02-27 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without
+warnings. With no fact that a model takes there is nothing to control, so `controls_awk.py` was not run. The firewall changes no refusal and
+none of the 928 to 932 models at the five cutoffs, with no planted text (its gate control is vacuous, 0 of 0, as no later date is refused).
+`forward_refs` 0 in 4 facts and `selftext` 0 misses in 12 tokens, both from 2026-11-28. `leak_scan` over all 932 models (in four parts) lists 79
+hits in 1,033,422 pairs, all read, all in models of 2010-2013: 62 are the date's own close or 52-week high or low, and 17 the Q3 2010 print's own
+328.0bp margin change. A grep of all models finds no trace of the four filings.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $157.04 | 25.9x (37th) | 0.25x | -0.23 | CHEAP | BUY | 7 of 8 |
+| 2026-12-11 | $157.89 | 26.0x (38th) | 0.26x | -0.24 | CHEAP | BUY | 7 of 8 |
+| 2026-12-18 | $153.86 | 25.3x (32nd) | 0.20x | -0.14 | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $153.79 | 25.3x (32nd) | 0.20x | -0.14 | CHEAP | BUY | 7 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($153.76, CHEAP, BUY) on. Only the price and the window move, and the price ends within three
+  cents of where it began.
+- **The scenarios stand still:** BEAR $137, BASE $176, BULL $237, XBULL $270; the EPP floor is 23x and $140, with the price 10-13% above it. BEAR
+  sits 2% below the floor. The conservative case returns +11% to +14% over two years.
+- **What would turn it:** with multiples one band cheaper every date is RICH, though the tier stays BUY; the other six variants keep CHEAP.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the AWK 2022-2026 calls, above all FY2021 at the company's $4.25
+without the gain on the Homeowner Services sale (87 classes there), and the merger read as text while it is pending.
 
 ## ETR (Entergy Corporation): the sixty-seventh ticker, in staging, 2008-2009
 
