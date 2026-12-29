@@ -993,3 +993,5 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-27 | $137.90 | - | 2.50 | -0.29 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-04 | $138.06 | - | 2.50 | -0.29 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-11 | $132.18 | - | 2.50 | -0.10 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-18 | $134.67 | - | 2.50 | -0.18 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-24 | $137.79 | - | 2.50 | -0.28 | 1.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
