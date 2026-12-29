@@ -37313,7 +37313,7 @@ The owner asked for 2022-2026 ("find newest code. do retrospective analysis for 
 branch `claude/sharp-albattani-rdvlgi` (its commit "Merge WM 2018-2021 ..."), as the coordinating session named it; nothing else was
 merged in. Built in a new session without opening the 2008-2021 outcomes or findings; WM's profile in `data/business_profiles.json`,
 `scripts/quality_classify.py`, `reports/*.json` and the root `wmb_signal_model.py` (Williams) were not opened. UPS, HON and MMM were
-being built in other sessions at the same time; this section touches none of them.
+being built in other sessions at the same time; this section touches none of them. The dates to 2026-12-24 are in "WM 2026 (gap fill)" below.
 
 ```bash
 python3 retro/tools/edgar.py index 823768 <dir>
@@ -37484,6 +37484,64 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed as not read (the 2023 and 2025 investor event slides are images).
 
 The hindsight results are in `staging/retrospective/WM/FINDINGS.md`: hypotheses, never inputs.
+
+### WM 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/tools/edgar.py --sleep 1 fetch 823768 <dir> --from 2026-10-20 --to 2026-12-31 --forms 8-K 8-K/A 10-Q
+python3 retro/build_wm.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c WM; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists three filings on Waste Management's CIK (823768, the only one the
+series uses) from the close of 2026-11-27 to 2026-12-29: two Forms 4 (accepted 2026-11-27 17:04 ET and 2026-12-07, not read) and an 8-K/A.
+There is no other 8-K, no 10-Q and no 10-K. No fact, code or rule changed, so there is no generator; the WM 2022-2026 rules apply as
+written:
+
+- **The 8-K/A (accepted 2026-12-11 16:01 ET, after the close; Item 5.02) adds nothing.** Read whole, it amends the 8-K of 2026-08-26, which
+  named John J. Morris, Jr. to follow James C. Fish, Jr. as CEO on 2027-01-04, only to give Morris's salary, 2027 bonus target and 2027
+  equity award. It states no result, guide or dividend.
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-28), the Q2 2026 release's FY2026 revenue range of $26.275-26.475 billion
+  (+4.25% to +5.04%; the Q3 release's "high end" words keep it), the FY2025 10-K vintage (FY25's adjusted $7.50 stands, no EPS guide) and
+  the $0.945 quarterly dividend.
+- **The last print is complete.** Its nine table rows and the guide's words were matched again to the release; the release gives no dividend
+  rate, and the Q3 2026 10-Q (its dividend lines, not read before) states the same $0.945 a quarter.
+- **The 2027 dividend is not in the models.** Waste Management usually announces the next year's rate in December in a press release it does
+  not file (the 10-Ks mention them). No filing of the gap states one, so by the first-filing rule $0.945 stands until the Q4 2026 release.
+- **Weeks:** Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 987 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, each with the known false
+calendar-year warning (FY25's tax rate of 0.2093). The firewall changes none of the 987 models before 2026-11-30 and none of the 991 before
+2026-12-28, with no planted text (each cutoff in its own copy of the checkout). With no new fact there is nothing to verify word for word,
+to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-11-28 had no
+fact to scan. `leak_scan` over all 991 models (in four parts) exits non-zero on 143 hits in 1,539,220 pairs, each placed in its model and
+none a leak: 142 are the model's own current-year revenue (`FY_REVENUE_B`, computed from the history and the growth rate in force; 27 of them
+the $19.72 billion noted in the 2022-2026 part) and one the close of 2009-04-03 ($26.43), each sharing its digits with a later figure. No
+fact is dated after the four new models, so none of these pairs tests them. The model and report of 2026-12-24 were read from top to bottom:
+no sentence contradicts a quoted fact.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $244.42 | 32.6x (98th) | 4.08x | -1.04 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $240.53 | 32.1x (96th) | 3.43x | -0.94 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $236.37 | 31.5x (94th) | 2.90x | -0.83 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $241.52 | 32.2x (97th) | 3.46x | -0.94 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($246.49, RICH, AVOID) on. The one variant not RICH (2026-12-18, multiples one band richer)
+  is WATCHLIST at 1.68x.
+- **The EPP floor steps up without news:** 23x and $172 on 2026-12-04, 24x and $180 from 2026-12-11. The rule rounds the median of the yearly
+  P/E lows down; as 2016-12-05 (23.7x) leaves the ten-year window, that median passes from 23.7x to 24.0x. The price
+  was 42% above the floor on 2026-12-04, far enough for the engine's -0.10 floor-distance adjustment, and is 31-34% above it after, without it:
+  that is the whole move of the adjusted gap from -1.04 to -0.94.
+- **The scenarios stand still:** BEAR $136, BASE $230-231, BULL $271-272, XBULL $334-335. The conservative case returns -4% to -8% over two
+  years.
+- **A fixed sentence fits 2026 badly, left as it is because earlier models carry it too:** the report calls 2025's $0 of repurchases
+  "management's own read of the multiple", while the Q3 2026 release reports $1.58 billion repurchased in the first nine months of 2026.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the WM 2022-2026 calls.
 
 ## MMM (3M Company): the forty-fourth ticker, in staging, 2008-2009
 

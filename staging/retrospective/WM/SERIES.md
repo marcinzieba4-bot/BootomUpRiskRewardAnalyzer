@@ -991,3 +991,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $243.83 | Waste Management Q3 2026 results | 2.85 | -1.04 | 3.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-20 | $239.63 | Waste Management Q3 2026 results | 2.85 | -0.94 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-27 | $246.49 | Waste Management Q3 2026 results | 2.85 | -1.04 | 4.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $244.42 | Waste Management Q3 2026 results | 2.85 | -1.04 | 4.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $240.53 | Waste Management Q3 2026 results | 2.85 | -0.94 | 3.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $236.37 | Waste Management Q3 2026 results | 2.85 | -0.83 | 2.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $241.52 | Waste Management Q3 2026 results | 2.85 | -0.94 | 3.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
