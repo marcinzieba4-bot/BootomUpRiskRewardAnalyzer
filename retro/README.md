@@ -66074,6 +66074,53 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are added to `staging/retrospective/D/FINDINGS.md`: hypotheses, never inputs.
 
+### D 2026 (gap fill): no new fact, two dates on the Q3 2026 print, the NextEra merger still pending
+
+```bash
+python3 retro/build_d.py --weekly 2026-12-14 2026-12-27                      # 2 dates, 2026-12-18 and 2026-12-24
+for c in 2026-12-14 2026-12-28; do python3 retro/tools/firewall.py $c D; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists two filings on Dominion's CIK (715957) from the close of 2026-12-11 to
+2026-12-29, both read in full. There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no generator; the D 2022-2026
+rules apply as written:
+
+- **Adds nothing:** two Forms 425 filed by NextEra Energy on 2026-12-17 (17:27 and 17:29 ET, after the close), a year-end note to its
+  employees and a statement to a news service. They repeat the South Carolina settlement of the 8-K dated 2026-12-09 and the end of the
+  hearings in Virginia (November 24) and South Carolina, and expect decisions "in Virginia by Jan. 11 and South Carolina by Jan. 29, 2027".
+  Neither gives an EPS, a guide or a dividend.
+- **The merger stays text only,** as decided in D 2022-2026: pending, nothing pro forma. `pending_deals` takes its notes from Dominion's own
+  8-Ks when the deal's state changes; the last (2026-11-20, the expired waiting period) still ends "still pending", which both filings confirm.
+- **Facts in force on both dates:** the Q3 2026 print (2026-10-30), the FY2025 10-K (2026-02-23), FY25's GAAP EPS of $3.47 and the $2.67
+  annual dividend. The print was compared with its release again and is complete; the Q3 2026 10-Q states the same $0.6675 a quarter.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte (from the folder dates, so 2013-12-31 is included). `retro_tool run`
+passes on both, without warnings. The firewall changes none of the 989 and 991 models before 2026-12-14 and 2026-12-28, with no planted text.
+With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not
+run; `forward_refs` and `selftext` from 2026-12-12 had no fact to scan. `leak_scan` over all 991 models (in four parts) exits non-zero on 418
+hits in 1,140,069 pairs, all read by token, none after 2016-02-19: 371 are the words "after the close" in the sources' own filing times, 39 the
+model's own current-year revenue estimate, equal to a later figure (11.86, 17.46, 11.68, 12.11), and 8 the "703.2" read in the first D section.
+The model and report of 2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $65.38 | 18.8x (34th) | 0.57x | +0.84 | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $66.98 | 19.3x (39th) | 0.62x | +0.78 | CHEAP | BUY | 7 of 8 |
+
+- **No class or tier changes** from 2026-12-11 ($63.72, CHEAP, BUY) on. Only the price moves; BUY holds to Ratio B 0.75, about $71.
+- **The scenarios stand still:** BEAR $33, BASE $103, BULL $122, XBULL $153; the EPP floor is 18x and $62.46, with the price 5% and 7% above
+  it. The conservative case returns +58% and +54% over two years.
+- **Read the call beside the merger, which the model does not price.** The Q3 2026 10-Q gives each Dominion share 0.8138 NextEra Energy
+  shares and its part of $360 million in cash at the closing, expected in the second half of 2027. The two-year scenarios are Dominion's alone.
+- **BASE is +20.5%/yr** because the rule carries Q3 2026's +24.1% revenue growth forward; the company's operating range for 2026 is
+  $3.45-3.69, display only.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the D 2022-2026 calls, above all the marks read as recurring (GAAP
+EPS as the anchor) and the merger left as text.
+
 ## PCG (PG&E Corporation): the eightieth ticker, in staging, 2008-2009
 
 The PCG series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
