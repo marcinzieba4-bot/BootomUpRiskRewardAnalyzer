@@ -46,7 +46,7 @@ releases of 2009 and 2010 (Wednesdays) and that of Q3 2012, made while the excha
 on a Thursday, before the open, but for Q1 2020 (a Wednesday); those of 2022 to 2026 the same way, but for Q1 and Q3 2022 (Tuesdays).
 
 The builder refuses, until an encoding is decided: a guide, an event, a change of name, any live theme but the nine read above, a factor in
-Yahoo's series without its record, and a date after 2026-12-18 (the fact sheet's range).
+Yahoo's series without its record, and a date after 2026-12-24 (the last date whose filings were checked).
 
 Output goes to staging/retrospective/VLO until the series is added to the archive (--out archive/retrospective/VLO).
 
@@ -80,7 +80,7 @@ OUT = os.path.join(ROOT, "staging", "retrospective", "VLO")
 ENGINE_THRESHOLDS = {"throughput": (11, 15, 19, 59), "tmargin": (-89, -34, 21, 75), "revenue": (-51, -4, 44, 94),
                      "opex": (31, 19, 8, -10), "pretax_margin": (-1300, -550, 210, 330)}
 PRICED = {"ENERGY_TRANSITION": "2020-08-31"}            # the registry's first market pricing, checked against retro/taxonomy_eras.json in build()
-LAST_DATE = "2026-12-18"                               # the range the fact sheet covers
+LAST_DATE = "2026-12-24"                               # no filing after 2026-12-18 to this date (VLO 2026, gap fill)
 RULE_T_KEYS = {"throughput": (1, False), "tmargin": (1, False), "revenue": (1, False), "opex": (1, True),
                "pretax_margin": (10, False)}           # (rounding unit, lower is better)
 
