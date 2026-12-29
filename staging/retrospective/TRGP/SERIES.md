@@ -776,3 +776,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $297.33 | Targa Resources Corp. Q3 2026 results | 2.50 | +0.40 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
 | 2026-11-20 | $278.30 | Targa Resources Corp. Q3 2026 results | 2.50 | +0.62 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-11-27 | $280.55 | Targa Resources Corp. Q3 2026 results | 2.50 | +0.61 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $312.09 | Targa Resources Corp. Q3 2026 results | 2.50 | +0.23 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-12-11 | $290.82 | Targa Resources Corp. Q3 2026 results | 2.50 | +0.51 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $305.66 | Targa Resources Corp. Q3 2026 results | 2.50 | +0.30 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $316.52 | Targa Resources Corp. Q3 2026 results | 2.50 | +0.18 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
