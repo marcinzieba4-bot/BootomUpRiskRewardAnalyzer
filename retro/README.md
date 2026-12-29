@@ -63155,7 +63155,7 @@ Built in a new session without opening the 2008-2021 outcomes or findings (`outc
 and every encoding of the earlier FISV sections stands. No fact, parameter, outcome or finding of another ticker enters a FISV model (MA,
 PGR, C and KKR, extended in other sessions at the same time, included), and no 2026 analysis of Fiserv was opened. **A full-data batch:**
 on 2026-12-14 `www.sec.gov`, `data.sec.gov` and EDGAR full-text search served `retro/tools/edgar.py`'s generic client name again. This is
-FISV's last range: 989 dates in all, 2008-01-04 to 2026-12-11.
+FISV's last range: 989 dates in all, 2008-01-04 to 2026-12-11 (the series now runs to 2026-12-24, 991 dates: "FISV 2026 (gap fill)").
 
 ```bash
 python3 retro/tools/edgar.py fetch 798354 DIR --from 2021-12-19 --to 2026-12-14 --forms 8-K 8-K/A 10-K 10-K/A 10-Q 8-A12B 25
@@ -63332,6 +63332,46 @@ Judgement calls that could carry hindsight:
 - OFFSHORE no longer acknowledged once the 10-Ks stop naming Infosys, GENAI read as in scope but not acknowledged, CRYPTO acknowledged
   on the FY2025 10-K's stablecoin words and FIUSD, GLP1 and the others out of scope, and DURABLE on the 10-Ks' words: labels only (tested
   above: no class).
+
+### FISV 2026 (gap fill): no new fact, two dates on the Q3 2026 print
+
+```bash
+python3 retro/build_fisv.py --weekly 2026-12-14 2026-12-27                   # 2 dates, 2026-12-18 and 2026-12-24
+for c in 2026-12-14 2026-12-28; do python3 retro/tools/firewall.py $c FISV; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists no filing of any form on Fiserv's CIK (798354) from the close of
+2026-12-11 to 2026-12-29; its latest are a Form 3 and a Form 4 of 2026-12-01 (not read). No fact, code or rule changed, so there is no
+generator; the FISV 2022-2026 rules apply as written:
+
+- **Facts in force on both dates:** the Q3 2026 print (2026-11-03), its FY2026 organic revenue growth guide of (1%) to 0% as BASE, the
+  FY2025 10-K, FY25's GAAP EPS of $6.34 (the filed EPS ranges are adjusted: display only) and no dividend. The print's rows and guide were
+  compared with the release again: each is in it, and it states no dividend.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both new dates, without warnings. The
+firewall changes none of the 989 and 991 models before 2026-12-14 and 2026-12-28, with no planted text. With no new fact there is nothing
+to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext`
+from 2026-12-12 had no fact to scan. `leak_scan` over all 991 models (in two parts) lists 70 hits in 1,611,440 pairs, all read, none in a
+new model and all a share count equal to a later one: 13 the latest print's diluted shares (0.1423 billion, 2012), 57 a year in the share
+history restated to a split (288.4 million for 2011, 447.8 million for 2016).
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $48.97 | 7.7x (2nd) | 0.07x | +0.50 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $50.65 | 8.0x (3rd) | 0.07x | +0.50 | CHEAP | BUY | 8 of 8 |
+
+- **No class or tier changes,** from 2026-12-11 ($48.66, CHEAP, BUY) on. Only the price moves.
+- **The scenarios stand still:** BEAR $23, BASE $160, BULL $420, XBULL $1,195; the EPP floor is 22x and $139, with the price 64-65% below it.
+  The conservative case returns +237% and +225% over two years. All of it rests on FY25's $6.34, earned before the Q3 2026 goodwill
+  impairment, and on multiples of 2016-2024; five of the six signals read BEAR.
+- **A fixed sentence of the engine reads oddly,** on these dates as on earlier ones (2026-12-11 among them), and was left: "At 8.0x the
+  multiple is already near its 26x median".
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the FISV 2022-2026 calls, above all the last full year's GAAP
+EPS as the anchor and the organic revenue growth guide as BASE.
 
 ## CEG (Constellation Energy Corporation): the eighty-second ticker, in staging, built from 2024-02-28 (to 2026-12-24; 2008-2023 requested from its 2022 listing: every date to 2024-02-23 refused)
 
