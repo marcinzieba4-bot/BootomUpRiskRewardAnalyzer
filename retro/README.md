@@ -34070,6 +34070,64 @@ Judgement calls that could carry hindsight:
 
 The hindsight results for 2022-2026 are in `staging/retrospective/TRGP/FINDINGS.md` ("TRGP 2022-2026"): hypotheses, never inputs.
 
+### TRGP 2026 (gap fill): the Kinetik agreement adds no fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_trgp.py --weekly 2026-11-30 2026-12-27                   # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-21 2026-12-28; do python3 retro/tools/firewall.py $c TRGP; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists five filings on Targa's CIK (1389170) from the close of 2026-11-27 to
+2026-12-29: two 8-Ks and three 425s. There is no 10-Q or 10-K, and no S-4 yet. No fact, code or rule changed, so there is no generator; the
+TRGP 2022-2026 rules apply as written. What was read, and why each adds nothing:
+
+- **The 8-K of 2026-11-30 (09:19 ET, before the open; Items 1.01, 7.01, 8.01):** the agreement of 2026-11-29 to buy Kinetik Holdings Inc. for
+  about $13.3 billion, $4.1 billion of net debt included: $26.25 in cash and 0.1042 Targa shares for each Kinetik share, about 17.3 million new
+  shares, closing expected in the first quarter of 2027, with a $7.0 billion committed term loan. The body and the press release were read in
+  full; the merger agreement and the voting agreement were searched for dividends, shares, net income and guidance. It states no net income, revenue or margin guide and no dividend
+  rate: "mid-single-digit accretion to adjusted cash flow from operations per share" and "approximately 4.0x" of pro forma leverage are not
+  inputs. The announced, unclosed deal stays out, as Lucid's did in 2022: TRC's figures enter as its own filings report them, and pro forma
+  figures never do. The 17.3 million shares are in no reported count.
+- **The 425 of 2026-11-30 17:11 ET (after the close, so 2026-12-01):** an employee letter, the investor presentation and the call's transcript,
+  read in full. The presentation reprints the 2026 reconciliation: net income attributable to TRC of $2,490 million to adjusted EBITDA of $6,000
+  million. Every row equals the Q3 2026 release's, whose $2,490.0M is already the guide in force, so a second guide would leave FY2026E
+  at $11.608. The "Pro Forma 2026E" of more than $7.1 billion of adjusted EBITDA adds Kinetik's own guide and is unused.
+- **The 8-K of 2026-12-21 (06:09 ET, before the open; Items 1.01, 2.03):** the revolving credit facility goes from $3.5 to $4.0 billion and the
+  $7.0 billion term loan agreement replaces the commitment letter. Financing terms only; the two credit agreements were searched, not read through.
+- **The other two 425s** (2026-11-30 09:21 and 2026-12-21 06:13) are copies of the two 8-Ks with their exhibits: compared line by line, no line of
+  their own.
+- **Facts in force on all four dates:** the Q3 2026 print and its 10-Q (2026-11-05), the FY2025 10-K, FY2026E $11.608 and the $1.25 quarterly
+  dividend. The print's guide and dividend were compared with its release again and are complete.
+- **Anachronism list:** unchanged; it already holds Kinetik (2022-03-15), and no TRGP model names it.
+
+Checks: the 772 dates of 2012-02-24 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The firewall
+changes none of the 772, 775 and 776 models before 2026-11-30, 2026-12-21 and 2026-12-28, with no planted text. With no new fact there is nothing to
+verify word for word or to control, so `verbatim.py` and the controls were not run; `forward_refs` and `selftext` from 2026-11-28 had no fact to
+scan. No model or report holds "Kinetik", "KNTK", "13.3 billion" or "17.3 million". `leak_scan` over all 776 models lists 11 hits in 931,511 pairs,
+all read, none in a new model: 8 are those of TRGP 2014-2017 and 2022-2026, and 3 are closing prices ($19.07 on 2020-07-02, $16.95 on 2020-11-06,
+the latter also the 52-week low on 2021-11-05).
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $312.09 | 26.9x (95th) | 0.90x | +0.23 | FAIR | ACCUMULATE | 4 of 8 |
+| 2026-12-11 | $290.82 | 25.1x (89th) | 0.67x | +0.51 | CHEAP | BUY | 7 of 8 |
+| 2026-12-18 | $305.66 | 26.3x (94th) | 0.83x | +0.30 | CHEAP | ACCUMULATE | 6 of 8 |
+| 2026-12-24 | $316.52 | 27.3x (95th) | 0.95x | +0.18 | FAIR | ACCUMULATE | 6 of 8 |
+
+- **Only the price moves the class.** At 67-82% above the floor a date is CHEAP while Ratio B is at most 0.85x with an adjusted gap of at least
+  0.30, or while the gap is at least 0.50. 2026-12-18 sits on that line; $312 and $317 are past it. 2026-12-04, after
+  CHEAP and BUY on 2026-11-27 ($280.55), is the first FAIR since the Q3 2026 print.
+- **The scenarios stand still:** BEAR $173, BASE $408, BULL $466-468, XBULL $676-679; BASE and BULL growth is +31.2%/yr and the proxy composite 2.50
+  throughout. The EPP floor is 15x and $174. The conservative case returns +26% to +37% over two years.
+- **2026-12-04 is the least robust date** (4 of 8 variants keep FAIR).
+
+Judgement calls that could carry hindsight: the agreement left out until TRC's own filings report it (the rule since 2014), by a builder who has read
+its announcement; and the presentation's repeated estimate recorded as adding nothing, which moves no number. The rest is inherited from TRGP
+2022-2026, above all the estimated net income read as a GAAP earnings guide. A later build should watch the adjusted EBITDA outlook of the Q4
+2026 release: if it includes Kinetik before closing, its estimated net income would not be on the share count in force.
+
 ## OKE (ONEOK, Inc.): the forty-first ticker, in staging, 2008-2009
 
 The OKE series is built apart from the other forty and shares nothing with them but the machinery: its own fact sheet
