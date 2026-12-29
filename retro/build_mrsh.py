@@ -120,7 +120,7 @@ def market(as_of, prices, spx, eps, eps_now, current_fy):
 
 
 def build(as_of, facts, raw, spx, engine, out):
-    if as_of not in raw or as_of < "2008-01-01" or as_of > "2026-12-11":
+    if as_of not in raw or as_of < "2008-01-01" or as_of > "2026-12-24":
         raise ValueError(f"{as_of} is outside the covered trading dates")
     calibration = facts["rule_t"]
     if calibration["published"] > as_of:

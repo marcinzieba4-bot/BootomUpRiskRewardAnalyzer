@@ -993,3 +993,5 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-27 | $218.04 | Q3 FY2026 results | 2.40 | -0.30 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-12-04 | $215.28 | Q3 FY2026 results | 2.40 | -0.22 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-12-11 | $210.65 | Q3 FY2026 results | 2.40 | -0.06 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-18 | $207.49 | Q3 FY2026 results | 2.40 | +0.02 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-24 | $214.29 | Q3 FY2026 results | 2.40 | -0.18 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |

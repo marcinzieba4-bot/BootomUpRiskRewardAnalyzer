@@ -79,5 +79,5 @@ python3 retro/build_mrsh.py --weekly 2008-01-01 2009-12-31
 python3 retro/build_mrsh.py --weekly 2010-01-04 2013-12-31
 python3 retro/build_mrsh.py --weekly 2014-01-06 2017-12-29
 python3 retro/build_mrsh.py --weekly 2018-01-01 2021-12-31
-python3 retro/build_mrsh.py --weekly 2022-01-03 2026-12-11
+python3 retro/build_mrsh.py --weekly 2022-01-03 2026-12-24
 ```

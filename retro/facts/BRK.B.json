@@ -2,7 +2,7 @@
  "_doc": "Berkshire Hathaway. USD millions except GAAP EPS and share counts on an equivalent Class A basis. After-tax insurance underwriting (uw) and investment income (ii) come from the MD&A. Published is the effective US trading date. Q4 is the year less nine months except for direct quarterly disclosures. Groups list the current and prior fiscal year from one statement. PDF pages count the cover. Operating earnings use the original annual basis for a separate sensitivity only.",
  "ticker": "BRK.B",
  "start": "2008-01-04",
- "end": "2026-12-11",
+ "end": "2026-12-24",
  "business": "Berkshire combines insurance and reinsurance with a diversified group of operating businesses.",
  "history_note": "The opening EPS history starts after FY2001. The FY2005 five-year table reports a $1.5B after-tax attack loss against $795M of net earnings.",
  "old_ratio": 30,

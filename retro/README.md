@@ -73007,7 +73007,7 @@ Each series has one observation per ISO week. The earnings-week rule uses the fi
 | 2010-01-04 | 2013-12-31 | 2010-01-08 | 2013-12-31 | 209 |
 | 2014-01-06 | 2017-12-29 | 2014-01-10 | 2017-12-29 | 208 |
 | 2018-01-01 | 2021-12-31 | 2018-01-05 | 2021-12-31 | 209 |
-| 2022-01-03 | 2026-12-11 | 2022-01-07 | 2026-12-11 | 258 |
+| 2022-01-03 | 2026-12-24 | 2022-01-07 | 2026-12-24 | 260 |
 
 **Reproduction checks.** [The accounting review and sensitivity tables](financial_checks.md) document changes from the previous series, the source dates that matter and the test results by batch. Start with `python3 retro/tools/check_financial_vintages.py`. It reads only the model headers, templates and ledgers. It checks all five business signals against the corresponding statement columns and reconciles revenue, segments, share counts, positive EPS, risk evidence and issuer-specific events. The ledgers identify what each source supports across 125 MS, 170 BRK.B and 130 MRSH records. A filing can supply more than one observation.
 
@@ -73033,7 +73033,7 @@ The original earnings submissions and the issuer's effective dates govern correc
 
 [Staged weekly series](../staging/retrospective/MS/SERIES.md) · [Dated fact sheet](facts/MS.json) · [Source preparation](generators/ms/README.md)
 
-From January 4, 2008 through December 11, 2026, MS has 989 weekly models. The five batches contain 105, 209, 208, 209 and 258 dates. Every period uses the same investment-bank engine and MS-specific Rule T calibration. The last session of the week is the normal observation. In an earnings week, use the first session after the release becomes usable if one remains in that week.
+From January 4, 2008 through December 24, 2026, MS has 991 weekly models. The five batches contain 105, 209, 208, 209 and 260 dates; the last two dates are in “MS 2026 (gap fill)” below, and the counts and checks in this section are those of the first 989. Every period uses the same investment-bank engine and MS-specific Rule T calibration. The last session of the week is the normal observation. In an earnings week, use the first session after the release becomes usable if one remains in that week.
 
 **Evidence and timing.** The 77 original earnings submissions from Q3 FY2007 through Q3 FY2026 include the release and the financial supplement. The first provides the prior-quarter comparison. The other 76 become the latest print at least once. The after-close Q3 FY2008 release enters on September 17, 2008. Each Q4 print extends the annual history and can revise the prior fiscal year. Later statements, selected 10-Q corrections and accounting or settlement disclosures enter on their own dates. The [ledger notes](generators/ms/README.md#reconcile-annual-periods) list seven Q4 updates to prior-year revenue, including the January 19, 2012 release that also raised FY2010 continuing EPS from $2.44 to $2.45.
 
@@ -73070,9 +73070,44 @@ All 989 dates passed the point-in-time run and closing-price check. Truncating t
 
 The later-fact scan identified the active print on all 989 dates. Its single numerical match was $27.28, the independently confirmed close on November 5, 2010. The figure in the later fact sheet is FY2020 Institutional Securities revenue growth of 27.2834%, rounded to two decimals.
 
+### MS 2026 (gap fill): no new fact, 2026-12-18 and 2026-12-24 on the Q3 FY2026 print
+
+```bash
+python3 retro/build_ms.py --weekly 2026-12-14 2026-12-27                    # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists no 8-K, 10-Q or 10-K for Morgan Stanley (CIK 895421) from the close of
+2026-12-11 to 2026-12-29: only 185 424B2 and 74 FWP structured-note documents and one Form 4, none of them read.
+
+- **What changed:** `end` in the fact sheet, and in `gen_ms.py` that writes it, from 2026-12-11 to 2026-12-24. It is a range bound, not a fact.
+- **Facts in force on both dates:** the Q3 FY2026 release (2026-10-14) with the balance sheet of the 10-Q (2026-11-06) and the carried-interest
+  recast (2026-11-23), the FY2025 history on that recast, the FY2025 10-K's assessment (2026-02-20) and the $1.15 quarterly dividend.
+- **The print was checked again as complete** against the release, the 10-Q's assets and diluted EPS, and the recast exhibit: revenue, compensation,
+  expenses, pre-tax income, taxes, EPS and shares agree, and the $1.15 declared on 2026-10-14 is in the sheet.
+
+Checks, by this section's own tools (`firewall.py` and `controls.py` do not support the builder):
+- `check_financial_vintages`: 991 reconciled, 76 quarters, 48 profile rationales. `replay_staged`: 991 byte-identical models, 76 quarter and
+  42 annual controls active; before the build, unmodified, 989 of 989. For the 991 run,
+  the count of 989 and the last range's end (2026-12-11) are fixed in these two shared tools, which this fill may not edit, so they were run
+  from a scratch copy with 991 and 2026-12-24 in their place. Until those two constants are extended, the committed tools stop on the calendar length.
+- A false print, vintage, profile and tenfold prices planted from 2026-11-23, 2026-12-14 and 2026-12-28 change none of the 986, 989 and 991
+  earlier models; the first later date refuses the plant.
+- `retro_tool run` passes on both dates. `leak_scan`: 1 hit in 1,537,135 pairs, the $27.28 close of 2010-11-05 explained above, none in the new dates.
+- With no new fact there is nothing to verify word for word, to alter or to grep for: `verbatim.py` and that grep were not run, and
+  `forward_refs` and `selftext` from 2026-12-12 had no fact to scan. The 2026-12-24 model header and report were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on both dates,** as on 2026-12-11. Only the price moves: $162.16, then $168.21 and $168.66; Ratio B 2.74x, 3.39x, 3.45x;
+  adjusted gap -0.70, -0.79, -0.80; the P/E at the 86th percentile of its own range (80th before).
+- **The scenarios stand still:** BEAR $50.38, BASE $167.77, BULL $202.95, XBULL $347.38, the proxy composite 2.20, the EPP floor 10x and $101.40.
+- **Robustness:** 7 of 8 variants keep AVOID on both; with multiples one band richer the tier is WATCHLIST.
+- **On 2026-12-24:** $168.66, 16.6x FY2025's $10.14 against a 12.4x median, the price 66% above the EPP floor.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the series' own.
+
 ## BRK.B (Berkshire Hathaway, Class B)
 
-The [989 weekly snapshots](../staging/retrospective/BRK.B/SERIES.md) cover January 4, 2008 through December 11, 2026. Each uses the latest complete statement available by the close. Four Fridays also show preliminary Q1 figures for reference while retaining the previous complete quarter for scoring. These were May 8, 2009, May 7, 2010, May 6, 2011 and May 6, 2016.
+The [991 weekly snapshots](../staging/retrospective/BRK.B/SERIES.md) cover January 4, 2008 through December 24, 2026. The last two are in “BRK.B 2026 (gap fill)” below; the checks in this section are those of the first 989. Each uses the latest complete statement available by the close. Four Fridays also show preliminary Q1 figures for reference while retaining the previous complete quarter for scoring. These were May 8, 2009, May 7, 2010, May 6, 2011 and May 6, 2016.
 
 | Window | Weeks | CHEAP | FAIR | RICH |
 |---|---:|---:|---:|---:|
@@ -73080,7 +73115,7 @@ The [989 weekly snapshots](../staging/retrospective/BRK.B/SERIES.md) cover Janua
 | 2010–2013 | 209 | 33 | 30 | 146 |
 | 2014–2017 | 208 | 0 | 16 | 192 |
 | 2018–2021 | 209 | 53 | 19 | 137 |
-| 2022–2026 | 258 | 146 | 53 | 59 |
+| 2022–2026 | 260 | 146 | 53 | 61 |
 
 ### What changed in May 2023
 
@@ -73135,11 +73170,51 @@ Run `python3 retro/generators/brkb/gen_brkb.py SCRATCH --download` with `pdftote
 
 All 989 dates passed point-in-time validation with closing-price checks and zero warnings. The forward-reference scan found none across 295 dated facts. The leak scan found the active quarter in all 989 models. We inspected its 45 matches. Nine were share-count labels, seven were prices or lows and 29 were numeric prefixes of calculated margin changes. We found no later disclosure in an earlier snapshot.
 
+### BRK.B 2026 (gap fill): no new fact, 2026-12-18 and 2026-12-24 on the Q3 FY2026 print
+
+```bash
+python3 retro/build_brkb.py --weekly 2026-12-14 2026-12-27                  # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists four filings on Berkshire's CIK (1067983) from the close of 2026-12-11 to
+2026-12-29: two Forms 3 and one Form 4 (not read) and one Schedule 13D/A. The issuer's own news page shows no release after 2026-12-01.
+
+- **The Schedule 13D/A adds nothing** (accepted Monday 2026-12-21 17:25 ET, after the close). The three personal corepresentatives of
+  Warren E. Buffett's estate report his 182,140 Class A and 1,162 Class B shares, 38.4% of Class A and 29.6% of the votes, after his death on
+  2026-12-01. It is a change of holder, with no share issued or retired, no reported figure and no guide: ownership, not an input. A serious
+  event all the same, recorded here because no model names it.
+- **What changed:** `end` in the fact sheet, and in `gen_brkb.py` that writes it, from 2026-12-11 to 2026-12-24. It is a range bound, not a fact.
+- **Facts in force on both dates:** the Q3 FY2026 10-Q and release (2026-11-09), the FY2025 annual report (2026-03-02) and no dividend.
+- **The print was checked again as complete** against the 10-Q and the release: revenue, premiums, after-tax underwriting and investment income,
+  net earnings, Class A EPS, equivalent shares and operating earnings agree for both years.
+
+Checks, by this section's own tools (`firewall.py` and `controls.py` do not support the builder):
+- `check_financial_vintages`: 991 reconciled, 77 quarters, 20 profile rationales. `replay_staged`: 991 byte-identical models, 77 quarter and
+  21 annual controls active; before the build, unmodified, 989 of 989. For the 991 run,
+  the count of 989 and the last range's end (2026-12-11) are fixed in these two shared tools, which this fill may not edit, so they were run
+  from a scratch copy with 991 and 2026-12-24 in their place. Until those two constants are extended, the committed tools stop on the calendar length.
+- A false print, vintage, profile and tenfold prices planted from 2026-11-09, 2026-12-14 and 2026-12-28 change none of the 984, 989 and 991
+  earlier models; the first later date refuses the plant.
+- `retro_tool run` passes on both dates. `leak_scan`: 45 hits in 1,417,255 pairs, the same 45 as explained above (none after 2009-12-04).
+- With no new fact there is nothing to verify word for word, to alter or to grep for: `verbatim.py` and that grep were not run, and
+  `forward_refs` and `selftext` from 2026-12-12 had no fact to scan. The 2026-12-24 model header and report were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH and AVOID on both dates,** as on 2026-12-11. Only the price moves: $560.72, then $576.17 and $587.84; Ratio B 6.19x, 7.87x, 9.78x,
+  because the price nears the BULL case of $642.24; adjusted gap +0.42, +0.40, +0.39.
+- **The scenarios stand still:** BEAR $56.01, BASE $429.68, BULL $642.24, XBULL $40,578.96, the proxy composite 1.85, the EPP floor 9x and
+  $279.38. BEAR and XBULL carry FY2018's $1.63 of GAAP EPS, the distortion described under "Earnings basis and sensitivity".
+- **Robustness:** 7 of 8 variants keep AVOID on both; with multiples one band richer the tier is BUY, because BULL then takes the
+  90th-percentile multiple, FY2018's 119.9x. The positive gap beside an AVOID comes from the same extreme XBULL.
+- **On 2026-12-24:** $587.84, 18.9x FY2025's $31.04 against a 10.9x median, the price 110% above the EPP floor.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the series' own, above all GAAP rather than operating earnings.
+
 ## MRSH — Marsh & McLennan Companies, Inc.
 
 [Generator, accounting choices and rebuild commands](generators/mrsh/README.md) · [Dated facts](facts/MRSH.json) · [Series](../staging/retrospective/MRSH/SERIES.md)
 
-The 989 weekly observations span 2008-01-04 to 2026-12-11. The five ranges contain 105, 209, 208, 209 and 258 dates. MRSH serves as the series key throughout. Reports show NYSE MMC on 941 dates through 2026-01-09 and MRSH on 48 dates from 2026-01-16. The January 14 Form 8-K was accepted at 16:04 Eastern and entered January 15.
+The 991 weekly observations span 2008-01-04 to 2026-12-24. The five ranges contain 105, 209, 208, 209 and 260 dates; the last two dates are in “MRSH 2026 (gap fill)” below, and the counts and checks in this section are those of the first 989. MRSH serves as the series key throughout. Reports show NYSE MMC on 941 dates through 2026-01-09 and MRSH on 48 dates from 2026-01-16. The January 14 Form 8-K was accepted at 16:04 Eastern and entered January 15.
 
 **Evidence and timing.** The 130 sources comprise 111 SEC documents and 19 issuer dividend changes. The ledger contains 79 quarterly releases, 46 versions of annual history and six 8-K recasts, including Putnam and Kroll. Each source records what it supports. The issuer table gives declaration dates without reliable announcement times. Rates enter on the next trading day. This can defer an intraday announcement by one session. All 80 declarations from 2007 through the last observation match Yahoo ex-date cash amounts. All 19 distinct rates match separately dated SEC confirmations. The four latest increases also match issuer news releases.
 
@@ -73154,6 +73229,43 @@ The 989 weekly observations span 2008-01-04 to 2026-12-11. The five ranges conta
 **Changes from the previous ledger.** Declaration timing updates 119 weekly rates including 39 previously stale on or after an ex-date. Two classifications change with the corrected cash amounts. On 2013-07-05 the conservative return rises from −5.2% to −4.8% (FAIR to CHEAP). On 2015-06-12 it rises from −15.0% to −14.6% (RICH to FAIR). The corrected counts are 483 RICH, 214 FAIR and 292 CHEAP. No scenario rule or signal weight changed.
 
 The date scan found no forward references in 318 facts. The later-fact scan identified the active print on all 989 dates. Of its 383 numerical matches, 356 were the fixed −1,610 bp margin threshold. The other 27 were prefixes of the −1,638.8 bp and −1,382.1 bp margin changes reported for Q1 FY2008 and Q2 FY2010.
+
+### MRSH 2026 (gap fill): no new fact, 2026-12-18 and 2026-12-24 on the Q3 FY2026 print
+
+```bash
+python3 retro/build_mrsh.py --weekly 2026-12-14 2026-12-27                  # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists two filings for Marsh & McLennan (CIK 62709) from the close of 2026-12-11 to
+2026-12-29, a Form 4 and a Form 144 (not read). There is no 8-K, 10-Q or 10-K.
+
+- **No new dividend.** The issuer's dividend table, downloaded again with `dividends.py`, has no declaration after 2026-09-16, which repeats $0.99.
+- **What changed:** the builder's last covered date, from 2026-12-11 to 2026-12-24. The fact sheet is untouched, and the generators keep their
+  2026-12-11 bound: a later one would add no row.
+- **Facts in force on both dates:** the Q3 FY2026 release (2026-10-15), the FY2025 10-K (2026-02-10) and the $0.99 dividend declared 2026-07-08.
+- **The print was checked again as complete** against the release: revenue, both segments, operating and pre-tax income, taxes, EPS and shares
+  agree for both years. The 8-K of 2026-10-27 is a euro notes offering.
+
+Checks, by this section's own tools (`firewall.py` and `controls.py` do not support the builder):
+- `check_financial_vintages`: 991 reconciled, 77 quarters, 96 profile rationales. `replay_staged`: 991 byte-identical models, 77 quarter, 46
+  annual and 19 dividend controls active; before the build, unmodified, 989 of 989. For the 991 run,
+  the count of 989 and the last range's end (2026-12-11) are fixed in these two shared tools, which this fill may not edit, so they were run
+  from a scratch copy with 991 and 2026-12-24 in their place. Until those two constants are extended, the committed tools stop on the calendar length.
+- A false print, vintage, profile, dividend and tenfold prices planted from 2026-10-15, 2026-12-14 and 2026-12-28 change none of the 980, 989
+  and 991 earlier models; the first later date refuses the plant.
+- `retro_tool run` passes on both dates. `leak_scan`: 383 hits in 763,623 pairs, the same 383 as explained above (none after 2014-10-24).
+- With no new fact there is nothing to verify word for word, to alter or to grep for: `verbatim.py` and that grep were not run, and
+  `forward_refs` and `selftext` from 2026-12-12 had no fact to scan. The 2026-12-24 model header and report were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+- **FAIR and WATCHLIST on both dates,** as on 2026-12-11. Only the price moves: $210.65, then $207.49 and $214.29; Ratio B 1.38x, 1.28x, 1.52x;
+  adjusted gap -0.06, +0.02, -0.18; the P/E at the 43rd, 39th and 51st percentile of its own range.
+- **The scenarios stand still:** BEAR $114.40, BASE $253.24, BULL $280.16, XBULL $434.81, the proxy composite 2.40, the EPP floor 20x and $168.60.
+- **Robustness on 2026-12-24:** 5 of 8 variants keep WATCHLIST. One band richer gives ACCUMULATE; one band cheaper, or scenario EPS 1.5% a year
+  lower, gives AVOID. On 2026-12-18 it is 6 of 8, the lower EPS staying WATCHLIST.
+- **On 2026-12-24:** $214.29, 25.4x FY2025's $8.43, exactly its median, the price 27% above the EPP floor.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the series' own.
 
 ## ISRG (Intuitive Surgical, Inc.): the ninety-fifth ticker, in staging, 2008-2009
 

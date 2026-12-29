@@ -993,3 +993,5 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-27 | $580.79 | Q3 FY2026 results | 1.85 | +0.40 | 8.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-04 | $581.95 | Q3 FY2026 results | 1.85 | +0.40 | 8.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-11 | $560.72 | Q3 FY2026 results | 1.85 | +0.42 | 6.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $576.17 | Q3 FY2026 results | 1.85 | +0.40 | 7.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $587.84 | Q3 FY2026 results | 1.85 | +0.39 | 9.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
