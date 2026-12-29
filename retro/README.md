@@ -53974,6 +53974,58 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md` (the 2022-2026 section): hypotheses, never inputs.
 
+### SBUX 2026 (gap fill): no new fact, four dates on the Q4 FY26 print and the FY2026 10-K
+
+```bash
+python3 retro/tools/edgar.py index 829224 DIR                                # the filing list; the last print and 10-K fetched to compare
+python3 retro/build_sbux.py --weekly 2026-11-30 2026-12-27                   # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c SBUX; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists two filings on Starbucks' CIK (829224) from the close of 2026-11-27 to
+2026-12-29: a Form 144 and a Form 4 (not read). There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no generator;
+the SBUX 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q4 FY26 print and the fiscal 2027 guides (2026-10-30: non-GAAP EPS $3.15-3.25, revenue down
+  about 1%, non-GAAP operating margin 13.5% to 14.0%), the FY2026 10-K (2026-11-13) and the $2.52 annual dividend. The print was compared with
+  its release again and is complete, the declared $0.63 a quarter included; the fiscal 2027 net new coffeehouse target stays display only,
+  and North America's comparable coffeehouse sales target of "approximately 4.0%" is a segment component no input takes.
+- **Watch list:** GLP1 on the FY2026 10-K's words, text only, as on 2026-11-27. **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte (from the folder dates: one `--weekly` range over the whole
+history moves or leaves out seven year-end dates of the earlier ranges). `retro_tool run` passes on all four, without warnings. The firewall
+changes none of the 989 and 993 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to verify
+word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 993 models (in two parts) exits non-zero on 60 hits in 2,437,074 pairs, all read, none
+in a new model: 34 are that date's own close or a 52-week high or low, and 26 (2013-11-01 to 2014-04-17) the fiscal 2014 margin guide's level of 18.26%, which the
+builder derives from FY13's 16.51% and the Q4 FY13 release's own 150 to 200bp. Its positive control finds the latest print's own token in
+983 of 993 models; the ten others (2013-11-22 to 2014-01-17) stand under the Q4 FY13 print's restatement note, which has no token of its
+own (three of them are named in "SBUX 2014-2017"). The report and the facts block of the 2026-12-24 model were read from top to bottom;
+that model differs from 2026-11-27's only in its dates, its price statistics and the watch list's price words.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $109.37 | 34.2x (70th) | 2.03x | -0.05 | RICH | AVOID | 7 of 8 |
+| 2026-12-11 | $102.76 | 32.1x (63rd) | 1.69x | +0.17 | FAIR | WATCHLIST | 5 of 8 |
+| 2026-12-18 | $104.88 | 32.8x (66th) | 1.79x | +0.13 | RICH | AVOID | 4 of 8 |
+| 2026-12-24 | $106.66 | 33.3x (68th) | 1.88x | +0.10 | RICH | AVOID | 4 of 8 |
+
+- **One FAIR week, on price alone** (2026-11-27 was $108.80, RICH, AVOID): RICH begins at a Ratio B of 1.75x when the adjusted gap is below
+  +0.20, and 2026-12-11 falls just under it.
+- **The RICH call rests on the BEAR scenario.** BEAR is $4.37, because the worst year of the history is fiscal 2020 (EPS -72.9%, the
+  pandemic), so Ratio B counts a 96% downside. The adjusted gap reads FAIRLY VALUED and the conservative case returns +17% to +25% over two
+  years. Four of the eight robustness lines on the last two dates read RICH, three FAIR and one CHEAP.
+- **The scenarios stand still:** BEAR $4.37, BASE $127.50, BULL $161.07, XBULL $621.13; the EPP floor is 24x and $76.80, with the price
+  34-42% above it.
+- **Two engine lines read oddly** (not changed; both are fixed engine text, and the first is in earlier reports too, 2026-11-27 included): "The rally is
+  in the multiple, not the numbers", in a quarter whose EPS excluding one-offs rose 53.8%; and "ADD below ~$108.38" beside AVOID or
+  WATCHLIST on the three dates whose close is below that level.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the SBUX 2022-2026 calls, above all the company's non-GAAP
+EPS from fiscal 2023 and the fiscal 2027 guides with the 53rd week in, as published.
+
 ## BMW (Bayerische Motoren Werke Aktiengesellschaft): the sixty-fourth ticker, in staging, built from 2016-03-18 (2008-2017 requested; every date before refused: data reachability)
 
 The BMW series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
