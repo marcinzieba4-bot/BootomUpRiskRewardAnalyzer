@@ -35842,8 +35842,8 @@ was built or scored:
   10-K names a GLP-1 drug, crypto or blockchain (asserted, `theme_absent`). The FY2024-FY2025 10-Ks name "battery electric vehicles" only
   among the low emission energy solutions UPS's operations need (`ev_quote` with `ev_lead`, text only). Each vintage's e-commerce words
   and competition paragraph are quoted as before. The watch list stays empty and the theme slot at 2/4.
-- **The last date is 2026-11-27,** the Friday after Thanksgiving, an early close: the batch was built on 2026-11-30, after it (the NEM,
-  FANG, TRGP and OKE rule); 256 weekly dates, 2022-01-07 to 2026-11-27.
+- **The last date is 2026-11-27** (the series now runs to 2026-12-24, "UPS 2026 (gap fill)"), the Friday after Thanksgiving, an
+  early close: the batch was built on 2026-11-30, after it (the NEM, FANG, TRGP and OKE rule); 256 weekly dates, 2022-01-07 to 2026-11-27.
 - **Anachronism list:** "Fit to Serve" (2024-02-20), "Transformation 2.0" (2024-09-26), "Efficiency Reimagined" (2025-01-30) and "Ground
   Saver" (2025-05-07) join `taxonomy_eras.json`, each the earliest file date on the first page of EDGAR full-text search results under CIK
   1090727 (approximate); no model of any ticker contains them. ("Network of the Future" first appears in 2018 and was not added.)
@@ -35914,6 +35914,50 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed as not read.
 
 The hindsight results for 2022-2026 are in `staging/retrospective/UPS/FINDINGS.md`, "UPS 2022-2026 (hindsight)": hypotheses, never inputs.
+
+### UPS 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_ups.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c UPS; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists no filing of any form on UPS's CIK (1090727) after 2026-11-06. No
+fact, code or rule changed, so there is no generator; the UPS 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-27) with its FY2026 points (revenue about $92.6B, adjusted operating profit
+  about $8.75B, adjusted EPS about $7.28), the FY2025 10-K and its $1.64 quarterly dividend ($6.56 a year). The print was compared with its
+  release again and is complete; the release states no quarterly rate.
+- **The Q3 2026 10-Q** (accepted 2026-11-04 16:53 ET), which the section above lists as not read, was searched for its dividend and share
+  rows: the same $1.64, and 852M diluted shares for the quarter against the 851M carried from the Q2 print. The carried figure is display only
+  (the EPS checks) and stays, as on every date since the print.
+- **Adds nothing, before the gap:** the 8-K filed on 2026-11-04 (Items 5.02 and 7.01) appoints a director and guides nothing.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 992 models (in four parts) lists 77 hits in 1,655,377 pairs, all read, none in a new
+model and each a coincidence with the model's own figure: 62 are the lowest close of its 52 weeks ($38.30, $53.50, $88.66), 13 the computed
+current-year revenue ($55.44B, 2012) and 2 the day's close.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $119.10 | 16.4x (57th) | 4.20x | -1.15 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $109.63 | 15.1x (38th) | 2.40x | -0.86 | RICH | AVOID | 7 of 8 |
+| 2026-12-18 | $109.90 | 15.1x (39th) | 2.52x | -0.88 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $115.13 | 15.8x (49th) | 3.41x | -1.04 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($112.63, RICH, AVOID) on: the multiple is near its own median, but BASE grows EPS 1.5% a year
+  (the 4.4% revenue guide less the guided margin step, plus the buyback), so the BULL price is only 15-25% above the four closes. The one variant that
+  differs, on 2026-12-11 and 2026-12-18, is the richer multiple band (FAIR).
+- **The scenarios stand still:** BEAR $44, BASE $119, BULL $136-137, XBULL $232; the EPP floor is 12x and $87, with the price 25-36% above it.
+  The conservative case returns +3% to +12% over two years, all of it the dividend.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the UPS 2022-2026 calls, above all the company's adjusted EPS
+with the mark-to-market results and the transformation costs left out, and the margin guide as a guided step.
 
 ## HON (Honeywell International Inc.): the forty-third ticker, in staging, 2008-2009
 
@@ -46018,8 +46062,8 @@ firewall: the call held on 97 of 209 dates; 165 missed the 15%/yr hurdle, but mo
 
 ### SYK 2022-2026: FY2021-FY2025 GAAP, every EPS guide adjusted only, the organic ranges as BASE, two segments, GENAI and GLP1 read on the filings, the last date 2026-11-27
 
-The owner asked for 2022-2026 ("find newest code. do retrospective analysis for SYK, 2022-2026. same rules as before"), SYK's last range;
-the code is the branch `claude/determined-ramanujan-cxdmz3` at 0cad69c8 (its commit "Merge SYK 2018-2021 ... SYK 2008-01-04 to
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for SYK, 2022-2026. same rules as before"), SYK's last range
+(it now runs to 2026-12-24, "SYK 2026 (gap fill)"); the code is the branch `claude/determined-ramanujan-cxdmz3` at 0cad69c8 (its commit "Merge SYK 2018-2021 ... SYK 2008-01-04 to
 2021-12-31 (732 dates)"), as the coordinating session named it; nothing else was merged in. Built in a new session without opening the
 2008-2021 outcomes or findings (`staging/retrospective/SYK/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); the root
 `syk_signal_model.py`, any SYK profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` were not
@@ -46181,6 +46225,51 @@ Judgement calls that could carry hindsight:
 The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`, "SYK 2022-2026": hypotheses, never inputs (scored after the
 firewall: the call held on 67 of the 152 dates with a 2-year horizon; the 2022 dates, all RICH, returned a median +54%, the 2024 dates
 held; outcomes for 2025-2026 are short or empty).
+
+### SYK 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_syk.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c SYK; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists six filings on Stryker's CIK (310764) from the close of
+2026-11-27 to 2026-12-29: two Forms 144, three Forms 4 and one Form 4/A (not read). There is no 8-K, 10-Q or 10-K. No fact, code or rule
+changed, so there is no generator; the SYK 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-30), the FY2025 10-K, FY25's GAAP EPS of $8.40 (every 2026 EPS guide is the
+  adjusted measure without amortization, so no field) and the 6.5-7.0% organic sales range for 2026. The print was compared with its release
+  again and is complete. The release states no dividend; the Q3 2026 10-Q (2026-10-30) states the same $0.88 a quarter ($3.52 a year).
+- **Adds nothing, before the gap:** the 8-K of 2026-11-09 (Items 5.02 and 7.01) elects a director from 2027 and guides nothing.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 992 models (in four parts) lists 89 hits in 1,182,613 pairs, all read, none in a new
+model and each a coincidence with the model's own figure: 11 are the day's close, 52 the 52-week high of $65.21 (2011-03-11 to 2012-03-02)
+and 26 the computed current-year revenue ($15.45B and $17.92B).
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $316.29 | 37.7x (41st) | 2.05x | -0.73 | RICH | AVOID | 7 of 8 |
+| 2026-12-11 | $300.61 | 35.8x (32nd) | 1.72x | -0.57 | RICH | WATCHLIST | 5 of 8 |
+| 2026-12-18 | $290.35 | 34.6x (26th) | 1.54x | -0.47 | FAIR | WATCHLIST | 6 of 8 |
+| 2026-12-24 | $298.98 | 35.6x (31st) | 1.69x | -0.56 | RICH | WATCHLIST | 4 of 8 |
+
+- **The class and tier move with the price alone,** from 2026-11-27 ($334.27, RICH, AVOID): the fall to $300.61 takes Ratio B under the
+  AVOID line, $290.35 takes the adjusted gap inside -0.50 (FAIR), and $298.98 puts it back outside (RICH). On 2026-12-24 the four variants
+  that differ from RICH all read FAIR: the class sits near its line.
+- **The scenarios stand still:** BEAR $54, BASE $383, BULL $444, XBULL $897; the EPP floor is 30x and $252, with the price 15-26% above it.
+  The conservative case returns +18% to +29% over two years.
+- **A fixed sentence that reads oddly, left as it is** because earlier models carry it too: catalyst (3) says "The FY26 outlook — none
+  yet" (it means no EPS guide in a field) above catalyst (4), which gives the FY26 organic sales guide.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the SYK 2022-2026 calls, above all the last full year's GAAP
+EPS as the anchor while the company guides adjusted EPS, and only on its calls. Disclosed: the closing lines of "SYK 2014-2017", "SYK
+2018-2021" and "SYK 2022-2026" above, which summarise their scores, were on screen while the section was read; nothing here rests on them.
 
 ## WMB (The Williams Companies, Inc.): the fifty-fifth ticker, in staging, 2008-2009
 

@@ -992,3 +992,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $112.40 | UPS Q3 2026 results | 1.80 | -0.94 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-20 | $106.22 | UPS Q3 2026 results | 1.80 | -0.72 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-11-27 | $112.63 | UPS Q3 2026 results | 1.80 | -0.95 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $119.10 | UPS Q3 2026 results | 1.80 | -1.15 | 4.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $109.63 | UPS Q3 2026 results | 1.80 | -0.86 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $109.90 | UPS Q3 2026 results | 1.80 | -0.88 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $115.13 | UPS Q3 2026 results | 1.80 | -1.04 | 3.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
