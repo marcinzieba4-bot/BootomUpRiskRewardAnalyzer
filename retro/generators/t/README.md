@@ -1,6 +1,6 @@
 # AT&T retrospective
 
-The [builder](../../build_t.py) and [r2 engine](../../templates/t_engine.py.tmpl) use the committed [T ledger](../../facts/T.json) and daily T and S&P 500 series. No return labels enter generation. The five periods cover 989 weeks from January 4, 2008 through December 11, 2026. A trading week with an earnings release takes the first session after the release becomes usable if one remains that week.
+The [builder](../../build_t.py) and [r2 engine](../../templates/t_engine.py.tmpl) use the committed [T ledger](../../facts/T.json) and daily T and S&P 500 series. No return labels enter generation. The five periods cover 991 weeks from January 4, 2008 through December 24, 2026. A trading week with an earnings release takes the first session after the release becomes usable if one remains that week.
 
 ## Reproduction
 
@@ -11,7 +11,7 @@ python3 retro/build_t.py --weekly 2008-01-01 2009-12-31
 python3 retro/build_t.py --weekly 2010-01-04 2013-12-31
 python3 retro/build_t.py --weekly 2014-01-06 2017-12-29
 python3 retro/build_t.py --weekly 2018-01-01 2021-12-31
-python3 retro/build_t.py --weekly 2022-01-03 2026-12-11
+python3 retro/build_t.py --weekly 2022-01-03 2026-12-24
 ```
 
 The next commands reproduce the source extraction separately. Use an empty working directory outside the repository. The submissions and converted filings need several GB. The download resumes from existing files. Investor relations and action tables can change format over time.
@@ -24,6 +24,8 @@ python3 -I retro/generators/t/gen_t.py "$scratch"
 python3 -I retro/tools/verbatim.py "$scratch/checklist.json"
 python3 retro/tools/forward_refs.py T
 ```
+
+[gen_t_2026div.py](gen_t_2026div.py) then appends the dividend declared on 2026-12-14 from AT&T's release on PR Newswire. Its docstring lists the inputs.
 
 The SEC search includes 10-Ks from 2001, 8-Ks, 10-Qs and amendments from 2007, through December 11, 2026. The generator selects the issuer’s financial tables, release text, reconciliations, outlooks and transaction exhibits. Each filing carries the exact EDGAR document URL, acceptance time and first usable day. Filings accepted from 16:00 Eastern move to the next trading session. The source checks matched 1,295 passages and rows, including cash tables. The ledger cites 164 SEC documents in 117 submissions. The self-text check used those SEC documents in date batches. The forward-reference scan covered 504 dated facts.
 
