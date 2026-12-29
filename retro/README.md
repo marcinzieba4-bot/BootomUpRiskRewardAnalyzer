@@ -66099,7 +66099,7 @@ Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte (from th
 passes on both, without warnings. The firewall changes none of the 989 and 991 models before 2026-12-14 and 2026-12-28, with no planted text.
 With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not
 run; `forward_refs` and `selftext` from 2026-12-12 had no fact to scan. `leak_scan` over all 991 models (in four parts) exits non-zero on 418
-hits in 1,140,069 pairs, all read by token, none after 2016-02-19: 371 are the words "after the close" in the sources' own filing times, 39 the
+hits in 1,140,059 pairs, all read by token, none after 2016-02-19: 371 are the words "after the close" in the sources' own filing times, 39 the
 model's own current-year revenue estimate, equal to a later figure (11.86, 17.46, 11.68, 12.11), and 8 the "703.2" read in the first D section.
 The model and report of 2026-12-24 were read from top to bottom.
 
