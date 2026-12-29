@@ -133549,14 +133549,14 @@ The hindsight results are in `staging/retrospective/ALL/FINDINGS.md`: hypotheses
 
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
-The six series add 5,496 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
+The six series add 5,498 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
 
 | Series | First | Last | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | All | Findings | Two-year tests |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [TTWO](../staging/retrospective/TTWO/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [TTWO](../staging/retrospective/TTWO/FINDINGS.md) | [TTWO](../staging/retrospective/TTWO/DIAGNOSTICS.md) |
 | [TMUS](../staging/retrospective/TMUS/SERIES.md) | 2016-02-18 | 2026-12-24 | 0 | 0 | 98 | 209 | 260 | 567 | [TMUS](../staging/retrospective/TMUS/FINDINGS.md) | [TMUS](../staging/retrospective/TMUS/DIAGNOSTICS.md) |
 | [VZ](../staging/retrospective/VZ/SERIES.md) | 2008-01-04 | 2026-12-24 | 105 | 209 | 208 | 209 | 260 | 991 | [VZ](../staging/retrospective/VZ/FINDINGS.md) | [VZ](../staging/retrospective/VZ/DIAGNOSTICS.md) |
-| [T](../staging/retrospective/T/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [T](../staging/retrospective/T/FINDINGS.md) | [T](../staging/retrospective/T/DIAGNOSTICS.md) |
+| [T](../staging/retrospective/T/SERIES.md) | 2008-01-04 | 2026-12-24 | 105 | 209 | 208 | 209 | 260 | 991 | [T](../staging/retrospective/T/FINDINGS.md) | [T](../staging/retrospective/T/DIAGNOSTICS.md) |
 | [DTEGY](../staging/retrospective/DTEGY/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [DTEGY](../staging/retrospective/DTEGY/FINDINGS.md) | [DTEGY](../staging/retrospective/DTEGY/DIAGNOSTICS.md) |
 | [EA](../staging/retrospective/EA/SERIES.md) | 2008-01-04 | 2026-08-04 | 105 | 209 | 208 | 209 | 240 | 971 | [EA](../staging/retrospective/EA/FINDINGS.md) | [EA](../staging/retrospective/EA/DIAGNOSTICS.md) |
 
@@ -133687,13 +133687,70 @@ reported EPS from FY2022.
 
 ### T · AT&T
 
-AT&T has 989 weekly models from January 4, 2008 through December 11, 2026. All five periods are complete, with 105, 209, 208, 209 and 258 dates. The [source and accounting notes](generators/t/README.md) document 78 quarterly releases from Q2 FY2007 through Q3 FY2026. Q2 FY2007 supplies the first sequential comparison. There are 43 annual vintages, 38 outlook entries, 20 annual risk extracts and 64 common dividend records. The generator checked 1,295 source passages and table entries, including 76 cash payments matched to AT&T investor relations. The 504 dated facts passed the forward-reference and self-text checks.
+AT&T has 991 weekly models from January 4, 2008 through December 24, 2026. All five periods are complete, with 105, 209, 208, 209 and 260 dates. The [source and accounting notes](generators/t/README.md) document 78 quarterly releases from Q2 FY2007 through Q3 FY2026. Q2 FY2007 supplies the first sequential comparison. There are 43 annual vintages, 38 outlook entries, 20 annual risk extracts and 65 common dividend records. The generator checked 1,295 source passages and table entries, including 76 cash payments matched to AT&T investor relations. The 504 dated facts passed the forward-reference and self-text checks.
 
 **Business and signals.** The network subscription base supports DURABLE, risk 2. Streaming enters the watch list once the theme is live in August 2015. Exposure continues through the DIRECTV venture until AT&T reports selling the remainder in July 2025. The filings alone do not establish that the market priced substitution. The dashboard compares revenue, U.S. wireless service, subscriber volume, operating expense growth relative to revenue and operating margin. Subscribers exclude connected devices from Q1 FY2024, then use retail wireless from Q1 FY2026. Each growth rate uses that release’s comparative. Mergers affect the frozen pre-start thresholds and the two cost signals overlap.
 
 **Earnings and growth.** Reported diluted EPS incorporates company adjustments for identified items in FY2009–14 as those figures become available. From FY2015 the company reconciliation also removes recurring amortization or venture earnings. FY2008 becomes a loss in the January 2011 pension recast and cuts the earnings history to FY2009. FY2017’s tax windfall and FY2020 and FY2022 losses leave gaps. The last usable full year supplies current EPS. Numeric consolidated revenue outlooks enter BASE in FY2013, FY2014, FY2020 until withdrawal, and FY2021. Other weeks use quarterly growth. BellSouth and Cingular inflate the initial comparison to +92.7%, versus +3.2% on AT&T’s combined basis. A separate sensitivity substitutes the combined growth rates.
 
 **Distributions and scope.** Cash falls from $0.52 to $0.2775 quarterly on the March 25, 2022 declaration, eligible March 28. The April 8 joint closing announcement supports 0.241917 WBD per T and April 11 trading. Yahoo’s 1.324 distribution factor is reversed for historical P/E, including earlier observations in later windows. Range and volatility retain a consistent distribution-adjusted series. The first post-distribution week still has the old earnings perimeter. The April 18 release supplies FY2020–21 continuing figures and the April 21 supplement puts Q1 revenue at $29.713B versus $35.878B. Mixed business scopes remain a limitation. The AT&T sensitivity suite tests Yahoo’s uncorrected P/E history after the separation, five years of P/E, positive GAAP EPS, issuer-adjusted EPS, quarterly growth only and the initial combined comparison. A separate check sets aside one-sided sales targets, using the prior numeric range when available and quarterly growth otherwise.
+
+### T 2026 (gap fill): the dividend of 2026-12-14, two dates on the Q3 FY2026 report
+
+```bash
+python3 -I retro/generators/t/gen_t_2026div.py RELEASE_ROWS ACTIONS_ROWS CHECKLIST_OUT   # appends; its docstring lists the downloads
+python3 -I retro/tools/verbatim.py CHECKLIST_OUT
+python3 retro/build_t.py --weekly 2026-12-14 2026-12-27                     # 2 dates, 2026-12-18 and 2026-12-24
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR's submissions index for AT&T (CIK 732717, the only one the series uses)
+lists six filings from the close of 2026-12-11 to 2026-12-29, all Forms 4 accepted 2026-12-14 (not read). There is no 8-K, 10-Q or 10-K. No rule
+changed. The builder's last allowed date moves from 2026-12-11 to 2026-12-24 (one literal).
+
+- **One new fact, which EDGAR does not carry:** the board declared the quarterly dividend on 2026-12-14, $0.2775 as before, payable 2027-02-01 to holders
+  of 2027-01-11. AT&T's [release](https://www.prnewswire.com/news-releases/att-declares-dividends-on-common-and-preferred-shares-302966829.html)
+  came out at 16:30 ET, and the ledger's rule counts a declaration from the next session, so it enters on 2026-12-15. Both new dates cite it. The
+  annual rate stays $1.11, so no price, class or tier depends on it.
+- **The issuer's payment table was not read.** AT&T's investor site and its newsroom refused the tool's client name (HTTP 403). The amount and
+  dates come from AT&T's release on PR Newswire and agree with the declaration history the ledger already uses. `gen_t.py` was not run
+  again: its extraction still ends on 2026-12-11, and the new script appends after it.
+- **Facts in force on both dates:** the Q3 FY2026 report (2026-10-21, before the open), the FY2025 10-K with its reported $3.04 EPS, and the
+  adjusted EPS guide “in the $2.40 range”, which is context only. The report's outlook was read again: it guides service revenue, not consolidated
+  revenue, so BASE stays on quarterly growth (+5.3%).
+- **The last 8-K before the gap adds nothing** (Item 5.02, accepted 2026-12-09 16:32 ET): a consulting agreement with the retiring CFO and a separation
+  agreement with another officer. It names the pending Mexico sale and a planned joint venture of two fiber businesses, without a figure the model takes. The
+  25-NSE of 2026-12-04 removes a matured note from listing.
+- **Weeks:** 2026-12-18 is a Friday. Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte, and `retro_tool run` passes on both new dates.
+`verbatim.py` finds 5 of 5 strings. `firewall.py` does not know T (it stops with a KeyError), so the ticker's own replay stands in, with a planted test beside it:
+- `extended_review.py T replay` rebuilds all 991 models byte for byte with every later fact and quote removed. Its controls alter one active value at a
+  time: all 77 quarterly, 43 annual and 65 dividend controls change the model. `audit` passes on 991. Both were run from a scratch wrapper,
+  because the shared tool's last date range ends on 2026-12-11 and it refuses later dates. The shared file is unchanged.
+- A scratch script planted absurd later facts in eight lists of the ledger and multiplied the later prices by ten, in memory, at 2026-12-14, 2026-12-15 and
+  2026-12-28. None of the 989, 989 and 991 earlier models changed and none held planted text. Planted before the last three dates, the
+  same facts make the builder refuse them.
+- `controls.py` on the new dividend: exactly 2026-12-18 and 2026-12-24 change, no earlier date.
+- `leak_scan` exits non-zero on 51 hits in 1,936,018 pairs, none after 2021. They are the four changes the [audit](extended_checks.md) explains
+  (1,023, 1,142, 1,775 and 2,625). `forward_refs` finds 0 in 506 facts.
+- `selftext` on the new fact, against the release and the history page: one flag, the ledger's own prefix “Cash” in the source's name.
+- A search of every model, report and analysis for the declaration's date and release finds the two new dates only.
+- One report was read from top to bottom (2026-12-24): no sentence contradicts the guide, the dividend or the price.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP on both dates. The tier moves from BUY to ACCUMULATE on 2026-12-24, on the price alone:** $22.53 on 2026-12-11, then $23.62 and $24.44. Ratio B
+  rises from 0.64x to 0.74x and 0.84x.
+- **The price crosses the EPP floor** of 8x and $24.32: 7% below on 2026-12-11, 3% below on 2026-12-18 and just above (+0.5%) on 2026-12-24. That removes the
+  +0.20 floor adjustment, so the adjusted gap falls from +0.56 to +0.46 and +0.16 (UNDERVALUED, MODESTLY UNDERVALUED, FAIRLY VALUED).
+- **The scenarios barely move:** BEAR $10.32 and BASE $31.72 throughout, BULL $41.58 then $41.25, XBULL $81.65 then $81.16, the proxy composite 1.90. The multiple is
+  7.8x and 8.0x against a 9.7x median (the 12th and 16th percentile).
+- **Robustness:** 8 of 8 variants read CHEAP on 2026-12-18 and 6 of 8 on 2026-12-24. The tier is BUY in 6 of 8 on the first, ACCUMULATE in 6 of 8 on the second.
+- **The call rests on the EPS basis.** On the company's adjusted EPS history in place of reported EPS (the sensitivity suite's case), both dates are RICH and AVOID
+  (4.49x and 6.50x), as 2026-12-11 is (2.90x). FY2025's reported $3.04 holds an $0.80 gain on the DIRECTV sale. The adjusted figure is $2.12.
+- **On 2026-12-24:** $24.44, 8.0x, CHEAP, ACCUMULATE, Ratio B 0.84x.
+
+Judgement calls that could carry hindsight: none new. The two dates inherit the T calls, above all the DIRECTV gain kept in FY2025's EPS.
 
 ### DTEGY · Deutsche Telekom AG
 
