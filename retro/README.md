@@ -53993,7 +53993,7 @@ the SBUX 2022-2026 rules apply as written:
 - **Watch list:** GLP1 on the FY2026 10-K's words, text only, as on 2026-11-27. **Anachronism list:** unchanged, no new name.
 
 Checks: the 989 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte (from the folder dates: one `--weekly` range over the whole
-history moves or leaves out seven year-end dates of the earlier ranges). `retro_tool run` passes on all four, without warnings. The firewall
+history moves or leaves out six year-end dates of the earlier ranges). `retro_tool run` passes on all four, without warnings. The firewall
 changes none of the 989 and 993 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to verify
 word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
 2026-11-28 had no fact to scan. `leak_scan` over all 993 models (in two parts) exits non-zero on 60 hits in 2,437,074 pairs, all read, none
