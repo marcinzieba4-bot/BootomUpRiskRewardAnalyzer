@@ -38398,7 +38398,7 @@ Judgement calls that could carry hindsight:
 
 The hindsight results for 2022-2026 are in `staging/retrospective/MMM/FINDINGS.md`, "MMM 2022-2026 (hindsight)": hypotheses, never inputs.
 
-## PYPL (PayPal Holdings, Inc.): the forty-seventh ticker, in staging, built from 2016-01-29 (to 2026-11-27 so far)
+## PYPL (PayPal Holdings, Inc.): the forty-seventh ticker, in staging, built from 2016-01-29 (to 2026-12-24 so far)
 
 The PYPL series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/PYPL.json`, generated from the filings by `retro/generators/pypl/gen_pypl.py`), builder (`retro/build_pypl.py`, the FANG
@@ -38928,6 +38928,55 @@ Judgement calls that could carry hindsight:
 - this batch decided by a builder who knows how PayPal traded in 2022-2026.
 
 The hindsight results are in `staging/retrospective/PYPL/FINDINGS.md` (section "2022-2026"): hypotheses, never inputs.
+
+### PYPL 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_pypl.py --weekly 2026-11-30 2026-12-27                 # 4 dates, 2026-12-04 .. 2026-12-24
+python3 retro/build_pypl.py --gate-md                                      # GATE.md: 991 dates, 421 refused
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c PYPL; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists eighteen filings on PayPal's CIK (1633917) from the close of
+2026-11-27 to 2026-12-29: eleven Forms 4, two Forms 3 and five Forms 144 (not read). There is no 8-K, 10-Q or 10-K. No fact or rule
+changed, so there is no generator; the PYPL 2022-2026 rules apply as written. The one code change moves the end of the builder's last
+`GATE_RANGES` entry to 2026-12-24, so that `--gate-md` lists the four dates (all pass).
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-27), its FY2026 GAAP EPS guide of ~$5.07, the FY2025 10-K vintage and the
+  $0.56 annual dividend. The print was compared with its release again and is complete: the dividend of $0.14 a share it declares (paid
+  2026-12-24) is in the sheet, and it guides no revenue, so BASE stays on the stated FX-neutral growth of 1% plus the net buyback.
+- **Seen beside the gap:** the 8-K/A accepted 2026-11-24 17:04 ET (item 5.02) is not in the sheet's `adds_nothing` list, because the 2022-2026
+  batch fetched the forms 10-K and 8-K only. It corrects the description of the incoming finance chief's signing bonus: it adds nothing.
+- **Weeks:** Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 566 dates of 2016-01-29 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 566 models before 2026-11-30 and none of the 570 before 2026-12-28, with no planted text, and no gate refusal
+before either (each cutoff in its own copy of the checkout). At 2026-11-30 its gate control changes 3 of 3 later dates; at 2026-12-28 no
+trading day follows its plant (0 of 0), so the tool exits 1 by construction, as at 2026-11-28 in the 2022-2026 batch. With no new fact
+there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run;
+`forward_refs` and `selftext` from 2026-11-28 had no fact to scan. `leak_scan` on the new dates has no later fact to test (0 pairs). Over
+all 570 models, run in two parts, it exits non-zero on 15 hits in 510,893 pairs, all of them the trading-day count in the P/E-window
+comment (2019-09-06 to 2021-11-26). One new model and its report were read from top to bottom (2026-12-24).
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $57.51 | 11.3x (8th) | 0.12x | +0.95 | CHEAP | BUY | 8 of 8 |
+| 2026-12-11 | $55.49 | 10.9x (6th) | 0.11x | +0.95 | CHEAP | BUY | 8 of 8 |
+| 2026-12-18 | $55.37 | 10.9x (6th) | 0.11x | +0.95 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $57.17 | 11.3x (9th) | 0.12x | +0.95 | CHEAP | BUY | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($59.14, CHEAP, BUY) on. Only the price moves.
+- **The scenarios stand still:** BEAR $21, BASE $199, BULL $362, XBULL $644; the EPP floor is 26x and $132, with the price 56-58% below it.
+  As in every date since 2023-02-10, the class rests on a window whose median (36.5-36.6x) is the stock's own 2017-2021 multiple.
+- **The adjusted gap cannot move:** the market composite is at its 1.00 bound on all four dates, so the gap stays +0.95 at any of these prices.
+- **A fixed sentence that does not fit,** left as it is because every PYPL model since the first date of 2023 carries it (the frozen engine's else-branch): the
+  conservative case says "At 11.3x the multiple is already near its 36x median" for any P/E up to 1.1 times the median, however far below.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the PYPL 2022-2026 calls, above all the ten-year window and
+BASE on the latest quarter's stated growth.
 
 ## NFLX (Netflix, Inc.): the fiftieth ticker, in staging, 2008-2009
 
