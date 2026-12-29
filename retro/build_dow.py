@@ -63,7 +63,7 @@ ENGINE = os.path.join(HERE, "templates", "dow_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "DOW")
 SYMBOL = "DOW"
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
-               ("2022-01-01", "2026-11-27")]
+               ("2022-01-01", "2026-12-27")]
 MODEL_FROM = "2019-07-22"   # from the week of the first print the dates are the builder's (the earnings-week rule)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sales": (-42, -18, 6, 21), "price": (-20, -8, 4, 9), "volume": (4, 5, 6, 6), "gm": (-50, -30, 0, 30),

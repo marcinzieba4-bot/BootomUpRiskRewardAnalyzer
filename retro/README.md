@@ -44712,7 +44712,7 @@ The hindsight results are in `staging/retrospective/AMGN/FINDINGS.md` (section "
 ### AMGN 2022-2026
 
 256 weekly dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches), on the same method, engine and rule-T
-thresholds; none is refused. This is AMGN's last range: the series now runs 2008-01-04 to 2026-11-27 (988 dates). The owner asked for
+thresholds; none is refused. This is AMGN's last range (the series now runs to 2026-12-24, "AMGN 2026 (gap fill)"): 2008-01-04 to 2026-11-27 (988 dates). The owner asked for
 2022-2026 ("same rules as before"); the code is branch `claude/determined-ramanujan-cxdmz3` at 7e971b58, the coordinating session's
 merge holding AMGN 2008-2021. The fact sheet only gains facts: `retro/generators/amgn/gen_amgn_2226.py` appends to the 2008-2021 sheet
 that the four earlier generators write and asserts every earlier source, vintage, print, guide, dividend and the rule-T block unchanged;
@@ -44891,6 +44891,55 @@ Judgement calls that could carry hindsight:
   release and every 8-K's guidance passages were read).
 
 The hindsight results are in `staging/retrospective/AMGN/FINDINGS.md` (section "2022-2026"): hypotheses, never inputs.
+
+### AMGN 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_amgn.py --weekly 2026-11-30 2026-12-27                   # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c AMGN; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists one filing on Amgen's CIK (318154) from the close of 2026-11-27 to
+2026-12-29, an 8-K, read in full with its exhibit. There is no 10-Q or 10-K. No fact, code or rule changed, so there is no generator; the
+AMGN 2022-2026 rules apply as written:
+
+- **The 8-K adds nothing** (0001193125-26-504465, Items 1.01 and 7.01, accepted Monday 2026-12-21 09:04 ET, before the open). It is a research
+  collaboration and a minority investment, not a merger: agreements of 2026-12-19 with Soufflé Therapeutics on siRNA medicines, with "a $500
+  million one-time upfront payment within 30 days following the effective date", milestones of up to $6.35 billion, and "at least $150
+  million and up to $200 million in cash" for Soufflé common stock. Both await antitrust clearance. The filing gives no EPS, revenue or
+  margin figure for Amgen, no guide, no change to one, and no pro forma statement. The section's own readings cover it: the BeiGene, Kyowa
+  Kirin and Teneobio 8-Ks added nothing, and a deal is text until it closes. The upfront payment will reach the model through a reported
+  quarter or a guide that includes it.
+- **Facts in force on all four dates:** the Q3 2026 print and its FY2026 guide (2026-11-04: GAAP EPS $18.34-19.28, revenue $38.9-39.7B), the
+  FY2025 10-K and its $2.52 quarterly dividend. The print was compared with its release again and is complete. The Q3 2026 10-Q (accepted
+  2026-11-03 18:37 ET) states the same $2.52, declared in October 2026 for the fourth quarter. No filing states a rate for the first quarter
+  of 2027 yet; by the section's rule it comes from the FY2026 10-K.
+- **Anachronism list:** unchanged. Soufflé is named in no AMGN model.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 992 models (in four parts) lists 45 hits in 1,532,767 pairs, all read, none in a model
+after 2018-01-26: 41 are the model's own guide midpoint ($15.05B for FY2008, $17.25B for FY2012, $22.85B for FY2017), 2 its own close and 2
+its own 52-week low. The model and report of 2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $485.35 | 25.8x (89th) | 16.25x | -1.10 | RICH | AVOID | 7 of 8 |
+| 2026-12-11 | $472.32 | 25.1x (88th) | 10.12x | -1.05 | RICH | AVOID | 7 of 8 |
+| 2026-12-18 | $475.54 | 25.3x (89th) | 11.19x | -1.06 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $476.44 | 25.3x (89th) | 10.83x | -1.06 | RICH | AVOID | 7 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($474.08, RICH, AVOID) on. Only the price and the window move.
+- **The scenarios stand still:** BEAR $101-102, BASE $456-458, BULL $509-511, XBULL $828; the EPP floor is 17x and $320, with the price 48-52%
+  above it. The conservative case returns -6% to -9% over two years.
+- **Ratio B is this high because the price is 5-8% below BULL,** so a small move in the price moves it a lot. The one variant that is not
+  RICH uses multiples one band richer (Ratio B 1.00-1.08x, FAIR).
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the AMGN 2022-2026 calls, above all GAAP EPS as the anchor while
+the company also guides non-GAAP EPS ($22.90-23.70 for FY2026).
 
 ## SYK (Stryker Corporation): the fifty-third ticker, in staging, 2008-2009
 
@@ -51259,7 +51308,7 @@ Seen in the build (method behaviour, not tuned):
 Judgement calls that could carry hindsight: none new; the four dates inherit the PM 2022-2026 calls, above all GAAP EPS and the frozen
 2004-2007 signal thresholds.
 
-## DOW (Dow Inc.): the sixty-fifth ticker, in staging, built from 2019-07-26 (to 2026-11-27 so far)
+## DOW (Dow Inc.): the sixty-fifth ticker, in staging, built from 2019-07-26 (to 2026-12-24 so far)
 
 The DOW series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/DOW.json`, generated by `retro/generators/dow/gen_dow.py` from Dow Inc.'s own filings), builder (`retro/build_dow.py`,
@@ -51485,7 +51534,7 @@ The hindsight results are in `staging/retrospective/DOW/FINDINGS.md`: hypotheses
 
 **What the owner asked for and what was built.** On 2026-12-03 the owner asked for DOW 2022-2026 on the same rules, DOW's last range,
 ending on 2026-11-27 (the last-date rule of the ADBE, IBM, INTC and AMD 2022-2026 batches). **All 256 weekly dates, 2022-01-07 to
-2026-11-27, are built; none is refused.** Yahoo's DOW series records no split or distribution in the range (the builder asserts it),
+2026-11-27, are built; none is refused.** (The series now runs to 2026-12-24, "DOW 2026 (gap fill)".) Yahoo's DOW series records no split or distribution in the range (the builder asserts it),
 so its close is the price as traded. Built in a new session without opening the 2019-2021 outcomes, `FINDINGS.md` or `SERIES.md`.
 
 ```bash
@@ -51611,6 +51660,60 @@ Judgement calls that could carry hindsight:
   10-Q rather than the release's words, CYCLICAL from the FY2025 10-K and the theme readings (label and text only).
 
 The hindsight results are in `staging/retrospective/DOW/FINDINGS.md`: hypotheses, never inputs.
+
+### DOW 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_dow.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+python3 retro/build_dow.py --gate-md                                         # GATE.md
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c DOW; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists seven filings on Dow Inc.'s CIK (1751788) from the close of 2026-11-27 to
+2026-12-29, all Forms 4 (not read). There is no 8-K, 10-Q or 10-K. The subsidiary's own CIK (29915, The Dow Chemical Company) lists only three
+424B3 note supplements in those weeks (not read). No fact or rule changed, so there is no generator; the DOW 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-22), the FY2025 10-K (2026-02-03), FY24's GAAP EPS of $1.57 (FY2025 is a
+  loss, and no filing guides EPS) and the $0.35 quarterly dividend. The print was compared with its release again and is complete; the
+  Q3 2026 10-Q (2026-10-23) states the same $0.35, declared on 2026-10-15 for payment on 2026-12-11.
+- **`GATE.md`** lists the dates to 2026-12-24 (its range in the builder ends on 2026-12-27; no model depends on it). All four pass the gate,
+  and no earlier line changed but the total.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 384 dates of 2019-07-26 to 2026-11-27 rebuild byte for byte, also after the change to the gate's range. `retro_tool run` passes on
+all four, without warnings. The firewall changes no refusal among the 987 and 991 weekly dates before 2026-11-30 and 2026-12-28 and none of
+their 384 and 388 models, with no planted text; its positive control has no refused date left to move (0 of 0). With no new fact there is nothing
+to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext`
+from 2026-11-28 had no fact to scan. `leak_scan` over all 388 models (in two parts) lists 113 hits in 190,166 pairs, all read, none in a new
+model: 4 are the tax rate of a Q4 release that its 10-K repeats a week later (2021-01-29, 2022-01-28, 2023-01-27, 2025-01-31), and 109
+(2020-01-03 to 2022-01-28) the words "electric vehicle" in the builder's own sentence "no 10-K of the range names electric vehicles or
+cryptocurrency". That sentence speaks for the whole 2019-2021 range on dates before its last 10-K; it is text only, it was there before this gap
+fill, and it was left as it is. The model and report of 2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $29.44 | 18.8x (47th) | 0.79x | +1.18 | CHEAP | ACCUMULATE | 7 of 8 |
+| 2026-12-11 | $25.61 | 16.3x (41st) | 0.59x | +1.46 | CHEAP | BUY | 7 of 8 |
+| 2026-12-18 | $25.62 | 16.3x (41st) | 0.59x | +1.46 | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $26.06 | 16.6x (42nd) | 0.61x | +1.44 | CHEAP | BUY | 7 of 8 |
+
+- **The class stays CHEAP, as on 2026-11-27 ($30.20). The tier goes from ACCUMULATE to BUY on 2026-12-11,** on the price alone: a 13% fall in
+  the week takes Ratio B under the 0.75x line. No filing of that week explains the fall.
+- **The scenarios stand still:** BEAR $6, BASE $39, BULL $59, XBULL $206; the EPP floor is 13x and $20, with the price 25-44% above it. The
+  conservative case returns +36% to +57% over two years.
+- **The upside rests on two inputs.** BASE is one quarter's net sales growth (+13.0%, of which local price +14%) carried forward as a yearly
+  rate, and the EPS under it is FY24's $1.57, a year before the FY2025 loss. With multiples one band cheaper the first date is RICH and the
+  other three FAIR.
+- **A fixed sentence reads oddly here:** "The rally is in the multiple, not the numbers." prints whenever the price is over 10% above the lowest
+  close of the last 52 weeks, so it appears although the stock fell in these weeks. Earlier models have it too; it was left.
+
+`SERIES.md` is regenerated: besides the four new rows, 204 rows of 2022-2025 now show the results that their `outcome.json` files already held
+(the committed table showed dashes). Labels only; no earlier outcome changed.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the DOW 2022-2026 calls, above all GAAP EPS with FY2023 and
+FY2025 excluded, and the latest quarter's sales growth as BASE.
 
 ## PG (The Procter & Gamble Company): the sixty-second ticker, in staging, 2008-2009
 
