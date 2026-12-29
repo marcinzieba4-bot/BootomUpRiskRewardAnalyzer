@@ -75,7 +75,7 @@ OUT = os.path.join(ROOT, "staging", "retrospective", "VST")
 SYMBOL = "VST"
 ISSUER = "Vistra Energy Corp."
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2019-12-31"),
-               ("2020-01-01", "2023-12-31"), ("2024-01-01", "2026-12-11")]
+               ("2020-01-01", "2023-12-31"), ("2024-01-01", "2026-12-24")]
 MODEL_FROM = "2020-01-01"   # from here the weekly dates are the builder's (the earnings-week rule)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"retail": (-11, -4, 2, 8), "generation": (-93, 31, 155, 279), "revenue": (10, 29, 49, 68),
