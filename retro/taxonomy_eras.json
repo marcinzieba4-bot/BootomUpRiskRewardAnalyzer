@@ -7447,6 +7447,11 @@
     "note": "acquired by Progressive in 2015 (PGR 2010-2013): first in its filings 2014-12-16 (EDGAR full-text search under CIK 80661, from 2001, both pages of 154 hits); no model of any ticker contains it"
    },
    {
+    "term": "Fetch Pet Insurance",
+    "first_seen": "2026-12-18",
+    "note": "the pet insurance agency Progressive agreed to acquire (PGR 2026 gap fill): first in its filings in the 8-K 0000080661-26-000396 of 2026-12-18 (EDGAR full-text search under CIK 80661, from 2001, 2 hits, both that filing)"
+   },
+   {
     "term": "KKR Real Estate Finance Trust",
     "first_seen": "2015-02-27",
     "approx": true,
