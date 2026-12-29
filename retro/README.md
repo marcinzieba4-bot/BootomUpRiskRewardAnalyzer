@@ -31233,7 +31233,7 @@ code. do retrospective analysis for NEM, 2022-2026. same rules as before"), on t
 19:00 ET, and Yahoo's `regularMarketTime` for the day is the 13:00 close), so that week is complete and its last trading day,
 2026-11-27, is the last date: the rule of the CRM, SCHW, NEE and CHTR 2022-2026 batches (a week whose bar is not yet a close is left out),
 applied at this build's time. Those batches were built during the session of 2026-11-27 and so end on 2026-11-20; this one has one more
-week. The newest dates have no outcome yet.
+week. The newest dates have no outcome yet. The series now runs to 2026-12-24 ("NEM 2026 (gap fill)").
 
 ```bash
 python3 retro/tools/edgar.py fetch 1164727 <dir> --from 2022-01-01 --to 2026-11-28 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
@@ -31404,6 +31404,53 @@ Judgement calls that could carry hindsight:
 
 The hindsight results for 2022-2026 are in `staging/retrospective/NEM/FINDINGS.md` ("NEM 2022-2026"), labelled as hindsight: hypotheses,
 never inputs.
+
+### NEM 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_nem.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c NEM; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists six filings on Newmont's CIK (1164727) from the close of 2026-11-27 to
+2026-12-29: three Forms 144 and three Forms 4 (not read). There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no
+generator; the NEM 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-23), the FY2025 10-K (2026-02-20), FY25's GAAP EPS of $6.39 (no filing guides
+  EPS, revenue or a margin) and the $0.26 quarterly dividend. The print's rows, its outlook words and the dividend were compared with the
+  release and the Q3 2026 10-Q again and are complete; both state the same $0.26, declared in October 2026.
+- **Weeks:** Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text (each cutoff in its own copy). With
+no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run;
+`forward_refs` and `selftext` from 2026-11-28 had no fact to scan, and `leak_scan` on the new dates no later fact to test. Over all 992
+models (in four parts) `leak_scan` exits non-zero on 33 hits in 1,863,723 pairs. A script placed each in its model, and each is the date's own
+market data sharing its digits with a later figure: 27 trading-day counts in the P/E-window comment, 4 closes, a 52-week high and a 52-week
+low. The model and report of 2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $114.43 | 17.9x (70th) | 1.63x | -0.96 | RICH | WATCHLIST | 6 of 8 |
+| 2026-12-11 | $108.16 | 16.9x (60th) | 1.25x | -0.46 | FAIR | WATCHLIST | 5 of 8 |
+| 2026-12-18 | $106.12 | 16.6x (57th) | 1.15x | -0.21 | FAIR | WATCHLIST | 5 of 8 |
+| 2026-12-24 | $108.69 | 17.0x (62nd) | 1.28x | -0.51 | RICH | WATCHLIST | 3 of 8 |
+
+- **The class changes three times on the price alone:** FAIR on 2026-11-27 ($106.87), RICH, FAIR, FAIR, RICH. The tier stays WATCHLIST. An
+  adjusted gap of -0.5 or less reads RICH, and the gap moves fast here: 2026-12-11 and 2026-12-24 are $0.53 apart in price and 0.05 in gap.
+- **RICH on 2026-12-24 is a borderline reading,** 0.01 past that line. Only 3 of the 8 variants keep it (4 are FAIR, 1 CHEAP).
+- **The scenarios stand still:** BEAR $54, BASE $113-114, BULL $151, XBULL $161; the EPP floor is 11x and $70, with the price 51-63% above
+  it. The conservative case returns -5% to +2% over two years.
+- **The anchor is last year's.** FY25's $6.39 stands while the first nine months of 2026 alone earned $7.43 a diluted share. The rule waits
+  for the Q4 print. The window behind the 15.4x median holds only the days of 2020 and 2024-2026.
+- **A fixed engine sentence does not fit** (not changed; the 2026-11-27 report has it too): "The rally is in the multiple, not the numbers",
+  beside EPS growth of +40.7%.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the NEM 2022-2026 calls, above all FY2021 excluded and GAAP
+rather than the adjusted net income. The next print is the Q4 2026 release (February 2027): it puts FY2026's EPS in place of the $6.39.
 
 ## LYB (LyondellBasell Industries): the thirty-seventh ticker, in staging, from its 2010 share issue
 
