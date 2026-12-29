@@ -992,3 +992,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $278.63 | Vulcan Q3 2026 results | 2.50 | -0.32 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-11-20 | $270.87 | Vulcan Q3 2026 results | 2.50 | -0.17 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
 | 2026-11-27 | $295.05 | Vulcan Q3 2026 results | 2.50 | -0.60 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-12-04 | $292.15 | Vulcan Q3 2026 results | 2.50 | -0.57 | 1.35x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-12-11 | $288.11 | Vulcan Q3 2026 results | 2.50 | -0.50 | 1.24x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-12-18 | $276.44 | Vulcan Q3 2026 results | 2.50 | -0.30 | 1.00x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-24 | $286.24 | Vulcan Q3 2026 results | 2.50 | -0.49 | 1.21x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
