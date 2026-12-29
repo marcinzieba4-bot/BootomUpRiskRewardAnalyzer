@@ -67926,6 +67926,53 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WEC/FINDINGS.md`: hypotheses, never inputs.
 
+### WEC 2026 (gap fill): no new fact, two dates on the Q3 2026 print, the class turning on the price
+
+```bash
+python3 retro/build_wec.py --weekly 2026-12-14 2026-12-27                    # 2 dates, 2026-12-18 and 2026-12-24
+for c in 2026-12-12 2026-12-28; do python3 retro/tools/firewall.py $c WEC; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists no filing of any kind on WEC Energy Group's CIK (783325) after
+2026-12-07. No fact, builder, engine or rule changed, so there is no generator; the WEC 2022-2026 rules apply as written:
+
+- **Facts in force on both dates:** the Q3 2026 print and its FY2026 EPS range of $5.60-5.64 (2026-10-29), the electric sales of the Q3 2026
+  10-Q (2026-10-30), the FY2025 10-K and the $0.9525 quarterly dividend. The print was compared with its release and 10-Q again and is
+  complete; the 10-Q states the same dividend rate.
+- **The planned dividend stays unread, as decided in 2022-2026:** the deck of 2026-12-04 says the board "announced its plan to raise the
+  quarterly dividend by 7.1% or $1.02 per share effective the first quarter of 2027". An intention is not a declared rate; the Q4 release
+  should state the declaration.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, without warnings. The firewall changes
+none of the 989 and 991 models before 2026-12-12 and 2026-12-28, with no planted text (the two cutoffs in separate copies). With no new fact
+there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `selftext` from
+2026-12-12 had no fact to scan, and `forward_refs` over all 489 facts finds 0. `leak_scan` over all 991 models (in four parts) lists 4 hits in
+1,618,223 pairs, all read, all before 2013: one is that date's own close, three its lowest close of 52 weeks. The model and report of
+2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Against the $101 floor | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $114.63 | 20.4x (46th) | 0.37x | -0.20 | +13% | CHEAP | BUY | 6 of 8 |
+| 2026-12-24 | $117.86 | 21.0x (58th) | 0.51x | -0.52 | +17% | RICH | BUY | 3 of 8 |
+
+- **CHEAP to RICH on a 2.8% rise and no news.** 2026-12-11 was CHEAP at $115.05 and 2026-12-04 RICH at $119.32. A date is RICH once the
+  adjusted gap is -0.50 or lower, and 2026-12-24 is past that line by 0.02. Five of its eight robustness variants read CHEAP: it is not a firm call.
+- **Why the gap moves so fast:** BASE, BULL and XBULL all grow EPS at +8.7%/yr (Q3's revenue growth is above both the decade's rate and its best
+  two-year run), so the scenario prices ($137, $149, $163) differ only by the multiple and a small price change moves the implied composite far.
+- **The tier and the class disagree on 2026-12-24:** Ratio B of 0.51x gives BUY, the composite gives RICH. The conservative case returns +18%
+  and +15% over two years.
+
+How far each call moves the classes (`sens_wec_2226.py`'s variants on the two dates, and one more; no outcome consulted):
+- 2026-12-18 turns RICH with a five-year window, BASE at 0%, every signal at BEAR, or FY25's EPS in place of the guide;
+- 2026-12-24 turns CHEAP with 2023-2025 at GAAP or every signal at XBULL; both dates turn FAIR with GAAP EPS throughout;
+- the electric sales, the presentations' ranges, the "upper end" words, the declared dividends unused and the planned $1.02: no class, no tier.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the WEC 2022-2026 calls, above all the adjusted 2023-2025 EPS and
+BASE on the latest quarter's revenue growth, and here those calls decide the class.
+
 ## DTE (DTE Energy Company): the eighty-third ticker, in staging, 2008-2009
 
 The DTE series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

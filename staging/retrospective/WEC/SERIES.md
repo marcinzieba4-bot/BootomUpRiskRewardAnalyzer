@@ -993,3 +993,5 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-27 | $119.08 | - | 2.80 | -0.64 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
 | 2026-12-04 | $119.32 | - | 2.80 | -0.66 | 0.58x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
 | 2026-12-11 | $115.05 | - | 2.80 | -0.24 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $114.63 | - | 2.80 | -0.20 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $117.86 | - | 2.80 | -0.52 | 0.51x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
