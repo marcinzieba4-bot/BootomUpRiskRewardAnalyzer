@@ -992,3 +992,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $169.80 | P&G Q1 FY27 results | 1.60 | -2.17 | 1.11x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-20 | $169.37 | P&G Q1 FY27 results | 1.60 | -2.16 | 1.07x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-27 | $172.86 | P&G Q1 FY27 results | 1.60 | -2.21 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-04 | $175.88 | P&G Q1 FY27 results | 1.60 | -2.21 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $173.06 | P&G Q1 FY27 results | 1.60 | -2.21 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $174.28 | P&G Q1 FY27 results | 1.60 | -2.21 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $176.49 | P&G Q1 FY27 results | 1.60 | -2.21 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

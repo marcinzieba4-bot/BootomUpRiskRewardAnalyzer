@@ -52987,6 +52987,52 @@ Judgement calls that could carry hindsight:
 - GENAI, GLP1, STREAMING, ECOMMERCE and ENERGY_TRANSITION read as out of scope on the 10-Ks' words (the theme calls);
 - the signals and rule-T thresholds chosen in the 2008-2009 batch, and DURABLE.
 
+### PG 2026 (gap fill): no new fact, four dates on the Q1 FY27 print
+
+```bash
+python3 retro/build_pg.py --weekly 2026-11-30 2026-12-27                     # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c PG; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists 19 filings on P&G's CIK (80424) from the close of 2026-11-27 to 2026-12-29:
+17 Forms 4 (not read) and two Forms 11-K of 2026-12-04. There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no
+generator; the PG 2022-2026 rules apply as written:
+
+- **The two 11-Ks add nothing:** they are the annual reports of the Savings Plan and of the Commercial Company's Profit Sharing Retirement Plan
+  for the year to June 30, 2026: the plans' assets, contributions and holdings, with no figure of P&G's own results, guide or dividend rate.
+- **Facts in force on all four dates:** the Q1 FY27 print (2026-10-22) with its FY2027 ranges (core EPS growth 0-3% on $6.89, organic sales 1-3%,
+  net sales 2-4%), the FY2026 10-K and the $1.0885 quarterly dividend. The print's rows and its three guide quotations were found again in the
+  release; the 8-K of 2026-10-13 declares the same $1.0885.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four; each draws the calendar-year warning
+on 2027, from the release's own "fiscal 2027". The firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no
+planted text. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that
+grep were not run; `forward_refs` and `selftext` from 2026-11-28 had no fact to scan. `leak_scan` over all 992 models (in parts) lists 253
+hits in 2,250,647 pairs, all read, none in a new model: 187 are fiscal 2001's own diluted share count (2,811.2 million), 31 the guided operating
+margins of FY2008 (20.95% and 20.55%), 24 the FY2017 and FY2021 guides' own midpoints ($5.535 and $5.376), and 11 closing prices or a 52-week low.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $175.88 | 25.2x (88th) | 1.81x | -2.21 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $173.06 | 24.7x (82nd) | 1.44x | -2.21 | RICH | WATCHLIST | 8 of 8 |
+| 2026-12-18 | $174.28 | 24.9x (85th) | 1.59x | -2.21 | RICH | WATCHLIST | 8 of 8 |
+| 2026-12-24 | $176.49 | 25.2x (89th) | 1.91x | -2.21 | RICH | AVOID | 8 of 8 |
+
+- **The class stays RICH, as on 2026-11-27 ($172.86, WATCHLIST, 1.41x). The tier sits on one line:** Ratio B reaches 1.75x, where AVOID begins, at
+  about $175.5, so moves of 1-2% carry it over and back. Only the price moves it.
+- **The scenarios stand still:** BEAR $143, BASE $173-174, BULL $194, XBULL $222; the EPP floor is 20x and $140, with the price 24-26% above it. The
+  conservative case returns -1% to +1% over two years, dividends included.
+- **The adjusted gap is at its limit:** the 15% a year hurdle needs $229-233 in two years, above even XBULL, so the market composite is pinned at
+  3.80 and the gap does not move with the price.
+- **A fixed sentence:** "The rally is in the multiple, not the numbers." prints whenever the price is over 10% above the lowest close of the last
+  52 weeks, beside organic sales growth that went from 0% to +4%. Earlier models have it too; it was left.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the PG 2022-2026 calls, above all core EPS as the anchor and the
+fiscal-year organic range as BASE, and only on its calls.
+
 ## MNST (Hansen Natural Corporation): the sixty-first ticker, in staging, 2008-2009
 
 The MNST series is built apart from the other sixty and shares nothing with them but the machinery: its own fact sheet
