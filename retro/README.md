@@ -36547,7 +36547,8 @@ outcomes computed:
   ENERGY_TRANSITION: each 10-K's climate sentence, as before. The cloud words are quoted as before.
 - **The last date is 2026-11-27,** the Friday after Thanksgiving, an early close: the batch was built on 2026-11-30, after it (the NEM,
   FANG, TRGP, OKE and UPS rule). Every factor of Yahoo's series is encoded (the builder asserts the seven factors after 1998 and refuses
-  any new one), so the series does not stop short; 256 weekly dates, 2022-01-07 to 2026-11-27.
+  any new one), so the series does not stop short; 256 weekly dates, 2022-01-07 to 2026-11-27. The series now runs to
+  2026-12-24 ("HON 2026 (gap fill)").
 - **Anachronism list:** "Honeywell Accelerator" (2022-07-28), "Aerospace Technologies", "Building Automation" and "Energy and
   Sustainability Solutions" (2023-10-10), "Process Automation and Technology" (2025-10-22) and "Honeywell Technologies" (2026-06-05)
   join `taxonomy_eras.json`, each at the first filing of 2021-12 to 2026-11 that uses it (every 8-K, 10-Q and 10-K of the range
@@ -36638,6 +36639,63 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed as not read.
 
 The hindsight results for 2022-2026 are in `staging/retrospective/HON/FINDINGS.md`, "HON 2022-2026 (hindsight)": hypotheses, never inputs.
+
+### HON 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/tools/edgar.py fetch 773840 <dir> --from 2026-10-01 --to 2026-12-29 --forms 8-K 8-K/A 10-Q 10-K
+python3 retro/build_hon.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c HON; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists ten filings on Honeywell's CIK (773840) from the close of 2026-11-27 to
+2026-12-29: one 8-K, a Form 3, five Forms 4 and three Forms 144 (the last nine not read). There is no 10-Q or 10-K. No fact or rule changed,
+so there is no generator; the HON 2022-2026 rules apply as written:
+
+- **The 8-K adds nothing** (Items 5.02 and 7.01, accepted Monday 2026-11-30 07:09 ET, before the open). It was read in full with its exhibit
+  99.1: Dr. Udit Batra joins the board as an independent director on 2026-12-01. The Item 7.01 part only furnishes the press release on
+  that appointment. Neither document states a guide, an outlook, a result, a dividend or a segment change, or repeats the 2026 guidance.
+- **Facts in force on all four dates:** the Q3 2026 print and its FY2026 guide (2026-10-22: GAAP EPS from continuing operations $21.88-21.93,
+  sales $20.0-20.1 billion, segment margin ~20.5%), the FY2025 10-K vintage (2026-02-17) and the $0.70 quarterly dividend (the Q3 2026 10-Q,
+  2026-10-22). The print, the guide and the dividend were compared with the release and the 10-Q again and are complete; the 10-Q
+  declares no later rate.
+- **The builder's stop date** moves from 2026-11-28 to 2026-12-25, one line of `build_hon.py`, as Yahoo's series books no new factor (the
+  builder asserts the seven factors after 1998). No earlier model changes.
+- **Weeks:** Christmas Day closes the last week on Thursday 2026-12-24.
+- **Anachronism list:** unchanged; "Honeywell Technologies Accelerator" and "Forge" are already in the Q3 2026 release.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text (each cutoff in its own copy). With
+no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run;
+`forward_refs` and `selftext` from 2026-11-28 had no fact to scan, and `leak_scan` on the new dates no later fact to test. Over all 992
+models (in five parts) `leak_scan` exits non-zero on 63 hits in 1,965,219 pairs. A script placed each in its model: one is that day's own
+close (2009-05-08, $34.72) and 62 are the midpoint of the segment margin guide then in force (15.95%, 18.45%, 20.85%), which share their
+digits with a later figure. The model and report of 2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $232.74 | 10.6x (4th) | -0.10x | +0.61 | CHEAP | BUY | 8 of 8 |
+| 2026-12-11 | $227.76 | 10.4x (3rd) | -0.11x | +0.83 | CHEAP | BUY | 8 of 8 |
+| 2026-12-18 | $227.50 | 10.4x (3rd) | -0.11x | +0.84 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $234.48 | 10.7x (4th) | -0.09x | +0.59 | CHEAP | BUY | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($228.48, CHEAP, BUY) on. Only the price moves.
+- **CHEAP rests on a one-off gain, and robustness of 8 of 8 does not test that.** The $21.905 anchor includes the gain on the deconsolidation of
+  Quantinuum. On the company's adjusted range ($8.40-8.45) the price of 2026-12-24 is 27.8x, not 10.7x; the HON 2022-2026 sensitivity
+  turned every date from 2026-07-24 RICH on that range. The adjusted range also leaves out recurring items, so the rule keeps GAAP.
+- **The scenarios stand still:** BEAR $267, BASE $214, BULL $587, XBULL $789; the EPP floor is 17x and $372, with the price 37-39% below it.
+  BASE is below BEAR because the Honeywell Technologies sales guide is read on FY25's sales with Aerospace (-46%). Ratio B is negative
+  because the price is below the BEAR price; it does not say that a loss is impossible.
+- **Fixed engine sentences that do not fit** (not changed; the 2026-11-27 report has them too): "At 10.7x the multiple is already near its 21x
+  median", "The rally is in the multiple, not the numbers", and a segment bridge that still gives Aerospace Technologies $9.4 billion of
+  FY2026 sales, split by the FY2025 10-K's segments.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the HON 2022-2026 calls, above all the GAAP guide with the
+Quantinuum gain. **For the next print** (late January 2027): FY2026 joins the history then. Test it first against the mirror of the AAPL
+FY2002 rule (one-off benefits larger than the year's income without them), as nine-month income from continuing operations of $6,096M
+carries a pre-tax gain of $6,629M.
 
 ## WM (Waste Management, Inc.): the forty-fifth ticker, in staging, 2008-2009
 
