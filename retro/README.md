@@ -56033,7 +56033,7 @@ was read, and VMC, AWK and EIX (built in parallel sessions) are separate. A full
 `data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address).
 `retro/generators/etr/gen_etr_2226.py` reads the 2008-2021 sheet, asserts every earlier fact unchanged (the sheet must hold no fact
 published in 2022 or later) and appends. 256 weekly dates, 2022-01-07 to 2026-11-27 (52, 52, 52, 52, 48; the last-date rule of the other
-2022-2026 batches); none is refused.
+2022-2026 batches); none is refused. The series now runs to 2026-12-24 ("ETR 2026 (gap fill)").
 
 ```bash
 python3 retro/tools/edgar.py index 65984 DIR
@@ -56225,6 +56225,47 @@ Judgement calls that could carry hindsight:
   would be missed.
 
 The hindsight results are in `staging/retrospective/ETR/FINDINGS.md`: hypotheses, never inputs.
+
+### ETR 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_etr.py --weekly 2026-11-30 2026-12-27                   # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c ETR; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists sixteen filings on Entergy's CIK (65984) from the close of 2026-11-27 to
+2026-12-29: fifteen Forms 4 and one Form 144 (not read). There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no
+generator; the ETR 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-11-02), its FY2026 adjusted EPS range ($4.35-4.45, midpoint $4.40), the FY2025
+  10-K and the 68-cent quarterly dividend. The print was compared with its release again and is complete; the Q3 2026 10-Q, filed the same
+  day, states the same $0.68.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 987 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 987 and 991 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 991 models (in four parts) lists 292 hits in 1,631,805 pairs, all read, none in a new
+model: 121 are the words "during the session" in a source's filing time, 109 the segment label "Utility, Parent & Other", 51 the model's own
+current-year revenue estimate, 10 the 2023 share count doubled by the split and 1 the date's own close.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $109.97 | 25.0x (97th) | 19.60x | -0.75 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $100.44 | 22.8x (88th) | 5.12x | -0.75 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $103.16 | 23.4x (90th) | 6.66x | -0.77 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $106.73 | 24.3x (93rd) | 9.16x | -0.80 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($107.95, RICH, AVOID) on. The price falls 8.7% in the week to 2026-12-11, with no Entergy
+  filing but insiders' forms, and regains about two thirds of that by 2026-12-24.
+- **The scenarios barely move,** with the window's median (16.2x to 16.4x): BEAR $31, BASE $90-91, BULL $114-115, XBULL $140-141. BASE and BULL share
+  one EPS path (+12.0% a year: the quarter's 14.5% revenue growth less dilution, above the decade's EPS growth), so they differ by the multiple
+  alone. The EPP floor is 13x and $57, with the price 76-92% above it. The conservative case returns -10% to -17% over two years.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the ETR 2022-2026 calls, above all the company's adjusted EPS from
+2023 (56 classes there) and the ten-year P/E window (71 classes).
 
 ## EIX (Edison International): the sixty-ninth ticker, in staging, 2008-2009
 
