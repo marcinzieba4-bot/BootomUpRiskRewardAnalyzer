@@ -34947,6 +34947,51 @@ Judgement calls that could carry hindsight:
 
 The hindsight results for 2022-2026 are in `staging/retrospective/OKE/FINDINGS.md`, "OKE 2022-2026 (hindsight)": hypotheses, never inputs.
 
+### OKE 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_oke.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c OKE; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists two filings on ONEOK's CIK (1039684) from the close of 2026-11-27 to
+2026-12-29, both Forms 4 (not read). There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no generator; the OKE
+2022-2026 rules apply as written:
+
+- **One CIK still covers the company.** The Q3 2026 10-Q says a new parent "became the successor to Legacy ONEOK and was renamed ONEOK, Inc."
+  in September 2026, each share converting into one of the new company's. EDGAR kept CIK 1039684 for it: the 8-K12B, the Q3 release and the 10-Q
+  are all there, so nothing was missed.
+- **Facts in force on all four dates:** the Q3 2026 print and its FY2026 EPS midpoint of $6.30 (accepted 2026-10-27 16:27 ET, counted from
+  2026-10-28), the FY2025 10-K (2026-02-25) and the $4.28 annual dividend. The print was compared with its release again and is complete;
+  the release and the 10-Q (2026-10-28) both state the October declaration at the same $1.07 a quarter.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte, by their explicit list. `retro_tool run` passes on all four, without
+warnings. The firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text (each cutoff in its own
+copy of the checkout; a first try stopped before it began, because the copies had no git repository). With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 992 models lists 136 hits in 1,747,987 pairs (it exits non-zero on any), all read, none in
+a new model: 76 are the FY2010 and FY2011 share counts doubled for the 2012 split (2012-06-08 to 2013-02-22), which a later 10-K states on
+that basis; 43 the model's own current-year revenue; 13 its FY2011 EPS from the Q1 2011 guide; 4 its 52-week low.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $92.16 | 14.6x (26th) | 0.47x | +0.94 | CHEAP | BUY | 8 of 8 |
+| 2026-12-11 | $87.23 | 13.8x (20th) | 0.43x | +1.00 | CHEAP | BUY | 8 of 8 |
+| 2026-12-18 | $89.74 | 14.2x (24th) | 0.45x | +0.95 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $94.90 | 15.1x (32nd) | 0.50x | +0.88 | CHEAP | BUY | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($87.74, CHEAP, BUY, Ratio B 0.43x) on. Only the price moves.
+- **The scenarios stand almost still:** BEAR $17, BASE $192-193, BULL $252, XBULL $673. The EPP floor is 13x and $81.90, with the price 6-16%
+  above it. The conservative case returns +103% to +121% over two years.
+- **BASE is one quarter's reported growth.** Q3 2026 revenues rose 44.3% while net margin rose 6.4%; less the share term, BASE and BULL compound
+  EPS at +33.0% a year. That is the frozen rule (no revenue guide is filed), and it carries the size of these returns.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the OKE 2022-2026 calls, above all BASE on revenues as reported,
+the FY2026 midpoint with its one-time tax benefit in, and the ten-year window.
+
 ## UPS (United Parcel Service, Inc.): the forty-second ticker, in staging, 2008-2009
 
 The UPS series is built apart from the other forty-one and shares nothing with them but the machinery: its own fact sheet
