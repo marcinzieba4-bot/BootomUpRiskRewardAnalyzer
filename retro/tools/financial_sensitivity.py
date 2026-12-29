@@ -216,9 +216,11 @@ def run(ticker, cache=None, details=False):
     chart = rt.chart(symbol)
     periods = {start[:4] + '-' + end[2:4]: weekly_dates(start, end, sorted(prices), facts['prints'])
                for start, end in RANGES}
+    actual = sorted(p.parent.name for p in builder.OUT.glob('????-??-??/model.py'))
+    periods = {name: [d for d in dates if d <= actual[-1]] for name, dates in periods.items()}
     days = [d for dates in periods.values() for d in dates]
-    if len(days) != 989 or days != sorted(p.parent.name for p in builder.OUT.glob('????-??-??/model.py')):
-        raise ValueError(f'{ticker} calendar differs from the 989 staged dates')
+    if len(days) < 989 or days != actual:
+        raise ValueError(f'{ticker} calendar differs from the staged dates')
     tests = {}
     for day in days:
         folder = builder.OUT / day

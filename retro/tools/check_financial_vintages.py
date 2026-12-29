@@ -208,7 +208,7 @@ def check(ticker):
             require(all(facts['sources'][key]['published'] <= row['published'] for key in row['sources']),
                     f'FY{year} operating earnings disclosure date')
     first = date(2008, 1, 4)
-    require(len(models) == 989, f'{ticker} calendar length')
+    require(len(models) >= 989, f'{ticker} calendar length')
     rules = None
     profiles, prints = set(), set()
     for i, path in enumerate(models):
