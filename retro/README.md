@@ -42797,8 +42797,8 @@ python3 retro/build_mrna.py --gate-md                                       # GA
 for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c MRNA; done
 ```
 
-Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists thirteen filings on Moderna's CIK (1682852, the only one the series uses)
-from the close of 2026-11-27 to 2026-12-29: twelve Forms 4 and one Form 144 (not read). There is no 8-K, 10-Q or 10-K. No fact, engine or rule changed,
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists twelve filings on Moderna's CIK (1682852, the only one the series uses)
+from the close of 2026-11-27 to 2026-12-29: eleven Forms 4 and one Form 144 (not read). There is no 8-K, 10-Q or 10-K. No fact, engine or rule changed,
 so there is no generator; `build_mrna.py` changes only in the end of its last gate range (and its docstring).
 
 - **Facts in force on all four dates:** the Q3 2026 print with its FY2026 guide of 15% to 25% revenue growth (both 2026-11-06), the FY2025 10-K,
