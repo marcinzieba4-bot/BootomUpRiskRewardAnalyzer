@@ -35113,6 +35113,51 @@ Judgement calls that could carry hindsight:
 
 The hindsight results for 2022-2026 are in `staging/retrospective/OKE/FINDINGS.md`, "OKE 2022-2026 (hindsight)": hypotheses, never inputs.
 
+### OKE 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_oke.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c OKE; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists two filings on ONEOK's CIK (1039684) from the close of 2026-11-27 to
+2026-12-29, both Forms 4 (not read). There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no generator; the OKE
+2022-2026 rules apply as written:
+
+- **One CIK still covers the company.** The Q3 2026 10-Q says a new parent "became the successor to Legacy ONEOK and was renamed ONEOK, Inc."
+  in September 2026, each share converting into one of the new company's. EDGAR kept CIK 1039684 for it: the 8-K12B, the Q3 release and the 10-Q
+  are all there, so nothing was missed.
+- **Facts in force on all four dates:** the Q3 2026 print and its FY2026 EPS midpoint of $6.30 (accepted 2026-10-27 16:27 ET, counted from
+  2026-10-28), the FY2025 10-K (2026-02-25) and the $4.28 annual dividend. The print was compared with its release again and is complete;
+  the release and the 10-Q (2026-10-28) both state the October declaration at the same $1.07 a quarter.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte, by their explicit list. `retro_tool run` passes on all four, without
+warnings. The firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text (each cutoff in its own
+copy of the checkout; a first try stopped before it began, because the copies had no git repository). With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 992 models lists 136 hits in 1,747,987 pairs (it exits non-zero on any), all read, none in
+a new model: 76 are the FY2010 and FY2011 share counts doubled for the 2012 split (2012-06-08 to 2013-02-22), which a later 10-K states on
+that basis; 43 the model's own current-year revenue; 13 its FY2011 EPS from the Q1 2011 guide; 4 its 52-week low.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $92.16 | 14.6x (26th) | 0.47x | +0.94 | CHEAP | BUY | 8 of 8 |
+| 2026-12-11 | $87.23 | 13.8x (20th) | 0.43x | +1.00 | CHEAP | BUY | 8 of 8 |
+| 2026-12-18 | $89.74 | 14.2x (24th) | 0.45x | +0.95 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $94.90 | 15.1x (32nd) | 0.50x | +0.88 | CHEAP | BUY | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($87.74, CHEAP, BUY, Ratio B 0.43x) on. Only the price moves.
+- **The scenarios stand almost still:** BEAR $17, BASE $192-193, BULL $252, XBULL $673. The EPP floor is 13x and $81.90, with the price 6-16%
+  above it. The conservative case returns +103% to +121% over two years.
+- **BASE is one quarter's reported growth.** Q3 2026 revenues rose 44.3% while net margin rose 6.4%; less the share term, BASE and BULL compound
+  EPS at +33.0% a year. That is the frozen rule (no revenue guide is filed), and it carries the size of these returns.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the OKE 2022-2026 calls, above all BASE on revenues as reported,
+the FY2026 midpoint with its one-time tax benefit in, and the ten-year window.
+
 ## UPS (United Parcel Service, Inc.): the forty-second ticker, in staging, 2008-2009
 
 The UPS series is built apart from the other forty-one and shares nothing with them but the machinery: its own fact sheet
@@ -41729,6 +41774,54 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed as not read, above all the 10-Qs and the unfiled investor days.
 
 The hindsight results are in `staging/retrospective/AXP/FINDINGS.md` ("2022-2026 (hindsight)"): hypotheses, never inputs.
+
+### AXP 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_axp.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c AXP; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists four filings on American Express's CIK (4962) from the close of
+2026-11-27 to 2026-12-29: three 8-Ks, each read in full, and one Form 3 (not read). There is no 10-Q or 10-K. No fact, code or rule changed,
+so there is no generator; the AXP 2022-2026 rules apply as written:
+
+- **8-K of 2026-12-03 (Items 5.02 and 7.01, accepted 08:32 ET): adds nothing.** Kathryn A. Mikells joins the board from 2026-12-02; the 7.01
+  exhibit is the press release on that election. It names no guide and no figure of American Express.
+- **8-K of 2026-12-10 (Item 5.04, accepted 17:03 ET): adds nothing.** A blackout period in the retirement savings plan from 2026-12-04, after "a
+  recent security incident at the Plan's third-party recordkeeper". It states no cost and no figure. It is an event of the plan's supplier.
+- **8-K of 2026-12-15 (Item 7.01, accepted 12:11 ET): adds nothing.** The monthly credit statistics: U.S. Consumer net write-off rate 1.7% in
+  November (1.6% in October, 1.5% in September), U.S. Small Business 2.3% (2.0%, 2.1%). The credit signal is the quarter's provisions as a
+  share of revenues, and monthly write-off rates have been read as components with no field since 2009. No outlook is given.
+- **Facts in force on all four dates:** the Q3 2026 print (2026-10-23), the FY2026 EPS range of $17.60-17.90 excluding the GBTG gain, the 10%
+  revenue growth guide (2026-07-24), the FY2025 10-K and the $3.80 annual dividend. The print's seven rows were found again in its release,
+  and the Q3 2026 10-Q (2026-10-23) states the same dividend, $0.95 declared in the quarter: the print is complete.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte, by their explicit list. `retro_tool run` passes on all four, without
+warnings. The firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is
+nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and
+`selftext` from 2026-11-28 had no fact to scan. `leak_scan` over all 992 models lists 19 hits in 1,727,927 pairs (it exits non-zero on any),
+all read, none in a new model: 13 are Q2 2008's own +1116bp credit-cost change (2008-07-23 to 2008-10-17), 6 the model's own close or
+52-week low.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $309.04 | 17.4x (63rd) | 2.09x | +0.07 | RICH | AVOID | 7 of 8 |
+| 2026-12-11 | $300.52 | 16.9x (59th) | 1.89x | +0.14 | RICH | AVOID | 3 of 8 |
+| 2026-12-18 | $302.22 | 17.0x (59th) | 1.92x | +0.13 | RICH | AVOID | 3 of 8 |
+| 2026-12-24 | $306.66 | 17.3x (62nd) | 2.03x | +0.09 | RICH | AVOID | 7 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($316.40, RICH, AVOID, Ratio B 2.28x) on. Only the price moves.
+- **RICH is a close call on 2026-12-11 and 2026-12-18:** five of the eight robustness variants leave it (four to FAIR, one to CHEAP).
+- **The scenarios stand still:** BEAR $49.88, then $50.25 from 2026-12-11; BASE $364.80, BULL $433.20, XBULL $1,085.29. The EPP floor is 12x and
+  $213.00, with the price 41-45% above it. The conservative case returns +16% to +20% over two years.
+- **BEAR drives Ratio B:** it still rests on FY2019 to FY2020 (-54.0%/yr), 83-84% under the price.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the AXP 2022-2026 calls, above all the FY2026 range excluding the
+GBTG gain, BEAR on the COVID year and the ten-year window.
 
 ## WFC (Wells Fargo & Company): the forty-sixth ticker, in staging, 2008-2009
 
