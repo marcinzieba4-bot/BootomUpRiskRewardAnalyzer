@@ -7,6 +7,7 @@ FANG (Diamondback Energy, Inc.) retrospective builder: the buildability gate, th
     python3 retro/build_fang.py --weekly 2014-01-01 2017-12-31        # 7 refused (2014-01-03 .. 2014-02-14), 202 built (2014-02-21 .. 2017-12-29)
     python3 retro/build_fang.py --weekly 2018-01-01 2021-12-31        # 209 built (2018-01-05 .. 2021-12-31; retro/README.md, "FANG 2018-2021")
     python3 retro/build_fang.py --weekly 2022-01-01 2026-11-27        # 256 built (2022-01-07 .. 2026-11-27; retro/README.md, "FANG 2022-2026")
+    python3 retro/build_fang.py --weekly 2026-11-30 2026-12-27        # 4 built (2026-12-04 .. 2026-12-24; retro/README.md, "FANG 2026 (gap fill)")
     python3 retro/build_fang.py --gate-md                             # rewrite staging/retrospective/FANG/GATE.md (every range)
     python3 retro/build_fang.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's FANG gate test)
     python3 retro/build_fang.py --pro-forma --weekly START END        # sensitivity only: pro forma per-share figures counted as EPS (writes nothing)
@@ -66,7 +67,7 @@ ENGINE = os.path.join(HERE, "templates", "fang_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "FANG")
 SYMBOL = "FANG"
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
-               ("2022-01-01", "2026-11-27")]
+               ("2022-01-01", "2026-12-24")]
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"production": (14, 46, 78, 148), "oil": (52, 60, 68, 167), "revenue": (-142, -30, 81, 177),
                      "loe_boe": (130, 58, -14, -44), "pretax_margin": (-8730, -3100, 2530, 49380)}

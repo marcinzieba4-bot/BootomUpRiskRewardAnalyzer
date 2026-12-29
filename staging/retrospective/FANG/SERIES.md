@@ -671,3 +671,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $184.93 | - | 1.60 | -0.31 | 0.86x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
 | 2026-11-20 | $175.75 | - | 1.60 | -0.21 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-11-27 | $182.26 | - | 1.60 | -0.28 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $182.37 | - | 1.60 | -0.28 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $170.04 | - | 1.60 | -0.15 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $169.85 | - | 1.60 | -0.16 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $174.95 | - | 1.60 | -0.21 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
