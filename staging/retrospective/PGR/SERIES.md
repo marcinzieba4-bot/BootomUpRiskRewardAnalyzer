@@ -994,3 +994,5 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-27 | $239.14 | Progressive September 2026 results | 2.00 | +0.52 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-12-04 | $229.16 | Progressive September 2026 results | 2.00 | +0.56 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-12-11 | $223.23 | Progressive September 2026 results | 2.00 | +0.58 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-18 | $226.08 | Progressive September 2026 results | 2.00 | +0.57 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $230.46 | Progressive September 2026 results | 2.00 | +0.55 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
