@@ -100,8 +100,9 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_gui
 GUIDE_OPTIONAL = {"seg_margin_guide", "withdrawn",        # (HON 2010-2013) the segment margin range; (HON 2018-2021) a suspension
                   "seg_margin_step_bp"}                     # (HON 2022-2026) the table's own stated expansion: the guided step
 YAHOO_FACTORS = {"2016-10-03": 1.0053, "2018-10-01": 1.011, "2018-10-29": 1.032, "2025-10-30": 1.061, "2026-06-29": 0.9535}
-STOP = "2026-11-28"     # (HON 2022-2026) every factor of Yahoo's series is encoded (the Solstice and Honeywell Aerospace spin-offs, the
-                        # reverse split); YAHOO_FACTORS refuses any new one. No date after the 2026-11-27 build is built
+STOP = "2026-12-25"     # (HON 2022-2026) every factor of Yahoo's series is encoded (the Solstice and Honeywell Aerospace spin-offs, the
+                        # reverse split); YAHOO_FACTORS refuses any new one. No date after 2026-12-24 is built (moved
+                        # from 2026-11-28 by "HON 2026 (gap fill)", no new factor)
 ENGINE2 = os.path.join(HERE, "templates", "hon2_engine.py.tmpl")   # (HON 2010-2013) bounds_engine(ENGINE): one revenue year
 _GROWTH_OLD = '''    (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
      f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median", GROWTH_SCORE, 0.20),'''

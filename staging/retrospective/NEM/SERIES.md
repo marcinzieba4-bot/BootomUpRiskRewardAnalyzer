@@ -992,3 +992,7 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-13 | $113.14 | Newmont Q3 2026 results | 2.45 | -0.86 | 1.54x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-11-20 | $94.68 | Newmont Q3 2026 results | 2.45 | +0.32 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-11-27 | $106.87 | Newmont Q3 2026 results | 2.45 | -0.32 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-04 | $114.43 | Newmont Q3 2026 results | 2.45 | -0.96 | 1.63x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-11 | $108.16 | Newmont Q3 2026 results | 2.45 | -0.46 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-18 | $106.12 | Newmont Q3 2026 results | 2.45 | -0.21 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-24 | $108.69 | Newmont Q3 2026 results | 2.45 | -0.51 | 1.28x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | - | - | - | - |
