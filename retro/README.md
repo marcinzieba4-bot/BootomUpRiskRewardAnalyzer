@@ -59022,7 +59022,7 @@ from `retro_tool series`.
 
 ## BLK (BlackRock)
 
-The BlackRock series contains **988 weekly models** built from archived filings, original-accession XBRL, earnings releases and dated call records. It covers each ISO week from January 4, 2008 through December 4, 2026. The operating comparison and its eligibility date appear in each model and in the series table. The weekly series ends at the last completed market week. [Series table](../staging/retrospective/BLK/SERIES.md)
+The BlackRock series contains **991 weekly models** built from archived filings, original-accession XBRL, earnings releases and dated call records. It covers each ISO week from January 4, 2008 through December 24, 2026. The three weeks after December 4 are in "BLK 2026 (gap fill)" below. The other counts in this part are those of the first 988. The operating comparison and its eligibility date appear in each model and in the series table. The weekly series ends at the last completed market week. [Series table](../staging/retrospective/BLK/SERIES.md)
 
 | First model | Last model | Weekly models |
 |---|---|---:|
@@ -59031,7 +59031,7 @@ The BlackRock series contains **988 weekly models** built from archived filings,
 | 2014-01-10 | 2017-12-29 | 208 |
 | 2018-01-05 | 2018-12-31 | 53 |
 | 2019-01-11 | 2021-12-31 | 156 |
-| 2022-01-07 | 2026-12-04 | 257 |
+| 2022-01-07 | 2026-12-24 | 260 |
 
 **Earlier archived models.** The 716 earlier weekly models retain their frozen financial inputs and output. In addition to the earlier quarterly history, this group includes filing-gated FY2019 and first- and second-quarter 2024 observations, a six-week FY2024 filing bridge, and three October 2026 earnings-release observations. The FY2024 bridge reconstructs quarterly diluted share averages with calendar-day weighting. [FY2019 recovery](generators/blk/README_FY2019_RECOVERY.md) · [2024 predecessor filings](generators/blk/README_2024_PREDECESSOR.md) · [FY2024 filing bridge](generators/blk/README_FEBRUARY_2025.md) · [October 2026 release](generators/blk/README_OCTOBER_2026.md)
 
@@ -59064,6 +59064,52 @@ python3 retro/retro_tool.py --archive "$blk_scratch/validation-index" run "$blk_
 All 988 snapshots passed the standard point-in-time and price checks with zero recorded warnings. All 79 retained-comparison models rebuilt byte for byte with later financial and market data removed. Their evidence ledger lists the prior operating model for each date. The December 8 partial-week snapshot is separately frozen and outside this weekly series.
 
 **Outcome labels.** A separate run used Yahoo Finance daily closes and cash dividends for BLK and SPY through December 8, 2026. All 988 models have outcome documents with 3,614 completed horizons. A horizon enters when it fully elapses by the market data cutoff. The within-two-year price path ends at the earlier of the two-year date and the last observed close. These outcome files are hindsight labels. [Series table](../staging/retrospective/BLK/SERIES.md)
+
+### BLK 2026 (gap fill): no new fact, three dates on the Q3 2026 10-Q
+
+```bash
+python3 retro/build_blk.py --out <scratch>/models --weekly 2026-12-07 2026-12-24    # 3 dates, 2026-12-11 .. 2026-12-24
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-04, in a scratch folder and copied into the archive once checked. EDGAR lists one filing on
+BlackRock's CIK (2012383) from the close of 2026-12-04 to 2026-12-29, a Schedule 13G/A of 2026-12-09 (not read), and none on the
+predecessor's (1364742).
+
+- **The one change in the fact sheet is the `end` of its last tranche,** from 2026-12-08 to 2026-12-24, with the tranche's own `coverage` sentence:
+  the builder refuses any date past it. It is a range bound, not a fact; no source, rule or code changed.
+- **Facts in force on all three dates:** the Q3 2026 10-Q (2026-11-04), the FY2025 10-K vintage (2026-02-26) and the $5.73 quarterly dividend. The
+  print was compared with the SEC original of the release of 2026-10-14: revenue, expense, operating income, EPS, diluted shares, AUM and
+  the two fee lines agree for both quarters. The 10-Q declares the same $5.73, so no dividend was missed.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: `firewall.py` and `controls.py` do not support this builder, so the section's own replay was used. The 988 dates of 2008-01-04 to 2026-12-04
+rebuild byte for byte: 814 from this checkout and 174 from the revisions 10e9515d5 (155), 02f1d86e0 (9), ddf77d4b9 (7) and 1738a7d69 (3). All 991 models rebuild byte for byte with every fact and price after their own date removed. With a false print, vintage,
+dividend and prices planted from 2026-12-07 none of the 988 earlier models changes and all three new ones do; the same false facts dated 2026-12-28 change none of
+the 991 (prices stop on 2026-12-24, so none was planted there). `retro_tool run` passes on all three. With no new fact there is nothing to verify word for word, to control or
+to grep for, so those were not run; `forward_refs` and `selftext` from 2026-12-05 had no fact to scan. `leak_scan`, run on the union of the
+series' fact sheets, lists 105 hits in 1,065,300 pairs over the 988 earlier models, all read, and none in the three new models: AUM figures and prices
+that share digits with a later figure, one margin change in basis points, and the newer quarter's EPS that the retained-comparison weeks quote from a
+dated release. The 2026-12-24 report was read against that of 2026-12-04, line by line.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-11 | $1,087.12 | 30.8x (93rd) | 7.05x | -1.55 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $1,106.31 | 31.3x (94th) | 8.90x | -1.55 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $1,142.03 | 32.3x (98th) | 14.76x | -1.80 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes** (2026-12-04: $1,144.70, RICH, AVOID, 17.35x). Ratio B swings because the price sits just under the BULL price: 5% of upside
+  on 2026-12-24 against 68% of downside.
+- **The scenarios stand still:** BEAR $364.27, BASE $977.95, BULL $1,190-1,195, XBULL $1,522; the EPP floor is 16x and $564.96, with the price
+  92-102% above it. The conservative case returns -10% to -15% over two years.
+- **The EPS anchor is old:** FY25's GAAP $35.31, while the release already states $36.82 for the first nine months of 2026. No numerical guide is in the sheet, so
+  the frozen rule keeps the last full year until the Q4 print.
+
+Judgement calls that could carry hindsight: none new; the three dates inherit the series' own, above all FY25's GAAP EPS as the anchor and quarterly
+revenue growth in place of a guide. A fixed sentence, "the bear case needs assets under management (+15.0% YoY now) shrinking further", reads wrongly while
+AUM grows; it is in earlier models too and was left. `SERIES.md` keeps its own print column, so its three rows were added to it by hand from
+`retro_tool series`.
 
 ## PGR (The Progressive Corporation): the seventy-fourth ticker, in staging, 2008-2009
 
