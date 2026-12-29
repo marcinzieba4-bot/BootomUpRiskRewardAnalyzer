@@ -42489,7 +42489,7 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
 
-## MRNA (Moderna, Inc.): the fifty-fourth ticker, in staging, built from 2022-02-25 (to 2026-11-27 so far; 2008-2021: every date refused)
+## MRNA (Moderna, Inc.): the fifty-fourth ticker, in staging, built from 2022-02-25 (to 2026-12-24 so far; 2008-2021: every date refused)
 
 The MRNA series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/MRNA.json`, generated from the filings by `retro/generators/mrna/gen_mrna.py`), builder (`retro/build_mrna.py`, a gate that
@@ -42644,7 +42644,7 @@ retrospective analysis for MRNA, 2022-2026. same rules as before"); the newest c
 (`claude/determined-ramanujan-cxdmz3` at 31ded783, MRNA set up with no date built), checked out as the base with nothing else merged in, and
 this batch is on `claude/mrna-retro-2022-2026`. Of the 256 weekly dates from 2022-01-07 to 2026-11-27 (the last-date rule of the other
 2022-2026 batches, built after that day's early close), **249 are built (2022-02-25 to 2026-11-27) and 7 are refused** (2022-01-07 to
-2022-02-18): until the Q4 2021 release (2022-02-24, 07:16 ET, before the open) no filing holds a positive full year, so those dates keep the
+2022-02-18; the series now runs to 2026-12-24, "MRNA 2026 (gap fill)"): until the Q4 2021 release (2022-02-24, 07:16 ET, before the open) no filing holds a positive full year, so those dates keep the
 2008-2021 gate's refusal (the FY2020 10-K's losses; the nine months of 2021 not a year). The Q4 2021 release's FY2021 ($28.29 diluted) is the
 first anchor, and the first built date is 2022-02-25 (the earnings-week rule; the FY2021 10-K is public that morning, 08:07 ET). Yahoo's MRNA
 series records no split and no dividend to 2026-11-30, so the close is the price as traded on every date and nothing stops the series short
@@ -42788,6 +42788,54 @@ Judgement calls that could carry hindsight (the builder knows what Moderna's sal
 - the dollar guides read by line, and the January figures for the year just ended read as guides;
 - the history start at FY2021 for revenue and shares as well as EPS;
 - not adopting the trailing-twelve-month anchor (the owner's open call; it would only add 2021 dates, which this batch does not build).
+
+### MRNA 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_mrna.py --weekly 2026-11-30 2026-12-27                  # 4 dates, 2026-12-04 .. 2026-12-24
+python3 retro/build_mrna.py --gate-md                                       # GATE.md: the last range has 260 dates, 253 pass, 7 refused
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c MRNA; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists twelve filings on Moderna's CIK (1682852, the only one the series uses)
+from the close of 2026-11-27 to 2026-12-29: eleven Forms 4 and one Form 144 (not read). There is no 8-K, 10-Q or 10-K. No fact, engine or rule changed,
+so there is no generator; `build_mrna.py` changes only in the end of its last gate range (and its docstring).
+
+- **Facts in force on all four dates:** the Q3 2026 print with its FY2026 guide of 15% to 25% revenue growth (both 2026-11-06), the FY2025 10-K,
+  and FY22's GAAP EPS of $20.12 (FY23 to FY25 are losses, excluded). No dividend.
+- **The last print is complete.** Its statement of operations, cash and guide were compared with the release again. The Q3 2026 10-Q (accepted
+  2026-11-06 16:06 ET) was searched for dividends and repurchases: none declared, none made in 2026. The 8-K of 2026-11-16 (the credit
+  agreement's lower margin and later maturity) leaves the $1.5 billion facility and $600 million loan the models quote as they are.
+- **Weeks:** three Fridays, then Thursday 2026-12-24, Christmas Day being closed.
+- **Anachronism list:** unchanged; no new name appears in the gap. mFLUSIVA and mCOFLU, both named in the Q3 2026 release, are not on it (for the
+  coordinator; no model names either).
+
+Checks: the 249 dates of 2022-02-25 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, with the known false
+calendar-year warning (the notes "due 2032"). The firewall changes none of the 249 models before 2026-11-30 and none of the 253 before
+2026-12-28, no refusal, and leaves no planted text; at 2026-12-28 it still exits 1, because no weekly date follows the plant and its gate control
+has nothing to move (0 of 0, as at 2026-11-28 in the 2022-2026 part). `leak_scan` over all 253 models exits 1 on the six hits already read there
+(each Q4 release's figure before its 10-K repeats it) and no other, in 57,765 pairs. With no new fact there is nothing to verify word for word,
+to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-11-28 had no
+fact to scan.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $253.34 | 12.6x (94th) | 10.54x | -1.50 | RICH | AVOID | 8 of 8 |
+| 2026-12-11 | $235.11 | 11.7x (89th) | 5.27x | -1.17 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $240.76 | 12.0x (90th) | 5.79x | -1.24 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $250.86 | 12.5x (93rd) | 7.49x | -1.37 | RICH | AVOID | 8 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($228.64, RICH, AVOID, Ratio B 4.70x) on. Only the price moves.
+- **The scenarios drift up with the window,** which takes in more days at 11-13x: BEAR stays $25, BASE $215 to $218, BULL $275 to $281, XBULL $357
+  to $363. The EPP floor is 3x and $60, with the price about four times as high. The conservative case returns -13% to -19% over two years.
+- **The anchor is a 2022 profit.** The P/E is on $20.12, a COVID-year figure, while 2026's first nine months are a loss of $(4.93) a share; the
+  model has no later positive year. RICH therefore understates how far the price stands from current earnings.
+- **Fixed sentences that fit badly, left because earlier models carry them too:** "The rally is in the multiple, not the numbers", while
+  revenue growth rose from +2.1% to +29.2%; and a one-sigma range that starts below zero, at 130% volatility.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the MRNA 2022-2026 calls, above all FY22's EPS as the anchor.
 
 ## TMO (Thermo Fisher Scientific Inc.): the fifty-second ticker, in staging, 2008-2009
 
@@ -54260,7 +54308,8 @@ consolidated from 2022 (in the figures as published); GENAI and GLP1 go live and
 
 Built in a new session (branch `claude/bmw-retro-2022-2026`, from the newest code, `claude/admiring-rubin-al3jjp` at 269cf8b1) without
 opening the 2016-2021 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files). The owner asked for 2022-2026 "same
-rules as before"; this is BMW's last range, and its last date is 2026-11-27, the last-date rule of the ADBE, IBM, INTC and AMD batches.
+rules as before"; this is BMW's last range, and its last date is 2026-11-27, the last-date rule of the ADBE, IBM, INTC and AMD batches
+(the series now runs to 2026-12-23, "BMW 2026 (gap fill)").
 Everything above still applies; this section records what is new.
 
 ```bash
@@ -54385,6 +54434,49 @@ guide (no class), the Report 2024's conservative date, the Report 2025 dated by 
 announcements unread (a reader with hindsight knows the September 2024 and October 2025 guidance cuts came by ad hoc release weeks
 before the quarterly reports; the models carry the earlier ranges until those reports). The frozen step formula's extremes in 2024-2026
 are recorded, not tuned.
+
+### BMW 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_bmw.py --weekly 2026-11-30 2026-12-27                   # 4 dates, 2026-12-04 .. 2026-12-23
+python3 retro/build_bmw.py --gate-md                                        # GATE.md: 991 dates, 428 refused, 563 built
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c BMW; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. The series now ends on 2026-12-23: Xetra is closed on 2026-12-24 and 12-25, and
+Yahoo's `BMW.DE` has no bar on either day. No BMW Group report appeared in the gap. On 2026-12-29 the Company Reports page (headless browser)
+still names the Quarterly Statement to 30 September 2026 as its latest report, and BMW's events calendar lists the BMW Group Report 2026
+next, on 2027-03-11. The ad hoc page was opened only for its headings; no announcement was read (the source rule). No fact, engine or rule
+changed, so there is no generator; `build_bmw.py` changes only in the end of its last gate range (and its docstring).
+
+- **Facts in force on all four dates:** the Q3 2026 print (released 2026-11-04, counted from 11-05) and the BMW Group Report 2025: FY25's
+  €11.89 stands, the €4.40 dividend, no guided step on the "–0.5% to 0.5%" range. The print's figures and that sentence were compared with
+  the PDF again, and the dividend with the Report 2025: complete, no difference.
+- **The models still say that no calendar dates the Report 2026.** That is the wording of the Q3 2026 print, which quotes the reports'
+  calendars; the date on the web page carries no publication date, so it is recorded here and in no model.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 559 dates of 2016-03-18 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The firewall
+changes none of the 559 models before 2026-11-30 and none of the 563 before 2026-12-28, no gate result, and leaves no planted text.
+`leak_scan` over all 563 models finds 0 hits in 407,778 pairs. With no new fact there is nothing to verify word for word, to control or to
+grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-11-28 had no fact to scan.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | €57.40 | 4.8x (11th) | 0.70x | +0.10 | CHEAP | BUY | 8 of 8 |
+| 2026-12-11 | €57.40 | 4.8x (11th) | 0.70x | +0.10 | CHEAP | BUY | 8 of 8 |
+| 2026-12-18 | €58.54 | 4.9x (14th) | 0.74x | +0.05 | CHEAP | BUY | 8 of 8 |
+| 2026-12-23 | €62.70 | 5.3x (18th) | 0.94x | -0.28 | FAIR | ACCUMULATE | 5 of 8 |
+
+- **CHEAP and BUY become FAIR and ACCUMULATE on 2026-12-23** (2026-11-27: €58.66, CHEAP, BUY), on price alone. The EPP floor is 5x €11.89,
+  €59: up to 2026-12-18 the price is 1-3% below it and the composite gets the +0.20 floor adjustment; at €62.70 it is 5% above and gets none.
+  That step is 0.20 of the gap's 0.33 fall, the higher price the rest. The call is close: with other inputs moved one at a time, 5 of 8 say FAIR.
+- **The scenarios stand still:** BEAR €25, BASE €73, BULL €103-104, XBULL €296. The conservative case returns +28% to +40% over two years.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the BMW 2022-2026 calls, above all the zero-midpoint margin range
+read as no guide and the ad hoc announcements left unread, so a guidance change made in the gap by ad hoc release would not be seen here.
 
 ## AWK (American Water Works Company, Inc.): the sixty-eighth ticker, in staging, built from 2009-02-27 (2008-2009 requested, from its 2008 listing)
 

@@ -4,7 +4,7 @@ BMW (Bayerische Motoren Werke Aktiengesellschaft, common stock, Xetra: BMW) retr
 
     python3 retro/build_bmw.py --weekly 2008-01-01 2017-12-31        # 428 refused (2008-01-04 .. 2016-03-11), 94 built (2016-03-18 .. 2017-12-29)
     python3 retro/build_bmw.py --weekly 2018-01-01 2021-12-31        # 2018-01-05 .. 2021-12-31, none refused
-    python3 retro/build_bmw.py --weekly 2022-01-01 2026-11-27        # 2022-01-07 .. 2026-11-27, none refused
+    python3 retro/build_bmw.py --weekly 2022-01-01 2026-12-27        # 2022-01-07 .. 2026-12-23, none refused
     python3 retro/build_bmw.py --gate-md                             # rewrite staging/retrospective/BMW/GATE.md (every range)
     python3 retro/build_bmw.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's BMW gate test)
     python3 retro/build_bmw.py 2016-03-18                            # one date
@@ -53,7 +53,7 @@ FACTS = os.path.join(HERE, "facts", "BMW.json")
 ENGINE = os.path.join(HERE, "templates", "bmw_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "BMW")
 SYMBOL = "BMW.DE"                     # Yahoo's symbol (retro_tool reads YAHOO_SYMBOL from each model)
-GATE_RANGES = [("2008-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-11-27")]
+GATE_RANGES = [("2008-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-27")]
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"deliveries": (-29, -10, 8, 14), "fs_pbt": (-31, -13, 5, 15), "revenue": (-22, -5, 12, 19),
                      "auto_ebit_margin": (-210, -140, -70, 20), "pretax_margin": (-1270, -630, 20, 720)}

@@ -4,7 +4,7 @@ MRNA (Moderna, Inc.) retrospective builder: the buildability gate, then the mode
 "MRNA 2022-2026").
 
     python3 retro/build_mrna.py --weekly 2008-01-01 2021-12-31        # every date refused, with its reason; nothing written but GATE.md
-    python3 retro/build_mrna.py --weekly 2022-01-01 2026-11-27        # 7 refused (2022-01-07 .. 2022-02-18), 249 built (2022-02-25 ..)
+    python3 retro/build_mrna.py --weekly 2022-01-01 2026-12-27        # 7 refused (2022-01-07 .. 2022-02-18), 253 built (2022-02-25 ..)
     python3 retro/build_mrna.py --gate-md                             # rewrite staging/retrospective/MRNA/GATE.md (every range)
     python3 retro/build_mrna.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's MRNA gate test)
     python3 retro/build_mrna.py --ttm --weekly START END              # sensitivity only: a trailing-twelve-month EPS counted as a year
@@ -65,7 +65,7 @@ ENGINE = os.path.join(HERE, "templates", "mrna_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "MRNA")
 SYMBOL = "MRNA"
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
-               ("2022-01-01", "2026-11-27")]
+               ("2022-01-01", "2026-12-27")]
 MODEL_FROM = "2022-01-01"   # from here the weekly dates are the builder's (the earnings-week rule)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revenue": (-201, -56, 90, 2200), "other_revenue": (-143, -56, 32, 905), "rd": (307, 176, 45, 9),
