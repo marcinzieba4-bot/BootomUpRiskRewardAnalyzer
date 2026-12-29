@@ -54272,6 +54272,58 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md` (the 2022-2026 section): hypotheses, never inputs.
 
+### SBUX 2026 (gap fill): no new fact, four dates on the Q4 FY26 print and the FY2026 10-K
+
+```bash
+python3 retro/tools/edgar.py index 829224 DIR                                # the filing list; the last print and 10-K fetched to compare
+python3 retro/build_sbux.py --weekly 2026-11-30 2026-12-27                   # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c SBUX; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists two filings on Starbucks' CIK (829224) from the close of 2026-11-27 to
+2026-12-29: a Form 144 and a Form 4 (not read). There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no generator;
+the SBUX 2022-2026 rules apply as written:
+
+- **Facts in force on all four dates:** the Q4 FY26 print and the fiscal 2027 guides (2026-10-30: non-GAAP EPS $3.15-3.25, revenue down
+  about 1%, non-GAAP operating margin 13.5% to 14.0%), the FY2026 10-K (2026-11-13) and the $2.52 annual dividend. The print was compared with
+  its release again and is complete, the declared $0.63 a quarter included; the fiscal 2027 net new coffeehouse target stays display only,
+  and North America's comparable coffeehouse sales target of "approximately 4.0%" is a segment component no input takes.
+- **Watch list:** GLP1 on the FY2026 10-K's words, text only, as on 2026-11-27. **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte (from the folder dates: one `--weekly` range over the whole
+history moves or leaves out six year-end dates of the earlier ranges). `retro_tool run` passes on all four, without warnings. The firewall
+changes none of the 989 and 993 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to verify
+word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 993 models (in two parts) exits non-zero on 60 hits in 2,437,074 pairs, all read, none
+in a new model: 34 are that date's own close or a 52-week high or low, and 26 (2013-11-01 to 2014-04-17) the fiscal 2014 margin guide's level of 18.26%, which the
+builder derives from FY13's 16.51% and the Q4 FY13 release's own 150 to 200bp. Its positive control finds the latest print's own token in
+983 of 993 models; the ten others (2013-11-22 to 2014-01-17) stand under the Q4 FY13 print's restatement note, which has no token of its
+own (three of them are named in "SBUX 2014-2017"). The report and the facts block of the 2026-12-24 model were read from top to bottom;
+that model differs from 2026-11-27's only in its dates, its price statistics and the watch list's price words.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $109.37 | 34.2x (70th) | 2.03x | -0.05 | RICH | AVOID | 7 of 8 |
+| 2026-12-11 | $102.76 | 32.1x (63rd) | 1.69x | +0.17 | FAIR | WATCHLIST | 5 of 8 |
+| 2026-12-18 | $104.88 | 32.8x (66th) | 1.79x | +0.13 | RICH | AVOID | 4 of 8 |
+| 2026-12-24 | $106.66 | 33.3x (68th) | 1.88x | +0.10 | RICH | AVOID | 4 of 8 |
+
+- **One FAIR week, on price alone** (2026-11-27 was $108.80, RICH, AVOID): RICH begins at a Ratio B of 1.75x when the adjusted gap is below
+  +0.20, and 2026-12-11 falls just under it.
+- **The RICH call rests on the BEAR scenario.** BEAR is $4.37, because the worst year of the history is fiscal 2020 (EPS -72.9%, the
+  pandemic), so Ratio B counts a 96% downside. The adjusted gap reads FAIRLY VALUED and the conservative case returns +17% to +25% over two
+  years. Four of the eight robustness lines on the last two dates read RICH, three FAIR and one CHEAP.
+- **The scenarios stand still:** BEAR $4.37, BASE $127.50, BULL $161.07, XBULL $621.13; the EPP floor is 24x and $76.80, with the price
+  34-42% above it.
+- **Two engine lines read oddly** (not changed; both are fixed engine text, and the first is in earlier reports too, 2026-11-27 included): "The rally is
+  in the multiple, not the numbers", in a quarter whose EPS excluding one-offs rose 53.8%; and "ADD below ~$108.38" beside AVOID or
+  WATCHLIST on the three dates whose close is below that level.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the SBUX 2022-2026 calls, above all the company's non-GAAP
+EPS from fiscal 2023 and the fiscal 2027 guides with the 53rd week in, as published.
+
 ## BMW (Bayerische Motoren Werke Aktiengesellschaft): the sixty-fourth ticker, in staging, built from 2016-03-18 (2008-2017 requested; every date before refused: data reachability)
 
 The BMW series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
@@ -58367,6 +58419,53 @@ Judgement calls that could carry hindsight:
 - the frozen signals (rule T then sets the thresholds mechanically), CYCLICAL (label only), the 2022-2023 themes read as out of scope on
   the 10-Ks' words;
 - the parts of the filings listed as not read.
+
+### VMC 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/tools/edgar.py fetch 1396009 DIR --from 2026-10-25 --to 2026-12-29 --forms 8-K 8-K/A 10-Q 10-K
+python3 retro/build_vmc.py --weekly 2026-11-30 2026-12-27                    # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c VMC; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists ten filings on Vulcan's CIK (1396009) from the close of 2026-11-27
+to 2026-12-29: eight Forms 4 and one Form 144 (not read), and one 8-K (read in full with its exhibit). There is no 10-Q or 10-K. No
+fact, code or rule changed, so there is no generator; the VMC 2022-2026 rules apply as written:
+
+- **Adds nothing: the 8-K of 2026-12-11** (accepted 07:05 ET, before the open; Items 5.02 and 7.01). J. Thomas Hill retires as Executive
+  Chairman and director on 2026-12-31, "not due to any disagreement with the Company", and the chief executive officer, Ronnie A. Pruitt,
+  becomes Chairman. The press release under Item 7.01 announces the same change and states no guide, no figure for a year and no dividend.
+- **Facts in force on all four dates:** the Q3 2026 print and its net earnings guide (2026-10-29, $1,120M over 129.5M diluted shares,
+  $8.649), the FY2025 10-K and the $2.08 annual dividend. The print was compared with its release again and is complete; the Q3 2026 10-Q
+  (2026-10-29) states the same $0.52 a quarter. The release's words on 2027 give no number for revenue or earnings and were left out as before.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte (from the folder dates: one `--weekly` range over the whole
+history leaves out 2013-12-31, the end of an earlier range). `retro_tool run` passes on all four, without warnings. The firewall changes none
+of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to verify word for
+word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-11-28
+had no fact to scan. `leak_scan` over all 992 models (in two parts) exits non-zero on 201 hits in 1,789,509 pairs, all read, none in a new
+model: each is that date's own close, a 52-week high or low, or a statistic of its own P/E window that equals a later figure by chance.
+The report and the facts block of the 2026-12-24 model were read from top to bottom; that model differs from 2026-11-27's only in its dates and price statistics.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $292.15 | 33.8x (65th) | 1.35x | -0.57 | RICH | WATCHLIST | 4 of 8 |
+| 2026-12-11 | $288.11 | 33.3x (62nd) | 1.24x | -0.50 | RICH | WATCHLIST | 4 of 8 |
+| 2026-12-18 | $276.44 | 32.0x (51st) | 1.00x | -0.30 | FAIR | ACCUMULATE | 6 of 8 |
+| 2026-12-24 | $286.24 | 33.1x (60th) | 1.21x | -0.49 | FAIR | WATCHLIST | 5 of 8 |
+
+- **RICH turns FAIR on 2026-12-18 on price alone** (2026-11-27 was $295.05, RICH, WATCHLIST). The tier rises to ACCUMULATE for that one
+  date and falls back when the price recovers.
+- **The last FAIR is a borderline call:** RICH begins at an adjusted gap of -0.50, and 2026-12-24 stands at -0.49. A slightly higher close
+  would have kept it RICH, and 2 of the 8 robustness lines read RICH, one CHEAP.
+- **The scenarios stand still:** BEAR $175, BASE $252, BULL $378-379, XBULL $516-518; the EPP floor is 27x and $234, with the price 18-25%
+  above it. The conservative case returns -1.5% to -6.8% over two years.
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the VMC 2022-2026 calls, above all the net earnings at the
+Projected Adjusted EBITDA midpoint read as a GAAP earnings guide.
 
 ## GS (Goldman Sachs)
 
