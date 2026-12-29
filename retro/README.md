@@ -73407,7 +73407,7 @@ last range; the code is the branch `claude/peaceful-feynman-bldrsl` at 362b2c4bb
 nothing else was merged in. The batch was built in a new session without opening ISRG's 2008-2021 outcome.json files, SERIES.md or
 FINDINGS.md before its own models were built and committed; XEL, IBE and ENEL (built at the same time in other sessions) were not
 touched. 258 weekly dates, 2022-01-07 to 2026-12-11 (from the Monday after the last built week, 2021-12-31, to the last date of the other
-tickers' 2022-2026 ranges), none refused.
+tickers' 2022-2026 ranges), none refused. The series now runs to 2026-12-24 ("ISRG 2026 (gap fill)").
 
 ```bash
 python3 retro/tools/edgar.py index 1035267 <dir>
@@ -73582,6 +73582,50 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed as not read.
 
 The hindsight results are in `staging/retrospective/ISRG/FINDINGS.md`: hypotheses, never inputs.
+
+### ISRG 2026 (gap fill): no new fact, two dates on the Q3 2026 print
+
+```bash
+python3 retro/build_isrg.py --weekly 2026-12-14 2026-12-27                   # 2 dates, 2026-12-18 and 2026-12-24
+for c in 2026-12-14 2026-12-28; do python3 retro/tools/firewall.py $c ISRG; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists two filings on Intuitive Surgical's CIK (1035267) from the close of
+2026-12-11 to 2026-12-29: a Form 144 (2026-12-15) and a Form 4 (2026-12-16), not read. There is no 8-K, 10-Q or 10-K. No fact, code or rule
+changed, so there is no generator; the ISRG 2022-2026 rules apply as written:
+
+- **Facts in force on both dates:** the Q3 2026 print (2026-10-21), whose +21.7% revenue growth is BASE's growth (no revenue, EPS or operating
+  margin guide is filed), the FY2025 10-K, FY25's GAAP EPS of $7.87 and no dividend. The print's rows and outlook were compared with the
+  release again: each is in it.
+- **Anachronism list:** unchanged, no new name.
+- **Found, and left as it is: a repurchase authorization the 2022-2026 build did not enter.** The 8-K of 2026-05-04 (0001035267-26-000035,
+  Items 5.02, 5.07 and 7.01, accepted 16:05 ET, so public from 2026-05-05) says "On April 30, 2026, the Board increased the authorized amount
+  available under the Company’s common stock repurchase program (the “Repurchase Program”) to an aggregate of $5.0 billion, including amounts
+  remaining under previous authorization." The 34 models from 2026-05-08 on, these two included, still quote the FY2025 10-K's May 2025
+  increase to $4.0 billion, correctly attributed to that 10-K. `buyback_programs` is display text: no number, class or tier depends on it.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both new dates, without warnings. The
+firewall changes none of the 989 and 991 models before 2026-12-14 and 2026-12-28, with no planted text. With no new fact there is nothing
+to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext`
+from 2026-12-12 had no fact to scan. `leak_scan` over all 991 models (in parts) lists 473 hits in 1,764,510 pairs, all read, none in a new
+model: 41 the label "FYnn income from operations on revenue, as reported" between a Q4 release and its 10-K, 293 a year in the diluted share
+history restated to the 2017 or 2021 split that equals a later count, 124 a price, a 52-week high or low that equals a later revenue figure, 14
+a quarter's margin change (162.0bp, 2008) and 1 a P/E percentile (108.8x, 2008).
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $417.49 | 53.0x (30th) | 0.56x | +0.27 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $438.28 | 55.7x (38th) | 0.65x | +0.16 | CHEAP | BUY | 7 of 8 |
+
+- **No class or tier changes,** from 2026-12-11 ($402.67, CHEAP, BUY, 8 of 8) on. The price rose 9% and the margin narrowed: the gap fell
+  from +0.33 to +0.16, and on 2026-12-24 the variant with multiples one band cheaper reads FAIR.
+- **The scenarios stand still:** BEAR $208, BASE $688, BULL $789-790, XBULL $1,203; the EPP floor is 42x and $331, with the price 26% and 33%
+  above it. The conservative case returns +59% and +51% over two years.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the ISRG 2022-2026 calls, above all the latest quarter's
+revenue growth as BASE and the last full year's GAAP EPS as the anchor.
 
 ## XEL (Xcel Energy Inc.): the ninety-second ticker, in staging, 2008-2026
 
