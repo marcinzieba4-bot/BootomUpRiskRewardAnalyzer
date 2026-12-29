@@ -5,7 +5,7 @@ GAAP archive, FY2022 filing and Release recovery flag unavailable inputs scored 
 News and release archive identify cohorts with a display-only share-count limitation. Retained print marks 79 snapshots
 that use the latest eligible archived operating comparison. Forty-six also show the newer reported GAAP diluted EPS
 as an observation outside the score and valuation.
-Market observations for outcome scoring end on December 8, 2026. A dash indicates an unavailable figure or horizon.
+Market observations for outcome scoring end on December 8, 2026, and on December 24, 2026 for the dates after December 4. A dash indicates an unavailable figure or horizon.
 [Methodology and sources](../../../retro/README.md#blk-blackrock)
 
 Point-in-time columns use information public on the as-of date. The four hindsight columns show the two-year total return including dividends, its excess versus SPY, the return to the average price over months 12–24, and whether the price-state call held.
@@ -1000,3 +1000,6 @@ Point-in-time columns use information public on the as-of date. The four hindsig
 | 2026-11-20 | $1101.72 | Q3 2026 (2026-11-04) | 2.20 | -1.57 | 8.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-27 | $1166.96 | Q3 2026 (2026-11-04) | 2.20 | -1.67 | 45.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-04 | $1144.70 | Q3 2026 (2026-11-04) | 2.20 | -1.67 | 17.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $1087.12 | Q3 2026 (2026-11-04) | 2.20 | -1.55 | 7.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $1106.31 | Q3 2026 (2026-11-04) | 2.20 | -1.55 | 8.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $1142.03 | Q3 2026 (2026-11-04) | 2.20 | -1.80 | 14.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
