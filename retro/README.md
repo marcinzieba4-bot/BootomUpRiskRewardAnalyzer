@@ -72492,6 +72492,45 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/EXC/FINDINGS.md`: hypotheses, never inputs.
 
+### EXC 2026 (gap fill): no new fact, two more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_exc.py --weekly 2026-12-14 2026-12-27                   # 2 dates, 2026-12-18 and 2026-12-24
+for c in 2026-12-14 2026-12-28; do python3 retro/tools/firewall.py $c EXC; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists no filing of any form on Exelon's CIK (1109357) from the close of
+2026-12-11 to 2026-12-29; the last one is a Schedule 13G of 2026-11-13. No fact, code or rule changed, so there is no generator; the EXC
+2022-2026 rules apply as written:
+
+- **Facts in force on both dates:** the Q3 2026 print and its FY2026 range of $2.85-2.91 (2026-10-30), the same day's 10-Q share count
+  (1,037 million), the FY2025 10-K (2026-02-12) and the $0.42 quarterly dividend. The print was compared with its release and 10-Q again and is
+  complete: the release declares the same $0.42.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, without warnings. The firewall
+changes none of the 989 and 991 models before 2026-12-14 and 2026-12-28, with no planted text. With no new fact there is nothing to verify
+word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-12-12 had no fact to scan. `leak_scan` over all 991 models exits non-zero on 66 hits in 1,784,248 pairs, none in the new dates and all read:
+34 are the model's own price data (closes of $31.36, $33.53 and $35.98, and 2018's 52-week low of $35.98), 26 its own current-year revenue
+($19.43B in 2008, $16.37B in 2010), and 6 the business wording after the distribution, in the three models of February 2022 ("EXC 2022-2026"). The new model and report of 2026-12-24 were read from top to bottom: no sentence
+contradicts a fact.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $43.43 | 15.1x (19th) | 0.70x | +0.72 | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $44.05 | 15.3x (22nd) | 0.72x | +0.69 | CHEAP | BUY | 7 of 8 |
+
+- **No class or tier changes** from 2026-12-11 ($43.60, 0.71x, CHEAP, BUY) on. The tier is near its line: BUY needs a Ratio B below 0.75x, and
+  2026-12-04 ($45.96) was ACCUMULATE.
+- **The scenarios stand still:** BEAR $8, BASE $61, BULL $94, XBULL $173; the EPP floor is 15x and $43.20, with the price 1-2% above it.
+- **The variant that fails** is the multiples one band cheaper: RICH and AVOID on both dates.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the EXC 2022-2026 calls, above all the prices before the
+Constellation distribution kept as traded in the ten-year P/E window (179 classes there).
+
 ## Weekly coverage for MS, BRK.B and MRSH
 
 Each series has one observation per ISO week. The earnings-week rule uses the first trading day after a release becomes eligible when that day is still in the week. Otherwise it uses the final session. To reproduce the calendar with each builder's `--weekly` option, use the five ranges separately. December 31, 2013 already covers the first ISO week of 2014.
