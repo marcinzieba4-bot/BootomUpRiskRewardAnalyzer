@@ -68568,7 +68568,7 @@ The hindsight results are added to `staging/retrospective/DTE/FINDINGS.md`: hypo
 
 The owner asked for 2022-2026 ("find newest code. do retrospective analysis for DTE, 2022-2026. same rules as before"); the code is branch
 `claude/peaceful-goodall-nfkhoa` at c59d299711 (the coordinating session's merge of DTE 2018-2021, 88 tickers), and nothing else was merged
-in. This is the series' last range: 989 DTE dates in all, 2008-01-04 to 2026-12-11. Built in a new session without opening DTE's 2008-2021
+in. This is the series' last range: 989 DTE dates in all, 2008-01-04 to 2026-12-11 (the series now runs to 2026-12-24, "DTE 2026 (gap fill)"). Built in a new session without opening DTE's 2008-2021
 outcomes, `SERIES.md` or `FINDINGS.md`; AEP's, D's, PCG's, SO's, NEE's, ETR's, EIX's, KMI's, WMB's and IBM's sections and builders were read
 for method encodings only, and no fact, outcome or finding of another ticker enters a DTE model (DUK, EXC, PEG, SRE and WEC, built at the
 same time, are separate). The range starts on the Monday after the last built week (2022-01-03), so its first date is 2022-01-07, and ends on
@@ -68736,6 +68736,53 @@ Judgement calls that could carry hindsight:
   parts of the filings not read (above).
 
 The hindsight results are added to `staging/retrospective/DTE/FINDINGS.md`: hypotheses, never inputs.
+
+### DTE 2026 (gap fill): no new fact, two more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_dte.py --weekly 2026-12-14 2026-12-27                   # 2 dates, 2026-12-18 and 2026-12-24
+for c in 2026-12-14 2026-12-28; do python3 retro/tools/firewall.py $c DTE; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists one filing on DTE Energy's CIK (936340) from the close of 2026-12-11
+to 2026-12-29, an 8-K. No fact, code or rule changed, so there is no generator; the DTE 2022-2026 rules apply as written:
+
+- **The 8-K adds nothing** (Item 5.02, accepted Friday 2026-12-11 16:16 ET, after the close, so dated 2026-12-14): the Board approved the
+  planned retirement of Trevor F. Lauer, Vice Chairman and Group President, who becomes a Special Advisor to the CEO on 2027-01-01, through
+  July 2027. It states no figure and no guide.
+- **The DTE Vantage sale stays text.** No filing reports it closed, so the pending deal's note and DTE Vantage's place in the published
+  figures are unchanged. The Q3 2026 release's 2027 "pro forma baseline" is still never the current year.
+- **The Q3 2026 print was checked again as complete,** each figure in its own row: the release's EPS ($2.25 reported, $2.30 operating),
+  the DTE Electric segment ($468M against $506M) and the $7.59-7.73 range; the 10-Q's revenue, operating income, diluted shares and
+  electric sales. The 10-Q's third quarter shows no dividend declared per share beyond the $1.17 (first quarter) and $2.33 (second quarter,
+  two declarations) of its equity statement, so the rate in force, $1.17 a quarter, stands.
+- **Facts in force on both dates:** that print (2026-11-05), the FY2025 vintage (2026-02-17), FY25's GAAP $7.03 (the operating range is
+  display only from the Q1 2026 release) and the $4.68 annual dividend.
+- **Anachronism list:** unchanged, no new name reaches a model.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, with the known false warning
+(0.2080 billion diluted shares read as the year 2080). The firewall changes none of the 989 and 991 models before 2026-12-14 (also the day
+the 8-K counts from) and 2026-12-28, with no planted text. With no new fact there is nothing to verify word for word, to control or to grep
+for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-12-12 had no fact to scan.
+`leak_scan` over all 991 models exits non-zero on 35 hits in 1,478,311 pairs, all read, none in a new model: each is the model's own
+current-year revenue in billions ($10.41B on 10 dates of 2014, $12.29B on 11 of 2017, $12.49B on 14 of 2019-2020), equal to a later
+margin in percent. The report and `model.py` of 2026-12-24 were read from top to bottom: no sentence contradicts a fact.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $134.67 | 19.2x (48th) | 1.71x | -0.18 | FAIR | WATCHLIST | 6 of 8 |
+| 2026-12-24 | $137.79 | 19.6x (54th) | 1.93x | -0.28 | RICH | AVOID | 6 of 8 |
+
+- **The class turns on price alone.** 2026-12-18 keeps the FAIR and WATCHLIST of 2026-12-11 ($132.18, Ratio B 1.56x); on 2026-12-24 a
+  price 2.3% higher takes Ratio B over the classifier's 1.75x line, so RICH and AVOID return, as on 2026-11-13 to 2026-12-04. It is not a strong
+  call: with multiples one band richer, or scenario EPS 1.5 points a year higher, 2026-12-24 is FAIR.
+- **The scenarios stand still:** BEAR $64, BASE $147, BULL $176, XBULL $301, the proxy composite 2.50, the EPP floor 16x and $112. The
+  price on 2026-12-24 is 23% above the floor; the conservative case returns +8% over two years.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the DTE 2022-2026 calls, above all FY2019-FY2021 restated
+without DT Midstream (which sets BEAR at -24.8% a year) and GAAP EPS as the anchor while the company guides operating EPS.
 
 ## DUK (Duke Energy Corporation): the eighty-fourth ticker, in staging, 2008-2009
 
