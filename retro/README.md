@@ -58950,7 +58950,7 @@ by hand from `retro_tool series`.
 
 ## BAC (Bank of America)
 
-The Bank of America series contains **988 weekly models** built from archived filings, original-accession XBRL, earnings exhibits, and dated call transcripts. It covers each ISO week from January 4, 2008 to December 4, 2026. Data availability varies by cohort, including early snapshots that display only the house methodology label.
+The Bank of America series contains **991 weekly models** built from archived filings, original-accession XBRL, earnings exhibits, and dated call transcripts. It covers each ISO week from January 4, 2008 to December 24, 2026. The three weeks after December 4 are in "BAC 2026 (gap fill)" below. The other counts in this part are those of the first 988. Data availability varies by cohort, including early snapshots that display only the house methodology label.
 
 | First model | Last model | Weekly models |
 |---|---|---:|
@@ -58959,7 +58959,7 @@ The Bank of America series contains **988 weekly models** built from archived fi
 | 2014-01-10 | 2017-12-29 | 208 |
 | 2018-01-05 | 2018-12-31 | 53 |
 | 2019-01-11 | 2021-12-31 | 156 |
-| 2022-01-07 | 2026-12-04 | 257 |
+| 2022-01-07 | 2026-12-24 | 260 |
 
 **Archived operating data.** The 912 original snapshots use the eligible filing or earnings exhibit comparison. The company-wide growth input uses the latest eligible year-over-year net revenue change when a numerical guide is unavailable in the archive. The report's capital note identifies the standardized risk-based Tier 1 ratio or CET1 ratio according to the measure available on that date. Dates in the source ledger mark when facts become eligible for valuation. [Original filing mirror](https://github.com/mrafayaleem/equity-portfolio-prediction/tree/99c174c9aa57664f99d25ab067eeb605cf04dc76/data) · [Original-accession XBRL](https://github.com/SkeieDK/finance-archive/tree/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858)
 
@@ -58970,6 +58970,55 @@ The Bank of America series contains **988 weekly models** built from archived fi
 **Rebuild and validation.** The builder requires `--provisional --out` and a scratch path outside the repository. Pass the staged folder dates to reproduce the frozen calendar. Use the main builder and fact sheet for the original chronology through 2024. The XBRL and EPS-only instructions add the gap data to the scratch fact sheet. The Git ancestry preserves the separate builder and facts at `c0ab7c5e0c873f98b1f0cf88be85a2b1d686ed84` for January–July 2025 and `576f3f45edbc96c7ed8b60755766710ca3a5da2a` for July 2025–December 2026. The 988 as-traded prices and publication dates were verified. The 76 incremental models rebuilt byte for byte with later financial and market data removed. The 43 preserved calendar-year lint warnings are basis-point values in the credit-cost or pretax-margin signals. [Early source instructions](generators/bac/README.md) · [2025–2026 source instructions](generators/bac/README_LATE.md)
 
 **Outcome labels.** A separate run used Yahoo Finance daily closes and cash dividends for BAC and SPY through December 8, 2026. All 988 models have outcome documents with 3,614 completed horizons. A horizon enters when it fully elapses by the market data cutoff. The within-two-year price path ends at the earlier of the two-year date and the last observed close. These outcome files are hindsight labels. [Series table](../staging/retrospective/BAC/SERIES.md)
+
+### BAC 2026 (gap fill): no new fact, three dates on the Q3 FY26 print
+
+```bash
+git fetch --depth 1 origin 576f3f45edbc96c7ed8b60755766710ca3a5da2a      # only in a shallow checkout
+python3 retro/generators/bac/build_gap_2026.py <scratch> --weekly 2026-12-07 2026-12-24    # 3 dates, 2026-12-11 .. 2026-12-24
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-04, in a scratch folder and copied into the archive once checked. EDGAR lists 465 filings
+on CIK 70858 from the close of 2026-12-04 to 2026-12-29: 444 424B2 and 13 FWP structured-note supplements, five Schedule 13G/As, two Forms 4 and one
+4/A (none read). There is no 8-K, 10-Q or 10-K after 2026-11-20.
+
+- **The one change is the end of a range,** from 2026-12-04 to 2026-12-24, in the source revision that made July 2025 to December 2026
+  (576f3f45): once in its builder and once in its fact sheet, which both refuse a later date. `build_gap_2026.py` takes the revision's own files,
+  moves that date and runs the builder. No fact, rule or line of engine changed. `retro/facts/BAC.json` here is still the sheet through 2024.
+- **Facts in force on all three dates:** the Q3 FY26 supplement (2026-10-14), the FY2025 10-K vintage (2026-02-26) and the $0.32 quarterly dividend.
+  The print was compared with the SEC originals: revenue, provision, expense, pretax income, EPS, diluted shares, average loans, nonperforming
+  assets and the Tier 1 ratio agree with the supplement, and the income statement with the 10-Q of 2026-10-30. That 10-Q declares the same $0.32
+  (on 2026-10-21, payable 2026-12-24), so no dividend was missed.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: `firewall.py` and `controls.py` do not support this builder, so the section's own replay was used. The 988 dates of 2008-01-04 to 2026-12-04
+rebuild byte for byte: 812 from this checkout, 73 from 576f3f45, 27 from c0ab7c5e, 69 from the XBRL generator run on the pinned archive files, and
+the seven EPS-only weeks from `calls_eps_lag.csv`. For those seven the five call transcripts were not fetched, so their hash and header checks were
+not repeated, and the five title lines were taken from the archived models. All 991 models rebuild byte for byte with every fact and price after their own
+date removed. With a false print, vintage, dividend, EPS notice and prices planted from 2026-12-07 none of the 988 earlier models changes and
+all three new ones do; the same false facts dated 2026-12-28 change none of the 991 (prices stop on 2026-12-24, so none was planted there).
+`retro_tool run` passes on all three. With no new fact there is nothing to verify word for word, to control or to grep for, so those were
+not run; `forward_refs` and `selftext` from 2026-12-05 had no fact to scan. `leak_scan`, run on the union of the series' five fact sheets, lists 63 hits in 1,444,341
+pairs over the 988 earlier models, all read (closes, 52-week highs and lows that share digits with a later figure), and none in the three new models.
+The 2026-12-24 report was read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-11 | $45.33 | 11.9x (48th) | 1.48x | -0.85 | RICH | WATCHLIST | 7 of 8 |
+| 2026-12-18 | $46.56 | 12.2x (54th) | 1.66x | -0.95 | RICH | WATCHLIST | 8 of 8 |
+| 2026-12-24 | $47.45 | 12.5x (60th) | 1.80x | -1.04 | RICH | AVOID | 8 of 8 |
+
+- **The tier moves on price alone.** 2026-12-04 was WATCHLIST at $46.80. AVOID starts at Ratio B 1.75x, about $47.16 a share on 2026-12-24.
+- **RICH is a model-against-market gap, not a high multiple:** the P/E is near its 12.0x median. Three of six signals read BEAR on the Q3 FY26 print.
+- **The scenarios stand still:** BEAR $17.25, BASE $52.68, BULL $64.25 ($64.72 on 2026-12-04), XBULL $103.49; the EPP floor is 9x and $34.29, with
+  the price 32-38% above it. The conservative case returns +12% to +18% over two years.
+- **The year's low fell inside the gap,** a close of $44.21 on 2026-12-15.
+
+Judgement calls that could carry hindsight: none new; the three dates inherit the series' own, above all FY25's GAAP $3.81 as the EPS in place of
+a guide and quarterly revenue growth as the growth input. `SERIES.md` keeps its own results column, so its three rows were added to it by hand
+from `retro_tool series`.
 
 ## BLK (BlackRock)
 

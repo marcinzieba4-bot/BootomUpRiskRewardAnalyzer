@@ -4,7 +4,7 @@ The results column shows the financial print used for operating inputs. XBRL mar
 nonperforming-assets-versus-average-loans comparison was unavailable and scored BASE. EPS-only marks seven snapshots
 that retain the preceding operating inputs and record newly reported diluted EPS. Five of those seven also score
 the unavailable credit comparison at BASE.
-Market observations for outcome scoring end on December 8, 2026. A dash indicates an unavailable figure or horizon.
+Market observations for outcome scoring end on December 8, 2026, and on December 24, 2026 for the dates after December 4. A dash indicates an unavailable figure or horizon.
 [Methodology and sources](../../../retro/README.md#bac-bank-of-america).
 
 Point-in-time columns use only information public on the as-of date. The last four columns are hindsight: 2-year total return incl. dividends, its excess vs SPY, the return to the average price over months 12-24 (endpoint-robust), and whether the price-state call held.
@@ -999,3 +999,6 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-20 | $47.04 | Q3 FY26 (2026-10-14) | 1.55 | -0.98 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-11-27 | $49.07 | Q3 FY26 (2026-10-14) | 1.55 | -1.26 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-04 | $46.80 | Q3 FY26 (2026-10-14) | 1.55 | -0.95 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-11 | $45.33 | Q3 FY26 (2026-10-14) | 1.55 | -0.85 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-18 | $46.56 | Q3 FY26 (2026-10-14) | 1.55 | -0.95 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $47.45 | Q3 FY26 (2026-10-14) | 1.55 | -1.04 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
