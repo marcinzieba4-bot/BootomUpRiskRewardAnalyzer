@@ -69512,7 +69512,7 @@ Judgement calls that could carry hindsight:
 
 258 weekly dates, 2022-01-07 to 2026-12-11 (52, 52, 52, 52, 50; none refused), added to the 731 of 2008-2021 at the owner's request ("find
 newest code. do retrospective analysis for DUK, 2022-2026. same rules as before"), built on the coordinating session's branch
-`claude/peaceful-goodall-nfkhoa` (cd06ec16e7, 88 tickers) with nothing else merged in. This is DUK's last range (989 dates in all). The
+`claude/peaceful-goodall-nfkhoa` (cd06ec16e7, 88 tickers) with nothing else merged in. This is DUK's last range (989 dates in all; the series now runs to 2026-12-24, "DUK 2026 (gap fill)"). The
 last date is 2026-12-11, the last date of the other utilities' 2022-2026 ranges, kept although the batch was built on 2026-12-17. The
 method is still r2, the engines' rules and rule-T thresholds are unchanged, and the batch was built in a new session without opening the
 earlier DUK outcomes or findings (`staging/retrospective/DUK/FINDINGS.md`, `SERIES.md` and the 2008-2021 `outcome.json` files were not read
@@ -69693,6 +69693,52 @@ Judgement calls that could carry hindsight:
 - DURABLE with an empty watch list, GENAI read as a technology Duke adopts and load it serves, GLP1 absent;
 - the parts of the filings listed above as not read: a number guided only on a call or in a presentation would be missed, though every
   release and every 8-K's text was read.
+
+### DUK 2026 (gap fill): no new fact, two more weeks on the Q3 2026 print
+
+```bash
+python3 retro/build_duk.py --weekly 2026-12-14 2026-12-27                   # 2 dates, 2026-12-18 and 2026-12-24
+for c in 2026-12-14 2026-12-28; do python3 retro/tools/firewall.py $c DUK; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists two filings on Duke Energy's CIK (1326160) from the close of
+2026-12-11 to 2026-12-29: a 424B3 and one Form 4 (not read). There is no 8-K, 10-Q or 10-K. No fact, code or rule changed, so there is no
+generator; the DUK 2022-2026 rules apply as written:
+
+- **The 424B3 adds nothing** (accepted 2026-12-14 12:46 ET, during the session): the pricing supplement of the PremierNotes, Duke's
+  floating rate demand notes, sets their weekly rate (4.25%, a 4.34% yield). It is debt: no share count, guide or restated figure.
+- **The Q3 2026 print was checked again as complete,** each figure in its own row of the release: EPS $1.99 against $1.81, revenue $9,104M,
+  pre-tax income $1,949M, 780 million shares, Duke Energy Carolinas' sales of 27,274 GWh and the narrowed $6.70-6.80 range; the 10-Q's $1.085
+  dividend is in the fact sheet. The four 8-Ks between the print and 2026-12-11 were read again and are listed under `no_change_8k`.
+- **Facts in force on both dates:** that print (2026-11-05), the FY2025 vintage (2026-02-26), the FY2026 range's midpoint of $6.75 and the
+  $4.34 annual dividend.
+- **Anachronism list:** unchanged, no new name reaches a model.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte (from the folder dates, as a `--weekly` rebuild gives 2014-01-03 in
+place of 2013-12-31). `retro_tool run` passes on both, without warnings. The firewall changes none of the 989 and 991 models before
+2026-12-14 (also the 424B3's day) and 2026-12-28, with no planted text. With no new fact there is nothing to verify word for word, to control
+or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from 2026-12-12 had no fact to scan.
+`leak_scan` over all 991 models (in four parts) exits non-zero on 781 hits in 1,503,624 pairs, none after 2020-05-08 and all read by type: 755
+are the acceptance notes "after the close" (645) and "during the session" (110) in the models' own source lists, words that later prints
+carry as a field, and 26 are the model's own closing price or 52-week high or low of 2008-2012, equal to a later figure. The report and
+`model.py` of 2026-12-24 were read from top to bottom: no sentence contradicts a fact, though the engine's fixed "The rally is in the
+multiple, not the numbers" stands beside a franchise EBIT up 16.5%; it is in earlier models too (2026-12-11 among them), so it was left.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $125.48 | 18.6x (61st) | 1.05x | -0.95 | RICH | ACCUMULATE | 7 of 8 |
+| 2026-12-24 | $129.14 | 19.1x (74th) | 1.49x | -1.07 | RICH | WATCHLIST | 8 of 8 |
+
+- **RICH throughout, the tier on price alone:** WATCHLIST on 2026-12-11 ($126.85, Ratio B 1.19x), ACCUMULATE a week later as the price falls
+  1.1%, WATCHLIST again as it rises 2.9%. Class and tier read different things: RICH is the adjusted gap (at or below -0.5, the price asks
+  more than the numbers support), the tier is Ratio B.
+- **The scenarios stand still:** BEAR $104, BASE $136, BULL $146, XBULL $174, the proxy composite 2.60, the EPP floor 16x and $108. The
+  price on 2026-12-24 is 20% above the floor; the conservative case returns +7% over two years.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the DUK 2022-2026 calls, above all the company's adjusted EPS as
+the history and the guide's midpoint as the anchor, and FY2021 restated without Commercial Renewables (which sets BEAR at -2.5% a year).
 
 ## PEG (Public Service Enterprise Group Incorporated): the eighty-sixth ticker, in staging, 2008-2009
 
