@@ -44517,7 +44517,7 @@ The hindsight results are in `staging/retrospective/AMGN/FINDINGS.md` (section "
 ### AMGN 2022-2026
 
 256 weekly dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches), on the same method, engine and rule-T
-thresholds; none is refused. This is AMGN's last range: the series now runs 2008-01-04 to 2026-11-27 (988 dates). The owner asked for
+thresholds; none is refused. This is AMGN's last range (the series now runs to 2026-12-24, "AMGN 2026 (gap fill)"): 2008-01-04 to 2026-11-27 (988 dates). The owner asked for
 2022-2026 ("same rules as before"); the code is branch `claude/determined-ramanujan-cxdmz3` at 7e971b58, the coordinating session's
 merge holding AMGN 2008-2021. The fact sheet only gains facts: `retro/generators/amgn/gen_amgn_2226.py` appends to the 2008-2021 sheet
 that the four earlier generators write and asserts every earlier source, vintage, print, guide, dividend and the rule-T block unchanged;
@@ -44696,6 +44696,55 @@ Judgement calls that could carry hindsight:
   release and every 8-K's guidance passages were read).
 
 The hindsight results are in `staging/retrospective/AMGN/FINDINGS.md` (section "2022-2026"): hypotheses, never inputs.
+
+### AMGN 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/build_amgn.py --weekly 2026-11-30 2026-12-27                   # 4 dates, 2026-12-04 .. 2026-12-24
+for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c AMGN; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists one filing on Amgen's CIK (318154) from the close of 2026-11-27 to
+2026-12-29, an 8-K, read in full with its exhibit. There is no 10-Q or 10-K. No fact, code or rule changed, so there is no generator; the
+AMGN 2022-2026 rules apply as written:
+
+- **The 8-K adds nothing** (0001193125-26-504465, Items 1.01 and 7.01, accepted Monday 2026-12-21 09:04 ET, before the open). It is a research
+  collaboration and a minority investment, not a merger: agreements of 2026-12-19 with Soufflé Therapeutics on siRNA medicines, with "a $500
+  million one-time upfront payment within 30 days following the effective date", milestones of up to $6.35 billion, and "at least $150
+  million and up to $200 million in cash" for Soufflé common stock. Both await antitrust clearance. The filing gives no EPS, revenue or
+  margin figure for Amgen, no guide, no change to one, and no pro forma statement. The section's own readings cover it: the BeiGene, Kyowa
+  Kirin and Teneobio 8-Ks added nothing, and a deal is text until it closes. The upfront payment will reach the model through a reported
+  quarter or a guide that includes it.
+- **Facts in force on all four dates:** the Q3 2026 print and its FY2026 guide (2026-11-04: GAAP EPS $18.34-19.28, revenue $38.9-39.7B), the
+  FY2025 10-K and its $2.52 quarterly dividend. The print was compared with its release again and is complete. The Q3 2026 10-Q (accepted
+  2026-11-03 18:37 ET) states the same $2.52, declared in October 2026 for the fourth quarter. No filing states a rate for the first quarter
+  of 2027 yet; by the section's rule it comes from the FY2026 10-K.
+- **Anachronism list:** unchanged. Soufflé is named in no AMGN model.
+
+Checks: the 988 dates of 2008-01-04 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four, without warnings. The
+firewall changes none of the 988 and 992 models before 2026-11-30 and 2026-12-28, with no planted text. With no new fact there is nothing to
+verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `forward_refs` and `selftext` from
+2026-11-28 had no fact to scan. `leak_scan` over all 992 models (in four parts) lists 45 hits in 1,532,767 pairs, all read, none in a model
+after 2018-01-26: 41 are the model's own guide midpoint ($15.05B for FY2008, $17.25B for FY2012, $22.85B for FY2017), 2 its own close and 2
+its own 52-week low. The model and report of 2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $485.35 | 25.8x (89th) | 16.25x | -1.10 | RICH | AVOID | 7 of 8 |
+| 2026-12-11 | $472.32 | 25.1x (88th) | 10.12x | -1.05 | RICH | AVOID | 7 of 8 |
+| 2026-12-18 | $475.54 | 25.3x (89th) | 11.19x | -1.06 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $476.44 | 25.3x (89th) | 10.83x | -1.06 | RICH | AVOID | 7 of 8 |
+
+- **No class or tier changes,** from 2026-11-27 ($474.08, RICH, AVOID) on. Only the price and the window move.
+- **The scenarios stand still:** BEAR $101-102, BASE $456-458, BULL $509-511, XBULL $828; the EPP floor is 17x and $320, with the price 48-52%
+  above it. The conservative case returns -6% to -9% over two years.
+- **Ratio B is this high because the price is 5-8% below BULL,** so a small move in the price moves it a lot. The one variant that is not
+  RICH uses multiples one band richer (Ratio B 1.00-1.08x, FAIR).
+
+Judgement calls that could carry hindsight: none new; the four dates inherit the AMGN 2022-2026 calls, above all GAAP EPS as the anchor while
+the company also guides non-GAAP EPS ($22.90-23.70 for FY2026).
 
 ## SYK (Stryker Corporation): the fifty-third ticker, in staging, 2008-2009
 
