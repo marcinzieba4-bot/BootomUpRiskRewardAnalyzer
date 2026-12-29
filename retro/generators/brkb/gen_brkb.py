@@ -285,7 +285,7 @@ def generate(root):
              'Published is the effective US trading date. Q4 is the year less nine months except for direct quarterly disclosures. '
              'Groups list the current and prior fiscal year from one statement. PDF pages count the cover. '
              'Operating earnings use the original annual basis for a separate sensitivity only.',
-        ticker='BRK.B', start='2008-01-04', end='2026-12-11',
+        ticker='BRK.B', start='2008-01-04', end='2026-12-24',
         business='Berkshire combines insurance and reinsurance with a diversified group of operating businesses.',
         history_note='The opening EPS history starts after FY2001. The FY2005 five-year table reports a $1.5B after-tax attack loss against $795M of net earnings.',
         old_ratio=30, split=dict(published='2010-01-21', source='BRKS', factor=50),
