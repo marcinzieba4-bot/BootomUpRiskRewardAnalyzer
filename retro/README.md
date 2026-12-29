@@ -60044,6 +60044,60 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/PGR/FINDINGS.md`: hypotheses, never inputs.
 
+### PGR 2026 (gap fill): no new fact, two dates on the Q3 2026 print; the November release and the Fetch agreement read
+
+```bash
+python3 retro/build_pgr.py --weekly 2026-12-14 2026-12-27                    # 2 dates, 2026-12-18 and 2026-12-24
+for c in 2026-12-12 2026-12-28; do python3 retro/tools/firewall.py $c PGR; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists seven filings on Progressive's CIK (80661) from the close of
+2026-12-11 to 2026-12-28: three Forms 4 and two Forms 144 (not read) and two 8-Ks, both read in full. There is no 10-Q or 10-K. No fact,
+builder, engine or rule changed, so there is no generator; the PGR 2022-2026 rules apply as written. The fact sheet is untouched: the two
+8-Ks are recorded here, not in its `monthly_releases` and `other_8k` lists, which no model reads.
+
+- **Facts in force on both dates:** the Q3 2026 print (2026-10-14), the FY2025 10-K, FY25's GAAP EPS of $19.23 (no guide in any filing) and
+  the $13.90 dividend. The print was compared with its release again and is complete; the release states no dividend, and the 10-Q of
+  2026-11-02 and the 8-K of 2026-08-10 state the same $0.10 a quarter.
+- **Adds nothing: the November 2026 results** (8-K Item 7.01, accepted Wednesday 2026-12-16 08:45 ET, before the open). A month and the year
+  to date, no quarter, so no print (the rule of 2008-2009), and no guide. For the record: November net income $595M against $958M, with $256M
+  of net realized losses on securities, and a combined ratio of 90.8 against 87.1. No model shows these figures.
+- **No dividend for 2026 is stated yet.** The November results of 2024 and 2025 stated that December's annual dividend; this release does not
+  mention one, and neither does the other 8-K. So the rule keeps the latest declared rate, $13.90, of which $13.50 is the annual dividend
+  declared in December 2025. An earlier filing gap was the same: the declarations of December 2020 and 2021 first appear in the January
+  releases, and the decisions for 2022 and 2023 in the 10-Ks. The 6.0% yield and the conservative case's $28.63 of dividends rest on it.
+- **Adds nothing: the agreement to acquire Fetch Pet Insurance** (8-K Item 7.01, accepted Friday 2026-12-18 10:12 ET, during the session) "for
+  approximately $1.2 billion in cash", subject to regulatory approvals. It is a pending deal with no figure the model takes, and Progressive's
+  reported figures stand until it closes (the ARX reading of 2014-2015: nothing until consolidation).
+- **Anachronism list:** "Fetch Pet Insurance" (2026-12-18) joins `taxonomy_eras.json`: EDGAR full-text search under CIK 80661 has 2 hits, both
+  that filing. No PGR or WEC model contains it; the other tickers' models were not in this checkout and were not searched.
+
+Checks: the 990 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both; each draws the known false
+calendar-year warning (2049, the digits of `TAX_RATE` 0.2049). The firewall changes none of the 990 and 992 models before 2026-12-12 and
+2026-12-28, with no planted text. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the
+controls and that grep were not run; `selftext` from 2026-12-12 had no fact to scan, and `forward_refs` over all 242 facts finds 0.
+`leak_scan` over all 992 models (in four parts) lists 117 hits in 2,057,857 pairs, all read, all before 2018: each is that date's own close, a
+low close or a 52-week low or high. The model and report of 2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Against the $211.53 floor | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $226.08 | 11.8x (28th) | 0.61x | +0.57 | +7% | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $230.46 | 12.0x (30th) | 0.63x | +0.55 | +9% | CHEAP | BUY | 7 of 8 |
+
+- **No class or tier changes** from 2026-12-11 ($223.23, 0.60x, CHEAP, BUY). Only the price moves: BEAR $8.32, BASE $293.47, BULL $582.42; the
+  conservative case returns +34% and +31% over two years.
+- **The floor and the scenarios rest on FY25's $19.23** (11x and 14.4x), while the year to November 2026 earned $17.29 a share against $17.28 a
+  year earlier, a figure the frozen rules do not read.
+
+How far each call moves the classes (`sens_pgr_2226.py`'s variants on the two dates, and one more; no outcome consulted): a five-year window,
+FY2022 excluded or without its impairment, FY2025 without the policyholder credits, revenue as premiums, every signal at BEAR or at XBULL,
+and the dividend at four times $0.10 alone: none moves a class or a tier.
+
+Judgement calls that could carry hindsight: none new; the 2025 annual dividend kept as the latest declared (no class either way). The rest
+are the PGR 2022-2026 calls.
+
 ## KKR (KKR & Co. L.P.): the seventy-seventh ticker, in staging, from its 2010 listing
 
 The KKR series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
@@ -68344,6 +68398,53 @@ Judgement calls that could carry hindsight:
   though every release, every 8-K's text and every filed presentation was read.
 
 The hindsight results are in `staging/retrospective/WEC/FINDINGS.md`: hypotheses, never inputs.
+
+### WEC 2026 (gap fill): no new fact, two dates on the Q3 2026 print, the class turning on the price
+
+```bash
+python3 retro/build_wec.py --weekly 2026-12-14 2026-12-27                    # 2 dates, 2026-12-18 and 2026-12-24
+for c in 2026-12-12 2026-12-28; do python3 retro/tools/firewall.py $c WEC; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-12-11. EDGAR lists no filing of any kind on WEC Energy Group's CIK (783325) after
+2026-12-07. No fact, builder, engine or rule changed, so there is no generator; the WEC 2022-2026 rules apply as written:
+
+- **Facts in force on both dates:** the Q3 2026 print and its FY2026 EPS range of $5.60-5.64 (2026-10-29), the electric sales of the Q3 2026
+  10-Q (2026-10-30), the FY2025 10-K and the $0.9525 quarterly dividend. The print was compared with its release and 10-Q again and is
+  complete; the 10-Q states the same dividend rate.
+- **The planned dividend stays unread, as decided in 2022-2026:** the deck of 2026-12-04 says the board "announced its plan to raise the
+  quarterly dividend by 7.1% or $1.02 per share effective the first quarter of 2027". An intention is not a declared rate; the Q4 release
+  should state the declaration.
+- **Anachronism list:** unchanged, no new name.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte. `retro_tool run` passes on both, without warnings. The firewall changes
+none of the 989 and 991 models before 2026-12-12 and 2026-12-28, with no planted text (the two cutoffs in separate copies). With no new fact
+there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls and that grep were not run; `selftext` from
+2026-12-12 had no fact to scan, and `forward_refs` over all 489 facts finds 0. `leak_scan` over all 991 models (in four parts) lists 4 hits in
+1,618,223 pairs, all read, all before 2013: one is that date's own close, three its lowest close of 52 weeks. The model and report of
+2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Against the $101 floor | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-18 | $114.63 | 20.4x (46th) | 0.37x | -0.20 | +13% | CHEAP | BUY | 6 of 8 |
+| 2026-12-24 | $117.86 | 21.0x (58th) | 0.51x | -0.52 | +17% | RICH | BUY | 3 of 8 |
+
+- **CHEAP to RICH on a 2.8% rise and no news.** 2026-12-11 was CHEAP at $115.05 and 2026-12-04 RICH at $119.32. A date is RICH once the
+  adjusted gap is -0.50 or lower, and 2026-12-24 is past that line by 0.02. Five of its eight robustness variants read CHEAP: it is not a firm call.
+- **Why the gap moves so fast:** BASE, BULL and XBULL all grow EPS at +8.7%/yr (Q3's revenue growth is above both the decade's rate and its best
+  two-year run), so the scenario prices ($137, $149, $163) differ only by the multiple and a small price change moves the implied composite far.
+- **The tier and the class disagree on 2026-12-24:** Ratio B of 0.51x gives BUY, the composite gives RICH. The conservative case returns +18%
+  and +15% over two years.
+
+How far each call moves the classes (`sens_wec_2226.py`'s variants on the two dates, and one more; no outcome consulted):
+- 2026-12-18 turns RICH with a five-year window, BASE at 0%, every signal at BEAR, or FY25's EPS in place of the guide;
+- 2026-12-24 turns CHEAP with 2023-2025 at GAAP or every signal at XBULL; both dates turn FAIR with GAAP EPS throughout;
+- the electric sales, the presentations' ranges, the "upper end" words, the declared dividends unused and the planned $1.02: no class, no tier.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the WEC 2022-2026 calls, above all the adjusted 2023-2025 EPS and
+BASE on the latest quarter's revenue growth, and here those calls decide the class.
 
 ## DTE (DTE Energy Company): the eighty-third ticker, in staging, 2008-2009
 
