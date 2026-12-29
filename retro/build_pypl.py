@@ -84,7 +84,7 @@ FACTS = os.path.join(HERE, "facts", "PYPL.json")
 ENGINE = os.path.join(HERE, "templates", "pypl_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PYPL")
 SYMBOL = "PYPL"
-GATE_RANGES = [("2008-01-01", "2015-12-31"), ("2016-01-01", "2017-12-29"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-11-27")]
+GATE_RANGES = [("2008-01-01", "2015-12-31"), ("2016-01-01", "2017-12-29"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-24")]
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"tpv": (22, 24, 25, 26), "accounts": (8, 10, 13, 16), "revenue": (11, 15, 19, 28),
                      "txn_margin": (-230, -190, -150, -30), "op_margin": (-150, -40, 70, 320)}
