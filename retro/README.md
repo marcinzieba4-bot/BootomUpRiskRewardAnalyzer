@@ -36648,9 +36648,9 @@ python3 retro/build_hon.py --weekly 2026-11-30 2026-12-27                    # 4
 for c in 2026-11-30 2026-12-28; do python3 retro/tools/firewall.py $c HON; done
 ```
 
-Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists ten filings on Honeywell's CIK (773840) from the close of 2026-11-27 to
-2026-12-29: one 8-K, a Form 3, five Forms 4 and three Forms 144 (the last nine not read). There is no 10-Q or 10-K. No fact or rule changed,
-so there is no generator; the HON 2022-2026 rules apply as written:
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists four filings on Honeywell's CIK (773840) from the close of 2026-11-27 to
+2026-12-29: one 8-K, a Form 3 and two Forms 4 (the last three not read). There is no 10-Q or 10-K. No fact or rule changed, so there is no
+generator; the HON 2022-2026 rules apply as written:
 
 - **The 8-K adds nothing** (Items 5.02 and 7.01, accepted Monday 2026-11-30 07:09 ET, before the open). It was read in full with its exhibit
   99.1: Dr. Udit Batra joins the board as an independent director on 2026-12-01. The Item 7.01 part only furnishes the press release on
