@@ -32739,7 +32739,7 @@ Seen in the build (method behaviour, not tuned):
 Judgement calls that could carry hindsight: none new; the five dates inherit the CHTR 2022-2026 calls, above all the history and P/E window
 starting in 2018.
 
-## FANG (Diamondback Energy): the thirty-ninth ticker, in staging, built from 2014-02-21 (to 2026-11-27 so far)
+## FANG (Diamondback Energy): the thirty-ninth ticker, in staging, built from 2014-02-21 (to 2026-12-24 so far)
 
 The FANG series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/FANG.json`, generated from the filings by `retro/generators/fang/gen_fang.py`), builder (`retro/build_fang.py`, a gate
@@ -32751,7 +32751,8 @@ parameter, outcome or finding of another ticker (XOM included) enters FANG's fil
 (`data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json`, any live `*_signal_model.py`). Outputs go to
 `staging/retrospective/FANG/`, which held only `GATE.md`, the builder's refusal of each date, until "FANG 2014-2017" built its models. "FANG 2018-2021"
 extends the series to 2021-12-31 (`gen_fang_1821.py`), with the dividend and the distorted-year encoding in the builder; "FANG 2022-2026"
-to 2026-11-27 (`gen_fang_2226.py`), with a Q4 release's restated prior year, the base dividend and the EV and AI words.
+to 2026-11-27 (`gen_fang_2226.py`), with a Q4 release's restated prior year, the base dividend and the EV and AI words; "FANG 2026 (gap
+fill)" to 2026-12-24, with no new fact.
 
 ```bash
 python3 retro/tools/edgar.py index 1539838 <dir>                            # the downloads (outside the repository)
@@ -33366,6 +33367,66 @@ Judgement calls that could carry hindsight (the builder knows what oil prices, D
 - the last date 2026-11-27, built the day after (the NEM rule).
 
 Hindsight outcomes and findings, labelled as such, are in `staging/retrospective/FANG/FINDINGS_2226.md`: hypotheses, never inputs.
+
+### FANG 2026 (gap fill): no new fact, four dates on the Q3 2026 print
+
+```bash
+python3 retro/tools/edgar.py fetch 1539838 <dir> --from 2026-11-01 --to 2026-12-29 --forms 8-K 10-Q 424B7 "SCHEDULE 13D/A"   # read only
+python3 retro/build_fang.py --weekly 2026-11-30 2026-12-27                   # 4 dates, 2026-12-04 .. 2026-12-24
+python3 retro/build_fang.py --gate-md                                        # GATE.md: 992 dates, 321 refused
+for c in 2026-11-30 2026-12-14 2026-12-22 2026-12-28; do python3 retro/tools/firewall.py $c FANG; done
+```
+
+Built on 2026-12-29, to close the weeks after 2026-11-27. EDGAR lists ten filings on Diamondback's CIK (1539838) from the close of 2026-11-27 to
+2026-12-29: three Forms 4, a Form 144 and a Schedule 13G (not read), and five that were read. No fact or rule changed, so there is no
+generator; in the builder only the last `GATE_RANGES` date and one usage line changed. The FANG 2022-2026 rules apply as written.
+
+- **Facts in force on all four dates:** the Q3 2026 print (2026-11-03), the FY2025 10-K, FY24's GAAP EPS of $15.53 (FY2025 stays excluded for its
+  impairment) and the $4.72 base dividend. The dividend was compared with the Q3 2026 release and 10-Q again: "raising it to $1.18 per
+  common share", so nothing was missed.
+- **Adds nothing, each read:**
+  - *8-K of 2026-12-11 18:58 ET (1.01, 2.03; it would count from 2026-12-14):* a term loan agreement of up to $1.5 billion, not yet funded, for the purchase of
+    Spanish Peak Energy, Lone Peak Energy and DE West Texas from Double Eagle. The model takes no debt or interest figure.
+  - *424B7 of 2026-12-21 17:08 ET (2026-12-22):* the purchase closed on 2026-12-18 for about $2.15 billion of cash and 15,561,280 new shares,
+    which the sellers may now resell. "We will not receive any proceeds from the sale of the shares by the selling stockholders."
+  - *8-K of 2026-12-21 17:14 ET (8.01):* the legal opinion on those shares.
+  - *8-K of 2026-12-21 17:50 ET (8.01) and the Schedule 13D/A of 2026-12-23:* the agreement under which SGF FANG Holdings may sell shares to the
+    company is extended through 2027 (up to 20,000,000 more shares); 5,579,067 shares repurchased since 2026-10-01 for $991 million.
+- **The new shares are not put into the share count.** 289,540,744 shares were outstanding on 2026-12-18, 5.4% of them new. The frozen rule takes diluted
+  weighted average shares from the annual filings and the latest print, and an acquisition as the filings consolidate it (the Endeavor and Double Eagle
+  2025 rule). The shares and the acquired revenue enter together with the prints that report them. No filing in the gap has a pro forma figure, and the
+  announcement of 2026-11-16, before the gap, has only production, an EBITDA multiple and "accretive" in words: no revenue, EPS or margin guide.
+- **Anachronism list:** unchanged. No model names the acquired companies.
+
+Checks: the 667 models of 2014-02-21 to 2026-11-27 rebuild byte for byte. `retro_tool run` passes on all four. The firewall changes none of the
+667, 669, 670 and 671 models before the four cutoffs, with no planted text, and no refusal; at 2026-12-22 and 2026-12-28 it exits 1 by its own rule,
+as no weekly date follows the plant for the gate's control (the 2026-11-28 case above). The gate's controls over 2008-01-01 to 2026-12-27: 17 of 17. With no new
+fact there is nothing to verify word for word or to control in the models, so `verbatim.py` and `controls_fang_models.py` were not run; `forward_refs`
+and `selftext` from 2026-11-28 had no fact to scan. `leak_scan` over all 671 models lists 1 hit in 526,617 pairs, read: 2020-02-28's own 52-week low close
+($59.48, equal to a later margin). A grep of all models for the gap filings' names and figures finds none. The model and report of
+2026-12-24 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $182.37 | 11.7x (54th) | 0.84x | -0.28 | CHEAP | ACCUMULATE | 6 of 8 |
+| 2026-12-11 | $170.04 | 10.9x (48th) | 0.72x | -0.15 | CHEAP | BUY | 7 of 8 |
+| 2026-12-18 | $169.85 | 10.9x (48th) | 0.72x | -0.16 | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $174.95 | 11.3x (50th) | 0.77x | -0.21 | CHEAP | ACCUMULATE | 7 of 8 |
+
+- **The class does not change** from 2026-11-27 ($182.26, CHEAP, ACCUMULATE). **The tier goes to BUY and back** on the price alone.
+- **The scenarios stand still:** BEAR $42, BASE $272-274, BULL $347-349, XBULL $467; the EPP floor is 9x and $140, with the price 22-30% above it.
+- **CHEAP here is a P/E at its own median, not a low one.** It rests on BASE growth of +24.5%/yr, the third quarter's revenue growth of 38.4% (partly
+  acquired) carried forward less the share issuance.
+- **A fixed engine sentence does not fit** (not changed; it is in earlier reports too): "The rally is in the multiple, not the numbers", beside revenue up 38.4%.
+
+How far each call moves the four dates (one input changed, `sens_fang_2226.py`'s variants; no outcome consulted): **FY2025 kept at GAAP $5.73, or at the
+adjusted $13.37, makes all four RICH**, and so does every signal at its BEAR value. Every signal at XBULL, no net share change, FY2024 at the
+adjusted $16.57, the FY2021 restatement and the dividend change no class.
+
+Judgement calls that could carry hindsight: the new shares left out until a print reports them (the frozen rule, decided for Endeavor). The rest are the FANG
+2022-2026 calls, above all FY2025 excluded, which decides the class on all four dates.
 
 ## TRGP (Targa Resources Corp.): the fortieth ticker, in staging, from its first full year of EPS
 
