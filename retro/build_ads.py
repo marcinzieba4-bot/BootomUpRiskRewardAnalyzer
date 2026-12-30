@@ -30,6 +30,7 @@ The method r2 inputs map as follows (retro/README.md, "ADS"):
   python3 retro/build_ads.py --weekly 2008-01-01 2009-12-31; python3 retro/build_ads.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_ads.py --weekly 2014-01-06 2017-12-31; python3 retro/build_ads.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_ads.py --weekly 2022-01-03 2026-12-18
+  python3 retro/build_ads.py --weekly 2026-12-21 2026-12-27
   python3 retro/build_ads.py --gate-md          # staging/retrospective/ADS/GATE.md
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ADS/20*/ --no-index
 """
@@ -493,7 +494,7 @@ CATALYST_4      = {R(cat4)}
     return tag, latest["quarter"], stage
 
 
-def gate_md(facts, raw, start="2008-01-01", end="2026-12-18"):
+def gate_md(facts, raw, start="2008-01-01", end="2026-12-27"):
     """GATE.md: every weekly date and the reason it is refused, or that it is built."""
     every = _weekly_dates(start, end, sorted(raw), facts["prints"] + facts["unreached_prints"])
     rows = [(d, unreached(facts, d)) for d in every]
