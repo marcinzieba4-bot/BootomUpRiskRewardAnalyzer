@@ -34005,6 +34005,51 @@
       "published": "2026-12-11",
       "usd_per_eur": 1.082,
       "source": "ECB"
+    },
+    {
+      "published": "2026-12-14",
+      "usd_per_eur": 1.0754,
+      "source": "ECB"
+    },
+    {
+      "published": "2026-12-15",
+      "usd_per_eur": 1.0733,
+      "source": "ECB"
+    },
+    {
+      "published": "2026-12-16",
+      "usd_per_eur": 1.0704,
+      "source": "ECB"
+    },
+    {
+      "published": "2026-12-17",
+      "usd_per_eur": 1.0711,
+      "source": "ECB"
+    },
+    {
+      "published": "2026-12-18",
+      "usd_per_eur": 1.0704,
+      "source": "ECB"
+    },
+    {
+      "published": "2026-12-21",
+      "usd_per_eur": 1.0707,
+      "source": "ECB"
+    },
+    {
+      "published": "2026-12-22",
+      "usd_per_eur": 1.069,
+      "source": "ECB"
+    },
+    {
+      "published": "2026-12-23",
+      "usd_per_eur": 1.0678,
+      "source": "ECB"
+    },
+    {
+      "published": "2026-12-24",
+      "usd_per_eur": 1.0695,
+      "source": "ECB"
     }
   ],
   "fx_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip"

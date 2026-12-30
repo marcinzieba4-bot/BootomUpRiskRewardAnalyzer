@@ -47,7 +47,7 @@ def verify(directory, download):
     with ZipFile(cached('eurofxref-hist.zip', ECB)) as z:
         rows = csv.reader(z.read(z.namelist()[0]).decode('utf-8').splitlines())
         assert next(rows)[:2] == ['Date', 'USD']
-        observed = {d: float(x) for d, x, *_ in rows if '2005-01-01' <= d <= '2026-12-11'}
+        observed = {d: float(x) for d, x, *_ in rows if '2005-01-01' <= d <= '2026-12-24'}
     return observed
 
 

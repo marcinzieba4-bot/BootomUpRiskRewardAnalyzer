@@ -184,7 +184,7 @@ def literal(value):
 
 
 def build(as_of, facts, raw, spx, engine, out):
-    if as_of not in raw or not '2008-01-01' <= as_of <= '2026-12-11':
+    if as_of not in raw or not '2008-01-01' <= as_of <= '2026-12-24':
         raise ValueError(f'{as_of} outside the supported ADR sessions')
     if retro_tool.split_factor(retro_tool.chart(SYMBOL), as_of) != 1:
         raise ValueError('An ADR factor requires a share-basis review')
