@@ -1,6 +1,6 @@
 # Deutsche Telekom AG · DTEGY
 
-The [ledger](../../facts/DTEGY.json) feeds the [ADR builder](../../build_dtegy.py) and [r2 engine](../../templates/dtegy_engine.py.tmpl). All 989 weekly valuations from January 4, 2008 through December 11, 2026 are eligible. The first uses FY2006 and Q3 2007, the last FY2025 and Q3 2026. **Excluded earnings years still have weekly valuations.** The builder carries the last usable diluted EPS estimate forward, which can leave the estimate several years old.
+The [ledger](../../facts/DTEGY.json) feeds the [ADR builder](../../build_dtegy.py) and [r2 engine](../../templates/dtegy_engine.py.tmpl). All 991 weekly valuations from January 4, 2008 through December 24, 2026 are eligible (the last two added on December 30, 2026). The first uses FY2006 and Q3 2007, the last FY2025 and Q3 2026. **Excluded earnings years still have weekly valuations.** The builder carries the last usable diluted EPS estimate forward, which can leave the estimate several years old.
 
 ## Reproduce the ledger
 
@@ -23,7 +23,7 @@ python3 "$G/verify_sources.py" --cache "$D/sources" --download
 python3 "$G/verify_sources.py" --cache "$D/sources"
 ```
 
-The original pass matched **97 PDF SHA-256 digests, 887 page and field checks and 5,619 ECB fixings**. [sources.json](sources.json) lists the document URL, release date, digest, physical PDF page and normalized lines for each excerpt. Page numbers count from the first PDF page. Some checks use the same line for several fields. Poppler version, reissued files and changed download links can affect the result. Inspect the document if a digest changes. Matching lines establishes where figures came from. Selection of columns, descriptions of management guidance and judgments about recurring costs still require review. The extra SEC and issuer HTML sources below are outside the PDF test.
+The original pass matched **97 PDF SHA-256 digests, 887 page and field checks and 5,619 ECB fixings**. The gap fill of December 30, 2026 adds nine fixings (5,628, all matched). [sources.json](sources.json) lists the document URL, release date, digest, physical PDF page and normalized lines for each excerpt. Page numbers count from the first PDF page. Some checks use the same line for several fields. Poppler version, reissued files and changed download links can affect the result. Inspect the document if a digest changes. Matching lines establishes where figures came from. Selection of columns, descriptions of management guidance and judgments about recurring costs still require review. The extra SEC and issuer HTML sources below are outside the PDF test.
 
 ## Reproduce the weekly models
 
@@ -46,13 +46,13 @@ engine = dt.ENGINE.read_text(encoding='utf-8')
 out = Path(sys.argv[1])
 counts = []
 for start, end in RANGES:
-    days = dt.weekly_dates(start, end, sorted(prices), facts['prints'])
+    days = dt.weekly_dates(start, min(end, '2026-12-24'), sorted(prices), facts['prints'])
     counts.append(len(days))
     for day in days:
         dt.build(day, facts, prices, spx, engine, out)
         model = Path(day) / 'model.py'
         assert (out / model).read_bytes() == (dt.OUT / model).read_bytes(), day
-assert counts == [105, 209, 208, 209, 258]
+assert counts == [105, 209, 208, 209, 260]
 print(sum(counts), 'matching models')
 PY
 python3 retro/tools/extended_review.py DTEGY replay --cache retro/.cache
@@ -79,7 +79,7 @@ Coverage of ad hoc announcements is selective. Partial updates leave the last fu
 
 The [November 8, 2007 interim report](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:f385de72-5b0f-4f6a-bd98-6ff646a0fb40/original/as/DL_071108-q3-pdf.data.pdf?attachment=true) on PDF page 2 states that one ADS represents one ordinary share. [Deutsche Telekom's ADR history](https://www.telekom.com/en/investor-relations/share/adr-program) confirms the ratio and the June 21, 2010 start of OTCQX trading. The ledger dates this public trading event independently of the current webpage. The continuous [USD price archive](https://finance.yahoo.com/quote/DTEGY/history) spans NYSE DT through June 18, 2010 and OTCQX DTEGY thereafter. No split scaling is applied. OTC liquidity and spreads can make a closing price harder to realize.
 
-* [eurusd.csv](eurusd.csv) contains the USD column from the [ECB historical reference rates](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip), January 3, 2005 through December 11, 2026. Each reference rate is assumed available by the regular US close. The last published fixing carries through ECB holidays, with a six-calendar-day maximum gap. A single historical extract cannot rule out past revisions.
+* [eurusd.csv](eurusd.csv) contains the USD column from the [ECB historical reference rates](https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip), January 3, 2005 through December 24, 2026. Each reference rate is assumed available by the regular US close. The last published fixing carries through ECB holidays, with a six-calendar-day maximum gap. A single historical extract cannot rule out past revisions.
 * Historical P/E divides the day's USD close by the applicable euro EPS times that day's USD per EUR rate. Price observations are limited to ten trailing years and the available earnings history. Historical earnings use the vintage public on the **valuation date**. Daily multiples within that window can change at the next annual report. The latest fixing translates estimated EPS and dividends and stays constant in the scenarios. Growth remains in euros. Volatility and beta use USD returns and the S&P 500.
 * The annual cash input is the most recently reported full-year gross proposal, including cash equivalents of optional scrip, before fees and withholding. The [FY2025 report](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:61d5ecdd-8be5-4026-aef7-780027d2d83f/original/as/DT%2025%20Annual%20Report.data.pdf?attachment=true) on February 26, 2026 gives €1.00. The [November 5 presentation](https://corporate-media.telekom.com/adobe/assets/urn:aaid:aem:71b77ad0-2aa5-4e59-8f01-8dc85b17ce07/original/as/2026%20Q3_final.pdf?attachment=true) on page 4 proposes €1.10 for the unfinished FY2026. That remains context.
 

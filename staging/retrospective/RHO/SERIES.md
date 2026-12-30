@@ -916,3 +916,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $421.40 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $404.20 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $410.80 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-23 | $418.60 | Roche appendix tables on the half-year 2026 results | 2.00 | -1.84 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
