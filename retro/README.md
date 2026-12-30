@@ -95521,6 +95521,38 @@ every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08 and 2026-12-1
 
 **This is the last range.** A later one would start from the 2026 annual results (February 2027).
 
+### OR 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_or.py --weekly 2026-12-21 2026-12-27                     # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c OR; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. No L'Oréal release was found in the gap, so there is no generator, and `build_or.py` changes only in its docstring. How it was looked for:
+
+- **DILA's open-data server** (`echanges.dila.gouv.fr`, which publishes the register's files): all 374 files placed there from 2026-12-17 noon to 2026-12-30 morning, in the five feeds with a December 2026 folder (ECO, MKW, BWR, ACT, EQS), were searched for the name
+  on their first four pages. Two name L'Oréal, both Carbios releases on its own business. Three files are images and were looked at: a bank's buybacks.
+- **The AMF's database** (issuer RS00001556): its latest entry is a director's dealing of 2026-12-02.
+- **Not used:** the register's own search (`info-financiere.gouv.fr` closes `/api/` to robots) and the file host of the earlier ranges (`fr.ftp.opendatasoft.com` says "Disallow: /"). DILA's copies were read instead.
+
+- **Facts in force:** the nine-month 2026 sales (used from 2026-10-23), the first-half results, FY25's €12.71 and the €7.20 dividend. The third-quarter figures and the dividend were compared with the releases again: no difference.
+- **Class and tier unchanged: RICH, AVOID.** BEAR €304, BASE €456, BULL €512, XBULL €762: the price stands on BASE, and 15% a year asks for €603.
+- **What the call rests on:** the multiple against its own ten years. None of the 16 variants of `sens_or_2022.py` changes either date's class. BASE on reported instead of like-for-like growth makes both dates WATCHLIST, the current year's EPS raised by the
+  first half's growth 2026-12-18 only. In the robustness block one of eight lines says FAIR (multiples one band richer).
+
+Checks: the 991 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date; its warning ("2041") is the digits of a division's €7.2041B. The firewall changes none of the 991 and 992 models before 2026-12-19 and
+2026-12-28, with no planted text. `leak_scan` from 2026-06-25: 0 hits in 411 pairs, positive control 27 of 27. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py` and the controls were not run;
+`forward_refs` had no fact to scan and `selftext` was not applicable. The model and report were read from top to bottom. The new date has no later close to 2026-12-24, so it has no outcome file.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €451.65 | 35.5x (81st) | 2.49x | -0.84 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | €456.00 | 35.9x (83rd) | 2.71x | -0.87 | RICH | AVOID | 7 of 8 |
+
+**A fixed engine sentence reads badly** (not changed; 2026-12-18 has it too): "The rally is in the multiple, not the numbers" follows reported sales growth that rose from +8.2% to +11.9%.
+
+Judgement calls that could carry hindsight: none new; the date inherits the OR 2022-2026 calls.
+
 <!-- end of OR -->
 
 ## HAL (Halliburton Company): the hundred-and-thirty-third ticker, in staging, 2008-2026
