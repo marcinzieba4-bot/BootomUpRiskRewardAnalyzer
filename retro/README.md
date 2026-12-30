@@ -47228,6 +47228,19 @@ python3 retro/tools/firewall.py 2026-12-19 WMB
 `retro_tool run` passes on the three dates without a warning. Controls: 4, none changes a date before its publication; the Q3 2026 print and guide reach the three new dates. Leak scan: no hit on
 them. Judgement calls: none new; those of "WMB 2022-2026" carry on (the guided $2.35 with the pending Momentum acquisition among them).
 
+### WMB 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_wmb.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 107263, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 1 of the 9 variants of `sens_wmb_2226.py`, run on these dates, changes it on at least one: every data signal at its XBULL value (FAIR).
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $72.11 | 30.7x (75th) | 1.40x | -0.63 | RICH | WATCHLIST | 5 of 8 |
+| 2026-12-24 | $74.81 | 31.8x (80th) | 1.72x | -0.87 | RICH | WATCHLIST | 8 of 8 |
+
 ## IBM (International Business Machines Corporation): the fifty-seventh ticker, in staging, 2008-2009
 
 The IBM series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
@@ -67454,6 +67467,20 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/PCG/FINDINGS.md` (2022-2026 section): hypotheses, never inputs.
 
+### PCG 2026 (gap fill): no new fact, two dates on the Q3 2026 print
+
+`python3 retro/build_pcg.py --weekly 2026-12-14 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1004980, read 2026-12-30) lists no filing of any form after the close of 2026-12-11.
+- **What the class rests on:** 1 of the 9 variants of `sens_pcg_2226.py`, run on these dates, changes it on at least one: the pre-2022 per-share years out of history and window (from the FY2022 10-K) (CHEAP).
+- **Checks:** 989 earlier dates rebuild byte for byte; the firewall at 2026-12-12 and 2026-12-28 changes none of 989 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-11 (before) | $13.59 | 11.5x (25th) | 5.38x | -0.73 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $14.72 | 12.5x (32nd) | 31.14x | -0.90 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $15.01 | 12.7x (34th) | infx | -0.94 | RICH | AVOID | 8 of 8 |
+
 ## WEC (Wisconsin Energy Corporation): the eighty-eighth ticker, in staging, 2008-2009
 
 The WEC series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
@@ -71212,6 +71239,21 @@ Judgement calls that could carry hindsight:
   centers as load, stranded gas assets, its own EV program and an "Energy Cloud" (untested: the watch list carries no factor for PSEG);
 - each earnings 8-K dated by its acceptance time (untested), and the frozen rule-T thresholds (81 and 45 classes at the extremes), and the
   signal and theme labels (DURABLE).
+
+### PEG 2026 (gap fill): no new fact, two dates on the Q3 2026 print
+
+`python3 retro/build_peg.py --weekly 2026-12-14 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 788784, read 2026-12-30): One fact-bearing form: the 8-K of 2026-12-16 (accepted 16:20 ET, Item 8.01). New Jersey's regulator lets PSE&G defer, from 2027, the depreciation and debt cost of some investments; it states no figure and adds nothing.
+- **What the class rests on:** 1 of the 9 variants of `sens_peg_2226.py`, run on these dates, changes it on at least one: every data signal at its XBULL value (FAIR).
+- **Change, on price alone:** RICH/WATCHLIST to RICH/AVOID on 2026-12-18.
+- **Checks:** 989 earlier dates rebuild byte for byte; the firewall at 2026-12-12 and 2026-12-28 changes none of 989 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-11 (before) | $71.92 | 17.0x (38th) | 1.61x | -0.84 | RICH | WATCHLIST | 7 of 8 |
+| 2026-12-18 | $73.47 | 17.4x (41st) | 1.76x | -0.90 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $75.58 | 17.9x (49th) | 1.99x | -0.99 | RICH | AVOID | 8 of 8 |
 
 ## SRE (Sempra Energy): the eighty-seventh ticker, in staging, 2008-2009
 
@@ -75194,6 +75236,19 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/XEL/FINDINGS.md`: hypotheses, never inputs.
 
+### XEL 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_xel.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 72903, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** 2 of the 18 variants of `sens_xel_2226.py`, run on these dates, change it on at least one: no EPS guide used: the last full year's EPS (FAIR); every data signal at its BEAR value (RICH).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $77.96 | 18.9x (31st) | 0.24x | +0.39 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $80.22 | 19.4x (41st) | 0.36x | +0.05 | CHEAP | BUY | 8 of 8 |
+
 <!-- end of XEL -->
 
 ## IBE (Iberdrola, S.A.): the ninety-third ticker, in staging, 2008-2026 (to 2026-12-24; this part: 2008-2009)
@@ -76747,6 +76802,20 @@ vaccine and the January 2022 total (inert); the ten-year window holding 2017's e
 2023-09-29, the seam between the years with and without Consumer Health; and the theme readings (GLP1 in scope, off the watch list).
 Nothing about this range's outcomes was known to the session while these were decided, beyond what the model was trained on.
 
+### JNJ 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_jnj.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 200406, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 5 of the 9 variants of `sens_jnj_2226.py`, run on these dates, change it on at least one: guides excluding special items as current-year EPS (RICH); total EPS (Kenvue's results and exchange gain in) (RICH); FY2023 excluded (a test) (RICH); every data signal at its BEAR value (RICH); every data signal at its XBULL value (CHEAP).
+- **Change, on price alone:** FAIR/ACCUMULATE to FAIR/WATCHLIST on 2026-12-24.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 3 hits, all on dates of June and July 2026 and the coincidence recorded in "JNJ 2022-2026": the April guide's $100.8B midpoint is also the low end of July's; none on the new date; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $254.11 | 23.0x (24th) | 1.05x | -0.30 | FAIR | ACCUMULATE | 6 of 8 |
+| 2026-12-24 | $257.76 | 23.4x (28th) | 1.13x | -0.36 | FAIR | WATCHLIST | 6 of 8 |
+
 ## ABBV (AbbVie Inc.): the hundred-and-first ticker, in staging, built from 2013-03-15 to 2013-12-31 (2008-2013 requested; every date before refused)
 
 The ABBV series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
@@ -77472,6 +77541,20 @@ later batch starts with the Q4 2026 release of early 2027 (FY2026 GAAP EPS and i
 appended by its own generator that asserts this sheet unchanged.
 
 The hindsight results are in `staging/retrospective/ABBV/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### ABBV 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_abbv.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1551152, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last date `build_abbv.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** 1 of the 7 variants of `sens_abbv_2226.py`, run on these dates, changes it on at least one: the adjusted EPS guides as each year's field (CHEAP).
+- **Checks:** 720 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 720 and 721 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $285.17 | 120.8x (98th) | infx | -0.57 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $292.62 | 124.0x (99th) | infx | -0.60 | RICH | AVOID | 8 of 8 |
 
 ## ABT (Abbott Laboratories): the hundred-and-third ticker, in staging, 2008-2009
 
@@ -78229,6 +78312,19 @@ Judgement calls that could carry hindsight:
 - DURABLE rather than another kind (label only), and the parts of the filings listed as not read.
 
 The hindsight results are in `staging/retrospective/ABT/FINDINGS.md` (2022-2026 section): hypotheses, never inputs.
+
+### ABT 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_abt.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1800, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 1 of the 14 variants of `sens_abt_2226.py`, run on these dates, changes it on at least one: every data signal at its BEAR value (FAIR).
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $104.93 | 28.2x (28th) | 0.18x | +1.04 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $108.03 | 29.0x (34th) | 0.23x | +0.92 | CHEAP | BUY | 8 of 8 |
 
 ## BSX (Boston Scientific Corporation): the hundred-and-sixth ticker, in staging, 2008-2009
 
@@ -79065,6 +79161,19 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed as not read.
 
 The hindsight results are in `staging/retrospective/BSX/FINDINGS.md`: hypotheses, never inputs.
+
+### BSX 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_bsx.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 885725, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** none of the 12 variants of `sens_bsx_2226.py`, run on these dates, changes it.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $45.01 | 23.2x (8th) | -0.01x | +1.13 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $47.05 | 24.3x (13th) | 0.01x | +1.11 | CHEAP | BUY | 8 of 8 |
 
 ## DHR (Danaher Corporation): the hundred-and-second ticker, in staging, 2008-2009
 
@@ -79970,6 +80079,20 @@ Judgement calls that could carry hindsight:
 The series' outcomes and findings are hindsight (labels, never inputs): `staging/retrospective/DHR/*/outcome.json` and
 `staging/retrospective/DHR/FINDINGS.md`.
 
+### DHR 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_dhr.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 313616, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Dividend:** $1.28 a year stands by DHR's own rule (the 10-K's rate). Yahoo shows $0.40 a quarter since June 2026; it enters with the FY2026 10-K.
+- **What the class rests on:** 2 of the 11 variants of `sens_dhr_2226.py`, run on these dates, change it on at least one: the adjusted-only ranges (amortization out) as the guides (CHEAP); the adjusted EPS (amortization out) as history and guides from 2021 (CHEAP).
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $233.17 | 46.4x (89th) | 8.12x | -0.72 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $239.49 | 47.6x (94th) | 12.09x | -0.77 | RICH | AVOID | 8 of 8 |
+
 ## MRK (Merck & Co., Inc.): the hundred-and-fourth ticker, in staging, 2008-2009
 
 The MRK series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
@@ -80754,6 +80877,20 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/MRK/FINDINGS.md` ("MRK 2022-2026 findings"): hypotheses, never inputs.
 
+### MRK 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_mrk.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 310158, read 2026-12-30) lists only a Form 3/A after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **Dividend:** $0.85 a quarter stands, the last rate a filing in the sheet states. Yahoo shows $0.88 from 2026-12-15; it enters with the filing that states it.
+- **What the class rests on:** 1 of the 11 variants of `sens_mrk_2226.py`, run on these dates, changes it on at least one: both kept (CHEAP).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $136.02 | 18.7x (78th) | 2.46x | -1.63 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $138.86 | 19.1x (84th) | 2.97x | -1.63 | RICH | AVOID | 8 of 8 |
+
 ## ELV (WellPoint, Inc., later Anthem and Elevance Health): the hundred-and-seventh ticker, in staging, 2008-2026
 
 The ELV series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
@@ -81389,6 +81526,20 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ELV/FINDINGS.md`: hypotheses, never inputs.
 
+### ELV 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_elv.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1156039, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 10 of the 16 variants of `sens_elv_2022.py`, run on these dates, change it on at least one: FY2017 less the tax benefit ($10.21, derived) (CHEAP); FY2017 at the adjusted $12.04 (CHEAP); FY2017 excluded as distorted (CHEAP); the EPS bounds read as points (RICH); the adjusted basis throughout (from FY2008) (CHEAP/FAIR); the revenue outlooks in words read as numbers (RICH); and 4 more.
+- **Change, on price alone:** FAIR/BUY to RICH/BUY on 2026-12-24.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $370.79 | 14.7x (26th) | 0.31x | -0.48 | FAIR | BUY | 1 of 8 |
+| 2026-12-24 | $387.53 | 15.4x (37th) | 0.42x | -0.65 | RICH | BUY | 5 of 8 |
+
 <!-- end of ELV -->
 
 ## VRTX (Vertex Pharmaceuticals Incorporated): the hundred-and-eighth ticker, in staging, built from 2012-02-03 to 2013-12-31 (by the owner's exception) and from 2018-02-02 to 2026-12-18; the dates before and between are refused
@@ -81842,6 +81993,20 @@ for the 2026 credit agreements only. The bands of rule T come from 2009-2017, wh
 seldom leave BASE.
 
 Hindsight outcomes, labelled as such, are in `staging/retrospective/VRTX/FINDINGS.md`: hypotheses, never inputs.
+
+### VRTX 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_vrtx.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 875320, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last range of `--gate-md` ends on 2026-12-24.
+- **What the class rests on:** 5 of the 10 variants of `sens_vrtx_2226.py`, run on these dates, change it on at least one: every signal at its BEAR value (RICH); the history from FY2019 (2017 excluded) (RICH); FY2018 kept at GAAP $8.09 (RICH); FY2024 takes the years before it: the history from FY2025 (RICH); the company's non-GAAP EPS every year (CHEAP).
+- **Checks:** 565 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 565 and 566 models (it exits 1 at the second, because its gate control has no later date to test: 0 of 0); `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $524.96 | 34.3x (72nd) | 0.48x | -0.19 | FAIR | BUY | 7 of 8 |
+| 2026-12-24 | $525.41 | 34.3x (72nd) | 0.49x | -0.19 | FAIR | BUY | 7 of 8 |
 
 <!-- end of VRTX -->
 
@@ -82436,6 +82601,19 @@ The hindsight results are in `staging/retrospective/GILD/FINDINGS.md`: hypothese
 
 **To extend:** the series is complete to 2026-12-18. The Q4 2026 release (early February 2027) comes next: test FY2026 by its own lines before it joins the history.
 
+### GILD 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_gild.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 882095, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** none of the 17 variants of `sens_gild_2022.py`, run on these dates, changes it.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $156.56 | 23.1x (96th) | infx | -2.20 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $163.33 | 24.1x (98th) | infx | -2.20 | RICH | AVOID | 8 of 8 |
+
 <!-- end of GILD -->
 
 ## SNW (sanofi-aventis, later Sanofi): the hundred-and-tenth ticker, in staging, 2008-2026
@@ -83005,6 +83183,19 @@ two theme dates (2022-11-30, 2023-08-08) and 2026-12-19 (732 to 991 models).
 **Extending.** Start on the Monday after 2026-12-18. FY2026's EPS arrives with the Q4 2026 release (early 2027): use the continuing figure and test the year
 net and after tax. FY2016 and the days of early 2017 roll out of the ten years by rule.
 
+### SNW 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_snw.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1121404, read 2026-12-30): One 6-K (2026-12-21) with two releases: the signed agreement for Cheplapharm to take over 20 mature medicines and three sites for €3 billion in all, 26.4% of Cheplapharm's capital included, complete by the third quarter of 2027; and a Dupixent approval in Japan. The deal is pending and neither release changes a guide; they add nothing.
+- **What the class rests on:** 4 of the 21 variants of `sens_snw_2022.py`, run on these dates, change it on at least one: total IFRS EPS from FY2017, with the gains of 2017 and 2025 (CHEAP); total IFRS EPS for 2025 only, with the gain on Opella (CHEAP); the company's business EPS throughout, its outlooks as points (CHEAP); the outlooks' growth applied to IFRS EPS (FAIR).
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €96.92 | 24.0x (77th) | 2.99x | +0.11 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | €100.80 | 25.0x (79th) | 3.60x | +0.02 | RICH | AVOID | 7 of 8 |
+
 <!-- end of SNW -->
 
 ## AZN (AstraZeneca PLC): the hundred-and-eleventh ticker, in staging, 2008-2026
@@ -83515,6 +83706,19 @@ Judgement calls that could carry hindsight (all made before any outcome): the Al
 restructuring still read as recurring; growth taken with Alexion and with the COVID-19 medicines in it; the guides' words not turned into numbers; the ten-year window; the themes out of scope.
 
 **The ticker is complete, 2008 to 2026.** A later session adding dates starts with the Q4 2026 release (announced for 2027-02-09); every per-share fact is now stored as published, per ordinary share.
+
+### AZN 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_azn.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 901832, read 2026-12-30): Two 6-Ks of 2026-12-22 on medicines (Saphnelo met its endpoint in a skin lupus trial; the volrustomig programme ends). Neither states a sales or EPS figure; they add nothing.
+- **What the class rests on:** 4 of the 20 variants of `sens_azn_2022.py`, run on these dates, change it on at least one: Core EPS throughout, history and standing EPS (FAIR); every data signal at its BEAR value (RICH); Core EPS throughout and a five-year window together (RICH); a five-year window and every data signal at BEAR together (RICH).
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $173.30 | 26.5x (21st) | 0.54x | +0.74 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $178.47 | 27.3x (22nd) | 0.59x | +0.49 | CHEAP | BUY | 7 of 8 |
 
 <!-- end of AZN -->
 
@@ -84075,6 +84279,19 @@ more favourable: 42 classes); the ten-year window kept (a five-year one is more 
 prints a day after theirs; GENAI and GLP1 out of scope; DURABLE kept while the market share fell, since no registered theme covers competition from another maker of the same medicines. That last one is the call to weigh: it affects the label only, not the class or the tier.
 
 **This is the last range.** A later one needs the Q4 2026 results (3 February 2027), a new generator on this one, and a reading of FY2026's reported EPS, which will hold the 340B reversal: it must be tested against the one-off rules and the company's figures then.
+
+### NOV 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_nov.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 353278, read 2026-12-30): The company here is Novo Nordisk, not NOV Inc. Two 6-Ks: the FDA's approval of Glemway (CagriSema for weight loss), accepted 2026-12-18 16:29 ET with no sales figure, and a weekly repurchase report (2026-12-23). They add nothing. "Glemway" joins the anachronism list.
+- **What the class rests on:** none of the 16 variants of `sens_nov_2022.py`, run on these dates, changes it.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | DKK 272.95 | 11.9x (4th) | -0.08x | +1.95 | CHEAP | BUY | 8 of 8 |
+| 2026-12-23 | DKK 273.95 | 11.9x (4th) | -0.07x | +1.95 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of NOV -->
 
@@ -84720,6 +84937,19 @@ For the next range: the Q4 2026 release drops FY2016 and the FY2026 10-K is unre
 
 The hindsight results are in `staging/retrospective/FCX/FINDINGS.md`: hypotheses, never inputs.
 
+### FCX 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_fcx.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 831259, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** none of the 12 variants of `sens_fcx_2022.py`, run on these dates, changes it.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $50.89 | 33.5x (76th) | 6.61x | -0.38 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $51.18 | 33.7x (77th) | 6.94x | -0.40 | RICH | AVOID | 8 of 8 |
+
 <!-- end of FCX -->
 
 ## LIN (Praxair, Inc., later Linde plc): the hundred-and-fourteenth ticker, in staging, 2008-2026
@@ -85337,6 +85567,19 @@ The hindsight results are in `staging/retrospective/LIN/FINDINGS.md`: hypotheses
 
 **The next range** starts with the week after 2026-12-18 and the Q4 2026 release and FY2026 10-K (February 2027). FY2016 then leaves the ten years, and FY2017 a year later.
 The segments were revised in Q3 2026, so the FY2026 10-K may need new `groups`. Look at each release's pictures first.
+
+### LIN 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_lin.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1707925, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 8 of the 16 variants of `sens_lin_2022.py`, run on these dates, change it on at least one: a five-year P/E window (RICH); the company's adjusted EPS in the history (2018-2025) and its adjusted ranges as the year's EPS (RICH); the same with the adjusted figures in the signals too (RICH); the company's adjusted EPS in the history, no range used (RICH); FY2018 kept at GAAP ($12.79) (RICH); FY2018 alone at the company's $6.35 (FAIR); and 2 more.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $494.15 | 33.8x (48th) | 0.50x | -0.05 | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $508.25 | 34.8x (55th) | 0.58x | -0.14 | CHEAP | BUY | 7 of 8 |
 
 <!-- end of LIN -->
 
@@ -86081,6 +86324,19 @@ Display: a negative BASE growth prints as `+-3.0%`; on the three dates from 2025
 **For 2027 on:** append a `gen_ppg_2027.py` (PP130-PP163 keep their ids). The Q4 2026 release replaces FY25's $6.92; look first for a full year on the old definition. No fact of the unfinished week after
 2026-12-18 is in the sheet. The FY2026 10-K drops 2016, and with it the $5.64.
 
+### PPG 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_ppg.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 79879, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 1 of the 19 variants of `sens_ppg_2022.py`, run on these dates, changes it on at least one: every data signal at its BEAR value (RICH).
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $115.92 | 16.8x (18th) | 0.69x | +0.80 | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $116.98 | 16.9x (20th) | 0.71x | +0.77 | CHEAP | BUY | 7 of 8 |
+
 <!-- end of PPG -->
 
 ## ECL (Ecolab Inc.): the hundred-and-sixteenth ticker, in staging, 2008-2026
@@ -86663,6 +86919,20 @@ Judgement calls that could carry hindsight:
 - the 8-Ks searched rather than read; the December dividends from the 10-Ks.
 
 The hindsight results are in `staging/retrospective/ECL/FINDINGS.md`: hypotheses, never inputs.
+
+### ECL 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_ecl.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 31462, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **Dividend:** $0.73 a quarter stands by ECL's own rule (the 10-K's rate; no 8-K states a new one). Yahoo shows $0.83 paid from 2026-12-15, so the floor and the conservative case are slightly low until the FY2026 10-K.
+- **What the class rests on:** 6 of the 19 variants of `sens_ecl_2022.py`, run on these dates, change it on at least one: 2026's margin guide unread (RICH); no net buyback term (RICH); GAAP history and the ranges less the expected special items (RICH); no EPS guide (RICH); a five-year P/E window (RICH); every data signal at its BEAR value (RICH).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $302.02 | 37.1x (66th) | 1.59x | +0.01 | FAIR | WATCHLIST | 5 of 8 |
+| 2026-12-24 | $306.82 | 37.6x (70th) | 1.73x | -0.07 | FAIR | WATCHLIST | 5 of 8 |
 
 <!-- end of ECL -->
 
@@ -88620,6 +88890,20 @@ net of $15,070M). It is a display label only; correcting it would change earlier
 The hindsight results are in `staging/retrospective/CVX/FINDINGS.md`: hypotheses, never inputs. The range ends with the last complete week. **Next:** the Q4 2026 release (late January or early February 2027), then the FY2026 10-K:
 FY2026 replaces $7.29 as the anchor, and FY2016 leaves the ten years with that vintage. The builder refuses the next new theme.
 
+### CVX 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_cvx.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 93410, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** 8 of the 14 variants of `sens_cvx_2022.py`, run on these dates, change it on at least one: GAAP for 2018 to 2025 in the place of the company's figures (RICH); 2020 left out (commit 4b24ea97d6) (RICH); 2022 excluded: out of the history, its days out of the window (FAIR); BASE at the decade's median revenue growth (RICH); BASE on the latest quarter's oil-equivalent production growth (RICH); a five-year P/E window (RICH); and 2 more.
+- **Change, on price alone:** FAIR/AVOID to RICH/AVOID on 2026-12-24.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $200.57 | 27.5x (86th) | 1.87x | +1.38 | FAIR | AVOID | 5 of 8 |
+| 2026-12-24 | $209.73 | 28.8x (88th) | 2.13x | +1.38 | RICH | AVOID | 6 of 8 |
+
 <!-- end of CVX -->
 
 ## PSX (Phillips 66): the hundred-and-twentieth ticker, in staging, from its 2012 spin-off, 2012-08-02 to 2026-12-18 (2008 to 2012-07-27: every date refused)
@@ -89088,6 +89372,20 @@ with the Q4 2026 release and the FY2026 10-K, appended by its own generator that
 +103.8%/yr that sets XBULL.
 
 The hindsight results are in `staging/retrospective/PSX/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### PSX 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_psx.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1534701, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **Code:** the last date `build_psx.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** 1 of the 12 variants of `sens_psx_2226.py`, run on these dates, changes it on at least one: GAAP EPS in every year (FAIR).
+- **Checks:** 752 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 752 and 753 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $246.47 | 38.3x (97th) | 4.51x | -0.38 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $252.81 | 39.3x (98th) | 5.37x | -0.43 | RICH | AVOID | 8 of 8 |
 
 <!-- end of PSX -->
 
@@ -89687,6 +89985,20 @@ Later ranges need: the Q4 2026 print and the FY2026 10-K (2017 stays the first y
 
 The hindsight results are in `staging/retrospective/COP/FINDINGS.md`: hypotheses, never inputs.
 
+### COP 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_cop.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1163165, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 6 of the 19 variants of `sens_cop_2022.py`, run on these dates, change it on at least one: GAAP EPS from continuing operations throughout (RICH); FY2017 ($0.60) excluded, its days out of the window, the other years as adjusted (RICH); the years to FY2020 left out of the EPS history and the window, from the FY2021 10-K on (RICH); mid-cycle current EPS in place of the last full year's (the mean of the years in the history) (FAIR); BASE on the latest quarter's E&P production growth (RICH); a five-year P/E window (RICH).
+- **Change, on price alone:** FAIR/WATCHLIST to RICH/AVOID on 2026-12-24.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $129.81 | 21.1x (86th) | 1.74x | +0.71 | FAIR | WATCHLIST | 6 of 8 |
+| 2026-12-24 | $136.24 | 22.1x (87th) | 2.01x | +0.66 | RICH | AVOID | 6 of 8 |
+
 <!-- end of COP -->
 
 ## SLB (Schlumberger Limited, later SLB): the hundred-and-twenty-second ticker, in staging, 2008-2026
@@ -90233,6 +90545,19 @@ The hindsight results are in `staging/retrospective/SLB/FINDINGS.md`: hypotheses
 **Extending to 2027 and later.** Write `gen_slb_2027.py` the same way (BASE_SHA is the hash of this sheet). The Q4 2026 release and the FY2026 10-K are not out. Watch for the closing of Kelvion, a new segment for the data center business
 (All Other today), guides in numbers, and new themes, each needing a `theme_reads` entry on the 10-K then current.
 
+
+### SLB 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_slb.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 87347, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 3 of the 15 variants of `sens_slb_2022.py`, run on these dates, change it on at least one: GAAP diluted EPS in every year with a GAAP profit (FAIR); a five-year P/E window (FAIR/RICH); the last four quarters' EPS as current-year EPS (FAIR).
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $44.82 | 15.3x (21st) | 0.60x | +0.92 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $47.03 | 16.1x (24th) | 0.67x | +0.85 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of SLB -->
 
@@ -90901,6 +91226,19 @@ Judgement calls that could carry hindsight:
 
 The next range needs: the Q4 2026 release and the FY2026 10-K (merger costs and Coterra's assets: test the year for one-offs), the Eagle Ford sale's closing, and FY2016 leaving the ten years.
 
+### DVN 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_dvn.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1090012, read 2026-12-30): No filing up to 2026-12-24. The 8-K of 2026-12-28 (the chair retires from the board in 2027) is later than the last date and adds nothing. The rest are Forms 3 (not read).
+- **What the class rests on:** 2 of the 15 variants of `sens_dvn_2022.py`, run on these dates, change it on at least one: BASE and the revenue signal on revenue per diluted share (the mergers paid in shares) (RICH); every data signal at its BEAR value (FAIR/RICH).
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $40.93 | 9.8x (73rd) | 0.50x | +1.23 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $43.59 | 10.5x (83rd) | 0.57x | +1.15 | CHEAP | BUY | 8 of 8 |
+
 <!-- end of DVN -->
 
 ## COST (Costco Wholesale Corporation): the hundred-and-twenty-fourth ticker, in staging, 2008-2026
@@ -91416,6 +91754,19 @@ Judgement calls that could carry hindsight:
 
 This is the last range. To extend it, add a generator on top of `gen_cost_2022.py` (next source id `CO131`) and start `--weekly` on the Monday after 2026-12-18.
 
+### COST 2026 (gap fill): no new fact, one date on the Q1 FY27 print
+
+`python3 retro/build_cost.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 909832, read 2026-12-30) lists only Forms 4 and Forms 144 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** 1 of the 20 variants of `sens_cost.py`, run on these dates, changes it on at least one: a five-year P/E window (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $1,041.02 | 50.1x (89th) | 2.97x | -0.99 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $1,051.81 | 50.7x (90th) | 3.25x | -1.03 | RICH | AVOID | 8 of 8 |
+
 <!-- end of COST -->
 
 ## KO (The Coca-Cola Company): the hundred-and-twenty-fifth ticker, in staging, 2008-2026
@@ -91923,6 +92274,19 @@ Judgement calls that could carry hindsight:
 bottler's sale (a gain or a loss, for the one-off test on 2026 or 2027) and whether it becomes a discontinued operation; a decision in the tax case (a charge would fall in GAAP EPS); the usual checks on hedges and on each outlook's measure.
 
 The hindsight results are in `staging/retrospective/KO/FINDINGS.md`: hypotheses, never inputs.
+
+### KO 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_ko.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 21344, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** none of the 16 variants of `sens_ko_2022.py`, run on these dates, changes it.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $93.38 | 30.7x (93rd) | 5.39x | -1.09 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $94.07 | 30.9x (94th) | 5.73x | -1.09 | RICH | AVOID | 8 of 8 |
 
 <!-- end of KO -->
 
@@ -92498,6 +92862,19 @@ Judgement calls that could carry hindsight:
 - the ten-year window (16 classes on five years) and the five signals, chosen for 2008-2009 by a builder who knew the later years;
 - Kenvue in no figure after its completion (7 dates; not measured, as no filing gives the combined quarter), GENAI and GLP1 out of scope (label and watch list only).
 
+### KMB 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_kmb.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 55785, read 2026-12-30): One 8-K (accepted 2026-12-18 16:10 ET, Item 5.02) names a controller from 2027 and adds nothing.
+- **What the class rests on:** 5 of the 23 variants of `sens_kmb_2022.py`, run on these dates, change it on at least one: EPS with the joint venture business kept after 2026-08-04 ($7.53) (CHEAP); the 2024-2026 words read as numbers: EPS (CHEAP); the 2024-2026 words read as numbers: both (CHEAP); a five-year P/E window (CHEAP); every data signal at its XBULL value (CHEAP).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $102.83 | 16.8x (12th) | 1.23x | -0.71 | RICH | WATCHLIST | 5 of 8 |
+| 2026-12-24 | $103.35 | 16.9x (13th) | 1.27x | -0.74 | RICH | WATCHLIST | 5 of 8 |
+
 <!-- end of KMB -->
 
 ## CL (Colgate-Palmolive Company): the hundred-and-twenty-seventh ticker, in staging, 2008-2026
@@ -93048,6 +93425,20 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/CL/FINDINGS.md`, "2022-2026" and "Across 2008-2026": hypotheses, never inputs.
 
+### CL 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_cl.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 21665, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 2 of the 14 variants of `sens_cl_2022.py`, run on these dates, change it on at least one: GAAP EPS for 2012-2025 (the growth ranges still on the company's figures) (FAIR); every data signal at its XBULL value (FAIR).
+- **Change, on price alone:** RICH/WATCHLIST to RICH/AVOID on 2026-12-24.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $95.20 | 24.3x (51st) | 1.73x | -1.91 | RICH | WATCHLIST | 8 of 8 |
+| 2026-12-24 | $96.31 | 24.6x (56th) | 1.99x | -1.93 | RICH | AVOID | 8 of 8 |
+
 <!-- end of CL -->
 
 ## KHC (The Kraft Heinz Company): the hundred-and-twenty-eighth ticker, in staging, from its 2015 listing, 2017-02-17 to 2026-12-18 (2008 to 2017-02-10: every date refused)
@@ -93387,6 +93778,20 @@ Judgement calls that could carry hindsight, made by a builder who knows how the 
 FY2026 (impairment losses again: $(3.47) a share over nine months), and the program ends on December 26, 2026.
 
 The hindsight results are in `staging/retrospective/KHC/FINDINGS.md`, "2022-2026" and "Across all years" (computed after the firewall): hypotheses, never inputs.
+
+### KHC 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_khc.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1637459, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last date `build_khc.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** 1 of the 25 variants of `sens_khc_2226.py`, run on these dates, changes it on at least one: the company's Adjusted EPS every year, its guides as the current year's (RICH).
+- **Checks:** 514 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 514 and 515 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $23.49 | 10.2x (12th) | 0.02x | +0.57 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $24.57 | 10.6x (21st) | 0.08x | +0.46 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of KHC -->
 
@@ -93847,6 +94252,20 @@ Judgement calls that could carry hindsight:
 - +1% sales growth left standing through 2025 after the company's words had turned (12 classes);
 - FY21's $13.56 standing through fiscal 2022;
 - ECOMMERCE on the watch list and not re-filed (the class label only).
+
+### TGT 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_tgt.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 27419, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 6 of the 24 variants of `sens_tgt_2022.py`, run on these dates, change it on at least one: no EPS guide read, the last full year's EPS standing (FAIR/RICH); no operating margin guide read, no guided step (FAIR/RICH); fiscal 2026: the Q3 margin without the refunds (derived, 5.1%) (FAIR); fiscal 2026: EPS and the Q3 margin without the refunds (derived) (RICH); fiscal 2026: no guided step (FAIR/RICH); every data signal at its BEAR value (FAIR).
+- **Change, on price alone:** CHEAP/ACCUMULATE to CHEAP/BUY on 2026-12-24.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $166.83 | 15.1x (54th) | 0.78x | +1.15 | CHEAP | ACCUMULATE | 8 of 8 |
+| 2026-12-24 | $157.95 | 14.3x (47th) | 0.70x | +1.23 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of TGT -->
 
@@ -94408,6 +94827,20 @@ Judgement calls that could carry hindsight:
 **Ready to extend.** The next batch starts with the Q4 2026 release and the FY2026 10-K (neither exists yet). FY2016 leaves the ten years with the FY2026 figures, FY2017 with the FY2027
 figures, FY2019 with the FY2029 figures. Append with its own generator, raise `LAST_BUILT` and add each 10-K's source id to `TENK_YEAR`.
 
+### MO 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_mo.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 764180, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last date `build_mo.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** 1 of the 25 variants of `sens_mo_2022.py`, run on these dates, changes it on at least one: FY2017 at the company's adjusted $3.39 (the Tax Reform Act out) (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $76.39 | 13.4x (46th) | 2.47x | +0.09 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $77.42 | 13.6x (49th) | 2.63x | +0.04 | RICH | AVOID | 7 of 8 |
+
 <!-- end of MO -->
 
 ## MDLZ (Kraft Foods Inc., later Mondelēz International, Inc.): the hundred-and-thirty-first ticker, in staging, 2008-2026
@@ -94967,6 +95400,20 @@ Judgement calls that could carry hindsight:
 
 **The series ends here** (989 dates, one refused). For a later extension: the Q4 FY26 release and the FY2026 10-K are due around the start of February 2027; run both one-off tests on FY26, whose first nine
 months hold a $1,097M mark-to-market gain.
+
+### MDLZ 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_mdlz.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1103982, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last date `build_mdlz.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** none of the 16 variants of `sens_mdlz_2022.py`, run on these dates, changes it.
+- **Checks:** 989 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 989 and 990 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $63.11 | 33.4x (90th) | 18.03x | -0.54 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $63.89 | 33.8x (92nd) | 25.07x | -0.55 | RICH | AVOID | 8 of 8 |
 
 <!-- end of MDLZ -->
 
@@ -96219,6 +96666,19 @@ Models of several vintages were read by eye.
 - The sentence quoted from each release and the two notes, picked by hand (display only).
 
 **Extending past 2026.** The Q4 2026 release (January 2027) drops 2016 from the ten years and brings 2026's figure without items; the early outlook for 2027 counts only as far as that release restates it in numbers. A new week needs no new generator until a filing appears.
+
+### HAL 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_hal.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 45012, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 6 of the 15 variants of `sens_hal_2022.py`, run on these dates, change it on at least one: a three-year P/E window (RICH); a five-year P/E window (RICH); 2012-2025 as reported, the losses excluded (2015, 2017, 2019, 2020) (RICH); 2021-2025 as reported (RICH); the four reported losses excluded alone (FAIR); every data signal at BEAR (RICH).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $29.40 | 12.1x (25th) | 0.65x | +0.62 | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $31.01 | 12.8x (29th) | 0.73x | +0.53 | CHEAP | BUY | 7 of 8 |
 
 <!-- end of HAL -->
 
@@ -98033,6 +98493,20 @@ part of the series.
 
 The hindsight results, with the section across all years, are in `staging/retrospective/MPC/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
+### MPC 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_mpc.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1510295, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last date `build_mpc.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** none of the 13 variants of `sens_mpc_2226.py`, run on these dates, changes it.
+- **Checks:** 796 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 796 and 797 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $359.81 | 33.6x (97th) | 1.87x | +0.37 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $366.14 | 34.2x (97th) | 1.97x | +0.35 | RICH | AVOID | 8 of 8 |
+
 <!-- end of MPC -->
 
 ## ENI (Eni S.p.A.): the hundred-and-thirty-seventh ticker, in staging, 2008-2026
@@ -98571,6 +99045,19 @@ the €0.46 of 2026-12-07 included; nothing in shared code was changed.
 - the dividend taken from the shareholders' meeting rather than the plan (0), GENAI and GLP1 read as out of scope, ENERGY_TRANSITION and EV not re-filed, and which matters are quoted (text only).
 
 **Extending past 2026-12-18.** The Q4 2026 release is due in February 2027. It will give FY2026 on continuing operations and FY2025 restated without Plenitude (a loss on the nine months' figures): decide then whether FY2025 is excluded, as FY2012 was split for Snam. FY2016 leaves the ten years with that release.
+
+### ENI 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_eni.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1002242, read 2026-12-30): One 6-K (2026-12-23), the weekly report on repurchased shares, adds nothing.
+- **What the class rests on:** 1 of the 20 variants of `sens_eni_2022.py`, run on these dates, changes it on at least one: the company's adjusted EPS, FY2016 and FY2020 (losses) excluded (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €23.63 | 30.3x (95th) | 5.41x | -0.49 | RICH | AVOID | 8 of 8 |
+| 2026-12-23 | €24.47 | 31.4x (98th) | 6.93x | -0.58 | RICH | AVOID | 8 of 8 |
 
 <!-- end of ENI -->
 
@@ -99334,6 +99821,20 @@ Judgement calls that could carry hindsight:
 Hindsight results are in `staging/retrospective/SHEL/FINDINGS.md`: hypotheses, never inputs. This was the last range; the series is complete (990 dates). **If it is extended after 2026-12-18:** the Q4 2026 release is scheduled for 2027-02-04. 2016 leaves with FY2026, which will move BULL
 and XBULL sharply. Look for the ARC Resources purchase in the share count.
 
+### SHEL 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_shel.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1306965, read 2026-12-30): No filing up to 2026-12-24. The 6-K of 2026-12-28 (directors' dividend shares) is later than the last date and adds nothing.
+- **What the class rests on:** 12 of the 14 variants of `sens_shel_2022.py`, run on these dates, change it on at least one: 2020 at the company's Adjusted Earnings a share, current-cost basis ($1.24) (CHEAP); 2020 derived without its identified items ($0.79) (CHEAP); 2016 excluded too, its days out of the window (FAIR); 2022 excluded, its days out of the window (CHEAP); 2021-2025 derived without their identified items ($5.72, $11.08, $8.12, $7.38, $6.02) (FAIR); the company's Adjusted Earnings a share for every year, 2015 and 2020 in (CHEAP); and 6 more.
+- **Change, on price alone:** CHEAP/ACCUMULATE to FAIR/WATCHLIST on 2026-12-24.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $93.62 | 15.6x (80th) | 1.05x | +0.54 | CHEAP | ACCUMULATE | 7 of 8 |
+| 2026-12-24 | $98.05 | 16.3x (85th) | 1.17x | +0.48 | FAIR | WATCHLIST | 2 of 8 |
+
 <!-- end of SHEL -->
 
 ## NOT (Novartis AG): the hundred-and-thirty-ninth ticker, in staging, 2008-2026
@@ -99856,6 +100357,19 @@ Judgement calls that could carry hindsight (all made before any NOT outcome was 
 day. No builder reads the list: all 990 dates rebuild and re-run with 0 changed `model.py`, `report.txt` and `analysis.json`, and the other symbols pass through untouched. Re-scoring changed 65 merged outcome files (2020-10-09 to 2021-12-31): dividends, total return and
 excess on 65 three-year and 13 two-year horizons, by 5.4 to 6.7 points, and no call check. The outcomes use closes to 2026-12-21, the last complete one on 2026-12-23. Yahoo's other NVS dividends of 2019-2026 are all there; against the 20-Fs' dollar figures at the payment date they differ by at most 2.5%, except
 2021's, $3.378 against $3.20 (+5.6%, $0.18), which is left as it is. Those of 2019 and 2026 have no such figure in the filings read for this range.
+
+### NOT 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_not.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1114448, read 2026-12-30): One 6-K (2026-12-21): a phase III trial of ianalumab missed its endpoint. It states no figure for sales or profit and adds nothing.
+- **What the class rests on:** 4 of the 17 variants of `sens_not_2022.py`, run on these dates, change it on at least one: 2018 without the net gain on the GSK joint venture ($3.03; our arithmetic) (CHEAP); 2018 left out as a distorted year (CHEAP/FAIR); history and window from 2022, without Sandoz throughout, from the FY2023 20-F (CHEAP); every data signal at its XBULL value (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $148.82 | 20.8x (38th) | 1.34x | -0.65 | RICH | WATCHLIST | 4 of 8 |
+| 2026-12-24 | $152.55 | 21.3x (41st) | 1.44x | -0.72 | RICH | WATCHLIST | 6 of 8 |
 
 <!-- end of NOT -->
 
@@ -100590,6 +101104,20 @@ Judgement calls that could carry hindsight (the builder knows Tesla's later earn
 - vehicle counts given no field (0 and 2 classes);
 - GENAI read as Tesla's own product, DURABLE, and the choice of 10-K phrases (0 classes).
 
+### TSLA 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_tsla.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1318605, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **Code:** the last range of `--gate-md` ends on 2026-12-24.
+- **What the class rests on:** none of the 14 variants of `sens_tsla_2226.py`, run on these dates, changes it.
+- **Checks:** 308 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 308 and 309 models (it exits 1 at the second, because its gate control has no later date to test: 0 of 0); `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $393.33 | 364.2x (81st) | 1.31x | -0.60 | RICH | WATCHLIST | 8 of 8 |
+| 2026-12-24 | $393.52 | 364.4x (81st) | 1.30x | -0.60 | RICH | WATCHLIST | 8 of 8 |
+
 <!-- end of TSLA -->
 
 ## HD (The Home Depot, Inc.): the hundred-and-forty-second ticker, in staging, 2008-2026
@@ -101112,6 +101640,19 @@ Judgement calls that could carry hindsight:
 - the tariff refunds left in the margins of Q2 FY26: the only CHEAP date of 2026 rests on them;
 - the adjacent years of pandemic demand (fiscal 2020 to 2022) kept in the ten-year EPS growth, which sets BULL and holds BUY tiers on RICH dates of 2023;
 - GENAI and GLP1 not recorded and ECOMMERCE kept a watch item, although the FY2025 10-K names AI tools as easing competitive entry.
+
+### HD 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_hd.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 354950, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 1 of the 18 variants of `sens_hd_2022.py`, run on these dates, changes it on at least one: every data signal at its XBULL value (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $332.20 | 23.0x (69th) | 1.55x | -1.04 | RICH | WATCHLIST | 8 of 8 |
+| 2026-12-24 | $332.40 | 23.0x (69th) | 1.55x | -1.04 | RICH | WATCHLIST | 8 of 8 |
 
 <!-- end of HD -->
 
@@ -101766,6 +102307,19 @@ earlier date, none inert; the planted print, vintage and later source behave as 
 **Ready to extend.** The next dates need the Q4 2026 release and the FY2026 10-K (2027). A new generator loads `gen_mcd_2022.py` the same way. FY2016's $5.44, the last year as reported, leaves with them. Test 2026 on its own Q4 release, and read the 2027
 outlook for a margin level: the targets of 2026-09-23 may come back as a figure for the year.
 
+### MCD 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_mcd.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 63908, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 3 of the 46 variants of `sens_mcd.py`, run on these dates, change it on at least one: 2020 left out of the history and the P/E window as a distorted year (CHEAP); the last four quarters' EPS as current-year EPS (CHEAP); every data signal at BEAR (RICH).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $282.60 | 23.2x (31st) | 1.42x | -0.15 | FAIR | WATCHLIST | 6 of 8 |
+| 2026-12-24 | $287.03 | 23.5x (36th) | 1.55x | -0.24 | FAIR | WATCHLIST | 5 of 8 |
+
 <!-- end of MCD -->
 
 ## ABNB (Airbnb, Inc.): the hundred-and-forty-fourth ticker, in staging, from its 2020 listing, 2023-02-16 to 2026-12-18 (2008 to 2023-02-10: every date refused)
@@ -101926,6 +102480,20 @@ Judgement calls that could carry hindsight, made by a builder who knows how the 
 A next batch starts with the Q4 2026 letter and the FY2026 10-K, appended by its own generator that asserts this sheet unchanged.
 
 The hindsight results are in `staging/retrospective/ABNB/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### ABNB 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_abnb.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1559720, read 2026-12-30) lists only Forms 144 and Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **Code:** the last date `build_abnb.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** 1 of the 9 variants of `sens_abnb.py`, run on these dates, changes it on at least one: every signal at its XBULL value (FAIR).
+- **Checks:** 201 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 201 and 202 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $184.37 | 45.7x (89th) | 1.63x | -1.05 | RICH | WATCHLIST | 7 of 8 |
+| 2026-12-24 | $184.62 | 45.8x (89th) | 1.65x | -1.06 | RICH | WATCHLIST | 7 of 8 |
 
 <!-- end of ABNB -->
 
@@ -102415,6 +102983,19 @@ same before and after. The planted vintage now also carries words on energy, GEN
 rescaled every record of the sheet, later ones included, and met the planted vintage. No model had used such a record. It now reads only facts public on the date, every model rebuilt byte for byte, and all cutoffs, the sensitivities and
 the controls were run again.
 
+### AMZN 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_amzn.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1018724, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** none of the 19 variants of `sens_amzn_2022.py`, run on these dates, changes it.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $264.38 | 36.9x (34th) | 0.05x | +1.37 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $274.21 | 38.2x (36th) | 0.06x | +1.58 | CHEAP | BUY | 8 of 8 |
+
 <!-- end of AMZN -->
 
 ## HLT (Hilton Worldwide Holdings Inc.): the hundred-and-forty-sixth ticker, in staging, from its 2013 listing, 2014-02-28 to 2026-12-18 (2008 to 2014-02-21: every date refused)
@@ -102794,6 +103375,20 @@ Judgement calls that could carry hindsight, made by a builder who knows how the 
 The series is complete to 2026-12-18. A later batch starts with the week of 2026-12-21 and the Q4 2026 release.
 
 The hindsight results are in `staging/retrospective/HLT/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### HLT 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_hlt.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1585689, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last date `build_hlt.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** 6 of the 18 variants of `sens_hlt_2226.py`, run on these dates, change it on at least one: adjusted guides beside the GAAP history (the MAR reading) (CHEAP); FY2021 out of the history (the recovery year) (RICH); FY2020 in the history at the company's $0.10 (RICH); every signal at its BEAR value (RICH); every signal at its XBULL value (CHEAP); BEAR held at the seam's rate after the FY2025 10-K drops 2015 (RICH).
+- **Checks:** 669 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 669 and 670 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $350.59 | 41.7x (79th) | 0.92x | +0.06 | FAIR | ACCUMULATE | 6 of 8 |
+| 2026-12-24 | $357.28 | 42.5x (81st) | 1.03x | +0.02 | FAIR | ACCUMULATE | 6 of 8 |
 
 <!-- end of HLT -->
 
@@ -103440,6 +104035,19 @@ Judgement calls that could carry hindsight:
 - GENAI read as out of scope although the company names AI assistants as competitors for the booking (the label only), DURABLE, and the parts of the filings listed as not read.
 
 The hindsight results, with a section across all years, are in `staging/retrospective/BKNG/FINDINGS.md`: hypotheses, never inputs.
+
+### BKNG 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_bkng.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1075531, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** none of the 17 variants of `sens_bkng_2022.py`, run on these dates, changes it.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $153.22 | 23.1x (31st) | 0.30x | +0.38 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $153.00 | 23.1x (31st) | 0.30x | +0.38 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of BKNG -->
 
@@ -104118,6 +104726,19 @@ because other companies use the phrase.
 **For a later session:** the Q4 2026 release would be due in February 2027. With FY2026's figures FY2016 leaves the ten years, and BULL and XBULL lose their $0.0154 base.
 
 The hindsight results are in `staging/retrospective/CMG/FINDINGS.md`: hypotheses, never inputs.
+
+### CMG 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_cmg.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1058090, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 1 of the 18 variants of `sens_cmg.py`, run on these dates, changes it on at least one: a one-year P/E window (FAIR/RICH).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $35.73 | 30.5x (8th) | 0.10x | +0.28 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $37.17 | 31.8x (9th) | 0.11x | +0.28 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of CMG -->
 
@@ -104827,6 +105448,19 @@ separate worktrees, one cutoff at a time in each. Positive controls: a print, ou
 
 **Extending past 2026.** Write the next generator the same way (a new `BASE_SHA`). Check whether the FY2027 outlook is later given without the pension charge; 2017 leaves with the FY2027 figures and 2018 with FY2028's, which needs a new sentence on the company figures in `normalization`.
 
+### DE 2026 (gap fill): no new fact, one date on the Q4 FY26 print
+
+`python3 retro/build_de.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 315189, read 2026-12-30): One 8-K (2026-12-21, Item 8.01) corrects the registration numbers in the auditor's consent to the FY2026 10-K. It "does not change any previously reported financial results" and adds nothing. The rest are Forms 4 and Forms 144 (not read).
+- **What the class rests on:** none of the 20 variants of `sens_de_2022.py`, run on these dates, changes it.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $622.73 | 34.6x (96th) | infx | -1.38 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $641.24 | 35.6x (97th) | infx | -1.40 | RICH | AVOID | 8 of 8 |
+
 <!-- end of DE -->
 
 ## UBER (Uber Technologies, Inc.): the hundred-and-fiftieth ticker, in staging, from its 2019 listing, 2026-02-05 to 2026-12-18 (2008 to 2026-01-30: every date refused)
@@ -104990,6 +105624,20 @@ Judgement calls that could carry hindsight, made by a builder who knows how the 
 and the FY2026 10-K, appended by its own generator that asserts this sheet unchanged. It must test 2026, whose first nine months carry $0.4 billion of net revaluation losses, and decide what two EPS years do to BEAR and BULL.
 
 The hindsight results are in `staging/retrospective/UBER/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### UBER 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_uber.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1543151, read 2026-12-30): One S-8 (accepted 2026-12-22 16:30 ET) registers 1.9 million shares for the option plan taken over with ezCater on 2026-12-16. It states no price, sales or guide and adds nothing. The rest are Forms 4 (not read).
+- **Code:** the last date `build_uber.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** none of the 13 variants of `sens_uber.py`, run on these dates, changes it.
+- **Checks:** 46 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 46 and 47 models; `leak_scan` from 2026-06-25: 1 hit, on 2026-10-30 and already read and cleared in Uber's own checks: that day's close, $65.25, equals the top of the bookings outlook published later; none on the new date; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $59.83 | 12.6x (1st) | -0.18x | +0.98 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $61.67 | 13.0x (2nd) | -0.12x | +0.84 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of UBER -->
 
@@ -105391,6 +106039,20 @@ planted text. The plant now also carries a new name of the parent, a new stake a
 - like-for-like instead of reported growth (6 classes), and CYCLICAL (label only).
 
 This is the ticker's last range. The hindsight results are in `staging/retrospective/FER/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### FER 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_fer.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** The CNMV register (nif N0119863I) lists two notices after 2026-12-18, the weekly repurchase reports of 2026-12-23 and 2026-12-29, and no inside information. EDGAR (CIK 1468522) lists nothing. They add nothing; the JFK terminal impairment of 2026-12-16 was already in the sheet.
+- **Code:** the last date `build_fer.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** 7 of the 16 variants of `sens_fer_2226.py`, run on these dates, change it on at least one: FY2022 out (a bond's pre-hedge counted as a gain of its own) (RICH); FY2023 at EUR 0.44 from 2024-04-16, as the SEC filings print it (CHEAP); FY2025 out (prior-year tax and derivatives counted as gains) (RICH); FY2025 at EUR 1.24, the group's (CHEAP); FY2022 and FY2025 out (RICH); FY2017 out (CHEAP); and 1 more.
+- **Checks:** 617 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 617 and 618 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €56.02 | 46.3x (61st) | 1.29x | +0.90 | FAIR | WATCHLIST | 5 of 8 |
+| 2026-12-24 | €58.08 | 48.0x (70th) | 1.60x | +0.80 | FAIR | WATCHLIST | 6 of 8 |
 
 <!-- end of FER -->
 
@@ -106058,6 +106720,19 @@ folder holds the same files and no stray date is left at the seam.
 
 **After 2026-12-18.** The builder is complete to the last full week. The next filing to add is the Q1 FY2027 release (early February 2027). Watch for the segments and any further deal, and keep the FY2027 guide on reported EPS.
 
+### EMR 2026 (gap fill): no new fact, one date on the Q4 FY26 print
+
+`python3 retro/build_emr.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 32604, read 2026-12-30) lists only Forms 4 and Forms 144 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** 3 of the 23 variants of `sens_emr_2022.py`, run on these dates, change it on at least one: the adjusted ranges alone (CHEAP); BASE on the latest underlying orders (FAIR); a five-year P/E window (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $162.52 | 28.5x (69th) | 3.63x | -0.10 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $164.39 | 28.8x (71st) | 3.93x | -0.14 | RICH | AVOID | 7 of 8 |
+
 <!-- end of EMR -->
 
 ## TDG (TransDigm Group Incorporated): the hundred-and-fifty-fourth ticker, in staging, 2008-2026
@@ -106627,6 +107302,20 @@ unchanged, and a source dated after AS_OF is refused.
 - The two-year carry of sales guides that include purchases (26 to 28).
 
 The hindsight results for 2022-2026, and the section across all years, are in the same `FINDINGS.md`.
+
+### TDG 2026 (gap fill): no new fact, one date on the Q4 FY26 print
+
+`python3 retro/build_tdg.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1260221, read 2026-12-30): One 8-K (2026-12-23, Item 8.01) reports the completed purchase of Woodward's hydraulic actuation lines for about $240 million in cash. It states no sales, EPS or guide and adds nothing. The rest are Forms 4 (not read).
+- **Code:** the last date `build_tdg.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** none of the 18 variants of `sens_tdg_2022.py`, run on these dates, changes it.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $1,268.50 | 29.9x (22nd) | 0.54x | +1.10 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $1,298.29 | 30.6x (23rd) | 0.57x | +1.08 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of TDG -->
 
@@ -107207,6 +107896,19 @@ one cutoff at a time in each. PH's plants gain the GENAI and GLP1 readings, a gu
 - FY2022 kept with its hedge loss (6 or 7 classes in autumn 2022, toward CHEAP without it). The frozen test decides it.
 - The Meggitt presentation read as no guide (3 classes, toward RICH if used).
 - The reported growth total kept, with bought sales in it (5 classes). GENAI, GLP1 and EV out of scope, and DURABLE (label only).
+
+### PH 2026 (gap fill): no new fact, one date on the Q1 FY27 print
+
+`python3 retro/build_ph.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 76334, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** none of the 15 variants of `sens_ph_2022.py`, run on these dates, changes it.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $939.69 | 31.3x (91st) | 9.14x | -0.18 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $955.70 | 31.8x (93rd) | 11.88x | -0.21 | RICH | AVOID | 8 of 8 |
 
 <!-- end of PH -->
 
@@ -107794,6 +108496,19 @@ vintage planted on 2025-11-18 reach 2025-11-21 and not 2025-11-14; a guide whose
 - The amortization of the purchased order backlog read as one-off (no year of the history; only the 2026 guide and margins).
 - Three signals n/r at BASE, 55% of the weight (59 at BEAR, 65 at XBULL).
 - DURABLE from the FY2021 10-K, GENAI and GLP1 out of scope, the highlight quoted from each release (display and label only).
+
+### TT 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_tt.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1466258, read 2026-12-30): One 8-K and its amendment (2026-12-21, Items 1.01 and 7.01): the agreement to buy Baltimore Aircoil from Amsted for $6.75 billion in cash and debt, closing expected late in the second quarter of 2027. It is pending and "accretive to adjusted earnings per share in the first full year" is no figure, so it adds nothing. The debt and the earnings enter only through Trane's own later filings.
+- **What the class rests on:** 9 of the 20 variants of `sens_tt_2022.py`, run on these dates, change it on at least one: 2016 and 2017 left out (CHEAP); 2016 at $3.29, GAAP without the Hussmann gain and charges (computed, printed nowhere) (CHEAP); the history and the window from 2018, the company's figures only (CHEAP); no EPS guide used (RICH); a five-year P/E window (CHEAP); a three-year P/E window (CHEAP); and 3 more.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $396.30 | 26.0x (57th) | 0.90x | -0.28 | FAIR | ACCUMULATE | 7 of 8 |
+| 2026-12-24 | $397.33 | 26.1x (58th) | 0.91x | -0.29 | FAIR | ACCUMULATE | 7 of 8 |
 
 <!-- end of TT -->
 
@@ -108584,6 +109299,19 @@ BA's plants gain readings of GENAI and GLP1 and the words on the check's margin.
 - The BA pointers named the share sale, Spirit and the digital sale before the filings were read. Each was checked in its filing, enters on its own day and moves no class.
 - The sentences quoted from each release and 8-K, picked by hand (text only).
 
+### BA 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_ba.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 12927, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 3 of the 14 variants of `sens_ba_2022.py`, run on these dates, change it on at least one: 2025 kept as reported ($2.48, the gain in it) (RICH); 2025 kept on core EPS ($1.19, the gain in it) (RICH); 2019 kept before the $8.74 charge ($7.62, derived) (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $156.34 | 8.8x (1st) | -0.07x | +1.82 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $162.22 | 9.1x (2nd) | -0.06x | +1.82 | CHEAP | BUY | 8 of 8 |
+
 <!-- end of BA -->
 
 ## ETN (Eaton Corporation, later Eaton Corporation plc): the hundred-and-fifty-ninth ticker, in staging, 2008-2026
@@ -109222,6 +109950,19 @@ last year. Positive controls: a print, a guide and a vintage planted on 2024-06-
 
 **After this range.** 2026-12-18 is the last complete week. Next in the filings: the Q4 2026 release (early February 2027); the separation of the Mobility segment, which will need its encoding as a distribution or an exchange offer; COL Group; and the sheet of any later 10-K that
 restates sales without Mobility.
+
+### ETN 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_etn.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1551182, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 3 of the 17 variants of `sens_etn_2022.py`, run on these dates, change it on at least one: the company's adjusted EPS throughout, history and guides (FAIR); BASE on the latest quarter's organic growth (FAIR); a five-year P/E window (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $335.34 | 32.1x (78th) | 2.67x | -0.04 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $335.28 | 32.1x (78th) | 2.67x | -0.04 | RICH | AVOID | 7 of 8 |
 
 <!-- end of ETN -->
 
@@ -109877,6 +110618,20 @@ The plants now cover the readings of GENAI and GLP1. Positive controls: a print 
 - GENAI and EV out of scope, on quotations picked by hand (label only).
 
 The hindsight results are in `staging/retrospective/RTX/FINDINGS.md`: hypotheses, never inputs.
+
+### RTX 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_rtx.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 101829, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last date `build_rtx.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** 1 of the 15 variants of `sens_rtx_2022.py`, run on these dates, changes it on at least one: the adjusted ranges as the EPS guide, the history as built (FAIR).
+- **Checks:** 961 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 961 and 962 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $201.70 | 40.7x (91st) | infx | -0.60 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $211.38 | 42.6x (93rd) | infx | -0.65 | RICH | AVOID | 8 of 8 |
 
 <!-- end of RTX -->
 
@@ -112776,6 +113531,20 @@ Judgement calls that could carry hindsight:
 
 This is the last range: the week after 2026-12-18 is unfinished. A later session starts with the week of 2026-12-21, the Q4 FY26 release and the FY2026 10-K, in a sixth generator. The next source id is OR151.
 
+### ORLY 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_orly.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 898173, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 5 of the 16 variants of `sens_orly_2022.py`, run on these dates, change it on at least one: no sales and margin guide used: the latest quarter's growth and margin change to the end (FAIR); no EPS guide used, the last full year's figure standing (RICH); a five-year P/E window (CHEAP); every data signal at its BEAR value (RICH); every data signal at its XBULL value (CHEAP/FAIR).
+- **Change, on price alone:** FAIR/ACCUMULATE to RICH/WATCHLIST on 2026-12-24.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $86.23 | 26.1x (75th) | 1.01x | -0.32 | FAIR | ACCUMULATE | 6 of 8 |
+| 2026-12-24 | $89.67 | 27.2x (79th) | 1.26x | -0.51 | RICH | WATCHLIST | 3 of 8 |
+
 <!-- end of ORLY -->
 
 ## ADS (adidas-Salomon AG, later adidas AG): the hundred-and-sixty-sixth ticker, in staging, 2008-2026 (226 of 991 dates refused, none after 2013: data reachability)
@@ -114925,6 +115694,20 @@ as 1,358.336M); positive control 259 of 259. `forward_refs`: 1, the company's "i
 
 **This is the last range.** To go on after 2026-12-18, write the next generator the same way, with a new `BASE_SHA`: the next print is Q2 FY27 (January 2027).
 
+### LRCX 2026 (gap fill): no new fact, one date on the Q1 FY27 print
+
+`python3 retro/build_lrcx.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 707549, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 7 of the 17 variants of `sens_lrcx_2022.py`, run on these dates, change it on at least one: the last four quarters' GAAP EPS as current-year EPS while positive (FAIR); BASE's revenue growth at most +50% (RICH); BASE's revenue growth at most +20% (RICH); BASE's revenue growth at most +20%, BULL and XBULL at BASE's rate (RICH); a five-year P/E window (FAIR); a three-year P/E window (CHEAP); and 1 more.
+- **Change, on price alone:** RICH/ACCUMULATE to FAIR/ACCUMULATE on 2026-12-24.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $197.18 | 34.2x (90th) | 0.97x | +0.59 | RICH | ACCUMULATE | 6 of 8 |
+| 2026-12-24 | $179.05 | 31.1x (87th) | 0.75x | +0.89 | FAIR | ACCUMULATE | 7 of 8 |
+
 <!-- end of LRCX -->
 
 ## ORCL (Oracle Corporation): the hundred-and-sixty-ninth ticker, in staging, 2008-2026
@@ -115503,6 +116286,19 @@ checkouts, one cutoff at a time in each. Positive control: a print, a vintage an
 
 The hindsight results are in `staging/retrospective/ORCL/FINDINGS.md`: hypotheses, never inputs.
 
+### ORCL 2026 (gap fill): no new fact, one date on the Q2 FY27 print
+
+`python3 retro/build_orcl.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1341439, read 2026-12-30) lists no filing of any form after the close of 2026-12-16.
+- **What the class rests on:** none of the 19 variants of `sens_orcl_2022.py`, run on these dates, changes it.
+- **Checks:** 991 earlier dates rebuild byte for byte; the firewall at 2026-12-17 and 2026-12-28 changes none of 991 and 992 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-16 (before) | $112.42 | 19.3x (37th) | 0.30x | +1.72 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $120.04 | 20.6x (40th) | 0.34x | +1.67 | CHEAP | BUY | 8 of 8 |
+
 <!-- end of ORCL -->
 
 ## PANW (Palo Alto Networks, Inc.): the hundred-and-seventieth ticker, in staging, from its 2012 listing, 2023-08-22 to 2026-12-18 (2008 to 2023-08-18: every date refused)
@@ -115662,6 +116458,20 @@ Judgement calls that could carry hindsight, made by a builder who knows how the 
 release, appended by its own generator that asserts this sheet unchanged. It must test FY2027, whose first quarter holds a one-time tax benefit (a $457M benefit on $25M of pre-tax income).
 
 The hindsight results are in `staging/retrospective/PANW/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### PANW 2026 (gap fill): no new fact, one date on the Q1 FY2027 print
+
+`python3 retro/build_panw.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1327567, read 2026-12-30) lists only Forms 4 and Forms 144 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **Code:** the last date `build_panw.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** none of the 12 variants of `sens_panw.py`, run on these dates, changes it.
+- **Checks:** 174 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 174 and 175 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $487.45 | 304.7x (100th) | 2.41x | -1.33 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $500.95 | 313.1x (100th) | 2.69x | -1.48 | RICH | AVOID | 8 of 8 |
 
 <!-- end of PANW -->
 
@@ -116355,6 +117165,19 @@ taken out of 52 models, text only).
 **After 2026-12-18.** The next release is that of Q4 2026 (January 2027). SAP announced changes to its reporting for 2027 in the releases of July and October 2026: read them before the next range.
 FY2016 leaves the history then, and the FY2026 20-F needs `theme_reads` for all eight themes above.
 
+### SAP 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_sap.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1000184, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 7 of the 24 variants of `sens_sap_2022.py`, run on these dates, change it on at least one: non-IFRS EPS for every year (FY2021 6.73, FY2022 4.08 and 4.03, FY2023 5.01, 5.04 and 3.72, FY2024 4.53, FY2025 6.15 and 6.14) (RICH); FY2021, FY2022, FY2024 and FY2025 all without those items (CHEAP); FY2021 left out with its days (CHEAP); FY2022 left out with its days (CHEAP); a three-year P/E window (CHEAP); every data signal at its BEAR value (RICH); and 1 more.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €187.20 | 30.7x (46th) | 1.23x | +0.02 | FAIR | WATCHLIST | 6 of 8 |
+| 2026-12-23 | €189.72 | 31.1x (47th) | 1.28x | -0.00 | FAIR | WATCHLIST | 6 of 8 |
+
 <!-- end of SAP -->
 
 ## CSCO (Cisco Systems, Inc.): the hundred-and-seventy-second ticker, in staging, 2008-2026
@@ -116989,6 +117812,19 @@ The hindsight results are in `staging/retrospective/CSCO/FINDINGS.md`, which now
 **For later dates:** the next print is Q2 FY27 (February 2027) on the FY2026 vintage; source ids go on from `CSC121`. FY2018 stays a gap until the FY2028 10-K. The builder refuses a split, a listing change, a withdrawn guide, a fact kind
 without an encoding and any new live theme until each has its reading.
 
+### CSCO 2026 (gap fill): no new fact, one date on the Q1 FY27 print
+
+`python3 retro/build_csco.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 858877, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** none of the 14 variants of `sens_csco_2226.py`, run on these dates, changes it.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $130.97 | 29.7x (98th) | 12.22x | -1.25 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $133.23 | 30.2x (98th) | 18.74x | -1.40 | RICH | AVOID | 8 of 8 |
+
 <!-- end of CSCO -->
 
 ## NOW (ServiceNow, Inc.): the hundred-and-seventy-third ticker, in staging, 2008-2026, from its 2012 listing, built 2012-06-29 to 2026-12-18 (2008 to 2012-06-22: every date refused)
@@ -117387,6 +118223,20 @@ Judgement calls that could carry hindsight (the builder knows how the stock did,
 The hindsight results are in `staging/retrospective/NOW/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
 
 **To extend (2027 on):** the Q4 2026 release (January 2027): test 2026 for one-offs, among them $367M of gains on strategic investments and a $51M tax benefit in its first nine months ($1,044M of net income). 2020's days leave the ten-year window only in 2030.
+
+### NOW 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_now.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1373715, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last date `build_now.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** none of the 21 variants of `sens_now.py`, run on these dates, changes it.
+- **Checks:** 756 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 756 and 757 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $79.49 | 47.6x (0th) | -0.02x | +0.73 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $80.26 | 48.1x (1st) | -0.01x | +0.95 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of NOW -->
 
@@ -117915,6 +118765,19 @@ Judgement calls that could carry hindsight:
 - the unread parts listed above.
 
 The hindsight results, with a section across all years, are in `staging/retrospective/INTU/FINDINGS.md`: hypotheses, never inputs.
+
+### INTU 2026 (gap fill): no new fact, one date on the Q1 FY27 print
+
+`python3 retro/build_intu.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 896878, read 2026-12-30) lists only Forms 4 and Forms 144 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** none of the 16 variants of `sens_intu_2022.py`, run on these dates, changes it.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $277.76 | 13.7x (1st) | -0.21x | +1.43 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $284.41 | 14.1x (1st) | -0.20x | +1.65 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of INTU -->
 
@@ -118490,6 +119353,19 @@ Judgement calls that could carry hindsight:
 
 **This is the last range.** To go on after 2026-12-18, write the next generator the same way, with this sheet's hash as its base. The next print is Q1 FY27 (about 2027-02-03): the data center business joins the chip segment there, so read
 whether the year-ago segment figures are recast. FY2017 leaves with the FY2027 10-K and FY2018 with the FY2028 one; FY2025 stays out until the FY2035 one, FY2026 is tested again if a later filing restates it.
+
+### QCOM 2026 (gap fill): no new fact, one date on the Q4 FY26 print
+
+`python3 retro/build_qcom.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 804328, read 2026-12-30) lists only Forms 4 and Forms 144 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** 7 of the 29 variants of `sens_qcom_2022.py`, run on these dates, change it on at least one: FY2026 without the tax benefit ($7.38, derived) (RICH); FY2026 out of the history as a distorted year (FY2024's $8.94 stands) (RICH); FY2025 and FY2026 both without the tax item ($10.30, $7.38; derived) (RICH); every year from FY2017 without its listed items (derived) (RICH); the company's non-GAAP EPS for FY2006-FY2026 (RICH); every data signal at its BEAR value (FAIR/RICH); and 1 more.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $168.85 | 13.3x (16th) | 0.52x | -0.06 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $164.86 | 13.0x (14th) | 0.50x | +0.17 | CHEAP | BUY | 8 of 8 |
 
 <!-- end of QCOM -->
 
@@ -119074,6 +119950,20 @@ text (731 models at the first, 990 at the last). Positive controls: a print, a v
 
 **Open after this range.** The $1.52 dividend and the closing of the Silicon Labs purchase. The next source is the Q4 2026 release, expected in January 2027: it moves the anchor from $5.45 to 2026's own EPS (nine months: $6.44) and drops 2016 from the ten years.
 
+### TXN 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_txn.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 97476, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **Dividend:** $1.42 a quarter stands by TXN's own rule (the Q4 release's rate). Yahoo shows $1.52 from 2026-10-30; it enters with the Q4 2026 release.
+- **What the class rests on:** 5 of the 17 variants of `sens_txn_2022.py`, run on these dates, change it on at least one: a three-year P/E window (FAIR); a two-year P/E window (CHEAP); the last four quarters' EPS and a five-year window (CHEAP); the last four quarters' EPS and a three-year window (CHEAP); the last four quarters' EPS and a two-year window (CHEAP).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $299.90 | 55.0x (98th) | 6.75x | -0.72 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $293.69 | 53.9x (98th) | 5.49x | -0.70 | RICH | AVOID | 8 of 8 |
+
 <!-- end of TXN -->
 
 ## PLTR (Palantir Technologies Inc.): the hundred-and-seventy-seventh ticker, in staging, from its 2020 listing, 2024-02-07 to 2026-12-18 (2008 to 2024-02-02: every date refused)
@@ -119229,6 +120119,20 @@ Judgement calls that could carry hindsight, made by a builder who knows how the 
 meet the mirror test if it is larger than the rest of the year's income.
 
 The hindsight results are in `staging/retrospective/PLTR/FINDINGS.md` (computed after the firewall): hypotheses, never inputs.
+
+### PLTR 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_pltr.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1321655, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **Code:** the last date `build_pltr.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** 1 of the 13 variants of `sens_pltr.py`, run on these dates, changes it on at least one: every signal at its BEAR value (RICH).
+- **Checks:** 150 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 150 and 151 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $204.26 | 324.2x (97th) | 0.16x | +1.49 | FAIR | BUY | 8 of 8 |
+| 2026-12-24 | $208.16 | 330.4x (97th) | 0.17x | +1.48 | FAIR | BUY | 8 of 8 |
 
 <!-- end of PLTR -->
 
@@ -119961,6 +120865,19 @@ the Lumentum deal needs no new encoding.
 
 The hindsight results are in `staging/retrospective/MRVL/FINDINGS.md`: hypotheses, never inputs.
 
+### MRVL 2026 (gap fill): no new fact, one date on the Q3 FY27 print
+
+`python3 retro/build_mrvl.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1835632, read 2026-12-30): One 424B3 (accepted 2026-12-22 16:26 ET), the joint proxy statement on the Lumentum merger, still pending. Projections in a merger document are not guides (the reading of MRVL 2022-2026), so it adds nothing; it was opened for its first pages only. The rest are Forms 4 (not read).
+- **What the class rests on:** 3 of the 22 variants of `sens_mrvl_2022.py`, run on these dates, change it on at least one: FY2026 kept at its reported $3.07 (FAIR); a three-year P/E window (FAIR); every data signal at XBULL (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $175.20 | 206.1x (76th) | 0.49x | -0.22 | RICH | BUY | 7 of 8 |
+| 2026-12-24 | $160.61 | 189.0x (71st) | 0.43x | -0.15 | RICH | BUY | 7 of 8 |
+
 <!-- end of MRVL -->
 
 ## ASML (ASML Holding N.V.): the hundred-and-seventy-ninth ticker, in staging, 2008-2026
@@ -120685,6 +121602,20 @@ The cutoffs ran one at a time in each of four separate worktrees, each with its 
 
 The hindsight results are in `staging/retrospective/ASML/FINDINGS.md`: hypotheses, never inputs.
 
+### ASML 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_asml.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 937966, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 7 of the 21 variants of `sens_asml_2022.py`, run on these dates, change it on at least one: a three-year P/E window (CHEAP); a two-year P/E window (CHEAP); a five-year P/E window (CHEAP); the last four quarters' EPS as current-year EPS (CHEAP); the outlook's growth capped at +30% (FAIR/RICH); the year's sales before the next quarter's where given as a figure (RICH); and 1 more.
+- **Change, on price alone:** FAIR/BUY to CHEAP/BUY on 2026-12-24.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €1,322.60 | 53.5x (95th) | 0.73x | +0.93 | FAIR | BUY | 6 of 8 |
+| 2026-12-24 | €1,271.80 | 51.5x (94th) | 0.65x | +1.12 | CHEAP | BUY | 8 of 8 |
+
 <!-- end of ASML -->
 
 ## GE (General Electric Company): the hundred-and-eightieth ticker, in staging, 2008-2026
@@ -121331,6 +122262,21 @@ Every source date of the range is among them. GE's planted facts now include GEN
 - Insurance as the heir of GE Capital's column (3), the furnished 8-Ks as vintages (0), CYCLICAL from the FY2023 10-K (label only).
 
 The hindsight results of all years are in `staging/retrospective/GE/FINDINGS.md`: hypotheses, never inputs. GE is complete to 2026-12-18. To extend it, encode the Q4 2026 release (late January 2027) and the FY2026 10-K, then move `STOP`; 2016 leaves the ten years with that release.
+
+### GE 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_ge.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 40545, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last date `build_ge.py` accepts moves to 2026-12-24; no other line of the builder changes a model.
+- **What the class rests on:** 4 of the 19 variants of `sens_ge_2022.py`, run on these dates, change it on at least one: 2021-2023 in the history at Adjusted EPS, no range used (CHEAP/FAIR); 2021-2025 at Adjusted EPS and the ranges used (CHEAP); 2022 back at $0.97 from the FY2024 10-K (CHEAP); every data signal at XBULL (FAIR).
+- **Change, on price alone:** RICH/WATCHLIST to RICH/AVOID on 2026-12-24.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $339.44 | 42.2x (90th) | 1.73x | -1.07 | RICH | WATCHLIST | 6 of 8 |
+| 2026-12-24 | $360.12 | 44.7x (97th) | 2.64x | -1.07 | RICH | AVOID | 8 of 8 |
 
 <!-- end of GE -->
 
@@ -122555,6 +123501,19 @@ Judgement calls that could carry hindsight, made by a builder who knows what hap
 
 The hindsight results are in `staging/retrospective/AIG/FINDINGS.md`: hypotheses, never inputs.
 
+### AIG 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_aig.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 5272, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 4 of the 24 variants of `sens_aig_2022.py`, run on these dates, change it on at least one: EPS with discontinued operations in (2024 then a loss) (FAIR); BASE on premium growth (FAIR/RICH); a flat share history (FAIR); every data signal at its BEAR value (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $74.48 | 13.7x (25th) | 1.14x | +0.80 | CHEAP | WATCHLIST | 7 of 8 |
+| 2026-12-24 | $77.43 | 14.3x (39th) | 1.25x | +0.69 | CHEAP | WATCHLIST | 6 of 8 |
+
 <!-- end of AIG -->
 
 ## HPQ (Hewlett-Packard Company, later HP Inc.): the hundred-and-eighty-third ticker, in staging, 2008-2026
@@ -123218,6 +124177,19 @@ cover a later non-GAAP-only range for every year and a later vintage's words on 
 The hindsight results are in `staging/retrospective/HPQ/FINDINGS.md`, with a section across all years: hypotheses, never inputs.
 
 **For a later range:** it starts with the Q1 FY27 release (February 2027) on the FY2026 vintage; source ids go on from `HQ175`. The builder refuses a split, a listing change, a new Yahoo factor and any theme after GLP1 until encoded.
+
+### HPQ 2026 (gap fill): no new fact, one date on the Q4 FY26 print
+
+`python3 retro/build_hpq.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 47217, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 1 of the 20 variants of `sens_hpq_2022.py`, run on these dates, changes it on at least one: the releases' non-GAAP EPS from fiscal 2015 on, and the non-GAAP ranges (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $29.85 | 11.4x (76th) | 2.43x | -0.70 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $32.94 | 12.6x (89th) | 3.93x | -1.00 | RICH | AVOID | 8 of 8 |
 
 <!-- end of HPQ -->
 
@@ -123883,6 +124855,20 @@ new name for the largest line and a later state of each business sold or separat
 
 The range is the last one. A later session starts on 2026-12-21; source ids continue from MD124. Watch for a recast of fiscal years without the diabetes business.
 
+### MDT 2026 (gap fill): no new fact, one date on the Q2 FY27 print
+
+`python3 retro/build_mdt.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1613103, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 8 of the 16 variants of `sens_mdt_2022.py`, run on these dates, change it on at least one: the company's EPS without amortization from fiscal 2015, its ranges as guides (RICH); fiscal 2015-2026 without listed charges, amortization in (derived) (FAIR); the revenue outlooks not used (the latest quarter stands) (FAIR); the exchange read as a distribution (earlier prices cut by 4%) (FAIR); a P/E window of 5 years (FAIR); a P/E window of 3 years (RICH); and 2 more.
+- **Change, on price alone:** CHEAP/ACCUMULATE to FAIR/ACCUMULATE on 2026-12-24.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $93.21 | 25.0x (20th) | 0.82x | +0.23 | CHEAP | ACCUMULATE | 6 of 8 |
+| 2026-12-24 | $94.26 | 25.3x (23rd) | 0.86x | +0.18 | FAIR | ACCUMULATE | 5 of 8 |
+
 <!-- end of MDT -->
 
 ## CVS (CVS Caremark Corporation, later CVS Health Corporation): the hundred-and-eighty-fifth ticker, in staging, 2008-2026
@@ -124317,6 +125303,19 @@ Judgement calls that could carry hindsight:
 - 2023's $6.47 standing through most of 2024 and 2024's $3.66 through the guided losses (no class);
 - the signal set of 2008, kept for a company whose largest changes of these years were the insurer's medical costs (at most 56 classes);
 - GENAI and GLP1 read as out of scope, ECOMMERCE not re-filed (no price state moves; the class label would). No press report was searched.
+
+### CVS 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_cvs.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 64803, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 4 of the 23 variants of `sens_cvs_2022.py`, run on these dates, change it on at least one: a five-year P/E window (FAIR); 2022 kept at GAAP ($3.14, then $3.26) (FAIR); 2025 kept at GAAP ($1.39) (FAIR); 2022 and 2025 both kept at GAAP (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $79.01 | 11.4x (25th) | 2.20x | -0.50 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $80.43 | 11.6x (31st) | 2.39x | -0.60 | RICH | AVOID | 7 of 8 |
 
 <!-- end of CVS -->
 
@@ -124862,6 +125861,19 @@ Judgement calls that could carry hindsight:
 
 **This is the last range:** it ends on 2026-12-18, the last complete week. A later session extends with a sibling of `gen_usb_2226.py` from the Q4 2026 release.
 
+### USB 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_usb.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 36104, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 5 of the 16 variants of `sens_usb_2226.py`, run on these dates, change it on at least one: FY2020 and FY2021 excluded: the reserve build and its release (CHEAP); the 2026 guide without BTIG (5% to 7%, then 6% to 7%) (RICH); every guide and every print's revenue growth at 0% (RICH); no share count change in BASE (flat share history) (RICH); every data signal at its BEAR value (RICH).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $52.40 | 11.3x (42nd) | 1.49x | +0.05 | FAIR | WATCHLIST | 5 of 8 |
+| 2026-12-24 | $53.56 | 11.6x (45th) | 1.64x | -0.06 | FAIR | WATCHLIST | 5 of 8 |
+
 <!-- end of USB -->
 
 ## FNMA (Federal National Mortgage Association (Fannie Mae)): the hundred-and-eighty-seventh ticker, in staging, 2008-2026
@@ -125364,6 +126376,19 @@ Judgement calls that could carry hindsight, made by a builder who knows the outc
 - FY2021's one cent kept as the anchor for almost five years (70 classes), and EPS after Treasury's part, as filed (50);
 - building on through conservatorship (all 259 dates; no rule refuses them);
 - which sentences became notices, above all the ones on the end of the conservatorship and on the 2026 EPS (text only).
+
+### FNMA 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_fnma.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 310522, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 1 of the 13 variants of `sens_fnma_2226.py`, run on these dates, changes it on at least one: FY2021 left out (the anchor stays FY2019's $0.03) (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $3.73 | 373.0x (77th) | infx | +0.60 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $3.57 | 357.0x (76th) | infx | +0.63 | RICH | AVOID | 8 of 8 |
 
 <!-- end of FNMA -->
 
@@ -125983,6 +127008,19 @@ The builder still refuses events, listings, name changes, splits and any other f
 
 The hindsight results, with the section across all years, are in `staging/retrospective/MET/FINDINGS.md`: hypotheses, never inputs.
 
+### MET 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_met.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1099219, read 2026-12-30): One 8-K (2026-12-21, Item 7.01) estimates the fourth quarter's variable investment income at $375-425 million before tax. That is one line of investment income, no EPS, revenue or margin guide, and no field of the models; it adds nothing. The rest are Forms 144 (not read).
+- **What the class rests on:** 2 of the 20 variants of `sens_met_2022.py`, run on these dates, change it on at least one: EPS at the company's adjusted (operating) earnings (FAIR); a five-year P/E window (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $89.32 | 19.0x (86th) | 2.88x | -0.29 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $92.18 | 19.6x (86th) | 3.29x | -0.36 | RICH | AVOID | 7 of 8 |
+
 <!-- end of MET -->
 
 ## BNY (The Bank of New York Mellon Corporation): the hundred-and-eighty-ninth ticker, in staging, 2008-2026
@@ -126479,6 +127517,19 @@ Judgement calls that could carry hindsight:
 
 The hindsight results, with the section across all years, are in `staging/retrospective/BNY/FINDINGS.md`: hypotheses, never inputs.
 
+### BNY 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_bny.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1390777, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** none of the 27 variants of `sens_bny_2022.py`, run on these dates, changes it.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $140.61 | 18.7x (95th) | infx | -1.40 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $142.04 | 18.9x (95th) | infx | -1.40 | RICH | AVOID | 8 of 8 |
+
 <!-- end of BNY -->
 
 ## PNC (The PNC Financial Services Group, Inc.): the hundred-and-ninetieth ticker, in staging, 2008-2026
@@ -126962,6 +128013,19 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed as not read.
 
 The hindsight results, with the section across all years, are in `staging/retrospective/PNC/FINDINGS.md`: hypotheses, never inputs.
+
+### PNC 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_pnc.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 713676, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 2 of the 21 variants of `sens_pnc_2226.py`, run on these dates, change it on at least one: FirstBank: BASE at 0% growth on the 2026 dates (FAIR); every data signal at its BEAR value (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $199.09 | 12.0x (30th) | 0.87x | +1.08 | CHEAP | ACCUMULATE | 7 of 8 |
+| 2026-12-24 | $203.00 | 12.2x (33rd) | 0.93x | +1.03 | CHEAP | ACCUMULATE | 7 of 8 |
 
 <!-- end of PNC -->
 
@@ -127612,6 +128676,19 @@ This is the last range: it ends with the last complete week. To go on, start wit
 
 The hindsight results are in `staging/retrospective/EBAY/FINDINGS.md`: hypotheses, never inputs.
 
+### EBAY 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_ebay.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1065088, read 2026-12-30) lists only Forms 4 and Forms 144 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** 1 of the 19 variants of `sens_ebay_2022.py`, run on these dates, changes it on at least one: every data signal at its XBULL value (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $101.08 | 23.6x (85th) | 2.24x | -1.51 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $98.54 | 23.0x (82nd) | 1.95x | -1.38 | RICH | AVOID | 8 of 8 |
+
 <!-- end of EBAY -->
 
 ## BIIB (Biogen Idec Inc., later Biogen Inc.): the hundred-and-ninety-second ticker, in staging, 2008-2026
@@ -128154,6 +129231,20 @@ Judgement calls that could carry hindsight:
 The last date is 2026-12-18: **RICH, AVOID** at $298.74, 34.0x FY25's $8.79 (about 23.7x the midpoint of the 2026 non-GAAP range). BIIB is complete for 2008-2026.
 
 The hindsight results of the five ranges are in `staging/retrospective/BIIB/FINDINGS.md`: hypotheses, never inputs.
+
+### BIIB 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_biib.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 875045, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **Code:** the last range of `--gate-md` ends on 2026-12-24.
+- **What the class rests on:** none of the 15 variants of `sens_biib_2022.py`, run on these dates, changes it.
+- **Checks:** 985 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 985 and 986 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $298.74 | 34.0x (94th) | infx | -1.37 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $304.43 | 34.6x (95th) | infx | -1.39 | RICH | AVOID | 8 of 8 |
 
 <!-- end of BIIB -->
 
@@ -129393,6 +130484,19 @@ new distribution or a new live theme.
 **Firewall result** (2026-12-25, after the models and their outputs were committed and pushed, before any outcome): all 35 cutoffs pass, 731 to 990 dates each, 0 files changed and no planted text: 2022-01-03, the live dates of GENAI and
 GLP1, every source date of the range and 2026-12-19, one at a time in each of three copies of the checkout. The plant gains later revenue guides of each new form, a calendar-year range, a distribution and a calendar-year print.
 
+### FDX 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_fdx.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1048911, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 4 of the 24 variants of `sens_fdx_2022.py`, run on these dates, change it on at least one: every year at GAAP (CHEAP); a P/E window from the distribution on only, for the dates after it (FAIR); a five-year P/E window (FAIR); a three-year P/E window (CHEAP).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $301.16 | 15.4x (71st) | 2.38x | -0.05 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $311.50 | 15.4x (77th) | 2.73x | -0.18 | RICH | AVOID | 7 of 8 |
+
 <!-- end of FDX -->
 
 ## TRV (The Travelers Companies, Inc.): the hundred-and-ninety-fifth ticker, in staging, 2008-2026
@@ -129926,6 +131030,19 @@ Judgement calls that could carry hindsight:
 - the parts of the filings listed as not read.
 
 The hindsight results are in `staging/retrospective/TRV/FINDINGS.md`: hypotheses, never inputs.
+
+### TRV 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_trv.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 86312, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** none of the 16 variants of `sens_trv_2022.py`, run on these dates, changes it.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $380.27 | 13.9x (65th) | 2.13x | -0.61 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $385.98 | 14.1x (68th) | 2.30x | -0.66 | RICH | AVOID | 7 of 8 |
 
 <!-- end of TRV -->
 
@@ -130534,6 +131651,19 @@ Judgement calls that could carry hindsight, made by a builder who knows what hap
 **To extend the series:** FY25's $9.99 stays the anchor until the FY2026 10-K. Nine months of 2026 stand at $8.43 a share. Test the year for one-offs in Japan on its own report, and watch the Brazilian and Mexican sale for discontinued operations and a recast.
 FY2016 leaves the vintages with FY2026, and FY2017 with FY2027.
 
+### PRU 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_pru.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 1137774, read 2026-12-30) lists only Forms 3 and 424B2 supplements after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** none of the 18 variants of `sens_pru_2022.py`, run on these dates, changes it.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $107.65 | 10.8x (58th) | 5.89x | -0.85 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $111.30 | 11.1x (63rd) | 7.93x | -0.92 | RICH | AVOID | 8 of 8 |
+
 <!-- end of PRU -->
 
 ## GD (General Dynamics Corporation): the hundred-and-ninety-seventh ticker, in staging, 2008-2026
@@ -131087,6 +132217,19 @@ release agrees with its 10-K. The generator searches all filings of the range fo
 source dates of the range, 2022-01-03, 2022-11-30, 2023-08-08 and 2026-12-19: 0 files changed and 0 models with planted text at every cutoff (731 to 990 dates).
 
 **Extending past 2026-12-18.** Start on 2026-12-21. The next filings are the Q4 2026 release and the FY2026 10-K. Read every 10-Q for a figure stated ahead: since April 2026 the group gives them there, not in the releases. The hindsight results are in `staging/retrospective/GD/FINDINGS.md`: hypotheses, never inputs.
+
+### GD 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_gd.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 40533, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** none of the 15 variants of `sens_gd_2022.py`, run on these dates, changes it.
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $367.42 | 21.3x (89th) | 2.28x | -1.22 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $381.32 | 22.1x (97th) | 3.07x | -1.22 | RICH | AVOID | 8 of 8 |
 
 <!-- end of GD -->
 
@@ -132422,6 +133565,19 @@ GAAP to core EPS. `retro_tool run` passes on all 259; its warnings are targets f
 **Extending past 2026.** Write the next generator like `gen_glw_2022.py`; its BASE_SHA is the hash of `retro/facts/GLW.json` as committed here. Watch for: 2026's one-off test on its Q4 release (January 2027); 2016 leaves the ten years with the FY2026 vintage; the change of the currency adjustment from April 2026; the NVIDIA warrants and
 the stock program in the diluted count; the investor events, whose slides are not filed.
 
+### GLW 2026 (gap fill): no new fact, one date on the Q3 FY26 print
+
+`python3 retro/build_glw.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 24741, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** 2 of the 23 variants of `sens_glw_2022.py`, run on these dates, change it on at least one: the last four quarters' core EPS as current-year EPS, the history GAAP (FAIR); a three-year P/E window (CHEAP).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $111.62 | 61.0x (87th) | infx | -0.83 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $107.11 | 58.5x (86th) | infx | -0.77 | RICH | AVOID | 8 of 8 |
+
 <!-- end of GLW -->
 
 ## AMAT (Applied Materials, Inc.): the two-hundredth ticker, in staging, 2008-2026
@@ -133068,6 +134224,19 @@ the ten-year cut, which drops FY2017 with FY2027's results; the $10.8 billion le
 
 The hindsight results are in `staging/retrospective/AMAT/FINDINGS.md`: hypotheses, never inputs.
 
+### AMAT 2026 (gap fill): no new fact, one date on the Q4 FY26 print
+
+`python3 retro/build_amat.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 6951, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** 6 of the 22 variants of `sens_amat_2022.py`, run on these dates, change it on at least one: a five-year P/E window (CHEAP); a three-year P/E window (CHEAP); a two-year P/E window (CHEAP); BASE's revenue growth at most +20% (RICH); BASE's revenue growth at most +20%, BULL and XBULL at BASE's rate (RICH); every data signal at BEAR (RICH).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $328.26 | 26.0x (91st) | 0.55x | +1.04 | FAIR | BUY | 7 of 8 |
+| 2026-12-24 | $297.52 | 23.6x (86th) | 0.43x | +1.15 | FAIR | BUY | 7 of 8 |
+
 <!-- end of AMAT -->
 
 ## STT (State Street Corporation): the two-hundred-and-first ticker, in staging, 2008-2026
@@ -133577,6 +134746,19 @@ Judgement calls that could carry hindsight:
 - the choice of quotations and notices, by a builder who knew that the 2021 deal would fail.
 
 The series ends here. The hindsight results, with the section across all years, are in `staging/retrospective/STT/FINDINGS.md`: hypotheses, never inputs.
+
+### STT 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_stt.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 93751, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** 1 of the 19 variants of `sens_stt_2022.py`, run on these dates, changes it on at least one: the anchor: the last four quarters' EPS excluding notable items instead of the last full year's (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $154.68 | 15.0x (91st) | 3.92x | -1.07 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | $158.82 | 15.4x (93rd) | 5.01x | -1.21 | RICH | AVOID | 8 of 8 |
 
 <!-- end of STT -->
 
@@ -134181,6 +135363,19 @@ Judgement calls that could carry hindsight:
 - U.S. comparable store sales as the signal for fiscal 2023 (no class);
 - the frozen ten-year window; DURABLE, ECOMMERCE on the watch list only and artificial intelligence out of scope (text only).
 
+### TJX 2026 (gap fill): no new fact, one date on the Q3 FY27 print
+
+`python3 retro/build_tjx.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 109198, read 2026-12-30) lists no filing of any form after the close of 2026-12-18.
+- **What the class rests on:** 2 of the 27 variants of `sens_tjx_2022.py`, run on these dates, change it on at least one: a three-year P/E window (CHEAP); every data signal at its XBULL value (FAIR).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $140.01 | 27.0x (82nd) | 1.61x | -1.17 | RICH | WATCHLIST | 8 of 8 |
+| 2026-12-24 | $139.58 | 26.9x (82nd) | 1.57x | -1.16 | RICH | WATCHLIST | 8 of 8 |
+
 <!-- end of TJX -->
 
 ## ALL (The Allstate Corporation): the two-hundred-and-third ticker, in staging, 2008-2026
@@ -134773,6 +135968,19 @@ Judgement calls that could carry hindsight, made by a builder who knows what hap
 
 The hindsight results are in `staging/retrospective/ALL/FINDINGS.md`: hypotheses, never inputs.
 
+### ALL 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+`python3 retro/build_all.py --weekly 2026-12-21 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 899051, read 2026-12-30) lists only Forms 4 after the close of 2026-12-18 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **What the class rests on:** 5 of the 23 variants of `sens_all_2022.py`, run on these dates, change it on at least one: FY2011, FY2012, FY2016, FY2018 and FY2024 out (catastrophes above net income) (FAIR); a 5-year P/E window (FAIR); a 3-year P/E window (FAIR/RICH); FY2022's and FY2023's days kept in the window on the EPS in force (FAIR); every data signal at its BEAR value (RICH).
+- **Checks:** 990 earlier dates rebuild byte for byte; the firewall at 2026-12-19 and 2026-12-28 changes none of 990 and 991 models; `leak_scan` from 2026-06-25: 0 hits; its control finds the latest print's own figures in 27 of 27 models.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | $256.24 | 6.7x (37th) | 0.52x | +0.91 | CHEAP | BUY | 7 of 8 |
+| 2026-12-24 | $264.27 | 6.9x (41st) | 0.57x | +0.84 | CHEAP | BUY | 7 of 8 |
+
 <!-- end of ALL -->
 
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
@@ -134803,6 +136011,21 @@ The [source and sensitivity review](extended_checks.md) covers the filing eviden
 **Rules and limits.** The five operating signals use GAAP sales, gross and operating margin changes, and marketing and R&D growth less revenue growth. Rule T uses the FY1998–2007 changes. DURABLE, risk 2, recognizes reuse of hit franchises despite earnings volatility. GENAI moves to watch with the FY2024 disclosure. Use the next-quarter USD revenue outlook over the prior-year quarter. Fifteen outlooks use management’s deferral-adjusted revenue before the return to GAAP guidance. Two transition outlooks lack corresponding prior quarters at publication and fall back to reported quarterly growth. Bookings, recurrent spending and retail launch figures remain separate from recognized revenue. There is no explicit operating-margin step. The annual outlook is split pro rata to quarterly geography for the display bridge. Risks include delays, deferrals, acquisitions, lost comparability and a stale or unusually small positive EPS base. The April 2005 3-for-2 split precedes the sample. No regular cash dividend enters valuation. The September 2008 filing describes a one-time $0.0001 rights redemption. Yahoo carries $0.001, a separate vendor cash entry.
 
 The issuer stresses test a five-year P/E, the last actual positive EPS in place of annual guidance, reported quarterly growth, full-year growth on comparable bases and an operating-margin step inferred from cost ranges only when both margins are positive. See the [issuer audit](generators/ttwo/README.md) for basis changes, evidence and residual checks. A separate [recognition test](generators/ttwo/recognition.py) compares guidance, sales and bookings with next-quarter GAAP growth after the forecast dates.
+
+### TTWO 2026 (gap fill): no new fact, two dates on the Q2 FY2027 print
+
+`python3 retro/build_ttwo.py --weekly 2026-12-14 2026-12-27`, on 2026-12-30. Method, checks and limits: "The gap fill of 2026-12-30" near the end of this file.
+
+- **Filings:** EDGAR (CIK 946581, read 2026-12-30) lists only Forms 144 and Forms 4 after the close of 2026-12-11 (not read): no 8-K, 10-Q, 10-K or 6-K.
+- **Code:** the end date moves from 2026-12-11 to 2026-12-24 in the ledger (one line) and in `gen_ttwo.py` (four literals, the VZ way); `verify.py` expects 991 models. No model holds it.
+- **What the class rests on:** two of the eight variants of `extended_review.py TTWO sensitivity` change it on all three dates: a five-year P/E window (FAIR) and the last positive reported EPS in place of the outlook's $0.66 (CHEAP).
+- **Checks:** 989 earlier dates rebuild byte for byte. `firewall.py` does not know TTWO, so `extended_review.py TTWO replay` (991 models byte for byte without the later facts; all 77 quarterly and 25 annual controls change the model) and `audit` stand in, with a scratch test that plants ten absurd later rows and later prices ten times too high: none of 989 and 991 models changes before 2026-12-14 and 2026-12-28. `verify.py` passes on 991. `leak_scan` from 2026-06-25: 0 hits.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-11 (before) | $231.96 | 351.5x (96th) | infx | -1.11 | RICH | AVOID | 8 of 8 |
+| 2026-12-18 | $210.01 | 318.2x (91st) | infx | -1.04 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | $211.25 | 320.1x (92nd) | infx | -1.04 | RICH | AVOID | 8 of 8 |
 
 ### TMUS · T-Mobile US
 
@@ -135513,6 +136736,42 @@ metric, class or tier. Outcomes were known by then and played no part.
 - **LRCX, ORCL, PANW, SAP, CSCO, NOW and INTU** (5,881 dates) were scanned for annual reports named before their publication on 2026-12-24, and none has the problem.
 - **When you write a builder or a sheet:** a sentence about a company's reports ends at the vintage's own year, and names the 10-K it quotes, not
   `fy_label`. `forward_refs.py` and `leak_scan.py` do not catch either case.
+
+### The gap fill of 2026-12-30: 102 stocks to the last complete week
+
+Every staged stock that can be extended now ends on 2026-12-24, or on 2026-12-23 where the exchange was closed on the 24th (ENI, NOV, SAP, ADS, BAS,
+MBG, RHM, RHO). 107 dates of 102 stocks: one each, two for the five series that ended on 2026-12-11 (PCG, PEG, TTWO, IBE, DTEGY). 91 were built by
+script in one session, the other eleven (AIR, OR, SGO, SU, ADS, BAS, MBG, RHM, IBE, RHO, DTEGY) in three sessions that read each company's own
+releases; those have their own fuller parts. Each stock's result is in its section, "T 2026 (gap fill)". Not extended: SIE (no permitted source after
+July 2014), EA (last trading day 2026-08-04) and CTVA (split on 2026-10-01).
+
+**What was done for each of the 91,** with no rule, threshold or older date changed:
+
+- **Filings.** EDGAR's submissions index of the company's own SEC number, from the close of the last date built to 2026-12-30 (FER: the CNMV
+  register). Forms 3, 4, 144 and 424B2 were counted, not read. Every 8-K, 6-K, S-8 and 424B3 was opened. **None adds a fact,** so no fact sheet gains a row (TTWO's
+  end date moves). NOV is Novo Nordisk; a name lookup returns NOV Inc., so the SEC number comes from the fact sheet.
+- **Dividends and splits.** Yahoo's events from 2026-09 on against the rate in force: no split, and no filing in the gap changes a rate. Yahoo shows
+  a newer rate than the model for ECL, MRK, TXN and DHR, whose own rules wait for the filing that states it (see their parts).
+- **Wording.** Each new model was compared with the date before it: apart from dates, prices and what is computed from them, 91 of 94 are
+  word for word the same. CVS and PNC move from "discount to its own history" to "near its own median", both computed; ORCL's label moves to the Q3 FY27 print.
+- **One name** joins the anachronism list: Glemway (Novo Nordisk, 6-K accepted 2026-12-18 16:29 ET).
+
+**Checks.** `retro_tool run` on all 94 new dates (exit 0). Every earlier date rebuilt and compared byte for byte. `firewall.py` at the first day of
+the gap and at 2026-12-28. `leak_scan --from 2026-06-25`, with its positive control. JNJ's scan has three hits and UBER's one, on older dates, coincidences already recorded;
+TSLA's and VRTX's firewalls exit 1 at the second cutoff on an empty control, with 0 files changed. TTWO, which `firewall.py` does not know, has its own replay and a planted test. The stock's own sensitivity script on the last two or three dates, as a scratch
+copy with the date range narrowed. **Not run, because the gap brings no new fact:** `verbatim.py`, `controls.py`, `forward_refs.py`, `selftext.py` and the grep for new
+figures. Reports were compared by script, not read from top to bottom.
+
+**A shared tool repaired.** A merge on 2026-12-23 had put the later half of COP's planted facts (its 2010-2026 fields) at the end of DVN's block in `firewall.py`.
+DVN's test then stopped with an error, and COP's ran without those plants. The lines are back in COP's block, which is again the one of commit
+df3ca774 byte for byte; both stocks pass at both cutoffs. A scan of the block comments finds no other such mix.
+
+**Class changes, all on price alone** (the date before, then the last date): ASML FAIR to CHEAP; COP, CVX, ELV, ORLY and SU FAIR to RICH; LRCX RICH to
+FAIR; MDT and SHEL CHEAP to FAIR. Seven more change only the tier. SHEL (2 of 8 built-in variants agree), ORLY (3 of 8), SU (4 of 8), ELV and MDT (5 of 8)
+stand on a line.
+
+**Hindsight, not an input.** `outcome.json` for the dates that now have a later close and the new SERIES.md rows were written after every model was committed,
+from prices to 2026-12-24.
 
 ### Adding dates (the per-year procedure)
 
