@@ -2,7 +2,7 @@
 
 A release can lift bookings well before the corresponding revenue appears in earnings. An acquisition can increase both revenue and dilution. A loss can leave the company without a useful multiple for years. These three problems matter together for Take-Two. Each weekly snapshot identifies the earnings basis used, the next-quarter comparison, and the annual vintage controlling the history.
 
-The [builder](../../build_ttwo.py) and [r2 template](../../templates/ttwo_engine.py.tmpl) use the [fact sheet](../../facts/TTWO.json), the shared calendar of [themes](../../taxonomy_eras.json) and daily market data. The 989 weeks run from January 4, 2008 through December 11, 2026. No week is dropped for a loss. The [filing manifest](filings.csv) lists 311 accessions under CIK 946581, including 186 used directly in the fact sheet. A blank source column identifies a file screened during preparation. The SHA-256 covers the downloaded file at the recorded URL. One June 2008 10-Q uses its primary HTML because EDGAR returned 404 for the complete submission.
+The [builder](../../build_ttwo.py) and [r2 template](../../templates/ttwo_engine.py.tmpl) use the [fact sheet](../../facts/TTWO.json), the shared calendar of [themes](../../taxonomy_eras.json) and daily market data. The 991 weeks run from January 4, 2008 through December 24, 2026. No week is dropped for a loss. The [filing manifest](filings.csv) lists 311 accessions under CIK 946581, including 186 used directly in the fact sheet. A blank source column identifies a file screened during preparation. The SHA-256 covers the downloaded file at the recorded URL. One June 2008 10-Q uses its primary HTML because EDGAR returned 404 for the complete submission.
 
 ## Reproduction
 
@@ -28,11 +28,11 @@ python3 retro/build_ttwo.py --out "$scratch/TTWO" --weekly 2008-01-01 2009-12-31
 python3 retro/build_ttwo.py --out "$scratch/TTWO" --weekly 2010-01-04 2013-12-31
 python3 retro/build_ttwo.py --out "$scratch/TTWO" --weekly 2014-01-06 2017-12-29
 python3 retro/build_ttwo.py --out "$scratch/TTWO" --weekly 2018-01-01 2021-12-31
-python3 retro/build_ttwo.py --out "$scratch/TTWO" --weekly 2022-01-03 2026-12-11
+python3 retro/build_ttwo.py --out "$scratch/TTWO" --weekly 2022-01-03 2026-12-27
 python3 -I retro/generators/ttwo/verify.py "$scratch/TTWO"
 ```
 
-[verify.py](verify.py) can also run without an argument against staging. It reads only model input literals. It reconciles the filing manifest, annual and quarterly statements, all 989 weekly EPS and revenue histories, the dated 10-Q changes, outlook basis, recurring spending amendment and theme watch. The shared review exercises prices and time truncation separately.
+[verify.py](verify.py) can also run without an argument against staging. It reads only model input literals. It reconciles the filing manifest, annual and quarterly statements, all 991 weekly EPS and revenue histories, the dated 10-Q changes, outlook basis, recurring spending amendment and theme watch. The shared review exercises prices and time truncation separately.
 
 ## Publication and revisions
 

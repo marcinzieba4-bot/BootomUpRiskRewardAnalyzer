@@ -57,7 +57,7 @@ so a company large only between two of them is missed. The tables were read from
 
 ## Built on 2026-12-25: GE, DIS, AIG, HPQ, MDT, CVS, USB, FNMA
 
-Each has 990 weekly dates in `staging/retrospective/`, 2008-01-04 to 2026-12-18, none refused. Classes over all years:
+Each had 990 weekly dates in `staging/retrospective/` when built, 2008-01-04 to 2026-12-18, none refused (one more, 2026-12-24, since the gap fills of 2026-12-29 and 30). Classes over all years:
 
 | Ticker | CHEAP | FAIR | RICH |
 |---|---|---|---|
@@ -93,7 +93,7 @@ ticker's paragraph of `retro/TICKERS.md` and its section of `retro/README.md`. T
 
 ## Built on 2026-12-25, second batch: MET, BNY, PNC, EBAY, BIIB, APA, FDX, TRV
 
-Each has 990 weekly dates in `staging/retrospective/`, 2008-01-04 to 2026-12-18, none refused; BIIB has 985 from 2008-02-07 (five dates of
+Each had 990 weekly dates in `staging/retrospective/` when built, 2008-01-04 to 2026-12-18, none refused (one more, 2026-12-24, since the gap fills of 2026-12-29 and 30); BIIB has 985 from 2008-02-07 (five dates of
 January 2008 are refused for want of usable years, `GATE.md`). The folder BNY is Yahoo's symbol; its models print BK until 2026-06-18. Classes over all years:
 
 | Ticker | CHEAP | FAIR | RICH |
@@ -141,7 +141,7 @@ in each ticker's paragraph of `retro/TICKERS.md` and its section of `retro/READM
 
 ## Built on 2026-12-25, third batch: PRU, GD, BAX, GLW, AMAT, STT, TJX, ALL
 
-Each has 990 weekly dates in `staging/retrospective/`, 2008-01-04 to 2026-12-18, none refused. Classes over all years:
+Each had 990 weekly dates in `staging/retrospective/` when built, 2008-01-04 to 2026-12-18, none refused (one more, 2026-12-24, since the gap fills of 2026-12-29 and 30). Classes over all years:
 
 | Ticker | CHEAP | FAIR | RICH |
 |---|---|---|---|

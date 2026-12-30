@@ -10,7 +10,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (2008 to 2026-12-24 so far), XOM (2008 to 2026-12-24 so far), SHW (2008 to 2026-12-24 so far), WMT (2008 to 2026-12-24 so far), RCL (2008 to 2026-12-24 so far), MAR (2008 to 2026-12-24 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-12-24 so far), PFE (2008 to 2026-12-24 so far), CMCSA (2008 to 2026-12-24 so far), CAT (2008 to 2026-12-24 so far), BMY (2008 to 2026-12-24 so far), NVDA (2008 to 2026-12-24 so far), F (2008-01-04 to 2026-12-24 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-12-24 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-12-24 so far) LMT (2008-01-04 to 2026-12-24 so far), MU (2008-01-04 to 2026-12-24 so far), GOOG (2008-01-04 to 2026-12-24 so far), JPM (2008-01-04 to 2026-12-24 so far), V (2009-10-29 to 2026-12-24 so far), SPGI (2008-01-04 to 2026-12-24 so far), CB (2008-01-04 to 2026-12-24 so far), LLY (2008-01-04 to 2026-12-24 so far), UNH (2008-01-04 to 2026-12-24 so far), CRM (2008-01-04 to 2026-12-24 so far), SCHW (2008-01-04 to 2026-12-24 so far), NEE (2008-01-04 to 2026-12-24 so far), NEM (2008-01-04 to 2026-12-24 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-12-24 so far), CHTR (from its first
   anchoring year: 2019-02-01 to 2026-12-24 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-12-24 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-12-24 so far) OKE (2008-01-04 to 2026-12-24 so far), UPS (2008-01-04 to 2026-12-24 so far), HON (2008-01-04 to 2026-12-24 so far), WM (2008-01-04 to 2026-12-24 so far), WFC (2008-01-04 to 2026-12-24 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-12-24 so far), AXP (2008-01-04 to 2026-12-24 so far), META (from its 2012 listing: 2012-05-18 to 2026-12-24 so far), NFLX (2008-01-04 to 2026-12-24 so far), AMGN (2008-01-04 to 2026-12-24 so far), TMO (2008-01-04 to 2026-12-24 so far), SYK (2008-01-04 to 2026-12-24 so far), MRNA (from its first full year of EPS: 2022-02-25 to 2026-12-24 so far), WMB (2008-01-04 to 2026-11-27 so far), ADBE (2008-01-04 to 2026-12-24 so far), IBM (2008-01-04 to 2026-12-24 so far), INTC (2008-01-04 to 2026-12-24 so far), AMD (2008-01-04 to 2026-12-24 so far), MMM (2008-01-04 to 2026-12-24 so far), PM (from its 2008 listing: 2008-04-04 to 2026-12-24 so far), MNST (2008-01-04 to 2026-12-24 so far), PG (2008-01-04 to 2026-12-24 so far), SBUX (2008-01-04 to 2026-12-24 so far), BMW (from its first reachable annual report: 2016-03-18 to 2026-12-23 so far) DOW (from its 2019 listing: 2019-07-26 to 2026-12-24 so far), VMC (2008-01-04 to 2026-12-24 so far), ETR (2008-01-04 to
-  2026-12-24 so far), AWK (from its 2008 listing: 2009-02-27 to 2026-12-24 so far), EIX (2008-01-04 to 2026-12-24 so far), GS (2008-01-04 to 2026-12-24, reduced archive-filing coverage), BAC (2008-01-04 to 2026-12-24, with 69 XBRL and seven EPS-only reduced-data snapshots), BLK (2008-01-04 to 2026-12-24, with 79 labeled retained operating comparisons), MA (2008-01-04 to 2026-12-24), PGR (2008-01-04 to 2026-12-24), C (2008-01-04 to 2026-12-24), FISV (2008-01-04 to 2026-12-24), KKR (from its 2010 listing: 2011-02-24 to 2026-12-24), AEP (2008-01-04 to 2026-12-24), D (2008-01-04 to 2026-12-24), PCG (2008-01-04 to 2026-12-11), VST (from its first positive full year: 2020-02-28 to 2026-12-24), CEG (from its 2022 listing: 2024-02-28 to 2026-12-24), PEG (2008-01-04 to 2026-12-11), DTE (2008-01-04 to 2026-12-24), SRE (2008-01-04 to 2026-12-24), WEC (2008-01-04 to 2026-12-24), DUK (2008-01-04 to 2026-12-24), EXC (2008-01-04 to 2026-12-24), XEL (2008-01-04 to 2026-12-18), IBE (2008-01-04 to 2026-12-11), ISRG (2008-01-04 to 2026-12-24), JNJ (2008-01-04 to 2026-12-18), ABBV (from its 2013 listing: 2013-03-15 to 2026-12-18), ABT (2008-01-04 to 2026-12-18), BSX (2008-01-04 to 2026-12-18), DHR (2008-01-04 to 2026-12-18), MRK (2008-01-04 to 2026-12-18), MS, BRK.B and MRSH (each 2008-01-04 to 2026-12-24) sit in
+  2026-12-24 so far), AWK (from its 2008 listing: 2009-02-27 to 2026-12-24 so far), EIX (2008-01-04 to 2026-12-24 so far), GS (2008-01-04 to 2026-12-24, reduced archive-filing coverage), BAC (2008-01-04 to 2026-12-24, with 69 XBRL and seven EPS-only reduced-data snapshots), BLK (2008-01-04 to 2026-12-24, with 79 labeled retained operating comparisons), MA (2008-01-04 to 2026-12-24), PGR (2008-01-04 to 2026-12-24), C (2008-01-04 to 2026-12-24), FISV (2008-01-04 to 2026-12-24), KKR (from its 2010 listing: 2011-02-24 to 2026-12-24), AEP (2008-01-04 to 2026-12-24), D (2008-01-04 to 2026-12-24), PCG (2008-01-04 to 2026-12-24), VST (from its first positive full year: 2020-02-28 to 2026-12-24), CEG (from its 2022 listing: 2024-02-28 to 2026-12-24), PEG (2008-01-04 to 2026-12-24), DTE (2008-01-04 to 2026-12-24), SRE (2008-01-04 to 2026-12-24), WEC (2008-01-04 to 2026-12-24), DUK (2008-01-04 to 2026-12-24), EXC (2008-01-04 to 2026-12-24), XEL (2008-01-04 to 2026-12-24), IBE (2008-01-04 to 2026-12-11), ISRG (2008-01-04 to 2026-12-24), JNJ (2008-01-04 to 2026-12-24), ABBV (from its 2013 listing: 2013-03-15 to 2026-12-24), ABT (2008-01-04 to 2026-12-24), BSX (2008-01-04 to 2026-12-24), DHR (2008-01-04 to 2026-12-24), MRK (2008-01-04 to 2026-12-24), MS, BRK.B and MRSH (each 2008-01-04 to 2026-12-24) sit in
   `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM", "WFC", "PYPL", "AXP", "META", "NFLX", "AMGN", "TMO", "SYK", "MRNA", "WMB", "ADBE", "IBM", "INTC", "AMD", "PM", "MNST", "PG", "SBUX", "BMW", "DOW", "VMC", "ETR", "AWK", "EIX", "GS", "BAC", "BLK", "MA", "PGR", "C", "FISV", "KKR", "AEP", "D", "PCG", "VST", "CEG", "PEG", "DTE", "SRE", "WEC", "DUK", "EXC", "MS", "BRK.B", "MRSH", "XEL", "IBE", "ISRG", "JNJ", "ABBV", "ABT", "BSX", "DHR", "MRK"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
@@ -250,6 +250,118 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   MS, BRK.B and MRSH 991 each in all: RICH and AVOID; RICH and AVOID; FAIR and WATCHLIST. The 13D/A of 2026-12-21 (the Buffett estate's holding) adds nothing.
   T (AT&T) 991 in all: the $0.2775 dividend declared 2026-12-14 is in no 8-K (`gen_t_2026div.py`, from the company's release); CHEAP, BUY to ACCUMULATE on
   FY2025's reported $3.04 with its DIRECTV gain; RICH and AVOID on issuer-adjusted EPS.
+  A seventh set of gap fills of 2026-12-30: the other 102 stocks, 107 dates, to 2026-12-24, or 2026-12-23 where the exchange was closed. No new fact in any; no rule
+  changed; every change of class or tier is price alone. Method, checks and limits: retro/README.md, "The gap fill of 2026-12-30"; each stock's part is "T 2026 (gap
+  fill)". A line gives the dates in all, the filings since the last date, class and tier, how many of the 8 built-in variants agree and how many of the stock's own
+  sensitivity variants move the class on at least one of the last two or three dates. Nothing extendable is left behind 2026-12-23; SIE, EA and CTVA cannot be
+  extended.
+  ABBV 721: no filing; RICH, AVOID at $292.62, 8/8, 1 of 7 variants moves it.
+  ABNB 202: only Forms 144 and Forms 4; RICH, WATCHLIST at $184.62, 7/8, 1 of 9 variants moves it.
+  ABT 992: no filing; CHEAP, BUY at $108.03, 8/8, 1 of 14 variants moves it.
+  AIG 991: no filing; CHEAP, WATCHLIST at $77.43, 6/8, 4 of 24 variants move it.
+  ALL 991: only Forms 4; CHEAP, BUY at $264.27, 7/8, 5 of 23 variants move it.
+  AMAT 991: only Forms 4; FAIR, BUY at $297.52, 7/8, 6 of 22 variants move it.
+  AMZN 991: no filing; CHEAP, BUY at $274.21, 8/8, 0 of 19 variants move it.
+  ASML 991: no filing; CHEAP, BUY (was FAIR, BUY) at €1,271.80, 8/8, 7 of 21 variants move it.
+  AZN 992: two 6-Ks on medicines; CHEAP, BUY at $178.47, 7/8, 4 of 20 variants move it.
+  BA 991: no filing; CHEAP, BUY at $162.22, 8/8, 3 of 14 variants move it.
+  BIIB 986: no filing; RICH, AVOID at $304.43, 8/8, 0 of 15 variants move it.
+  BKNG 991: no filing; CHEAP, BUY at $153.00, 8/8, 0 of 17 variants move it.
+  BNY 991: no filing; RICH, AVOID at $142.04, 8/8, 0 of 27 variants move it.
+  BSX 992: no filing; CHEAP, BUY at $47.05, 8/8, 0 of 12 variants move it.
+  CL 991: no filing; RICH, AVOID (was RICH, WATCHLIST) at $96.31, 8/8, 2 of 14 variants move it.
+  CMG 991: no filing; CHEAP, BUY at $37.17, 8/8, 1 of 18 variants moves it.
+  COP 992: no filing; RICH, AVOID (was FAIR, WATCHLIST) at $136.24, 6/8, 6 of 19 variants move it.
+  COST 991: only Forms 4 and Forms 144; RICH, AVOID at $1,051.81, 8/8, 1 of 20 variants moves it.
+  CSCO 991: only Forms 4; RICH, AVOID at $133.23, 8/8, 0 of 14 variants move it.
+  CVS 991: no filing; RICH, AVOID at $80.43, 7/8, 4 of 23 variants move it.
+  CVX 992: only Forms 4; RICH, AVOID (was FAIR, AVOID) at $209.73, 6/8, 8 of 14 variants move it.
+  DE 991: an 8-K correcting the auditor's consent; RICH, AVOID at $641.24, 8/8, 0 of 20 variants move it.
+  DHR 992: no filing; RICH, AVOID at $239.49, 8/8, 2 of 11 variants move it.
+  DVN 992: only Forms 3; CHEAP, BUY at $43.59, 8/8, 2 of 15 variants move it.
+  EBAY 991: only Forms 4 and Forms 144; RICH, AVOID at $98.54, 8/8, 1 of 19 variants moves it.
+  ECL 991: only Forms 4; FAIR, WATCHLIST at $306.82, 5/8, 6 of 19 variants move it.
+  ELV 992: no filing; RICH, BUY (was FAIR, BUY) at $387.53, 5/8, 10 of 16 variants move it.
+  EMR 991: only Forms 4 and Forms 144; RICH, AVOID at $164.39, 7/8, 3 of 23 variants move it.
+  ENI 991 to 2026-12-23: a 6-K on buybacks; RICH, AVOID at €24.47, 8/8, 1 of 20 variants moves it.
+  ETN 991: no filing; RICH, AVOID at $335.28, 7/8, 3 of 17 variants move it.
+  FCX 992: no filing; RICH, AVOID at $51.18, 8/8, 0 of 12 variants move it.
+  FDX 991: no filing; RICH, AVOID at $311.50, 7/8, 4 of 24 variants move it.
+  FER 618: buyback notices on the CNMV register; FAIR, WATCHLIST at €58.08, 6/8, 7 of 16 variants move it.
+  FNMA 991: no filing; RICH, AVOID at $3.57, 8/8, 1 of 13 variants moves it.
+  GD 991: no filing; RICH, AVOID at $381.32, 8/8, 0 of 15 variants move it.
+  GE 991: no filing; RICH, AVOID (was RICH, WATCHLIST) at $360.12, 8/8, 4 of 19 variants move it.
+  GILD 992: only Forms 4; RICH, AVOID at $163.33, 8/8, 0 of 17 variants move it.
+  GLW 991: only Forms 4; RICH, AVOID at $107.11, 8/8, 2 of 23 variants move it.
+  HAL 991: no filing; CHEAP, BUY at $31.01, 7/8, 6 of 15 variants move it.
+  HD 991: no filing; RICH, WATCHLIST at $332.40, 8/8, 1 of 18 variants moves it.
+  HLT 670: no filing; FAIR, ACCUMULATE at $357.28, 6/8, 6 of 18 variants move it.
+  HPQ 991: no filing; RICH, AVOID at $32.94, 8/8, 1 of 20 variants moves it.
+  INTU 991: only Forms 4 and Forms 144; CHEAP, BUY at $284.41, 8/8, 0 of 16 variants move it.
+  JNJ 991: no filing; FAIR, WATCHLIST (was FAIR, ACCUMULATE) at $257.76, 6/8, 5 of 9 variants move it.
+  KHC 515: no filing; CHEAP, BUY at $24.57, 8/8, 1 of 25 variants moves it.
+  KMB 991: an 8-K naming a controller; RICH, WATCHLIST at $103.35, 5/8, 5 of 23 variants move it.
+  KO 991: no filing; RICH, AVOID at $94.07, 8/8, 0 of 16 variants move it.
+  LIN 992: no filing; CHEAP, BUY at $508.25, 7/8, 8 of 16 variants move it.
+  LRCX 991: no filing; FAIR, ACCUMULATE (was RICH, ACCUMULATE) at $179.05, 7/8, 7 of 17 variants move it.
+  MCD 991: no filing; FAIR, WATCHLIST at $287.03, 5/8, 3 of 46 variants move it.
+  MDLZ 990: no filing; RICH, AVOID at $63.89, 8/8, 0 of 16 variants move it.
+  MDT 991: no filing; FAIR, ACCUMULATE (was CHEAP, ACCUMULATE) at $94.26, 5/8, 8 of 16 variants move it.
+  MET 991: an 8-K estimating Q4 variable investment income; RICH, AVOID at $92.18, 7/8, 2 of 20 variants move it.
+  MO 991: no filing; RICH, AVOID at $77.42, 7/8, 1 of 25 variants moves it.
+  MPC 797: no filing; RICH, AVOID at $366.14, 8/8, 0 of 13 variants move it.
+  MRK 991: only a Form 3/A; RICH, AVOID at $138.86, 8/8, 1 of 11 variants moves it.
+  MRVL 991: the 424B3 on the Lumentum merger, pending; RICH, BUY at $160.61, 7/8, 3 of 22 variants move it.
+  NOT 991: a 6-K on a missed trial; RICH, WATCHLIST at $152.55, 6/8, 4 of 17 variants move it.
+  NOV 992 to 2026-12-23: 6-Ks on Glemway and buybacks; CHEAP, BUY at DKK 273.95, 8/8, 0 of 16 variants move it.
+  NOW 757: no filing; CHEAP, BUY at $80.26, 8/8, 0 of 21 variants move it.
+  ORCL 992: no filing; CHEAP, BUY at $120.04, 8/8, 0 of 19 variants move it.
+  ORLY 991: no filing; RICH, WATCHLIST (was FAIR, ACCUMULATE) at $89.67, 3/8, 5 of 16 variants move it.
+  PANW 175: only Forms 4 and Forms 144; RICH, AVOID at $500.95, 8/8, 0 of 12 variants move it.
+  PCG 991 (two dates): no filing; RICH, AVOID at $15.01, 8/8, 1 of 9 variants moves it.
+  PEG 991 (two dates): an 8-K on deferral accounting; RICH, AVOID (was RICH, WATCHLIST) at $75.58, 8/8, 1 of 9 variants moves it.
+  PH 992: no filing; RICH, AVOID at $955.70, 8/8, 0 of 15 variants move it.
+  PLTR 151: only Forms 4; FAIR, BUY at $208.16, 8/8, 1 of 13 variants moves it.
+  PNC 991: no filing; CHEAP, ACCUMULATE at $203.00, 7/8, 2 of 21 variants move it.
+  PPG 992: no filing; CHEAP, BUY at $116.98, 7/8, 1 of 19 variants moves it.
+  PRU 991: only Forms 3 and 424B2 supplements; RICH, AVOID at $111.30, 8/8, 0 of 18 variants move it.
+  PSX 753: only Forms 4; RICH, AVOID at $252.81, 8/8, 1 of 12 variants moves it.
+  QCOM 991: only Forms 4 and Forms 144; CHEAP, BUY at $164.86, 8/8, 7 of 29 variants move it.
+  RTX 962: no filing; RICH, AVOID at $211.38, 8/8, 1 of 15 variants moves it.
+  SAP 991 to 2026-12-23: no filing; FAIR, WATCHLIST at €189.72, 6/8, 7 of 24 variants move it.
+  SHEL 991: no filing; FAIR, WATCHLIST (was CHEAP, ACCUMULATE) at $98.05, 2/8, 12 of 14 variants move it.
+  SLB 992: no filing; CHEAP, BUY at $47.03, 8/8, 3 of 15 variants move it.
+  SNW 992: a 6-K on the pending Cheplapharm deal; RICH, AVOID at €100.80, 7/8, 4 of 21 variants move it.
+  STT 991: only Forms 4; RICH, AVOID at $158.82, 8/8, 1 of 19 variants moves it.
+  TDG 992: an 8-K on Woodward's actuation lines, $240M cash; CHEAP, BUY at $1,298.29, 8/8, 0 of 18 variants move it.
+  TGT 991: no filing; CHEAP, BUY (was CHEAP, ACCUMULATE) at $157.95, 8/8, 6 of 24 variants move it.
+  TJX 991: no filing; RICH, WATCHLIST at $139.58, 8/8, 2 of 27 variants move it.
+  TRV 991: no filing; RICH, AVOID at $385.98, 7/8, 0 of 16 variants move it.
+  TSLA 309: only Forms 4; RICH, WATCHLIST at $393.52, 8/8, 0 of 14 variants move it.
+  TT 992: the pending $6.75B purchase of Baltimore Aircoil; FAIR, ACCUMULATE at $397.33, 7/8, 9 of 20 variants move it.
+  TTWO 991 (two dates): only Forms 144 and Forms 4; RICH, AVOID at $211.25, 8/8, 2 of 8 variants move it.
+  TXN 991: only Forms 4; RICH, AVOID at $293.69, 8/8, 5 of 17 variants move it.
+  UBER 47: an S-8 for ezCater options; CHEAP, BUY at $61.67, 8/8, 0 of 13 variants move it.
+  USB 991: no filing; FAIR, WATCHLIST at $53.56, 5/8, 5 of 16 variants move it.
+  VRTX 566: no filing; FAIR, BUY at $525.41, 7/8, 5 of 10 variants move it.
+  WMB 992: no filing; RICH, WATCHLIST at $74.81, 8/8, 1 of 9 variants moves it.
+  XEL 991: only Forms 4; CHEAP, BUY at $80.22, 8/8, 2 of 18 variants move it.
+  AIR 869 (122 refused): RICH, AVOID at €210.20; no variant moves it. Next: the 2026 results of February 2027, `gen_air_2027.py`.
+  OR 992: RICH, AVOID at €456.00; no variant moves it. Releases are looked for on DILA's server; fr.ftp.opendatasoft.com now closes to robots.
+  SGO 992: RICH, ACCUMULATE to WATCHLIST at €73.66, on three H1 signals at BEAR. The pending sale of Dahl Finland and Baltics is in the README only. Next:
+  2027-02-18.
+  SU 991: FAIR, WATCHLIST to RICH, AVOID at €235.85; FAIR again about €2 lower; five of 16 variants move it. Next: 2027-02-18; the Shelly offer runs to 2027-02-08.
+  ADS 765 to 2026-12-23 (226 refused): CHEAP, BUY at €162.65; no encoding tested moves it. Next: 2027-03-03; a preliminary notice may come in late January.
+  BAS 992 to 2026-12-23: RICH, AVOID at €50.15 on 2025's EPS of €1.63 (without 2025: CHEAP, BUY). Next: a January notice is likely, the report on 2027-02-26.
+  MBG 989 to 2026-12-23 (3 refused): RICH, AVOID at €39.78 on 2025's EPS of €5.34 with its listed charges (without them FAIR). Next: 2027-02-18.
+  RHM 991 to 2026-12-23: RICH, WATCHLIST to AVOID at €824.30 (Ratio B passes 2.0 at about €815); FAIR on a five-year window. The Capital Markets Day of 2026-11-27
+  (2030 goals) is not in the sheet. Next: 2027-03-11.
+  IBE 991 (two dates): RICH, AVOID at €23.90; none of 13 variants moves it. The €0.275 on account of 2026 is no full-year dividend. Next: 2027-02-24.
+  RHO 913 to 2026-12-23 (78 refused): RICH, AVOID at CHF 418.60; none of 18 variants moves it. Next: 2027-01-28.
+  DTEGY 991 (two dates): CHEAP, BUY at $31.48, not firm: FAIR on a five-year window, RICH on the company's adjusted EPS. ECB rates to 2026-12-24 added. Next:
+  2027-02-25.
+  ECL, MRK, TXN and DHR carry an older dividend than Yahoo shows, by their own sourcing rules. firewall.py: COP's 2010-2026 plants had sat in DVN's block since a
+  merge of 2026-12-23; repaired.
   Open, in many tickers' engines (wording only, left as is): "The rally is in the multiple, not the numbers." prints whenever the close is over 10%
   above its 52-week low, and "the multiple is already near its ... median" for any P/E up to 1.1 times the median. firewall.py exits 1 at a cutoff
   after a gated ticker's last date (empty gate control) although 0 files change. Parallel builds must not share a cold `retro/.cache/_GSPC.json`.
@@ -1773,7 +1885,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   excluded 20, a five-year window 17; a first-draft forward reference (a segment rename named in the 2022-2024 prints' notes) was caught by
   `forward_refs.py` and fixed before any outcome; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "SYK 2022-2026").
-  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2026-12-18 so far),
+  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2026-12-24 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the OKE machinery (`build_wmb.py`,
   `wmb_engine.py.tmpl`, `retro/generators/wmb/`) with WM's Q4 full-year extension (`fy_actual`: every release is before the open and a
   weekly date falls between each Q4 release and its 10-K); prices as traded (Yahoo's 2012-01-03 WPX Energy factor follows every date and is
@@ -3615,7 +3727,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   and out of scope from the FY2023 10-K (Wexpro under sale, then sold to Enbridge; text only); no anachronism added; RICH 131, CHEAP 120,
   FAIR 7 of 258 dates (CHEAP on all 52 of 2023); operating EPS throughout moves 83 classes, the guides used all year 64, the signals at BEAR
   56, a five-year window 56; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "D 2022-2026").
-  PCG (PG&E Corporation, NYSE: PCG, CIK 1004980), the eightieth ticker, sits in `staging/retrospective/PCG` (2008-01-04 to 2026-12-11),
+  PCG (PG&E Corporation, NYSE: PCG, CIK 1004980), the eightieth ticker, sits in `staging/retrospective/PCG` (2008-01-04 to 2026-12-24),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the EIX machinery (`build_pcg.py`,
   `pcg_engine.py.tmpl`, `retro/generators/pcg/`); the 10-K is combined with Pacific Gas and Electric Company, so PG&E Corporation's
   consolidated figures and per-share data are used, the Utility's own securities never priced; prices as traded (Yahoo's PCG series has no
@@ -3966,7 +4078,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   on each 10-K's words (`theme_reads`, text only); no anachronism added; RICH 159, CHEAP 90, FAIR 9 of 258 dates; the signals at XBULL move
   139 classes, GAAP throughout 97, at BEAR 81, a five-year window 44, every guide display only 43, FY2021 unrestated 9, the Q3 2022 range
   unused 7; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "DUK 2022-2026").
-  PEG (Public Service Enterprise Group Incorporated, NYSE: PEG, CIK 788784), the eighty-sixth ticker, sits in `staging/retrospective/PEG` (2008-01-04 to 2026-12-11),
+  PEG (Public Service Enterprise Group Incorporated, NYSE: PEG, CIK 788784), the eighty-sixth ticker, sits in `staging/retrospective/PEG` (2008-01-04 to 2026-12-24),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the AEP machinery (`build_peg.py`,
   `peg_engine.py.tmpl`, `retro/generators/peg/`); the 10-K and 10-Q are combined filings with PSE&G, PSEG Power and PSEG Energy Holdings, so
   only PSEG's consolidated figures and per-share data are read (each statement asserted under PSEG's own heading); Yahoo's 2-for-1 split of
@@ -4320,7 +4432,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   35, FAIR 5 of 258 dates (CHEAP on 34 of 2026 on FY25's $7.87 at 43-58x against a 59x median); the signals at XBULL move 52 classes, a
   five-year window 46, the procedure estimates as revenue guides 13; built in a new session without opening the 2008-2021 outcomes or
   findings (retro/README.md, "ISRG 2022-2026").
-  XEL (Xcel Energy Inc., NYSE: XEL, CIK 72903), the ninety-second ticker, sits in `staging/retrospective/XEL` (2008-01-04 to 2026-12-18),
+  XEL (Xcel Energy Inc., NYSE: XEL, CIK 72903), the ninety-second ticker, sits in `staging/retrospective/XEL` (2008-01-04 to 2026-12-24),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-17): the WEC
   machinery (`build_xel.py`, `xel_engine.py.tmpl`, `retro/generators/xel/`) for the holding company formed by the 2000 merger of Northern
   States Power and New Century Energies (a pooling, earlier years restated), its consolidated figures and per-share data read, the
@@ -4470,7 +4582,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   6 (CHEAP and FAIR all in 2022 to 2023-07-21, RICH on every date from 2023-07-28); the signals at XBULL move 61 classes, at BEAR 37, a
   five-year window 18, the 2022 range unused 12; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "IBE 2022-2026").
-  JNJ (Johnson & Johnson, NYSE: JNJ, CIK 200406), the hundred-and-fifth ticker, sits in `staging/retrospective/JNJ` (2008-01-04 to 2026-12-18),
+  JNJ (Johnson & Johnson, NYSE: JNJ, CIK 200406), the hundred-and-fifth ticker, sits in `staging/retrospective/JNJ` (2008-01-04 to 2026-12-24),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-21): the AMGN
   machinery (`build_jnj.py`, `jnj_engine.py.tmpl`, `retro/generators/jnj/`) with a dated fiscal calendar (the Sunday nearest December 31,
   each end from its own 10-K); prices as traded (Yahoo's last split 2001-06-13, before every per-share fact, one basis); EPS is GAAP diluted
@@ -4497,7 +4609,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (`history_restatements`, new); every year kept by the one-off tests (FY2023's talc charges 77% of net); the adjusted guides shown only,
   the operational sales guides BASE; GENAI out of scope, GLP1 in scope off the watch list; RICH 206, FAIR 36, CHEAP 17; the adjusted
   guides as fields move 219 classes, total EPS 100 (retro/README.md, "JNJ 2022-2026").
-  ABBV (AbbVie Inc., NYSE: ABBV, CIK 1551152), the hundred-and-first ticker, sits in `staging/retrospective/ABBV` (2013-03-15 to 2026-12-18; 2008-01-04 to 2013-03-08 refused),
+  ABBV (AbbVie Inc., NYSE: ABBV, CIK 1551152), the hundred-and-first ticker, sits in `staging/retrospective/ABBV` (2013-03-15 to 2026-12-24; 2008-01-04 to 2013-03-08 refused),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the PM machinery (`build_abbv.py`
   with its gate, `abbv_engine.py.tmpl`, `retro/generators/abbv/`); Abbott distributed AbbVie on 2013-01-01 and the stock traded regular way
   from 2013-01-02 (Yahoo's series starts there), Abbott's history and prices never substituted, so 261 dates have no close; the information
@@ -4519,7 +4631,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   after-tax one-offs, the emraclidine impairment above all ("ex-FY24"; kept on their net, 0 classes); only the Q4 2021 release guides GAAP
   EPS ($9.26-9.46, standing through 2022's adjusted-only updates), later years adjusted only, so the last full year's GAAP EPS stands (the
   adjusted guides as fields move 237 classes); GENAI and GLP1 out of scope; RICH 207, FAIR 39, CHEAP 13 (retro/README.md, "ABBV 2022-2026").
-  ABT (Abbott Laboratories, NYSE: ABT, CIK 1800), the hundred-and-third ticker, sits in `staging/retrospective/ABT` (2008-01-04 to 2026-12-18),
+  ABT (Abbott Laboratories, NYSE: ABT, CIK 1800), the hundred-and-third ticker, sits in `staging/retrospective/ABT` (2008-01-04 to 2026-12-24),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the AMGN and LLY machinery
   (`build_abt.py`, `abt_engine.py.tmpl` with the HON bounds-rule lines, `retro/generators/abt/`); GAAP diluted EPS from continuing
   operations, as the EPS "excluding specified items" also removes recurring in-process R&D, cost reduction and integration costs; 2001 and
@@ -4544,7 +4656,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   mirror test, excluded ("ex-FY24"), then from the Q4 2025 print the history and window start with 2025; 'at least' GAAP figures are
   bounds and from 2025 every EPS guide is adjusted only (no field); organic sales ranges are BASE, those excluding COVID-19 tests and the
   2026 comparable (pro forma, Exact Sciences) ones not; GENAI out of scope, GLP1 in scope off the watch list; CHEAP 161, RICH 51, FAIR 47 (retro/README.md, "ABT 2022-2026").
-  BSX (Boston Scientific Corporation, NYSE: BSX, CIK 885725), the hundred-and-sixth ticker, sits in `staging/retrospective/BSX` (2008-01-04 to 2026-12-18),
+  BSX (Boston Scientific Corporation, NYSE: BSX, CIK 885725), the hundred-and-sixth ticker, sits in `staging/retrospective/BSX` (2008-01-04 to 2026-12-24),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the AMGN machinery (`build_bsx.py`,
   `bsx_engine.py.tmpl`, `retro/generators/bsx/`); EPS 2002-2005 at the company's EPS excluding net special charges ($0.50, $0.62, $1.63,
   $1.82; purchased R&D read as an acquisition's one-off, the SYK reading, though booked every year: the batch's deciding call, GAAP moves 9
@@ -4572,7 +4684,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   of 2025-05-28's GAAP EPS "not reaffirming" voids that field only (`scope` "eps"), the 2026 guides are adjusted only (`adj_only`, FY25's $1.94
   stands), the 8-K of 2026-09-08 is a withdrawal; GLP1 in scope, off the watch list; RICH 115, CHEAP 87, FAIR 57; built in a new session
   without opening the 2008-2021 outcomes (retro/README.md, "BSX 2022-2026").
-  DHR (Danaher Corporation, NYSE: DHR, CIK 313616), the hundred-and-second ticker, sits in `staging/retrospective/DHR` (2008-01-04 to 2026-12-18),
+  DHR (Danaher Corporation, NYSE: DHR, CIK 313616), the hundred-and-second ticker, sits in `staging/retrospective/DHR` (2008-01-04 to 2026-12-24),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-21): the TMO machinery (`build_dhr.py`,
   `dhr_engine.py.tmpl`, `retro/generators/dhr/`); four vintages (the FY2006-FY2008 10-Ks and the 8-K of 2007-10-31 recasting FY2006 for the
   power quality sale); the 1998 and 2004 splits are `splits` records, Yahoo's 2010 split and 2016 and 2023 distribution factors undone (dates
@@ -4599,7 +4711,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   (as fields with the adjusted history, 116 classes); the Veralto spin-off (Yahoo's 1128:1000 factor of 2023-10-02) a second `distributions`
   record, prices as traded; core growth guides in numbers as BASE; GENAI and GLP1 out of scope; RICH 160, CHEAP 85, FAIR 14
   (retro/README.md, "DHR 2022-2026").
-  MRK (Merck & Co., Inc., NYSE: MRK, CIK 64978; from the 2009-11-03 Schering-Plough merger the successor registrant CIK 310158), the hundred-and-fourth ticker, sits in `staging/retrospective/MRK` (2008-01-04 to 2026-12-18),
+  MRK (Merck & Co., Inc., NYSE: MRK, CIK 64978; from the 2009-11-03 Schering-Plough merger the successor registrant CIK 310158), the hundred-and-fourth ticker, sits in `staging/retrospective/MRK` (2008-01-04 to 2026-12-24),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-22): the ABT
   machinery (`build_mrk.py`, `mrk_engine.py.tmpl`, `retro/generators/mrk/`); the reverse merger's New Merck (formerly Schering-Plough)
   takes the listed MRK shares one for one under the same name and symbol (`successor_issuers`, the VMC, DUK and MNST reading, text only);
@@ -4713,7 +4825,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- SNW notes start -->
   SNW (sanofi-aventis, later Sanofi; Euronext Paris: SAN, Yahoo SAN.PA, euros; CIK 1121404), the hundred-and-tenth ticker, sits in
-  `staging/retrospective/SNW` (2008-2026: 991 weekly dates, 2008-01-04 to 2026-12-18, none refused). SNW is the Xetra symbol, the series key
+  `staging/retrospective/SNW` (2008-2026: 992 weekly dates, 2008-01-04 to 2026-12-24, none refused). SNW is the Xetra symbol, the series key
   only. MRK's pharmaceutical machinery on Paris days (`build_snw.py`, `snw_engine.py.tmpl`, `retro/generators/snw/`). IFRS diluted EPS, as the
   company's adjusted EPS also removes recurring Aventis amortization; its outlooks are growth rates of that figure, so the last full
   year's EPS stands. History and window from 2004, the first IFRS year; every year kept, 2005 closely (24 classes if excluded, the largest
@@ -4773,7 +4885,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 
 <!-- NOV notes start -->
   NOV (Novo Nordisk A/S; NOV is its Xetra symbol, never NOV Inc. or Yahoo's "NOV"), the hundred-and-twelfth ticker, sits in
-  `staging/retrospective/NOV` (2008-01-04 to 2026-12-18, 991 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
+  `staging/retrospective/NOV` (2008-01-04 to 2026-12-23, 992 dates): B shares, Copenhagen, Yahoo NOVO-B.CO in kroner, facts from the 6-Ks of CIK 353278.
   Yahoo's rows need cleaning: rows with no volume carry the last close forward, many doubled, and early 2001 has day and month exchanged. `price_exclusions`
   lists the dropped rows (extend `RANGE_END` first), the P/E window starts 2001-04-05, and outcomes use `retro/generators/nov/outcome_nov.py`, never
   `retro_tool.py outcome`. An announcement counts from its printed date (its call is at 13.00 CET, before the 17:00 close), not its later 6-K.
@@ -4856,7 +4968,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   five-year window 160. Last date 2026-12-18: CHEAP, BUY. The next range needs the Q4 2026 release and FY2026 10-K (segments revised in Q3 2026).
 <!-- LIN notes end -->
 <!-- PPG notes start -->
-  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2026-12-18, 991 dates), a full-data batch: the JNJ machinery with SHW's
+  PPG (PPG Industries, Inc., NYSE: PPG, CIK 79879), the hundred-and-fifteenth ticker, sits in `staging/retrospective/PPG` (2008-01-04 to 2026-12-24, 992 dates), a full-data batch: the JNJ machinery with SHW's
   signal set and weights (`build_ppg.py`, `ppg_engine.py.tmpl`, `retro/generators/ppg/`). Yahoo's prices are doubled (the split of 2015-06-15); dates from that split are refused until it has a record.
   EPS is diluted before accounting changes: the company's figures excluding charges in 1998-2002 (2002 is a GAAP loss after the asbestos charge), GAAP from 2003, as the adjusted EPS also removes the asbestos
   settlement's yearly change in value. The automotive glass business leaves continuing operations in Q3 2007 and returns in Q2 2008: each year as the latest public filing reports it (`history_restatements`
@@ -5203,7 +5315,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   ACCUMULATE 30, BUY 22; RICH and WATCHLIST on 2026-12-18. Details: retro/README.md, "CL 2022-2026".
 <!-- CL notes end -->
 <!-- KHC notes start -->
-  KHC (The Kraft Heinz Company, CIK 0001637459, Nasdaq, NYSE from 2026-09-14; in staging, 2017-02-17 to 2026-12-18, 514 dates): the stock lists on 2015-07-06. 392 dates before it
+  KHC (The Kraft Heinz Company, CIK 0001637459, Nasdaq, NYSE from 2026-09-14; in staging, 2017-02-17 to 2026-12-24, 515 dates): the stock lists on 2015-07-06. 392 dates before it
   have no share, and 84 after it no full year of positive EPS (2014 and 2015 are losses; pro forma and predecessor figures unused). The Q4 2016
   release prints the first, $2.81. EPS is GAAP (Adjusted EPS removes restructuring and hedge marks, which recur); the history and the P/E window start with
   2016, so BULL and XBULL take BASE's rate (the bounds rule). No guide in numbers: BASE is the quarter's stated growth less currency, and EPS stays 2016's.
@@ -5270,7 +5382,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- MO notes end -->
 <!-- MDLZ notes start -->
   MDLZ (Kraft Foods Inc., NYSE: KFT, CIK 1103982; MDLZ is the series key and Yahoo's symbol), the hundred-and-thirty-first ticker, sits in
-  `staging/retrospective/MDLZ` (2008-01-04 to 2026-12-18, 989 dates; 2012-10-05 refused). Fact sheet `retro/facts/MDLZ.json` from
+  `staging/retrospective/MDLZ` (2008-01-04 to 2026-12-24, 990 dates; 2012-10-05 refused). Fact sheet `retro/facts/MDLZ.json` from
   `retro/generators/mdlz/gen_mdlz.py`, builder `retro/build_mdlz.py`, engine `retro/templates/mdlz_engine.py.tmpl`. Diluted GAAP EPS from
   continuing operations; the EPS "excluding items" is shown only (it removes the 2004-2008 Restructuring Program's yearly costs). The P/E window
   runs from the listing (2001-06-13). "At least" guides are bounds with no field: the last numeric figure for the year stands, else the last full
@@ -5293,7 +5405,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   2022-2026 (259 dates, `gen_mdlz_2022.py`): the 10-Ks give three statement years each and no filing restates EPS. FY21-FY25 pass the one-off tests at GAAP ($3.04, $1.96, $3.62,
   $3.42, $1.89), with derivative gains and losses of up to $0.83 a share in them (28 classes). GLP1 names snacks: in scope from 2023-08-08, on the watch list (text only) from the
   FY2023 10-K, the first to name weight-loss drugs; GENAI is out of scope. 136 CHEAP, 18 FAIR, 105 RICH, and the class follows the anchor: Adjusted EPS would move 110. The last date,
-  2026-12-18, is RICH and AVOID. The builder refuses dates after `LAST_BUILT` (2026-12-18). Details: `retro/README.md`, "MDLZ 2022-2026".
+  2026-12-18, is RICH and AVOID. The builder refuses dates after `LAST_BUILT` (2026-12-24). Details: `retro/README.md`, "MDLZ 2022-2026".
 <!-- MDLZ notes end -->
 <!-- OR notes start -->
   OR (L'Oréal S.A., Euronext Paris: OR, Yahoo OR.PA, euros), the hundred-and-thirty-second ticker, sits in `staging/retrospective/OR` (2008-2026, 991 dates). No SEC filings;
@@ -5481,7 +5593,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
 <!-- SHEL notes end -->
 <!-- NOT notes start -->
   NOT (Novartis AG, NYSE: NVS, CIK 1114448; NOT is its Xetra symbol, the series key only), the hundred-and-thirty-ninth ticker, sits in
-  `staging/retrospective/NOT` (2008-01-04 to 2026-12-18): 990 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
+  `staging/retrospective/NOT` (2008-01-04 to 2026-12-24): 991 weekly dates, none refused. The US line in dollars, one ADS to one share; the ADS split
   of 2000-05-11 has its `splits` record, the 2001 split of the Swiss share changed the ratio only, and Yahoo's later factor is undone. AZN machinery
   (`build_not.py`, `not_engine.py.tmpl`, `retro/generators/not/`). EPS is diluted IFRS EPS of continuing operations (2006 $2.88, 2007 $2.80, 2008 $3.56);
   adjusted or core EPS also removes recurring amortization and is shown only. No EPS figure or sales growth is guided in numbers, so the last full
@@ -5591,7 +5703,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   it 62 classes move. Details: retro/README.md, "MCD 2022-2026".
 <!-- MCD notes end -->
 <!-- ABNB notes start -->
-  ABNB (Airbnb, Inc., CIK 0001559720, Nasdaq; in staging, 2023-02-16 to 2026-12-18, 201 dates): the stock lists on 2020-12-10. 675 dates before it have no
+  ABNB (Airbnb, Inc., CIK 0001559720, Nasdaq; in staging, 2023-02-16 to 2026-12-24, 202 dates): the stock lists on 2020-12-10. 675 dates before it have no
   close and 114 after it no full year of positive EPS (every year to 2021 is a loss), so all are refused (`GATE.md`). GAAP diluted EPS: 2022 $2.79, 2024 $4.11,
   2025 $4.03. **2023 ($7.24) is out** by the mirror test, on a $2.8 billion valuation allowance release: 105 classes move if it is kept, as a test net of the year's
   charges would. The history and the P/E window start with 2022. No EPS or margin guide: the last kept year stands. BASE is the letter's next-quarter
@@ -5728,7 +5840,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   ACCUMULATE 45, WATCHLIST 36, AVOID 126. Last date: RICH, AVOID. Details: `retro/README.md`, "DE 2022-2026".
 <!-- DE notes end -->
 <!-- UBER notes start -->
-  UBER (Uber Technologies, Inc., CIK 0001543151, NYSE; in staging, 2026-02-05 to 2026-12-18, 46 dates): the stock lists on 2019-05-10. 592 dates before it have no
+  UBER (Uber Technologies, Inc., CIK 0001543151, NYSE; in staging, 2026-02-05 to 2026-12-24, 47 dates): the stock lists on 2019-05-10. 592 dates before it have no
   close and 352 after it no usable full year of positive EPS, so all are refused (`GATE.md`). GAAP diluted EPS: losses to 2022 ($0.00 in 2018); 2023 ($0.87, equity
   revaluation gains) and 2024 ($4.56, a $6.4 billion tax release) fail the mirror test; **2025 ($4.73) passes by $31M** ($5,011M of tax release against $5,042M without it).
   Counting a $620M tax benefit (named in the release, its amount only in the 10-K) would refuse 44 of the 46 dates: one switch in the builder. The non-GAAP EPS keeps stock-based compensation in but removes
@@ -6041,7 +6153,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 417, FAIR 78, RICH 495.
 <!-- RHM notes end -->
 <!-- ORLY notes start -->
-  ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2026-12-18, 990 dates,
+  ORLY (O'Reilly Automotive, Inc., Nasdaq: ORLY, CIK 898173), the hundred-and-sixty-fifth ticker, sits in `staging/retrospective/ORLY` (2008-01-04 to 2026-12-24, 991 dates,
   none refused). Its builder is `retro/build_orly.py` (the TGT builder on a calendar year), its sheet comes from `retro/generators/orly/gen_orly.py`. EPS takes the company's figures without one-off
   items: 2004 $1.09, 2005 $1.41, 2008 $1.64 (reported $1.48), and the guides of 2008-2009 on the same basis. The releases guide EPS and comparable store sales, never total sales, so BASE is the
   latest quarter's sales growth. CSK Auto (closed 2008-07-11) stays in it as published: BASE runs +65% to +82%/yr from Q3 FY08 to Q2 FY09. That call holds 29 classes that comparable store sales
@@ -6161,7 +6273,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-24:* 991 weekly dates, 2008-01-04 to 2026-12-16, none refused. CHEAP 372, FAIR 22, RICH 597.
 <!-- ORCL notes end -->
 <!-- PANW notes start -->
-  PANW (Palo Alto Networks, Inc., CIK 0001327567, New York Stock Exchange, Nasdaq from 2021-10-22; in staging, 2023-08-22 to 2026-12-18, 174 dates): the stock lists on
+  PANW (Palo Alto Networks, Inc., CIK 0001327567, New York Stock Exchange, Nasdaq from 2021-10-22; in staging, 2023-08-22 to 2026-12-24, 175 dates): the stock lists on
   2012-07-20. 237 dates before it have no close and 579 after it no full year of positive EPS (losses, and $0.00 for FY2012), so all are refused (`GATE.md`). The fiscal year
   ends on July 31. GAAP diluted EPS: FY2023 $1.28 ($0.64 after the two-for-one split of 2024-12-16) and FY2025 $1.60. **FY2024 is out** by the mirror test (a released
   valuation allowance; 79 classes if kept) and **FY2026** ($0.40) by the one-off test (fair value changes of CyberArk's notes and deal costs; 3 classes, `--keep-2026`).
@@ -6172,7 +6284,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-24:* 174 weekly dates, 2023-08-22 to 2026-12-18, 816 refused (every date before 2023-08-22). CHEAP 39, FAIR 7, RICH 128.
 <!-- PANW notes end -->
 <!-- SAP notes start -->
-  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2026-12-18, 990 weekly dates).
+  SAP (SAP AG, Xetra: SAP, Yahoo SAP.DE, euros; CIK 1000184), the hundred-and-seventy-first ticker, sits in `staging/retrospective/SAP` (2008-01-04 to 2026-12-23, 991 weekly dates).
   Facts only from its 20-Fs and results 6-Ks. Calendar years; U.S. GAAP diluted EPS to the FY2009 20-F, then IFRS from FY2006, years printed before the bonus shares of December
   2006 divided by four. Yahoo's closes before 2000-01-03 are a third too high (divided by nine, not twelve): `price_series_fix` corrects them in `build_sap.py` only, retro_tool.py is unchanged.
   No outlook gives EPS, so the last full year's stands. BASE is the outlook for software and software-related service revenue at constant currencies plus the operating margin step; from 2008-10-28 the
@@ -6330,7 +6442,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-24:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 300, FAIR 32, RICH 658.
 <!-- TXN notes end -->
 <!-- PLTR notes start -->
-  PLTR (Palantir Technologies Inc., CIK 0001321655, New York Stock Exchange, Nasdaq from 2024-11-26; in staging, 2024-02-07 to 2026-12-18, 150 dates): the stock lists on
+  PLTR (Palantir Technologies Inc., CIK 0001321655, New York Stock Exchange, Nasdaq from 2024-11-26; in staging, 2024-02-07 to 2026-12-24, 151 dates): the stock lists on
   2020-09-30. 665 dates before it have no close and 175 after it no full year of positive EPS (FY2018 to FY2022 are losses), so all are refused (`GATE.md`). Calendar years.
   GAAP diluted EPS: FY2023 $0.09, FY2024 $0.19, FY2025 $0.63, all kept. FY2024 holds $131.3M of one-time stock appreciation rights costs; no full-year EPS without them is
   published, so they stay in (13 classes on the derived $0.22). The adjusted EPS removes stock-based compensation, so neither it nor the adjusted guides are used.
@@ -6497,7 +6609,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 673, FAIR 118, RICH 199.
 <!-- HPQ notes end -->
 <!-- MDT notes start -->
-  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 990 weekly dates 2008-01-04 to 2026-12-18, none refused). Method and checks: `retro/README.md`, "MDT".
+  MDT (Medtronic, Inc.; NYSE; CIK 64670; staging, 991 weekly dates 2008-01-04 to 2026-12-24, none refused). Method and checks: `retro/README.md`, "MDT".
   Fact sheet by `retro/generators/mdt/gen_mdt.py` (28 sources), builder and engine after SYK's. The fiscal year ends on the last Friday of April.
   EPS is the company's figure without special, restructuring, litigation and in-process research charges, fiscal 1998 to 2009; reported EPS moves no class.
   Only the release of 2009-11-24 gives an EPS range in numbers ($3.17-3.22, fiscal 2010); before it the last full year stands.
@@ -6576,7 +6688,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 264, FAIR 100, RICH 626.
 <!-- USB notes end -->
 <!-- FNMA notes start -->
-  FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2026-12-18,
+  FNMA (Fannie Mae, Federal National Mortgage Association, NYSE: FNM on these dates, CIK 310522), the hundred-and-eighty-seventh ticker, sits in `staging/retrospective/FNMA` (2008-01-04 to 2026-12-24,
   990 dates, none refused; first 2008-2009, 105 dates), on the C machinery (`build_fnma.py`, `fnma_engine.py.tmpl`, `retro/generators/fnma/`). All 105 dates are CHEAP and say little: FY2007 and FY2008 are losses, so FY2006's $3.64
   stays the anchor while the stock trades under $2 in conservatorship (69 dates; filter on "in conservatorship"). No rule limits an anchor's age. EPS is GAAP diluted before extraordinary items; the
   history starts with 1998, the first year in a filing on EDGAR; 2001 stands as filed with the non-reliance notice of 2004. Revenue is the releases' net revenues. No guide in numbers: BASE takes the
@@ -6762,7 +6874,7 @@ this file holds, for each ticker, the range built and its method notes. Read onl
   *Status 2026-12-25:* 990 weekly dates, 2008-01-04 to 2026-12-18, none refused. CHEAP 472, FAIR 83, RICH 435.
 <!-- APA notes end -->
 <!-- FDX notes start -->
-  FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2026-12-18, 990 dates, none refused), a full-data batch on the UPS
+  FDX (FedEx Corporation, NYSE: FDX, CIK 1048911), the hundred-and-ninety-fourth ticker, sits in `staging/retrospective/FDX` (2008-01-04 to 2026-12-24, 991 dates, none refused), a full-data batch on the UPS
   machinery (`build_fdx.py`, `fdx_engine.py.tmpl`, `retro/generators/fdx/`). The fiscal year ends on May 31. Prices are as traded by the existing split rule; 60 quarterly high and low pairs of the
   10-Ks match. EPS is the company's own figure without one-off items where a filing prints it (1998-99, 2004, 2006-09): 2007 is $6.48, then $6.67 from the Q4 FY08 release; 2008 $5.83 (GAAP $3.60); 2009
   $3.76 (GAAP $0.31). Current EPS is the midpoint of the latest fiscal-year range; a third-quarter release guides one quarter only, so the year's range stands; fiscal 2010 has none before 2009-12-17.
