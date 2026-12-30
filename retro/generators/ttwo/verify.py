@@ -146,5 +146,5 @@ if __name__ == '__main__':
     reconcile(facts)
     path = Path(sys.argv[1]) if len(sys.argv)>1 else RETRO.parent / 'staging' / 'retrospective' / 'TTWO'
     models = sorted(path.glob('????-??-??/model.py'))
-    require(len(models)==989, path)
+    require(len(models)==991, path)
     print(f'Checked {len(models)} weekly inputs', Counter(check_model(facts, f) for f in models))
