@@ -100243,7 +100243,44 @@ of the checkout ran them, one run at a time in each. A print planted on 2026-06-
 - the refusal of 52 dates: they hold the lowest prices of the range, so the series is thinner where the shares were cheapest;
 - obesity medicines read as Roche's own project, not a theme against it, and which deals the text names (text only).
 
-**The series is complete to 2026-12-18.** A later week needs the 2026 results (early 2027): the Finance Report 2026, or the release's tables at Ritzau. The hindsight results, with a section across all years, are in `staging/retrospective/RHO/FINDINGS.md`.
+**The series was complete to 2026-12-18 here; "RHO 2026 (gap fill)" below takes it to 2026-12-23.** A date after the annual results of 2027-01-28 needs the 2026 results: the Finance Report 2026, or the release's tables at Ritzau. The hindsight results, with a section across all years, are in `staging/retrospective/RHO/FINDINGS.md`.
+
+### RHO 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_rho.py --weekly 2026-12-21 2026-12-27                   # 1 date, 2026-12-23, none refused
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c RHO; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. The series now ends on 2026-12-23 (991 weekly dates: 913 built, 78 refused): SIX was closed on 2026-12-24 and
+12-25, and Yahoo's `RO.SW` has no bar on either day. No fact, builder, engine or rule changed, so there is no generator. No gate entry covers the new date, and this ticker has no GATE.md.
+
+**Sources read on 2026-12-30** (`www.roche.com`, whose robots.txt allows the pages; its ad hoc, media release, investor update and report pages in a headless browser):
+
+- **2026-12-21, release:** the European Commission approves Gazyva/Gazyvaro for systemic lupus erythematosus. No sales figure and no change of outlook. Adds nothing.
+- **2026-12-22, invitation:** the annual results 2026 come on Thursday 2027-01-28, before the open. A date only. Adds nothing.
+- **Ad hoc announcements:** none after 2026-10-22, the nine-month sales. The latest results on the downloads page are those of nine months.
+- **The print in force is complete.** The release of 2026-10-22 was compared again: sales of CHF 46,493 million, +6% at constant exchange rates and +1% in francs, Pharmaceuticals +7%, Diagnostics
+  +4%, the outlook confirmed. So was the CHF 9.80 dividend, with the release of 2026-01-29.
+- **Not opened:** the files on `assets.roche.com`, which stay closed to this archive.
+
+Checks: the 912 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date, without warnings. The firewall changes none of the 912 and 913 models before 2026-12-19 and
+2026-12-28, with no planted text (each cutoff in its own copy of the checkout). `leak_scan` on the new date: 0 hits. Over all 913 models it exits non-zero on 21 hits in 900,711 pairs, all read: "129.70" on 21 dates of
+2011, their own 52-week low. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the controls, `selftext` and that grep were not run; `forward_refs` from
+2026-12-19 had no fact to scan. The model and report of 2026-12-23 were read from top to bottom.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | CHF 410.80 | 21.9x (97th) | inf | -1.84 | RICH | AVOID | 8 of 8 |
+| 2026-12-23 | CHF 418.60 | 22.3x (99th) | inf | -1.84 | RICH | AVOID | 8 of 8 |
+
+- **Nothing changes class or tier.** Ratio B is infinite because the price stands above the BULL price (CHF 402). The scenarios do not move.
+- **What the call rests on:** the multiple alone, on 2025's CHF 18.77. The 18 changes of `sens_rho_2022.py`, run on the last two dates only (EPS as reported, Core EPS, a three-year and a five-year window, the non-voting line, every
+  signal at XBULL among them), move no class and no tier.
+
+Judgement calls that could carry hindsight: none new; the date inherits the RHO 2022-2026 calls. The next dated event is the annual results 2026, on 2027-01-28.
 
 <!-- end of RHO -->
 
