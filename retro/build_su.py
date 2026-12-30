@@ -33,7 +33,7 @@ and GLP1 are read like CLOUD. No new rule.
   python3 retro/build_su.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_su.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_su.py --weekly 2018-01-01 2021-12-31
-  python3 retro/build_su.py --weekly 2022-01-03 2026-12-18
+  python3 retro/build_su.py --weekly 2022-01-03 2026-12-27
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SU/20*/ --no-index
 """
 import argparse
