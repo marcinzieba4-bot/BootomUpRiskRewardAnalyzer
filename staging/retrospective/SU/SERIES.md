@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $231.30 | Schneider Electric first-half 2026 results release | 3.00 | +0.00 | 1.69x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
 | 2026-12-11 | $226.00 | Schneider Electric first-half 2026 results release | 3.00 | +0.16 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-12-18 | $230.80 | Schneider Electric first-half 2026 results release | 3.00 | +0.03 | 1.65x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-24 | $235.85 | Schneider Electric first-half 2026 results release | 3.00 | -0.09 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |

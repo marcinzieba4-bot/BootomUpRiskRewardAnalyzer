@@ -110839,6 +110839,37 @@ Leak scan 39 hits in 86,802 pairs, all read and all coincidence: the figures 18.
 - the new shares of October 2026 in no count until the accounts hold them (5, all since November 2026);
 - GENAI read as not applicable although the company names it as a risk factor, and which deals get a dated note (text only).
 
+### SU 2026 (gap fill): no new fact, one date on the Q3 2026 print, FAIR turns RICH on a 2% higher price
+
+```bash
+python3 retro/build_su.py --weekly 2026-12-21 2026-12-27                     # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c SU; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. `build_su.py` changes only in its docstring and there is no generator. The company's own list of regulated and other releases (se.com) ends with the opening of the offer for Shelly Group on 2026-12-08.
+As a check, all 374 files that DILA's open-data server received from 2026-12-17 noon to 2026-12-30 morning in its five feeds of December 2026 were searched for the name on their first four pages: none has it (three are images of a bank's buybacks). They were
+fetched three at a time, and the server answered every request.
+
+- **Facts in force:** the third-quarter 2026 revenue and the objective raised with it (used from 2026-10-16), the first-half results, FY25's adjusted €8.59 and the €4.20 dividend. The quarter's figures, the objective and the dividend were compared with the releases again: no difference.
+- **FAIR and WATCHLIST become RICH and AVOID, on price alone.** The scenarios stand still (BEAR €100, BASE €253, BULL €310, XBULL €373). The price rose 2.2%, Ratio B went from 1.65x to 1.83x, and both the class (with a gap under +0.20) and the tier turn at 1.75x, which is a price of about €234.
+- **What the call rests on: very little distance.** A close about €2 lower would have left the date FAIR. The engine's own read is "fairly valued" (gap -0.09); 4 of 8 robustness lines say RICH, three FAIR, one CHEAP. Of the 16 variants of `sens_su_2022.py` five change the class of 2026-12-24: BEAR from the worst year
+  other than 2020, the latest quarter's growth in place of the sales objective, and every data signal at XBULL (FAIR); a three-year and a five-year P/E window (CHEAP). As reported EPS, no guided margin step, the margin objectives as words, the standing EPS spread over the new shares of October
+  2026 and every signal at BEAR turn 2026-12-18 RICH as well.
+- **Pending, in no figure:** the purchases of PTC and Cognite, and the offer for Shelly Group, open until 8 February 2027.
+
+Checks: the 990 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date; its warning (2027, 2028, 2030, 2034) is the company's own dates. The firewall changes none of the 990 and 991 models before 2026-12-19 and
+2026-12-28, with no planted text. `leak_scan` from 2026-06-25: 0 hits in 728 pairs, positive control 27 of 27. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py` and the controls were not run;
+`forward_refs` had no fact to scan and `selftext` was not applicable. The model and report were read from top to bottom. The new date has no later close to 2026-12-24, so it has no outcome file.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €230.80 | 26.9x (80th) | 1.65x | +0.03 | FAIR | WATCHLIST | 5 of 8 |
+| 2026-12-24 | €235.85 | 27.5x (84th) | 1.83x | -0.09 | RICH | AVOID | 4 of 8 |
+
+**A fixed engine sentence is wrong** (not changed; 2026-12-18 has it too): "Near the low: the multiple has de-rated alongside the numbers" follows sales growth that rose from +14.5% to +17.9%.
+
+Judgement calls that could carry hindsight: none new; the date inherits the SU 2022-2026 calls. The next print is the 2026 results of 18 February 2027.
+
 <!-- end of SU -->
 
 ## AIR (European Aeronautic Defence and Space Company EADS N.V., later Airbus Group and Airbus SE): the hundred-and-sixty-third ticker, in staging, 2008-2026
