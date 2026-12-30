@@ -87058,7 +87058,7 @@ one-off test in 2022 and after; new segments; and GENAI, live from 2022-11-30: t
 
 ### BAS 2022-2026: three distorted years, €6.05 standing for four years, coatings sold
 
-259 dates, 2022-01-07 to 2026-12-18, none refused. The rules are those of 2008-2021. `gen_bas_2022.py` runs `gen_bas_2018.py` (which runs the three before it) in memory, requires its output to be the
+259 dates, 2022-01-07 to 2026-12-18 (the series now runs to 2026-12-23, "BAS 2026 (gap fill)"), none refused. The rules are those of 2008-2021. `gen_bas_2022.py` runs `gen_bas_2018.py` (which runs the three before it) in memory, requires its output to be the
 committed 2008-2021 sheet byte for byte (a stored hash) and appends to it, so from now on always run `gen_bas_2022.py`. The 732 earlier models rebuild byte for byte.
 
 ```bash
@@ -87160,6 +87160,43 @@ quarters' Chemicals EBIT is also checked against the annual reports' tables and 
 - 2025 kept on the net of its gains and charges (42);
 - reported rather than adjusted EPS (101);
 - EV on the watch list, and the pending deals, buybacks and the dividend policy not recorded (text only; the policy 0).
+
+### BAS 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_bas.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-23
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c BAS; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. The series now ends on 2026-12-23: Xetra is closed on 2026-12-24 and 12-25, and Yahoo's `BAS.DE`
+has no bar on either day. BASF published nothing in the gap that the lists show. On 2026-12-30 its ad hoc list
+still has 33 entries, the last of 2026-07-29; its list of news releases ends on 2026-12-14 (funding for an electric boiler in Ludwigshafen); and the publication finder
+holds no report after the Q3 2026 statement. So there is no new fact and no generator, and no fact, code or rule changed.
+
+- **Facts in force:** the Q3 2026 statement (BF117, counted from 2026-10-29), 2025's €1.63 and the €2.25 dividend (BF113). The print's sales, EBIT, pre-tax and net income,
+  Chemicals' EBIT, earnings per share, share count and the dividend were compared with the reports again: complete, no difference.
+- **Next:** the BASF Report 2026 on 2027-02-26, by BASF's calendar, which replaces €1.63. January has brought a notice of preliminary sales in each of the last four years.
+- **Not inputs:** the running share buyback, the sale of the mining solutions business to SNF (agreed 2026-11-12) and the planned listing of Agricultural Solutions.
+- **What the call rests on:** the year 2025. RICH stands on its €1.63; with 2025 left out as a distorted year, 2021's €6.05 stands and both dates are CHEAP and BUY. The other 21 variants, a
+  five-year P/E window, 2023 and 2024 kept and BASF's adjusted EPS included, change neither class nor tier. All 8 of the model's own variants say RICH.
+
+Checks: the 991 dates to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date (one warning, a calendar year in the company's own
+outlook or calendar). The firewall changes none of the 991 models before 2026-12-19 and none of the 992 before 2026-12-28, with no planted text (each ticker in its
+own copy of the checkout). The close equals a separate Yahoo download. `leak_scan` from 2026-10-01: 0 hits, positive control 13 of 13. `forward_refs` and
+`selftext` from 2026-12-19 had no fact to scan. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the
+controls and that grep were not run. The variants are those of `sens_bas_2022.py`, run from a scratch copy on the last two dates only. The new date has no
+outcome file: no later close to 2026-12-24 exists. No outcome, SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €49.44 | 30.3x (88th) | 6.47x | -0.45 | RICH | AVOID | 8 of 8 |
+| 2026-12-23 | €50.15 | 30.8x (89th) | 7.38x | -0.46 | RICH | AVOID | 8 of 8 |
+
+Class and tier stand; the price is 1.4% higher. BEAR €7, BASE €45, BULL €56, XBULL €113; the EPP floor is €31.
+
+Judgement calls that could carry hindsight: none new; the date inherits those of BAS 2022-2026, above all 2025 kept on the net of its gains and charges.
 
 <!-- end of BAS -->
 
@@ -112095,7 +112132,7 @@ prints €0.02 (display only); growth against loss or near-zero quarters is very
 
 ### RHM 2022-2026: 259 weekly dates, continuing operations, a defence company in the making, almost always RICH
 
-Same ticker files, builder and engine as above; the code is `claude/loving-bell-8m4dqh` at f61a4c606. Dates run from 2022-01-07 to 2026-12-18, the last complete week, none refused. The 731 earlier models rebuild
+Same ticker files, builder and engine as above; the code is `claude/loving-bell-8m4dqh` at f61a4c606. Dates run from 2022-01-07 to 2026-12-18, none refused (the series now runs to 2026-12-23, "RHM 2026 (gap fill)"). The 731 earlier models rebuild
 byte for byte, and `gen_rhm_2022.py` asserts every 2008-2021 fact unchanged. (Check the sheet with `gen_rhm_2022.py` now.)
 
 ```bash
@@ -112199,6 +112236,50 @@ The ten-year median stays between 13x and 17x, so the price is in the top quarte
 **Judgement calls that could carry hindsight:** the EPS basis (by rule), the seam of the civil business, the release of 2023-01-06 as an outlook, "over 11%" as no figure, EV on the watch list, GENAI out of scope and DURABLE. Together they move no class: the RICH label rests on the price against its own
 ten years. **What it does not see:** the model compares a defence company with the multiples of a defence and car parts group, and the P/E stands on the last reported year while the outlook grows by a third to a half.
 **Known limitations:** growth against a near-zero year is very large (Automotive +1,007% in 2021), BULL and XBULL fall together with BASE in 2024 to 2026, the two seams, and preliminary figures without EPS as text.
+
+### RHM 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_rhm.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-23
+ln -sfn RHM.DE.json retro/.cache/RHM.json                                     # once, for the firewall
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c RHM; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. The series now ends on 2026-12-23: Xetra is closed on 2026-12-24 and 12-25, and Yahoo's `RHM.DE`
+has no bar on either day. Rheinmetall gave no figure for the model in the gap. On 2026-12-30 its ad hoc list
+(`/en/investor-relations/publications/ad-hoc-announcements`) ends with the notice of 2026-11-04 (RM129) and the reports page with the Capital Markets Day of 2026-11-27.
+Two press releases fall in the week: a new finance director (2026-12-21) and an order for Skyranger air defence from Switzerland "in the mid three-digit
+million-euro range" (2026-12-22). Neither states a guide, a print or a dividend. So there is no new fact and no generator, and no fact, code or rule changed.
+
+- **Facts in force:** the statement on 3Q/2026 (RM130, counted from 2026-11-06), 2025's €22.29 and the €11.50 dividend (RM122). The print's figures, the outlook (around €13.2
+  billion, around 18.5%) and the dividend were compared with the reports again: complete. One rounding: the quarter's pre-tax result is €462M as nine months less six, the
+  rule of this ticker, and €461M as the statement prints it (14.67% against 14.64% of sales; display only, no signal uses it).
+- **The Capital Markets Day of 2026-11-27 is not in the fact sheet** (found here; it lies before the gap). Its slides repeat "~13.2" and "~18.5%" for 2026, so no input changes; its goals for
+  2030 (sales of €33-37 billion, a margin of about 20%) are text for a year the model does not reach. Left as it is and reported to the coordinating session.
+- **The sale of the civil business** to AEQUITA was planned to close in the fourth quarter; no list shows a closing by 2026-12-30. The models keep the words of June 2026.
+- **Next:** the Annual Report 2026 on 2027-03-11, by the print's calendar, which replaces €22.29.
+- **What the call rests on:** the price against ten years of its own multiples, on the last reported EPS. With a five-year P/E window, or with the EPS scaled by the operating result
+  that the 2026 outlook implies, both dates are FAIR. No other variant changes the class. The tier is thinner: basic EPS, the company's EPS before purchase price effects and
+  2024 with the civil business each make 2026-12-18 AVOID too, and 2020 left out keeps 2026-12-23 at WATCHLIST. In the model's own block 7 of 8 say RICH.
+
+Checks: the 990 dates to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date (one warning, a calendar year in the company's own
+outlook or calendar). The firewall changes none of the 990 models before 2026-12-19 and none of the 991 before 2026-12-28, with no planted text (each ticker in its
+own copy of the checkout). The close equals a separate Yahoo download. `leak_scan` from 2026-10-01: 0 hits, positive control 13 of 13. `forward_refs` and
+`selftext` from 2026-12-19 had no fact to scan. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the
+controls and that grep were not run. The variants are those of `sens_rhm_2022.py`, run from a scratch copy on the last two dates only. The new date has no
+outcome file: no later close to 2026-12-24 exists. No outcome, SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €776.40 | 34.8x (81st) | 1.72x | +0.40 | RICH | WATCHLIST | 7 of 8 |
+| 2026-12-23 | €824.30 | 37.0x (82nd) | 2.08x | +0.21 | RICH | AVOID | 7 of 8 |
+
+**WATCHLIST becomes AVOID on price alone.** The share is 6.2% higher and Ratio B passes 2.0, which on these scenarios happens at about €815. BEAR €125, BASE €640,
+BULL €1,160 and XBULL €2,590 stand still; the EPP floor is €267. The conservative case returns -24% over two years (-19% the week before).
+
+Judgement calls that could carry hindsight: none new; the date inherits those of RHM 2022-2026 (the EPS basis, the civil business as a seam, DURABLE).
 
 <!-- end of RHM -->
 
@@ -112616,7 +112697,7 @@ This is the last range: the week after 2026-12-18 is unfinished. A later session
 
 <!-- end of ORLY -->
 
-## ADS (adidas-Salomon AG, later adidas AG): the hundred-and-sixty-sixth ticker, in staging, 2008-2026 (226 of 990 dates refused, none after 2013: data reachability)
+## ADS (adidas-Salomon AG, later adidas AG): the hundred-and-sixty-sixth ticker, in staging, 2008-2026 (226 of 991 dates refused, none after 2013: data reachability)
 
 The ADS series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet (`retro/facts/ADS.json`,
 generated by `retro/generators/ads/gen_ads.py`), builder (`retro/build_ads.py`, from the RHO builder) and engine (`retro/templates/ads_engine.py.tmpl`,
@@ -113142,7 +113223,7 @@ whether the Annual Report 2021 restates 2020 without Reebok; years with a loss o
 ### ADS 2022-2026: 259 of 259 weekly dates built, none refused
 
 `gen_ads_2022.py` runs `gen_ads_2018.py`, appends the later facts and asserts that every earlier fact is unchanged; the 505 models of 2008-2021 rebuild byte for byte.
-The method is still r2, and the engine template, signals and thresholds are those of 2008-2009. This is the last range: it ends on 2026-12-18.
+The method is still r2, and the engine template, signals and thresholds are those of 2008-2009. This is the last range: it ends on 2026-12-18 (the series now runs to 2026-12-23, "ADS 2026 (gap fill)").
 
 ```bash
 python3 retro/generators/ads/fetch_ads.py DIR                         # the 165 documents
@@ -113299,6 +113380,45 @@ outlook and a change of chief executive as the company stated them; self-text sc
 - the reports' words from their file's date (text only), ECOMMERCE on the watch list and GENAI off it (text only).
 
 The hindsight results, with a section across all years, are in `staging/retrospective/ADS/FINDINGS.md`: hypotheses, never inputs.
+
+### ADS 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_ads.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-23
+python3 retro/build_ads.py --gate-md                                          # GATE.md: 991 dates, 226 refused, 765 built
+ln -sfn ADS.DE.json retro/.cache/ADS.json                                     # once, for the firewall
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c ADS; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. The series now ends on 2026-12-23: Xetra is closed on 2026-12-24 and 12-25, and Yahoo's `ADS.DE`
+has no bar on either day. adidas published nothing in the gap. On 2026-12-30 its list of press releases ends with
+one of 2026-12-14 (two board appointments), the ad hoc list with the notice of 2026-10-20 (AD163), and the reports page holds no document newer than those of the third
+quarter; the hosted Annual Report 2025 is still the file of September 2026 (AD162). So there is no new fact and no generator, and no fact, engine or rule changed.
+`build_ads.py` changes only in the end of its gate range and its docstring.
+
+- **Facts in force:** the nine-month 2026 release (AD164, counted from 2026-10-30), 2025's €7.46 and the €2.80 dividend (AD155). The print's sales, gross and operating
+  profit, inventories and earnings per share, the outlook's 9% to 10% and the dividend were compared with the releases again: complete, no difference.
+- **Next:** adidas's calendar gives the 2026 results on 2027-03-03, which replace €7.46. A preliminary notice can come earlier (in 2026 it came on 29 January).
+- **What the call rests on:** no encoding tested changes CHEAP on either date, among them 2022 or 2023 kept, 2020 out and a five-year or three-year P/E window. Two change the tier
+  only: EPS with discontinued operations, and BASE growth of 0%. In the model's own block, 7 of 8 variants say CHEAP; multiples one band cheaper say FAIR.
+
+Checks: the 764 dates to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date (one warning, a calendar year in the company's own
+outlook or calendar). The firewall changes none of the 764 models before 2026-12-19 and none of the 765 before 2026-12-28, with no planted text (each ticker in its
+own copy of the checkout). The close equals a separate Yahoo download. `leak_scan` from 2026-10-01: 0 hits, positive control 13 of 13. `forward_refs` and
+`selftext` from 2026-12-19 had no fact to scan. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the
+controls and that grep were not run. The variants are those of `sens_ads_2022.py`, run from a scratch copy on the last two dates only. The new date has no
+outcome file: no later close to 2026-12-24 exists. No outcome, SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €162.70 | 21.8x (16th) | 0.69x | +1.23 | CHEAP | BUY | 7 of 8 |
+| 2026-12-23 | €162.65 | 21.8x (16th) | 0.69x | +1.23 | CHEAP | BUY | 7 of 8 |
+
+Nothing moves: the price is five cents lower. BEAR €9, BASE €254, BULL €385, XBULL €1,157; the EPP floor is €149, 9% below the price. BEAR still rests on 2020's fall of 76.2%.
+
+Judgement calls that could carry hindsight: none new; the date inherits those of ADS 2022-2026 (2022 and 2023 out, operating profit outlooks as text).
 
 <!-- end of ADS -->
 
@@ -113913,7 +114033,7 @@ The builder's `distributions` record keeps closes before 2021-12-10 as traded fo
 ### MBG 2022-2026: 259 weekly dates, the new name, and the first years without the trucks
 
 Built on `claude/loving-bell-8m4dqh` at f61a4c606 with the encodings of the earlier ranges. All 729 earlier models rebuild byte for byte. 259 dates from 2022-01-07 to
-2026-12-18 (the last complete week), none refused. This is the last range of the series.
+2026-12-18, none refused. This is the last range of the series (it now runs to 2026-12-23, "MBG 2026 (gap fill)").
 
 ```bash
 python3 retro/generators/mbg/fetch_mbg_2022.py DIR                   # DIR/co: 66 documents of the company's own sites
@@ -114074,6 +114194,47 @@ used; the generator now checks each sheet's printed day.
 - 2021 at €10.00, not €12.89 (6);
 - the results-day presentation used for the 2022 EPS (it avoids three refusals);
 - the theme readings (label only).
+
+### MBG 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_mbg.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-23
+ln -sfn MBG.DE.json retro/.cache/MBG.json                                     # once, for the firewall
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c MBG; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. The series now ends on 2026-12-23: Xetra is closed on 2026-12-24 and 12-25, and Yahoo's `MBG.DE`
+has no bar on either day. Mercedes-Benz published no figure in the gap. On 2026-12-30 the ad hoc list ends with the
+notice of 2026-10-27 (MB244), the financial news with an item of 2026-11-16 and the reports page with the Interim Report Q3 2026. The Italian press site has two items of the week
+(2026-12-22 and 12-23: recalls and staff training); the items on the front page of the Dutch one state no figure for the model. So there is no new fact and no
+generator, and no fact, code or rule changed. `GATE.md` names only the refused dates of 2014 and stands as it is.
+
+- **Facts in force:** the Q3 2026 fact sheet and release (MB245-MB246, counted from 2026-10-29), 2025's €5.34 and the €3.50 dividend. The print's revenue, EBIT, division
+  figures, unit sales, earnings per share, share count, the outlook's sentence and the dividend (MB236) were compared with the documents again: complete, no difference.
+- **Next:** the 2026 results on 2027-02-18, by the group's calendar, which replace €5.34. The models say "early 2027", the wording of the print; the web page carries no
+  publication date, so the day is recorded here and in no model.
+- **Not an input:** the finance director leaves when the contract ends on 2027-03-31 (release of 2026-12-10).
+- **What the call rests on:** 2025's €5.34, which holds €2.4 billion of listed charges. Without them before tax (€7.85) 2026-12-18 is CHEAP and 2026-12-23 FAIR; with full tax relief
+  (€7.10) both are FAIR. The other 20 variants change neither class nor tier. All 8 of the model's own variants say RICH (7 of 8 the week before).
+
+Checks: the 988 dates to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date (one warning, a calendar year in the company's own
+outlook or calendar). The firewall changes none of the 988 models before 2026-12-19 and none of the 989 before 2026-12-28, with no planted text (each ticker in its
+own copy of the checkout). The close equals a separate Yahoo download. `leak_scan` from 2026-10-01: 0 hits, positive control 13 of 13. `forward_refs` and
+`selftext` from 2026-12-19 had no fact to scan. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the
+controls and that grep were not run. The variants are those of `sens_mbg_2022.py`, run from a scratch copy on the last two dates only. The new date has no
+outcome file: no later close to 2026-12-24 exists. No outcome, SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €36.87 | 6.9x (38th) | 2.68x | -0.09 | RICH | AVOID | 7 of 8 |
+| 2026-12-23 | €39.78 | 7.4x (53rd) | 3.99x | -0.26 | RICH | AVOID | 8 of 8 |
+
+Class and tier stand; the price is 7.9% higher and now at the median of its own P/E range. RICH comes from the asymmetry (Ratio B above 2), not from the multiple: BEAR is
+€7 on a fall of 47.6% a year, BULL only €48, because BASE carries the quarter's -4.5% revenue. BASE €37, XBULL €233; the EPP floor is €32.
+
+Judgement calls that could carry hindsight: none new; the date inherits those of MBG 2022-2026, above all 2025 kept at €5.34 and 2019 left out.
 
 <!-- end of MBG -->
 

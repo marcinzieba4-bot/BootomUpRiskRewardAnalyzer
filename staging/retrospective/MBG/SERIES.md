@@ -992,3 +992,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $37.48 | Q3 2026 results | 2.10 | -0.12 | 2.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-11 | $36.72 | Q3 2026 results | 2.10 | -0.08 | 2.63x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $36.87 | Q3 2026 results | 2.10 | -0.09 | 2.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-23 | $39.78 | Q3 2026 results | 2.10 | -0.26 | 3.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
