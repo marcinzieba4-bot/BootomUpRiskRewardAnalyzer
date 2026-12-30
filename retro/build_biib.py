@@ -70,7 +70,7 @@ ENGINE = os.path.join(HERE, "templates", "biib_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "BIIB")
 SYMBOL = "BIIB"
 RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-04", "2013-12-31"), ("2014-01-06", "2017-12-31"),
-          ("2018-01-01", "2021-12-31"), ("2022-01-03", "2026-12-18")]         # the ranges built, for --gate-md
+          ("2018-01-01", "2021-12-31"), ("2022-01-03", "2026-12-24")]         # the ranges built, for --gate-md
 # the engine's comment on a short history, and what is true of it once the history holds three years (every rule can then be measured)
 SHORT_NOTE = "# (retro/README.md, \"BIIB\": the history starts with FY2007, so most of these bounds are in use)."
 LONG_NOTE = "# (retro/README.md, \"BIIB\": the history starts with FY2007 and holds three years or more here, so no bound is in use)."

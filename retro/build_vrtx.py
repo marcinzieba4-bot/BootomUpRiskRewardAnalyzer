@@ -55,7 +55,7 @@ ENGINE = os.path.join(HERE, "templates", "vrtx_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "VRTX")
 SYMBOL = "VRTX"
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
-               ("2022-01-01", "2026-12-18")]
+               ("2022-01-01", "2026-12-24")]
 MODEL_FROM = "2018-01-01"   # from here the weekly dates are the builder's (the earnings-week rule) and a date that passes is built
 # The owner's decision of 2026-12-22, made before any 2012-2013 model was built or outcome computed: 2011's GAAP $0.14 anchors although the
 # one-off test excludes it. It is an exception for VRTX, not a rule, and it covers the dates up to OWNER_KEEPS_THROUGH only: asked

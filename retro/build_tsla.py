@@ -60,7 +60,7 @@ ENGINE = os.path.join(HERE, "templates", "tsla_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "TSLA")
 SYMBOL = "TSLA"
 GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
-               ("2022-01-03", "2026-12-18")]
+               ("2022-01-03", "2026-12-24")]
 MODEL_FROM = "2021-01-01"   # from here the weekly dates are the builder's (the earnings-week rule); no earlier date can pass
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"deliveries": (20, 35, 50, 753), "auto_gm": (-3790, -1860, 60, 1910), "revenue": (-41, 15, 71, 387),
