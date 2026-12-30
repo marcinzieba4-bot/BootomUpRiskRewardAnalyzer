@@ -45,8 +45,8 @@ FACTS = os.path.join(HERE, "facts", "PLTR.json")
 ENGINE = os.path.join(HERE, "templates", "pltr_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PLTR")
 SYMBOL = "PLTR"
-GATE_RANGES = [("2008-01-01", "2026-12-18")]
-LAST_BUILT = "2026-12-18"   # the filings were read to this week: later dates need their facts first
+GATE_RANGES = [("2008-01-01", "2026-12-24")]
+LAST_BUILT = "2026-12-24"   # no filing after 2026-12-18 to this date (PLTR 2026, gap fill): later dates need their filings checked first
 PRE_PRINT_END = "2024-02-04"   # the last Sunday before the first usable release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revenue": (9, 17, 25, 47), "deferred": (-63, -36, -9, 42), "gross_margin": (-1030, -490, 60, 1030),

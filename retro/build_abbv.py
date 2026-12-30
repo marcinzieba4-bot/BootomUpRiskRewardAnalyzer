@@ -61,8 +61,8 @@ FACTS = os.path.join(HERE, "facts", "ABBV.json")
 ENGINE = os.path.join(HERE, "templates", "abbv_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "ABBV")
 SYMBOL = "ABBV"
-GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-18")]
-LAST_BUILT = "2026-12-18"   # the facts were read to 2026-12-18 (ABBV 2022-2026): later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-24")]
+LAST_BUILT = "2026-12-24"   # no filing after 2026-12-18 to this date (ABBV 2026, gap fill): later dates need their filings checked first
 PRE_LISTING_END = "2012-12-30"   # the last Sunday before the listing week (2012-12-31 .. 2013-01-04)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"us_sales": (7, 7, 8, 11), "intl_sales": (6, 8, 10, 12), "revenue": (-7, 0, 8, 12),

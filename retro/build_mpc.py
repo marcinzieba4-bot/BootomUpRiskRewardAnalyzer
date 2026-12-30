@@ -68,8 +68,8 @@ ENGINE = os.path.join(HERE, "templates", "mpc_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "MPC")
 SYMBOL = "MPC"
 GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31"), ("2014-01-06", "2017-12-31"), ("2018-01-01", "2021-12-31"),
-               ("2022-01-03", "2026-12-18")]
-LAST_BUILT = "2026-12-18"   # the last complete week when the filings were read (2026-12-23): later dates need new facts first
+               ("2022-01-03", "2026-12-24")]
+LAST_BUILT = "2026-12-24"   # no filing after 2026-12-18 to this date (MPC 2026, gap fill): later dates need their filings checked first
 PRE_PRINT_END = "2011-07-31"   # the last Sunday before the first release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"throughput": (-8, 0, 8, 16), "gallons": (0, 1, 1, 2), "revenue": (-68, -30, 8, 37), "pipeline": (-10, -5, 0, 5),

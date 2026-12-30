@@ -108,7 +108,7 @@ GUIDE_KINDS = {"eps": {"eps_guide", "ex_items", "note"}, "eps_bound": {"why", "l
                "op_margin": {"why", "level", "base"}, "withdrawn": set()}
 # the registry themes read for a packaged food company so far (retro/README.md, "MDLZ")
 THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
-LAST_BUILT = "2026-12-18"              # the filings are read to this date
+LAST_BUILT = "2026-12-24"   # no filing after 2026-12-18 to this date (MDLZ 2026, gap fill): later dates need their filings checked first
 # Yahoo lists no factor for the series; any factor it comes to list refuses the build until it is encoded
 YAHOO_FACTORS = {}
 

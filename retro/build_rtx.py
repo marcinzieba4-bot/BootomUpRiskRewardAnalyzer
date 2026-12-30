@@ -99,7 +99,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "more_quotes", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note"}
 GUIDE_OPTIONAL = {"adj_only"}      # (RTX 2018-2021) an adjusted range on a definition that leaves out recurring amortization: text only
 YAHOO_FACTORS = {"1999-05-18": 2.0, "2005-06-13": 2.0, "2020-04-03": 1.6954}   # every factor from 1998 on, the last as retro_tool.py restates it; a new one is refused
-STOP = "2026-12-21"     # the filings are read to the week of 2026-12-18: no date from the Monday after it on is built
+STOP = "2026-12-28"     # the filings are read to the week of 2026-12-24 (none after 2026-12-18: RTX 2026, gap fill): no date from the Monday after it on is built
 
 
 def fiscal_year(day):

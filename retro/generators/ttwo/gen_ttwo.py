@@ -177,7 +177,7 @@ def calibration(k7):
 
 def releases():
     for date, _, form, acc, _, items, _ in ROWS:
-        if not ('2007-09-01' <= date <= '2026-12-11' and form.startswith('8-K')):
+        if not ('2007-09-01' <= date <= '2026-12-24' and form.startswith('8-K')):
             continue
         if '2.02' not in items and date != '2023-02-06':
             continue
@@ -195,7 +195,7 @@ def releases():
 
 def reports():
     for date, _, form, acc, *_ in ROWS:
-        if form in ('10-K', '10-KT') and '2007-12-01' <= date <= '2026-12-11':
+        if form in ('10-K', '10-KT') and '2007-12-01' <= date <= '2026-12-24':
             yield get(date, 0, acc)
 
 def band(s, loss=False):
@@ -378,7 +378,7 @@ def quarters():
 
 def reconcile(prints):
     """Check every interim statement. Store the delta from the first disclosure."""
-    filings = [r for r in ROWS if r[2]=='10-Q' and '2007-09-01' <= r[0] <= '2026-12-11']
+    filings = [r for r in ROWS if r[2]=='10-Q' and '2007-09-01' <= r[0] <= '2026-12-24']
     interim = [p for p in prints if p['q']!=4]
     for row,p in zip(filings,interim,strict=True):
         d = get(row[0],0,row[3])
@@ -650,7 +650,7 @@ def main():
     stamp=max(sources[r]['published'] for row in cal.values() for r in row['sources'])
     sheet = dict(ticker='TTWO', company='Take-Two Interactive Software, Inc.', exchange='NASDAQ',
                  units='USD millions and millions of diluted shares, EPS in dollars. Continuing EPS when separately stated.',
-                 start='2008-01-01', end='2026-12-11',
+                 start='2008-01-01', end='2026-12-24',
                  sources={k:sources[k] for k in summary},
                  calibration=dict(published=stamp, annual=cal, evidence=k5.id),
                  prints=prints, guides=outlook, profiles=profiles, history_vintages=annuals, events=events,

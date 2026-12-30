@@ -52,8 +52,8 @@ FACTS = os.path.join(HERE, "facts", "FER.json")
 OUT = os.path.join(ROOT, "staging", "retrospective", "FER")
 SYMBOL = "FER.MC"
 LISTING = "2009-12-07"     # the fact sheet's first session of the merged share must agree
-GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-18")]
-LAST_READ = "2026-12-18"   # the documents were read to this day: later dates need their facts first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-24")]
+LAST_READ = "2026-12-24"   # only repurchase reports after 2026-12-18 (FER 2026, gap fill): later dates need their documents read first
 PRE_PRINT_END = "2015-02-22"   # the last Sunday before the first usable release's week: until then the gate's own weekly dates
 ENGINE = os.path.join(HERE, "templates", "fer_engine.py.tmpl")
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them

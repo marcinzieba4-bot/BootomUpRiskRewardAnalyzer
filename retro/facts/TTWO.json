@@ -4,7 +4,7 @@
  "exchange": "NASDAQ",
  "units": "USD millions and millions of diluted shares, EPS in dollars. Continuing EPS when separately stated.",
  "start": "2008-01-01",
- "end": "2026-12-11",
+ "end": "2026-12-24",
  "sources": {
   "T00000145": {
    "published": "2000-01-27",

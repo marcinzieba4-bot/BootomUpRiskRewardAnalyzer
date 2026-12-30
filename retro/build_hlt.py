@@ -53,8 +53,8 @@ FACTS = os.path.join(HERE, "facts", "HLT.json")
 ENGINE = os.path.join(HERE, "templates", "hlt_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "HLT")
 SYMBOL = "HLT"
-GATE_RANGES = [("2008-01-01", "2013-12-11"), ("2013-12-12", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-18")]
-LAST_BUILT = "2026-12-18"      # the filings were read to this date: later dates need new facts first
+GATE_RANGES = [("2008-01-01", "2013-12-11"), ("2013-12-12", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-24")]
+LAST_BUILT = "2026-12-24"   # no filing after 2026-12-18 to this date (HLT 2026, gap fill): later dates need their filings checked first
 PRE_PRINT_END = "2014-02-23"   # the last Sunday before the first release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revpar": (5, 5, 6, 6), "fees": (-29, -10, 8, 13), "revenue": (-35, -15, 6, 9), "occupancy": (70, 130, 190, 210),

@@ -78,7 +78,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "margin_note", "eps_note", "orders_note", "cash_note", "next_print", "source_title", "fy_actual", "fin_name", "detail_source"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "more_quotes", "eps_guide", "eps_guide_note", "eps_bound", "rev_guide_usd_b", "note"}
 YAHOO_FACTORS = {"2000-05-08": 3.0, "2019-02-26": 1.04, "2021-08-02": 0.125, "2023-01-04": 1.281, "2024-04-02": 1.253}   # every factor Yahoo books from 1998 on; a new one is refused
-STOP = "2026-12-21"     # the Monday after the last week built: no filing from it on is encoded, so no date from it on is built
+STOP = "2026-12-28"     # the Monday after the last week built (no filing after 2026-12-18 to 2026-12-24: GE 2026, gap fill): no date from it on is built
 GUIDE_OPTIONAL = {"margin_words", "margin_scope", "eps_other", "withdrawn"}   # a margin figure for the industrial segments alone (GE 2010-2013); an EPS range on a basis of its own (GE 2014-2017)
 THEMES = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]      # in the order they go live; each read, none in scope
 THEME_SCOPE = {"ECOMMERCE": "physical retail, malls, grocery and distribution", "STREAMING": "linear television networks and pay-TV bundles",

@@ -68,8 +68,8 @@ ENGINE = os.path.join(HERE, "templates", "psx_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PSX")
 SYMBOL = "PSX"
 GATE_RANGES = [("2008-01-01", "2011-12-31"), ("2012-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"),
-               ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-18")]
-LAST_BUILT = "2026-12-18"   # the filings were read to 2026-12-18: later dates need the next batch's facts first
+               ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-24")]
+LAST_BUILT = "2026-12-24"   # no filing after 2026-12-18 to this date (PSX 2026, gap fill): later dates need their filings checked first
 PRE_PRINT_END = "2012-07-29"   # the last Sunday before the first release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"prod": (-4, -2, -1, 0), "products": (2, 2, 3, 3), "revenue": (-95, -34, 27, 34), "chem": (-1, 3, 7, 11),

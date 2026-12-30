@@ -49,8 +49,8 @@ FACTS = os.path.join(HERE, "facts", "PANW.json")
 ENGINE = os.path.join(HERE, "templates", "panw_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PANW")
 SYMBOL = "PANW"
-GATE_RANGES = [("2008-01-01", "2026-12-18")]
-LAST_BUILT = "2026-12-18"   # the filings were read to this week: later dates need their facts first
+GATE_RANGES = [("2008-01-01", "2026-12-24")]
+LAST_BUILT = "2026-12-24"   # no filing after 2026-12-18 to this date (PANW 2026, gap fill): later dates need their filings checked first
 PRE_PRINT_END = "2023-08-20"   # the last Sunday before the first usable release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sub": (23, 28, 34, 69), "deferred": (16, 27, 37, 74), "gross_margin": (-260, -140, -30, 350),

@@ -92,7 +92,7 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_gui
 VOID_KEYS = {"eps_void", "eps_as_published"}     # a guide distorted by one-offs: the reason, and the range as published
 WITHDRAWN_KEYS = {"withdrawn"}                   # a guide withdrawn: no earlier field for its year stands
 MARGIN_KEYS = {"margin_guide", "margin_quote"}   # the EBITDA As Defined margin guide the release itself prints, in percent
-STOP = "2026-12-19"     # the last complete week ends on 2026-12-18: a later date needs its filings first
+STOP = "2026-12-25"     # the last complete week ends on 2026-12-24 (the 8-K of 2026-12-23 adds no fact: TDG 2026, gap fill): a later date needs its filings first
 
 
 def fiscal_year(day):

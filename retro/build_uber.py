@@ -44,8 +44,8 @@ FACTS = os.path.join(HERE, "facts", "UBER.json")
 ENGINE = os.path.join(HERE, "templates", "uber_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "UBER")
 SYMBOL = "UBER"
-GATE_RANGES = [("2008-01-01", "2026-12-18")]
-LAST_BUILT = "2026-12-18"   # the filings were read to this week: later dates need their facts first
+GATE_RANGES = [("2008-01-01", "2026-12-24")]
+LAST_BUILT = "2026-12-24"   # the S-8 of 2026-12-22 adds no fact (UBER 2026, gap fill): later dates need their filings checked first
 PRE_PRINT_END = "2026-02-01"   # the last Sunday before the first usable release's week: until then the gate's own weekly dates
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"trips": (-78, -27, 24, 106), "bookings": (-49, -11, 28, 79), "revenue": (-71, -14, 42, 303),
