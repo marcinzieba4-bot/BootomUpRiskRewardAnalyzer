@@ -112008,7 +112008,7 @@ prints €0.02 (display only); growth against loss or near-zero quarters is very
 
 ### RHM 2022-2026: 259 weekly dates, continuing operations, a defence company in the making, almost always RICH
 
-Same ticker files, builder and engine as above; the code is `claude/loving-bell-8m4dqh` at f61a4c606. Dates run from 2022-01-07 to 2026-12-18, the last complete week, none refused. The 731 earlier models rebuild
+Same ticker files, builder and engine as above; the code is `claude/loving-bell-8m4dqh` at f61a4c606. Dates run from 2022-01-07 to 2026-12-18, none refused (the series now runs to 2026-12-23, "RHM 2026 (gap fill)"). The 731 earlier models rebuild
 byte for byte, and `gen_rhm_2022.py` asserts every 2008-2021 fact unchanged. (Check the sheet with `gen_rhm_2022.py` now.)
 
 ```bash
@@ -112112,6 +112112,50 @@ The ten-year median stays between 13x and 17x, so the price is in the top quarte
 **Judgement calls that could carry hindsight:** the EPS basis (by rule), the seam of the civil business, the release of 2023-01-06 as an outlook, "over 11%" as no figure, EV on the watch list, GENAI out of scope and DURABLE. Together they move no class: the RICH label rests on the price against its own
 ten years. **What it does not see:** the model compares a defence company with the multiples of a defence and car parts group, and the P/E stands on the last reported year while the outlook grows by a third to a half.
 **Known limitations:** growth against a near-zero year is very large (Automotive +1,007% in 2021), BULL and XBULL fall together with BASE in 2024 to 2026, the two seams, and preliminary figures without EPS as text.
+
+### RHM 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_rhm.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-23
+ln -sfn RHM.DE.json retro/.cache/RHM.json                                     # once, for the firewall
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c RHM; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. The series now ends on 2026-12-23: Xetra is closed on 2026-12-24 and 12-25, and Yahoo's `RHM.DE`
+has no bar on either day. Rheinmetall gave no figure for the model in the gap. On 2026-12-30 its ad hoc list
+(`/en/investor-relations/publications/ad-hoc-announcements`) ends with the notice of 2026-11-04 (RM129) and the reports page with the Capital Markets Day of 2026-11-27.
+Two press releases fall in the week: a new finance director (2026-12-21) and an order for Skyranger air defence from Switzerland "in the mid three-digit
+million-euro range" (2026-12-22). Neither states a guide, a print or a dividend. So there is no new fact and no generator, and no fact, code or rule changed.
+
+- **Facts in force:** the statement on 3Q/2026 (RM130, counted from 2026-11-06), 2025's €22.29 and the €11.50 dividend (RM122). The print's figures, the outlook (around €13.2
+  billion, around 18.5%) and the dividend were compared with the reports again: complete. One rounding: the quarter's pre-tax result is €462M as nine months less six, the
+  rule of this ticker, and €461M as the statement prints it (14.67% against 14.64% of sales; display only, no signal uses it).
+- **The Capital Markets Day of 2026-11-27 is not in the fact sheet** (found here; it lies before the gap). Its slides repeat "~13.2" and "~18.5%" for 2026, so no input changes; its goals for
+  2030 (sales of €33-37 billion, a margin of about 20%) are text for a year the model does not reach. Left as it is and reported to the coordinating session.
+- **The sale of the civil business** to AEQUITA was planned to close in the fourth quarter; no list shows a closing by 2026-12-30. The models keep the words of June 2026.
+- **Next:** the Annual Report 2026 on 2027-03-11, by the print's calendar, which replaces €22.29.
+- **What the call rests on:** the price against ten years of its own multiples, on the last reported EPS. With a five-year P/E window, or with the EPS scaled by the operating result
+  that the 2026 outlook implies, both dates are FAIR. No other variant changes the class. The tier is thinner: basic EPS, the company's EPS before purchase price effects and
+  2024 with the civil business each make 2026-12-18 AVOID too, and 2020 left out keeps 2026-12-23 at WATCHLIST. In the model's own block 7 of 8 say RICH.
+
+Checks: the 990 dates to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date (one warning, a calendar year in the company's own
+outlook or calendar). The firewall changes none of the 990 models before 2026-12-19 and none of the 991 before 2026-12-28, with no planted text (each ticker in its
+own copy of the checkout). The close equals a separate Yahoo download. `leak_scan` from 2026-10-01: 0 hits, positive control 13 of 13. `forward_refs` and
+`selftext` from 2026-12-19 had no fact to scan. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the
+controls and that grep were not run. The variants are those of `sens_rhm_2022.py`, run from a scratch copy on the last two dates only. The new date has no
+outcome file: no later close to 2026-12-24 exists. No outcome, SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €776.40 | 34.8x (81st) | 1.72x | +0.40 | RICH | WATCHLIST | 7 of 8 |
+| 2026-12-23 | €824.30 | 37.0x (82nd) | 2.08x | +0.21 | RICH | AVOID | 7 of 8 |
+
+**WATCHLIST becomes AVOID on price alone.** The share is 6.2% higher and Ratio B passes 2.0, which on these scenarios happens at about €815. BEAR €125, BASE €640,
+BULL €1,160 and XBULL €2,590 stand still; the EPP floor is €267. The conservative case returns -24% over two years (-19% the week before).
+
+Judgement calls that could carry hindsight: none new; the date inherits those of RHM 2022-2026 (the EPS basis, the civil business as a seam, DURABLE).
 
 <!-- end of RHM -->
 
