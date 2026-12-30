@@ -87058,7 +87058,7 @@ one-off test in 2022 and after; new segments; and GENAI, live from 2022-11-30: t
 
 ### BAS 2022-2026: three distorted years, €6.05 standing for four years, coatings sold
 
-259 dates, 2022-01-07 to 2026-12-18, none refused. The rules are those of 2008-2021. `gen_bas_2022.py` runs `gen_bas_2018.py` (which runs the three before it) in memory, requires its output to be the
+259 dates, 2022-01-07 to 2026-12-18 (the series now runs to 2026-12-23, "BAS 2026 (gap fill)"), none refused. The rules are those of 2008-2021. `gen_bas_2022.py` runs `gen_bas_2018.py` (which runs the three before it) in memory, requires its output to be the
 committed 2008-2021 sheet byte for byte (a stored hash) and appends to it, so from now on always run `gen_bas_2022.py`. The 732 earlier models rebuild byte for byte.
 
 ```bash
@@ -87160,6 +87160,43 @@ quarters' Chemicals EBIT is also checked against the annual reports' tables and 
 - 2025 kept on the net of its gains and charges (42);
 - reported rather than adjusted EPS (101);
 - EV on the watch list, and the pending deals, buybacks and the dividend policy not recorded (text only; the policy 0).
+
+### BAS 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_bas.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-23
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c BAS; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. The series now ends on 2026-12-23: Xetra is closed on 2026-12-24 and 12-25, and Yahoo's `BAS.DE`
+has no bar on either day. BASF published nothing in the gap that the lists show. On 2026-12-30 its ad hoc list
+still has 33 entries, the last of 2026-07-29; its list of news releases ends on 2026-12-14 (funding for an electric boiler in Ludwigshafen); and the publication finder
+holds no report after the Q3 2026 statement. So there is no new fact and no generator, and no fact, code or rule changed.
+
+- **Facts in force:** the Q3 2026 statement (BF117, counted from 2026-10-29), 2025's €1.63 and the €2.25 dividend (BF113). The print's sales, EBIT, pre-tax and net income,
+  Chemicals' EBIT, earnings per share, share count and the dividend were compared with the reports again: complete, no difference.
+- **Next:** the BASF Report 2026 on 2027-02-26, by BASF's calendar, which replaces €1.63. January has brought a notice of preliminary sales in each of the last four years.
+- **Not inputs:** the running share buyback, the sale of the mining solutions business to SNF (agreed 2026-11-12) and the planned listing of Agricultural Solutions.
+- **What the call rests on:** the year 2025. RICH stands on its €1.63; with 2025 left out as a distorted year, 2021's €6.05 stands and both dates are CHEAP and BUY. The other 21 variants, a
+  five-year P/E window, 2023 and 2024 kept and BASF's adjusted EPS included, change neither class nor tier. All 8 of the model's own variants say RICH.
+
+Checks: the 991 dates to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date (one warning, a calendar year in the company's own
+outlook or calendar). The firewall changes none of the 991 models before 2026-12-19 and none of the 992 before 2026-12-28, with no planted text (each ticker in its
+own copy of the checkout). The close equals a separate Yahoo download. `leak_scan` from 2026-10-01: 0 hits, positive control 13 of 13. `forward_refs` and
+`selftext` from 2026-12-19 had no fact to scan. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py`, the
+controls and that grep were not run. The variants are those of `sens_bas_2022.py`, run from a scratch copy on the last two dates only. The new date has no
+outcome file: no later close to 2026-12-24 exists. No outcome, SERIES.md or FINDINGS.md was opened before the model was committed.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €49.44 | 30.3x (88th) | 6.47x | -0.45 | RICH | AVOID | 8 of 8 |
+| 2026-12-23 | €50.15 | 30.8x (89th) | 7.38x | -0.46 | RICH | AVOID | 8 of 8 |
+
+Class and tier stand; the price is 1.4% higher. BEAR €7, BASE €45, BULL €56, XBULL €113; the EPP floor is €31.
+
+Judgement calls that could carry hindsight: none new; the date inherits those of BAS 2022-2026, above all 2025 kept on the net of its gains and charges.
 
 <!-- end of BAS -->
 
