@@ -995,3 +995,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $212.31 | Chevron Q3 2026 results | 2.60 | +1.38 | 2.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-11 | $198.47 | Chevron Q3 2026 results | 2.60 | +1.38 | 1.85x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
 | 2026-12-18 | $200.57 | Chevron Q3 2026 results | 2.60 | +1.38 | 1.87x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-24 | $209.73 | Chevron Q3 2026 results | 2.60 | +1.38 | 2.13x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |

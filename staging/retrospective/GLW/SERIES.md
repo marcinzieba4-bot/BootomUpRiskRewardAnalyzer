@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $112.93 | Corning Incorporated, Q3 2026 results | 2.65 | -0.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $101.88 | Corning Incorporated, Q3 2026 results | 2.65 | -0.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $111.62 | Corning Incorporated, Q3 2026 results | 2.65 | -0.83 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $107.11 | Corning Incorporated, Q3 2026 results | 2.65 | -0.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

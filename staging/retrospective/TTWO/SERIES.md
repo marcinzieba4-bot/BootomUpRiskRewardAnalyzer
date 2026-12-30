@@ -993,3 +993,5 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-27 | $230.22 | Q2 FY2027 results | 2.10 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-04 | $232.38 | Q2 FY2027 results | 2.10 | -1.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $231.96 | Q2 FY2027 results | 2.10 | -1.11 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $210.01 | Q2 FY2027 results | 2.10 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $211.25 | Q2 FY2027 results | 2.10 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

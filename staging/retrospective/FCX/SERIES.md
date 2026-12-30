@@ -995,3 +995,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $54.06 | Freeport-McMoRan Q3 2026 results | 2.05 | -0.48 | 13.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $51.04 | Freeport-McMoRan Q3 2026 results | 2.05 | -0.40 | 6.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $50.89 | Freeport-McMoRan Q3 2026 results | 2.05 | -0.38 | 6.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $51.18 | Freeport-McMoRan Q3 2026 results | 2.05 | -0.40 | 6.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $191.06 | - | 1.95 | -0.03 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-12-11 | $183.12 | - | 1.95 | +0.08 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-12-18 | $187.20 | - | 1.95 | +0.02 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-23 | $189.72 | - | 1.95 | -0.00 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |

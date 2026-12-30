@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $166.98 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | -0.18 | 4.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $154.38 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | +0.04 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $162.52 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | -0.10 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $164.39 | Emerson Electric Co., Q4 and full-year FY2026 results | 3.00 | -0.14 | 3.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

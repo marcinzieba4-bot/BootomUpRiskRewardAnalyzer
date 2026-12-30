@@ -995,3 +995,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $97.52 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.97 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-11 | $97.18 | Oracle Corporation, Q1 FY2027 results | 2.80 | +1.97 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-16 | $112.42 | Oracle Corporation, Q2 FY2027 results | 2.85 | +1.72 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $120.04 | Oracle Corporation, Q2 FY2027 results | 2.85 | +1.67 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |

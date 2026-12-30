@@ -993,3 +993,5 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-11-27 | $14.43 | PG&E Corporation Q3 2026 results | 2.15 | -0.86 | 14.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-04 | $14.57 | PG&E Corporation Q3 2026 results | 2.15 | -0.88 | 19.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $13.59 | PG&E Corporation Q3 2026 results | 2.15 | -0.73 | 5.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-18 | $14.72 | PG&E Corporation Q3 2026 results | 2.15 | -0.90 | 31.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $15.01 | PG&E Corporation Q3 2026 results | 2.15 | -0.94 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

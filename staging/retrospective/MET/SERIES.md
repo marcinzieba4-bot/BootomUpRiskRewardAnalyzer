@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $99.53 | MetLife Q3 2026 results release | 2.35 | -0.61 | 4.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $88.72 | MetLife Q3 2026 results release | 2.35 | -0.27 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $89.32 | MetLife Q3 2026 results release | 2.35 | -0.29 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $92.18 | MetLife Q3 2026 results release | 2.35 | -0.36 | 3.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

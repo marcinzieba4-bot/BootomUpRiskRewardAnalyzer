@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $156.41 | Novartis Q3 2026 results release | 1.45 | -0.77 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-11 | $151.71 | Novartis Q3 2026 results release | 1.45 | -0.70 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-18 | $148.82 | Novartis Q3 2026 results release | 1.45 | -0.65 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-12-24 | $152.55 | Novartis Q3 2026 results release | 1.45 | -0.72 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |

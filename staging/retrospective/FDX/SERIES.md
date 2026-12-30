@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $324.28 | FedEx Q3 2026 results | 2.45 | -0.34 | 3.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-11 | $297.66 | FedEx Q3 2026 results | 2.45 | -0.01 | 2.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $301.16 | FedEx Q3 2026 results | 2.45 | -0.05 | 2.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $311.50 | FedEx Q3 2026 results | 2.45 | -0.18 | 2.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |

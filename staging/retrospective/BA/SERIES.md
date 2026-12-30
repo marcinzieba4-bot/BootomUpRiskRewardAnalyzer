@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $169.49 | The Boeing Company, Q3 2026 results | 2.65 | +1.82 | -0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-11 | $159.87 | The Boeing Company, Q3 2026 results | 2.65 | +2.04 | -0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-18 | $156.34 | The Boeing Company, Q3 2026 results | 2.65 | +1.82 | -0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $162.22 | The Boeing Company, Q3 2026 results | 2.65 | +1.82 | -0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |

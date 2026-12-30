@@ -995,3 +995,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $189.13 | AstraZeneca Q3 2026 results release | 2.15 | +0.32 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-12-11 | $184.69 | AstraZeneca Q3 2026 results release | 2.15 | +0.40 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-12-18 | $173.30 | AstraZeneca Q3 2026 results release | 2.15 | +0.74 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $178.47 | AstraZeneca Q3 2026 results release | 2.15 | +0.49 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |

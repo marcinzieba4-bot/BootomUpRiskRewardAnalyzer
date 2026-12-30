@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $1235.00 | ASML Holding N.V., Q3 2026 results | 3.00 | +1.17 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-11 | $1214.80 | ASML Holding N.V., Q3 2026 results | 3.00 | +1.19 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-18 | $1322.60 | ASML Holding N.V., Q3 2026 results | 3.00 | +0.93 | 0.73x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-24 | $1271.80 | ASML Holding N.V., Q3 2026 results | 3.00 | +1.12 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |

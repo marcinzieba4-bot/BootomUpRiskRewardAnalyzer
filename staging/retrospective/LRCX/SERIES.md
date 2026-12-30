@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $196.50 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.59 | 0.97x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-11 | $182.15 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.86 | 0.79x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-12-18 | $197.18 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.59 | 0.97x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-24 | $179.05 | Lam Research Corporation, Q1 FY27 results | 2.85 | +0.89 | 0.75x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |

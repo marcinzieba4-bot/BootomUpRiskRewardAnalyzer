@@ -993,3 +993,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $66.53 | Mondelēz International, Inc. Q3 FY26 results | 2.75 | -0.71 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $64.59 | Mondelēz International, Inc. Q3 FY26 results | 2.75 | -0.67 | 38.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $63.11 | Mondelēz International, Inc. Q3 FY26 results | 2.75 | -0.54 | 18.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $63.89 | Mondelēz International, Inc. Q3 FY26 results | 2.75 | -0.55 | 25.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

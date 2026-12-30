@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $1105.04 | Costco Q4 FY2026 results | 2.15 | -1.68 | 5.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $1048.88 | Costco Q1 FY2027 results | 2.55 | -1.02 | 3.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $1041.02 | Costco Q1 FY2027 results | 2.55 | -0.99 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $1051.81 | Costco Q1 FY2027 results | 2.55 | -1.03 | 3.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

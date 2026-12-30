@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $24.79 | Eni Q3 2026 results | 2.85 | -0.78 | 7.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $23.48 | Eni Q3 2026 results | 2.85 | -0.51 | 5.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $23.63 | Eni Q3 2026 results | 2.85 | -0.49 | 5.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-23 | $24.47 | Eni Q3 2026 results | 2.85 | -0.58 | 6.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

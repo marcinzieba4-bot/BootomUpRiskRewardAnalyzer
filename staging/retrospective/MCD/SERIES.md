@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $284.64 | McDonald's Corporation Q3 2026 results release and supplemental information | 2.35 | -0.19 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-12-11 | $283.78 | McDonald's Corporation Q3 2026 results release and supplemental information | 2.35 | -0.17 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-12-18 | $282.60 | McDonald's Corporation Q3 2026 results release and supplemental information | 2.35 | -0.15 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-24 | $287.03 | McDonald's Corporation Q3 2026 results release and supplemental information | 2.35 | -0.24 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |

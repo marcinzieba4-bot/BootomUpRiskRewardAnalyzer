@@ -995,3 +995,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $1216.82 | TransDigm Group Incorporated, Q4 and full-year FY26 results | 2.55 | +1.16 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-11 | $1285.67 | TransDigm Group Incorporated, Q4 and full-year FY26 results | 2.55 | +1.09 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-18 | $1268.50 | TransDigm Group Incorporated, Q4 and full-year FY26 results | 2.55 | +1.10 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $1298.29 | TransDigm Group Incorporated, Q4 and full-year FY26 results | 2.55 | +1.08 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |

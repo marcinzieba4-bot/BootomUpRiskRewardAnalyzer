@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $86.05 | CVS Health Corporation Q3 FY26 results | 2.30 | -0.96 | 3.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $80.16 | CVS Health Corporation Q3 FY26 results | 2.30 | -0.58 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $79.01 | CVS Health Corporation Q3 FY26 results | 2.30 | -0.50 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $80.43 | CVS Health Corporation Q3 FY26 results | 2.30 | -0.60 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

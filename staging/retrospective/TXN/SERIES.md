@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $282.19 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.57 | 4.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $275.85 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.46 | 3.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $299.90 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.72 | 6.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $293.69 | Texas Instruments Incorporated, Q3 2026 results | 3.15 | -0.70 | 5.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

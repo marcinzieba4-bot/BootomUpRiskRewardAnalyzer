@@ -995,3 +995,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $137.33 | ConocoPhillips Q3 2026 results | 2.40 | +0.65 | 2.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-11 | $128.37 | ConocoPhillips Q3 2026 results | 2.40 | +0.72 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-12-18 | $129.81 | ConocoPhillips Q3 2026 results | 2.40 | +0.71 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-24 | $136.24 | ConocoPhillips Q3 2026 results | 2.40 | +0.66 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |

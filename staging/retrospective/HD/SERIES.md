@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $356.79 | The Home Depot, Inc. Q3 FY26 results | 2.00 | -1.31 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $346.02 | The Home Depot, Inc. Q3 FY26 results | 2.00 | -1.21 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $332.20 | The Home Depot, Inc. Q3 FY26 results | 2.00 | -1.04 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $332.40 | The Home Depot, Inc. Q3 FY26 results | 2.00 | -1.04 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

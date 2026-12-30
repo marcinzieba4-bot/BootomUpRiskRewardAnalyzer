@@ -724,3 +724,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $289.55 | AbbVie Inc. 8-K | 3.15 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $290.78 | AbbVie Inc. 8-K | 3.15 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $285.17 | AbbVie Inc. 8-K | 3.15 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $292.62 | AbbVie Inc. 8-K | 3.15 | -0.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

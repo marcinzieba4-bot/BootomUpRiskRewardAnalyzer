@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $321.60 | Applied Materials, Inc., Q4 and full-year FY26 results | 2.85 | +1.06 | 0.53x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-12-11 | $309.87 | Applied Materials, Inc., Q4 and full-year FY26 results | 2.85 | +1.11 | 0.48x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-12-18 | $328.26 | Applied Materials, Inc., Q4 and full-year FY26 results | 2.85 | +1.04 | 0.55x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-24 | $297.52 | Applied Materials, Inc., Q4 and full-year FY26 results | 2.85 | +1.15 | 0.43x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |

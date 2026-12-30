@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $31.66 | Halliburton Company, Q3 2026 results | 2.20 | +0.51 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-12-11 | $27.82 | Halliburton Company, Q3 2026 results | 2.20 | +0.70 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-12-18 | $29.40 | Halliburton Company, Q3 2026 results | 2.20 | +0.62 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $31.01 | Halliburton Company, Q3 2026 results | 2.20 | +0.53 | 0.73x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |

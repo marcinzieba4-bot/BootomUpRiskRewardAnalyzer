@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-03 | $161.45 | Marvell Technology, Inc., Q3 FY27 results | 2.20 | -0.16 | 0.43x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-11 | $148.86 | Marvell Technology, Inc., Q3 FY27 results | 2.20 | -0.09 | 0.38x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $175.20 | Marvell Technology, Inc., Q3 FY27 results | 2.20 | -0.22 | 0.49x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $160.61 | Marvell Technology, Inc., Q3 FY27 results | 2.20 | -0.15 | 0.43x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

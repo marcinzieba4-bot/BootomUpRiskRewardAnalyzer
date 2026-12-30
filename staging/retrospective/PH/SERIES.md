@@ -995,3 +995,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $951.10 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.20 | 11.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $935.62 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.18 | 9.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $939.69 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.18 | 9.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $955.70 | Parker-Hannifin Corporation, Q1 FY2027 results | 2.90 | -0.21 | 11.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

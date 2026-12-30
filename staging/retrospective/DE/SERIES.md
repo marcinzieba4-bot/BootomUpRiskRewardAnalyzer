@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $670.16 | Deere & Company, Q4 and full-year FY2026 results | 2.20 | -1.46 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $629.22 | Deere & Company, Q4 and full-year FY2026 results | 2.20 | -1.39 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $622.73 | Deere & Company, Q4 and full-year FY2026 results | 2.20 | -1.38 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $641.24 | Deere & Company, Q4 and full-year FY2026 results | 2.20 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

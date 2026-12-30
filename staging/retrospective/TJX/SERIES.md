@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $138.83 | The TJX Companies, Inc. Q3 FY27 results | 2.20 | -1.14 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-11 | $135.14 | The TJX Companies, Inc. Q3 FY27 results | 2.20 | -1.00 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $140.01 | The TJX Companies, Inc. Q3 FY27 results | 2.20 | -1.17 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $139.58 | The TJX Companies, Inc. Q3 FY27 results | 2.20 | -1.16 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

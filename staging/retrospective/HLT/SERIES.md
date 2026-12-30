@@ -673,3 +673,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $369.84 | - | 2.35 | -0.03 | 1.23x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-12-11 | $365.18 | - | 2.35 | -0.01 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
 | 2026-12-18 | $350.59 | - | 2.35 | +0.06 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-24 | $357.28 | - | 2.35 | +0.02 | 1.03x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |

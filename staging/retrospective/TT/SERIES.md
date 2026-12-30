@@ -995,3 +995,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $422.35 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.57 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
 | 2026-12-11 | $400.31 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.32 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
 | 2026-12-18 | $396.30 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.28 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-12-24 | $397.33 | Trane Technologies plc, Q3 2026 results | 2.15 | -0.29 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |

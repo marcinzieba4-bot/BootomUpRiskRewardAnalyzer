@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $80.25 | AIG Q3 2026 results release | 2.30 | +0.60 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
 | 2026-12-11 | $74.50 | AIG Q3 2026 results release | 2.30 | +0.80 | 1.15x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
 | 2026-12-18 | $74.48 | AIG Q3 2026 results release | 2.30 | +0.80 | 1.14x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $77.43 | AIG Q3 2026 results release | 2.30 | +0.69 | 1.25x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |

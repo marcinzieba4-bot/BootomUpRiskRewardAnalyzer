@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $95.72 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 8.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $94.18 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 6.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $93.38 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 5.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $94.07 | Coca-Cola Q3 2026 results | 2.70 | -1.09 | 5.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

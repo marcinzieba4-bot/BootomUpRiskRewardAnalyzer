@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $336.82 | General Electric Company, Q3 2026 results | 2.70 | -0.99 | 1.64x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-11 | $346.19 | General Electric Company, Q3 2026 results | 2.70 | -1.07 | 1.97x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $339.44 | General Electric Company, Q3 2026 results | 2.70 | -1.07 | 1.73x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-12-24 | $360.12 | General Electric Company, Q3 2026 results | 2.70 | -1.07 | 2.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

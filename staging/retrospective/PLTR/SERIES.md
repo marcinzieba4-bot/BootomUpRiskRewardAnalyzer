@@ -154,3 +154,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $177.92 | - | 3.10 | +1.58 | 0.13x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | - | - | - | - |
 | 2026-12-11 | $179.83 | - | 3.10 | +1.57 | 0.13x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | - | - | - | - |
 | 2026-12-18 | $204.26 | - | 3.10 | +1.49 | 0.16x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | - | - | - | - |
+| 2026-12-24 | $208.16 | - | 3.10 | +1.48 | 0.17x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | - | - | - | - |

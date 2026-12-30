@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $109.46 | Cisco Q1 fiscal 2027 results | 2.50 | -0.98 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-11 | $117.58 | Cisco Q1 fiscal 2027 results | 2.50 | -1.30 | 3.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $130.97 | Cisco Q1 fiscal 2027 results | 2.50 | -1.25 | 12.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $133.23 | Cisco Q1 fiscal 2027 results | 2.50 | -1.40 | 18.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

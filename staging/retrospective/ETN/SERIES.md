@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $342.78 | Eaton Corporation plc, Q3 2026 results | 2.85 | -0.13 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-11 | $320.37 | Eaton Corporation plc, Q3 2026 results | 2.85 | +0.16 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-18 | $335.34 | Eaton Corporation plc, Q3 2026 results | 2.85 | -0.04 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $335.28 | Eaton Corporation plc, Q3 2026 results | 2.85 | -0.04 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

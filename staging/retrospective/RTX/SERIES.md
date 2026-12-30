@@ -965,3 +965,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $206.26 | RTX Corporation, Q3 2026 results | 2.65 | -0.63 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $206.04 | RTX Corporation, Q3 2026 results | 2.65 | -0.62 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $201.70 | RTX Corporation, Q3 2026 results | 2.65 | -0.60 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $211.38 | RTX Corporation, Q3 2026 results | 2.65 | -0.65 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

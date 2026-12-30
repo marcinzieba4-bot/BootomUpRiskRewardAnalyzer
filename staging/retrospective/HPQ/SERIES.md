@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $31.50 | HP Inc. Q4 fiscal 2026 results | 1.80 | -0.89 | 3.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $28.39 | HP Inc. Q4 fiscal 2026 results | 1.80 | -0.57 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $29.85 | HP Inc. Q4 fiscal 2026 results | 1.80 | -0.70 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $32.94 | HP Inc. Q4 fiscal 2026 results | 1.80 | -1.00 | 3.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

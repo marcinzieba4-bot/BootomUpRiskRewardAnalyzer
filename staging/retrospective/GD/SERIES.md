@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $377.11 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $372.24 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $367.42 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $381.32 | General Dynamics Corporation, Q3 2026 results | 2.70 | -1.22 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

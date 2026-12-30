@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $91.07 | O'Reilly Automotive, Inc. Q3 FY26 results | 2.40 | -0.58 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
 | 2026-12-11 | $90.59 | O'Reilly Automotive, Inc. Q3 FY26 results | 2.40 | -0.56 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
 | 2026-12-18 | $86.23 | O'Reilly Automotive, Inc. Q3 FY26 results | 2.40 | -0.32 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-12-24 | $89.67 | O'Reilly Automotive, Inc. Q3 FY26 results | 2.40 | -0.51 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |

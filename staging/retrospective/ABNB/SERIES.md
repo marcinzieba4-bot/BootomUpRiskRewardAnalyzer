@@ -205,3 +205,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $180.46 | - | 2.35 | -0.97 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-11 | $189.61 | - | 2.35 | -1.19 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $184.37 | - | 2.35 | -1.05 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $184.62 | - | 2.35 | -1.06 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

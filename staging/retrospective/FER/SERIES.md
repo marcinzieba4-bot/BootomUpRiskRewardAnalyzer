@@ -621,3 +621,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $56.70 | Ferrovial, Unaudited operating results report, January-September 2026 | 2.95 | +0.87 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
 | 2026-12-11 | $56.72 | Ferrovial, Unaudited operating results report, January-September 2026 | 2.95 | +0.87 | 1.39x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
 | 2026-12-18 | $56.02 | Ferrovial, Unaudited operating results report, January-September 2026 | 2.95 | +0.90 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-12-24 | $58.08 | Ferrovial, Unaudited operating results report, January-September 2026 | 2.95 | +0.80 | 1.60x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |

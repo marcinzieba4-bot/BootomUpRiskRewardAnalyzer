@@ -994,3 +994,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $407.72 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.85 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $379.68 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.59 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
 | 2026-12-18 | $380.27 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.61 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-12-24 | $385.98 | Travelers Q3 2026 results release and financial supplement | 2.15 | -0.66 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

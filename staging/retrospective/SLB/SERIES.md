@@ -995,3 +995,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $48.43 | SLB Limited, Q3 2026 results | 2.20 | +0.82 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-11 | $44.11 | SLB Limited, Q3 2026 results | 2.20 | +0.94 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
 | 2026-12-18 | $44.82 | SLB Limited, Q3 2026 results | 2.20 | +0.92 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-24 | $47.03 | SLB Limited, Q3 2026 results | 2.20 | +0.85 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
