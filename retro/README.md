@@ -87908,6 +87908,40 @@ theme is live), 0 change an earlier date; leak scan of all 991 models 104 hits o
 
 **After 2026-12-18.** The next release is the 2026 results, announced for 18 February 2027 after the close. Watch for: the Dahl business leaving the figures, the sale of the Nordic distribution of building materials, and any restatement of 2025.
 
+### SGO 2026 (gap fill): no new fact, one date on the Q3 2026 print, a small pending sale recorded
+
+```bash
+python3 retro/build_sgo.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c SGO; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. `build_sgo.py` changes only in its docstring and there is no generator. All 374 files that DILA's open-data server (`echanges.dila.gouv.fr`, which publishes the register's files) received from
+2026-12-17 noon to 2026-12-30 morning in its five feeds of December 2026 were searched for the name on their first four pages; seven are Saint-Gobain's, all read:
+
+| File (DILA `ECO/2026/12/`) | What | Used |
+|---|---|---|
+| `FCECO084058_20261221`, `FCECO084059_20261221` (French, English) | agreement of 21 December 2026 to sell Dahl's specialist distribution in Finland, Estonia and Lithuania to Sonepar: sales of about €400M, no price for it alone, closing expected in 2027 | adds nothing |
+| `FCECO084026_20261214`, `FCECO084094` to `084097_20261228` | weekly share buybacks, 7 to 23 December 2026 | adds nothing |
+
+- **The sale is pending and states no figure a model takes** (it is under 1% of 2025 sales), so it is recorded here and in no model. It could have been one more dated note, as the Nordic sale of 2026-12-10 is; the earlier ranges also left smaller sales out. A note is display only and moves no
+  class. The release adds that the Nordic and Baltic disposals together had about €4.5B of yearly sales and an enterprise value of €2.6B. The model's note on the sale to Mestergruppen stays true.
+- The AMF's database (issuer RS00001264) has nothing after 2026-11-25, a director's dealing. The register's own search (`/api/`) and the file host of the earlier ranges (`fr.ftp.opendatasoft.com`) close themselves to robots and were not used.
+- **Facts in force:** the third-quarter 2026 sales, the first-half results, FY25's recurring €6.69 and the €2.30 dividend. The quarter's figures, its price and volume effects and the dividend were compared with the releases again: no difference.
+- **Still RICH; ACCUMULATE becomes WATCHLIST, on price alone.** The scenarios stand still (BEAR €32, BASE €80, BULL €109, XBULL €240). The price rose 3.6%, and Ratio B went from 1.03x to 1.18x, over the tier's line at 1.10x.
+- **What the call rests on:** a gap of -0.72, past the RICH line at -0.50, made by three of five signals at BEAR, all of the first half. Of the 20 variants of `sens_sgo_2022.py` three turn 2026-12-24 to another class: EPS as reported (FAIR), the half-year results left unscored on this
+  sales-only print (FAIR), every data signal at XBULL (CHEAP). 2020 left out of the growth measures gives BUY and a three-year P/E window ACCUMULATE, both still RICH. The P/E itself is at its median.
+
+Checks: the 991 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date without warnings. The firewall changes none of the 991 and 992 models before 2026-12-19 and 2026-12-28, with no planted text.
+`leak_scan` from 2026-06-25: 0 hits in 590 pairs, positive control 27 of 27. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py` and the controls were not run; `forward_refs` had no fact to scan and
+`selftext` was not applicable. The model and report were read from top to bottom. The new date has no later close to 2026-12-24, so it has no outcome file.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €71.12 | 10.6x (44th) | 1.03x | -0.63 | RICH | ACCUMULATE | 4 of 8 |
+| 2026-12-24 | €73.66 | 11.0x (49th) | 1.18x | -0.72 | RICH | WATCHLIST | 6 of 8 |
+
+Judgement calls that could carry hindsight: the sale of 21 December left out of the notes (no class). The rest are the SGO 2022-2026 calls. The next print stays the 2026 results of 18 February 2027, after the close.
+
 <!-- end of SGO -->
 
 ## CVX (Chevron Corporation): the hundred-and-nineteenth ticker, in staging, 2008-2026
