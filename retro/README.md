@@ -134492,7 +134492,7 @@ The hindsight results are in `staging/retrospective/ALL/FINDINGS.md`: hypotheses
 
 ## Weekly coverage for TTWO, TMUS, VZ, T, DTEGY and EA
 
-The six series add 5,498 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
+The six series add 5,500 weekly starts to staging. Each row links to its weekly decisions and its separate hindsight review. Only 4,867 starts have a complete two-year path. TMUS begins with its first eligible earnings history following the reverse acquisition. EA ends on the last trading day and has no subsequent close for that entry.
 
 | Series | First | Last | 08–09 | 10–13 | 14–17 | 18–21 | 22–26 | All | Findings | Two-year tests |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -134500,7 +134500,7 @@ The six series add 5,498 weekly starts to staging. Each row links to its weekly 
 | [TMUS](../staging/retrospective/TMUS/SERIES.md) | 2016-02-18 | 2026-12-24 | 0 | 0 | 98 | 209 | 260 | 567 | [TMUS](../staging/retrospective/TMUS/FINDINGS.md) | [TMUS](../staging/retrospective/TMUS/DIAGNOSTICS.md) |
 | [VZ](../staging/retrospective/VZ/SERIES.md) | 2008-01-04 | 2026-12-24 | 105 | 209 | 208 | 209 | 260 | 991 | [VZ](../staging/retrospective/VZ/FINDINGS.md) | [VZ](../staging/retrospective/VZ/DIAGNOSTICS.md) |
 | [T](../staging/retrospective/T/SERIES.md) | 2008-01-04 | 2026-12-24 | 105 | 209 | 208 | 209 | 260 | 991 | [T](../staging/retrospective/T/FINDINGS.md) | [T](../staging/retrospective/T/DIAGNOSTICS.md) |
-| [DTEGY](../staging/retrospective/DTEGY/SERIES.md) | 2008-01-04 | 2026-12-11 | 105 | 209 | 208 | 209 | 258 | 989 | [DTEGY](../staging/retrospective/DTEGY/FINDINGS.md) | [DTEGY](../staging/retrospective/DTEGY/DIAGNOSTICS.md) |
+| [DTEGY](../staging/retrospective/DTEGY/SERIES.md) | 2008-01-04 | 2026-12-24 | 105 | 209 | 208 | 209 | 260 | 991 | [DTEGY](../staging/retrospective/DTEGY/FINDINGS.md) | [DTEGY](../staging/retrospective/DTEGY/DIAGNOSTICS.md) |
 | [EA](../staging/retrospective/EA/SERIES.md) | 2008-01-04 | 2026-08-04 | 105 | 209 | 208 | 209 | 240 | 971 | [EA](../staging/retrospective/EA/FINDINGS.md) | [EA](../staging/retrospective/EA/DIAGNOSTICS.md) |
 
 The [source and sensitivity review](extended_checks.md) covers the filing evidence, date and price checks, alternative assumptions, token matches and return verification. Use `python3 retro/tools/extended_review.py VZ audit` to check a local series without market downloads. The five period counts above follow the weekly rule in `build_acn.py`. Each issuer has a separate generator, fact sheet and frozen engine.
@@ -134697,7 +134697,7 @@ Judgement calls that could carry hindsight: none new. The two dates inherit the 
 
 ### DTEGY · Deutsche Telekom AG
 
-All **989 weeks** from 2008-01-04 through 2026-12-11 across the five periods. No weekly exclusions. The USD series uses the DTEGY archive for the same 1-for-1 ADR trading as **NYSE DT** through June 18, 2010 and **OTCQX DTEGY** from June 21. The Q3 2007 report establishes the share ratio, the June 11, 2010 Form 25 documents delisting and the [issuer's ADR history](https://www.telekom.com/en/investor-relations/share/adr-program) confirms the public changeover date. That date is the trading event, independent of when the current history webpage was posted. No split scaling. The OTC venue can introduce less liquid closes and wider spreads.
+All **989 weeks** from 2008-01-04 through 2026-12-11 across the five periods (991 through 2026-12-24 with "DTEGY 2026 (gap fill)" below). No weekly exclusions. The USD series uses the DTEGY archive for the same 1-for-1 ADR trading as **NYSE DT** through June 18, 2010 and **OTCQX DTEGY** from June 21. The Q3 2007 report establishes the share ratio, the June 11, 2010 Form 25 documents delisting and the [issuer's ADR history](https://www.telekom.com/en/investor-relations/share/adr-program) confirms the public changeover date. That date is the trading event, independent of when the current history webpage was posted. No split scaling. The OTC venue can introduce less liquid closes and wider spreads.
 
 **Release ledger.** `retro/generators/dtegy/gen_dtegy.py` reproduces `retro/facts/DTEGY.json` offline from `annual.csv`, page-specific excerpts in `sources.json` and `eurusd.csv`. The inputs cover 20 annual vintages (FY06–25), 79 quarter records (Q1 2007–Q3 2026), 55 dated updates and 5,619 ECB fixings. The initial week uses FY06 and Q3 2007. Most reports come from the [issuer's results archive](https://www.telekom.com/en/investor-relations/publications/financial-results), including some German originals. The 2005 annual report via AnnualReports supplies FY03 IFRS comparatives. Quarterly dates use the dated issuer report, annual dates use the financial calendar or dated results material. Releases are assumed available by the US close on those dates. A results week takes the first later trading day in that week when one exists. Files currently served can be replacements for originals, so dates refer to underlying disclosures and cannot establish the exact bytes available on the day. Coverage of ad hoc events is selective. Examples include the April 2009 outlook cut in a 6-K and T-Mobile US 8-Ks for Sprint signing and closing. A partial update leaves the last full five-signal quarter in force.
 
@@ -134712,6 +134712,64 @@ All **989 weeks** from 2008-01-04 through 2026-12-11 across the five periods. No
 **Signals.** Freeze Rule T on FY03–06 IFRS, with FY03 EBITDA €18,654m from EBIT plus depreciation, amortization and impairment. The three annual changes give four rounded boundaries in order. Net revenue growth [3, 3, 3, 4] percent, EBITDA growth [−42, −19, 4, 4] percent, EBIT margin change [−420, −420, −410, 190] bp, operating cash margin change [−600, −400, −200, 210] bp and parent profit growth [−64, −43, −23, 251] percent. Rounding leaves no BASE bin for sales and no BULL bin for EBITDA. A short calibration and correlated signals can overstate confidence. Annual competition and exposure evidence supports DURABLE risk 2. OFFSHORE, CLOUD and GENAI concern IT services, STREAMING concerns TV. Each enters only from its eligible taxonomy date. Adjacent exposure alone leaves the sixth signal neutral.
 
 **Issuer-specific stress tests.** `sensitivity.py` recomputes five-year P/E, the full P/E history at current FX, and issuer-adjusted EPS throughout with and without available point guidance. The adjusted history substitutes adjusted profit divided by diluted shares through FY11, then issuer-adjusted EPS. It fills the excluded years. The guidance comparison is incremental to this same adjusted history for FY14 (~€0.60), FY25 (~€2.00) and FY26 (~€2.20). A separate test substitutes cumulative year-on-year sales growth for the latest quarter in the forward assumption only, preserving the quarter's score. A separate test breaks the revenue and EBIT ties at the BEAR cutoffs so all five operating signals score BEAR while the theme stays neutral.
+
+### DTEGY 2026 (gap fill): no new company fact, nine ECB rates, two dates on the Q3 2026 report
+
+```bash
+python3 retro/generators/dtegy/gen_dtegy.py                                 # the ledger again, with the nine rates added to eurusd.csv
+python3 retro/generators/dtegy/verify_sources.py
+python3 retro/build_dtegy.py --weekly 2026-12-14 2026-12-27                 # 2 dates, 2026-12-18 and 2026-12-24
+python3 retro/tools/extended_review.py DTEGY audit; python3 retro/tools/extended_review.py DTEGY replay --cache retro/.cache
+```
+
+Built on 2026-12-30, to close the weeks after 2026-12-11. The series now has 991 weeks, 2008-01-04 to 2026-12-24, none refused. No rule or engine changed.
+
+**What changed in the files:**
+
+- `eurusd.csv` gains the ECB rates of nine days, 2026-12-14 to 12-24 (1.0754 to 1.0695 dollars per euro). They reach the ledger through `gen_dtegy.py`: 45 added lines, nothing else.
+- `build_dtegy.py`: its last allowed date moves from 2026-12-11 to 2026-12-24 (one literal). `verify_sources.py`: the same for the last ECB day it compares.
+
+**Sources read on 2026-12-30** (www.telekom.com, whose robots.txt allows the pages; headless browser):
+
+- **Results archive:** nothing after the Q3 2026 report of 2026-11-05. The FY2026 results come on 2027-02-25, Q1 2027 on 2027-05-12, the shareholders' meeting is on 2027-04-14.
+- **Ad hoc disclosures:** none after 2026-08-06 (the larger 2026 buy-back, up to €5B, which was to end by 2026-12-22). No notice on its end was found.
+- **Media information in the gap,** both read, both add nothing: an AI assistant for phone calls (2026-12-14), and a memorandum with Bavaria on an AI data centre near Schweinfurt (2026-12-21, no amount).
+- **Before the gap and not in the ledger:** the purchase of Fiberhost and INEA in Poland closed (2026-11-30). No figure a signal takes; it reaches the models through reported results.
+- **The facts in force are complete.** The reports of FY2025 and of Q1 to Q3 2026 and the FY2025 and Q3 2026 presentations were downloaded again: 6 of 6 hashes and 51 of 51 page checks match. The dividend is
+  FY2025's €1.00. The €1.10 planned for FY2026 and the buy-back planned for 2027 (up to €2B) stay context.
+
+Checks: the 989 dates of 2008-01-04 to 2026-12-11 rebuild byte for byte, before and after the change. `retro_tool run` passes on both dates, without warnings. `verify_sources.py` regenerates the ledger exactly, and all 5,628
+rates equal the ECB's file of 2026-12-30. The other 91 PDFs, which support older facts, were not downloaded again. `firewall.py` does not know DTEGY (it stops with a KeyError), so the ticker's own replay stands in, with a planted test beside it:
+
+- `extended_review.py DTEGY replay` rebuilds all 991 models byte for byte with every later fact and quote removed. Its controls (77 quarterly, 20 annual, 20 dividend) all change the model. `audit` passes on 991.
+- A scratch script planted absurd later facts in eight lists of the ledger, rates included, and multiplied the later prices by ten, in memory. None of the 989 and 991 models before 2026-12-12 and 2026-12-28 changed and none held planted text.
+- **Controls on the nine rates,** each raised by half, over the last 60 dates and every 40th before: the five up to 2026-12-18 change exactly the two new dates, the four after it only 2026-12-24.
+- `leak_scan` exits non-zero on 1,074 hits in 2,203,696 pairs, none after 2023: the same number, and the same groups, as [the review](extended_checks.md) explains. `forward_refs` finds 0 in 5,931 facts.
+- No model or report before 2026-12-18 holds a date of the gap. Three of the new rates also occur as the rate of an earlier day (2020-03-20, 2023-02-10, 2023-09-08), a coincidence. The rates carry no words, so `verbatim.py` and `selftext` had
+  nothing to read and were not run.
+- The model and report of 2026-12-24 were read from top to bottom: no sentence contradicts the guide, the dividend or the price.
+
+Seen in the build (method behaviour, not tuned):
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Class robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-11 (before) | $29.00 | 13.6x (29th) | 0.51x | +1.78 | CHEAP | BUY | 8 of 8 |
+| 2026-12-18 | $30.04 | 14.2x (36th) | 0.61x | +1.62 | CHEAP | BUY | 8 of 8 |
+| 2026-12-24 | $31.48 | 14.9x (40th) | 0.73x | +1.47 | CHEAP | BUY | 8 of 8 |
+
+- **Nothing changes class or tier,** but the margin narrows: the price rose 8.6% in two weeks, and the weaker euro (1.0820 to 1.0695) took 1% off the EPS and every scenario in dollars.
+- **What the call rests on: the EPS basis and the ten-year window.** Of the ten cases of the ticker's own review, run on the last three dates, six leave both new dates CHEAP and BUY. The other four do not:
+
+| Case | 2026-12-11 | 2026-12-18 | 2026-12-24 |
+|---|---|---|---|
+| a five-year P/E window | CHEAP, ACCUMULATE | FAIR, WATCHLIST | FAIR, WATCHLIST |
+| the company's adjusted EPS throughout | FAIR, AVOID | RICH, AVOID | RICH, AVOID |
+| the same, with its FY2026 guide of about €2.20 | CHEAP, WATCHLIST | FAIR, WATCHLIST | FAIR, AVOID |
+| all five operating signals at BEAR | FAIR, BUY | RICH, BUY | RICH, BUY |
+
+- **How the EPS basis moves it:** on the company's adjusted EPS, BULL on 2026-12-24 falls from $51.34 to $37.12 and BEAR from $17.01 to $12.60, so Ratio B rises from 0.73x to 3.35x.
+
+Judgement calls that could carry hindsight: none new; the two dates inherit the DTEGY calls, above all reported EPS with its excluded years. The next dated event is the FY2026 report on 2027-02-25.
 
 ### EA · Electronic Arts
 
