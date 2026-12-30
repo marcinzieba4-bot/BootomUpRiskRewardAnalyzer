@@ -111552,6 +111552,33 @@ releases of 2026 say has not been adopted early. If one of the nine missing rele
 **A note for a later method version:** the AFM's register lists the company's annual reports back to the one for 2010. They could give the average share counts and tax rates that the ranges 2010-2021 lack. Only the reports from
 2020 on were opened here, and nothing in 2008-2021 was changed.
 
+### AIR 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_air.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-24
+python3 retro/build_air.py --gate-md                                         # GATE.md: to 2026-12-24, the same 122 refused dates
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c AIR; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. Neither register lists an Airbus document in the gap: at the Dutch regulator (AFM) the latest inside-information release is the nine-month 2026 one (2026-10-28) and
+the latest financial report the half-year one (2026-07-29); at the Spanish one (CNMV) the latest entry under "other relevant information" is the share buyback (2026-11-10), and the "inside information" list ends in February 2021.
+airbus.com was not opened (its terms). No generator is needed; `build_air.py` changes only in the end of the gate list and its docstring. No refused stretch is touched.
+
+- **Facts in force:** the Q3 2026 print (used from 2026-10-29), FY25's €6.61 and the €3.20 dividend. The print's quarter, nine-month and delivery figures, its outlook and the dividend were compared with the two AFM releases again: no difference.
+- **Class and tier unchanged: RICH, AVOID.** The scenarios stand still (BEAR €100, BASE €158, BULL €221, XBULL €269); the price rose 5% towards BULL, which takes Ratio B from 4.62x to 10.20x. The size of that number says only how little is left up to BULL.
+- **What the call rests on:** the multiple, at the 98th percentile of its ten years, on a quarter whose revenues fell 2.0%. None of the 17 variants of `sens_air_2022.py` changes either date's class; 2016 kept at €1.29 makes 2026-12-18 WATCHLIST, nothing else moves a tier.
+
+Checks: the 868 dates built to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date; its warning (2027 to 2029) is the company's own plans. The firewall changes none of the 868 and 869 models before 2026-12-19 and
+2026-12-28, with no planted text. `leak_scan` from 2026-06-25: 0 hits in 761 pairs, positive control 27 of 27. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py` and the controls were not run;
+`forward_refs` had no fact to scan and `selftext` was not applicable. The model and report were read from top to bottom. The new date has no later close to 2026-12-24, so it has no outcome file.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €199.48 | 30.2x (94th) | 4.62x | -1.76 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | €210.20 | 31.8x (98th) | 10.20x | -1.76 | RICH | AVOID | 8 of 8 |
+
+Judgement calls that could carry hindsight: none new; the date inherits the AIR 2022-2026 calls. The note on the buyback still gives its first tranche as running to 23 December 2026, as the company announced it; no document on its end was found.
+
 <!-- end of AIR -->
 
 ## RHM (Rheinmetall AG): the hundred-and-sixty-fourth ticker, in staging, 2008-2026
