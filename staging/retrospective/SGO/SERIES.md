@@ -995,3 +995,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $75.50 | Saint-Gobain first-half 2026 results release | 1.50 | -0.88 | 1.30x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $74.56 | Saint-Gobain first-half 2026 results release | 1.50 | -0.74 | 1.24x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
 | 2026-12-18 | $71.12 | Saint-Gobain first-half 2026 results release | 1.50 | -0.63 | 1.03x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-12-24 | $73.66 | Saint-Gobain first-half 2026 results release | 1.50 | -0.72 | 1.18x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |

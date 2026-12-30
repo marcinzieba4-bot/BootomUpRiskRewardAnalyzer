@@ -21,7 +21,7 @@ The method r2 inputs map as follows (retro/README.md, "OR"):
   python3 retro/build_or.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_or.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_or.py --weekly 2018-01-01 2021-12-31
-  python3 retro/build_or.py --weekly 2022-01-01 2026-12-18
+  python3 retro/build_or.py --weekly 2022-01-01 2026-12-27
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/OR/20*/ --no-index
 """
 import argparse

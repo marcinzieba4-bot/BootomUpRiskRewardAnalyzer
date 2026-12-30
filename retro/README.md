@@ -87908,6 +87908,40 @@ theme is live), 0 change an earlier date; leak scan of all 991 models 104 hits o
 
 **After 2026-12-18.** The next release is the 2026 results, announced for 18 February 2027 after the close. Watch for: the Dahl business leaving the figures, the sale of the Nordic distribution of building materials, and any restatement of 2025.
 
+### SGO 2026 (gap fill): no new fact, one date on the Q3 2026 print, a small pending sale recorded
+
+```bash
+python3 retro/build_sgo.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c SGO; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. `build_sgo.py` changes only in its docstring and there is no generator. All 374 files that DILA's open-data server (`echanges.dila.gouv.fr`, which publishes the register's files) received from
+2026-12-17 noon to 2026-12-30 morning in its five feeds of December 2026 were searched for the name on their first four pages; seven are Saint-Gobain's, all read:
+
+| File (DILA `ECO/2026/12/`) | What | Used |
+|---|---|---|
+| `FCECO084058_20261221`, `FCECO084059_20261221` (French, English) | agreement of 21 December 2026 to sell Dahl's specialist distribution in Finland, Estonia and Lithuania to Sonepar: sales of about €400M, no price for it alone, closing expected in 2027 | adds nothing |
+| `FCECO084026_20261214`, `FCECO084094` to `084097_20261228` | weekly share buybacks, 7 to 23 December 2026 | adds nothing |
+
+- **The sale is pending and states no figure a model takes** (it is under 1% of 2025 sales), so it is recorded here and in no model. It could have been one more dated note, as the Nordic sale of 2026-12-10 is; the earlier ranges also left smaller sales out. A note is display only and moves no
+  class. The release adds that the Nordic and Baltic disposals together had about €4.5B of yearly sales and an enterprise value of €2.6B. The model's note on the sale to Mestergruppen stays true.
+- The AMF's database (issuer RS00001264) has nothing after 2026-11-25, a director's dealing. The register's own search (`/api/`) and the file host of the earlier ranges (`fr.ftp.opendatasoft.com`) close themselves to robots and were not used.
+- **Facts in force:** the third-quarter 2026 sales, the first-half results, FY25's recurring €6.69 and the €2.30 dividend. The quarter's figures, its price and volume effects and the dividend were compared with the releases again: no difference.
+- **Still RICH; ACCUMULATE becomes WATCHLIST, on price alone.** The scenarios stand still (BEAR €32, BASE €80, BULL €109, XBULL €240). The price rose 3.6%, and Ratio B went from 1.03x to 1.18x, over the tier's line at 1.10x.
+- **What the call rests on:** a gap of -0.72, past the RICH line at -0.50, made by three of five signals at BEAR, all of the first half. Of the 20 variants of `sens_sgo_2022.py` three turn 2026-12-24 to another class: EPS as reported (FAIR), the half-year results left unscored on this
+  sales-only print (FAIR), every data signal at XBULL (CHEAP). 2020 left out of the growth measures gives BUY and a three-year P/E window ACCUMULATE, both still RICH. The P/E itself is at its median.
+
+Checks: the 991 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date without warnings. The firewall changes none of the 991 and 992 models before 2026-12-19 and 2026-12-28, with no planted text.
+`leak_scan` from 2026-06-25: 0 hits in 590 pairs, positive control 27 of 27. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py` and the controls were not run; `forward_refs` had no fact to scan and
+`selftext` was not applicable. The model and report were read from top to bottom. The new date has no later close to 2026-12-24, so it has no outcome file.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €71.12 | 10.6x (44th) | 1.03x | -0.63 | RICH | ACCUMULATE | 4 of 8 |
+| 2026-12-24 | €73.66 | 11.0x (49th) | 1.18x | -0.72 | RICH | WATCHLIST | 6 of 8 |
+
+Judgement calls that could carry hindsight: the sale of 21 December left out of the notes (no class). The rest are the SGO 2022-2026 calls. The next print stays the 2026 results of 18 February 2027, after the close.
+
 <!-- end of SGO -->
 
 ## CVX (Chevron Corporation): the hundred-and-nineteenth ticker, in staging, 2008-2026
@@ -95520,6 +95554,38 @@ every source date of the range, 2022-01-01, 2022-11-30, 2023-08-08 and 2026-12-1
   document's own date. The builder also knows how most of the period went.
 
 **This is the last range.** A later one would start from the 2026 annual results (February 2027).
+
+### OR 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_or.py --weekly 2026-12-21 2026-12-27                     # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c OR; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. No L'Oréal release was found in the gap, so there is no generator, and `build_or.py` changes only in its docstring. How it was looked for:
+
+- **DILA's open-data server** (`echanges.dila.gouv.fr`, which publishes the register's files): all 374 files placed there from 2026-12-17 noon to 2026-12-30 morning, in the five feeds with a December 2026 folder (ECO, MKW, BWR, ACT, EQS), were searched for the name
+  on their first four pages. Two name L'Oréal, both Carbios releases on its own business. Three files are images and were looked at: a bank's buybacks.
+- **The AMF's database** (issuer RS00001556): its latest entry is a director's dealing of 2026-12-02.
+- **Not used:** the register's own search (`info-financiere.gouv.fr` closes `/api/` to robots) and the file host of the earlier ranges (`fr.ftp.opendatasoft.com` says "Disallow: /"). DILA's copies were read instead.
+
+- **Facts in force:** the nine-month 2026 sales (used from 2026-10-23), the first-half results, FY25's €12.71 and the €7.20 dividend. The third-quarter figures and the dividend were compared with the releases again: no difference.
+- **Class and tier unchanged: RICH, AVOID.** BEAR €304, BASE €456, BULL €512, XBULL €762: the price stands on BASE, and 15% a year asks for €603.
+- **What the call rests on:** the multiple against its own ten years. None of the 16 variants of `sens_or_2022.py` changes either date's class. BASE on reported instead of like-for-like growth makes both dates WATCHLIST, the current year's EPS raised by the
+  first half's growth 2026-12-18 only. In the robustness block one of eight lines says FAIR (multiples one band richer).
+
+Checks: the 991 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date; its warning ("2041") is the digits of a division's €7.2041B. The firewall changes none of the 991 and 992 models before 2026-12-19 and
+2026-12-28, with no planted text. `leak_scan` from 2026-06-25: 0 hits in 411 pairs, positive control 27 of 27. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py` and the controls were not run;
+`forward_refs` had no fact to scan and `selftext` was not applicable. The model and report were read from top to bottom. The new date has no later close to 2026-12-24, so it has no outcome file.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €451.65 | 35.5x (81st) | 2.49x | -0.84 | RICH | AVOID | 7 of 8 |
+| 2026-12-24 | €456.00 | 35.9x (83rd) | 2.71x | -0.87 | RICH | AVOID | 7 of 8 |
+
+**A fixed engine sentence reads badly** (not changed; 2026-12-18 has it too): "The rally is in the multiple, not the numbers" follows reported sales growth that rose from +8.2% to +11.9%.
+
+Judgement calls that could carry hindsight: none new; the date inherits the OR 2022-2026 calls.
 
 <!-- end of OR -->
 
@@ -110773,6 +110839,37 @@ Leak scan 39 hits in 86,802 pairs, all read and all coincidence: the figures 18.
 - the new shares of October 2026 in no count until the accounts hold them (5, all since November 2026);
 - GENAI read as not applicable although the company names it as a risk factor, and which deals get a dated note (text only).
 
+### SU 2026 (gap fill): no new fact, one date on the Q3 2026 print, FAIR turns RICH on a 2% higher price
+
+```bash
+python3 retro/build_su.py --weekly 2026-12-21 2026-12-27                     # 1 date, 2026-12-24
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c SU; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. `build_su.py` changes only in its docstring and there is no generator. The company's own list of regulated and other releases (se.com) ends with the opening of the offer for Shelly Group on 2026-12-08.
+As a check, all 374 files that DILA's open-data server received from 2026-12-17 noon to 2026-12-30 morning in its five feeds of December 2026 were searched for the name on their first four pages: none has it (three are images of a bank's buybacks). They were
+fetched three at a time, and the server answered every request.
+
+- **Facts in force:** the third-quarter 2026 revenue and the objective raised with it (used from 2026-10-16), the first-half results, FY25's adjusted €8.59 and the €4.20 dividend. The quarter's figures, the objective and the dividend were compared with the releases again: no difference.
+- **FAIR and WATCHLIST become RICH and AVOID, on price alone.** The scenarios stand still (BEAR €100, BASE €253, BULL €310, XBULL €373). The price rose 2.2%, Ratio B went from 1.65x to 1.83x, and both the class (with a gap under +0.20) and the tier turn at 1.75x, which is a price of about €234.
+- **What the call rests on: very little distance.** A close about €2 lower would have left the date FAIR. The engine's own read is "fairly valued" (gap -0.09); 4 of 8 robustness lines say RICH, three FAIR, one CHEAP. Of the 16 variants of `sens_su_2022.py` five change the class of 2026-12-24: BEAR from the worst year
+  other than 2020, the latest quarter's growth in place of the sales objective, and every data signal at XBULL (FAIR); a three-year and a five-year P/E window (CHEAP). As reported EPS, no guided margin step, the margin objectives as words, the standing EPS spread over the new shares of October
+  2026 and every signal at BEAR turn 2026-12-18 RICH as well.
+- **Pending, in no figure:** the purchases of PTC and Cognite, and the offer for Shelly Group, open until 8 February 2027.
+
+Checks: the 990 dates of 2008-01-04 to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date; its warning (2027, 2028, 2030, 2034) is the company's own dates. The firewall changes none of the 990 and 991 models before 2026-12-19 and
+2026-12-28, with no planted text. `leak_scan` from 2026-06-25: 0 hits in 728 pairs, positive control 27 of 27. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py` and the controls were not run;
+`forward_refs` had no fact to scan and `selftext` was not applicable. The model and report were read from top to bottom. The new date has no later close to 2026-12-24, so it has no outcome file.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €230.80 | 26.9x (80th) | 1.65x | +0.03 | FAIR | WATCHLIST | 5 of 8 |
+| 2026-12-24 | €235.85 | 27.5x (84th) | 1.83x | -0.09 | RICH | AVOID | 4 of 8 |
+
+**A fixed engine sentence is wrong** (not changed; 2026-12-18 has it too): "Near the low: the multiple has de-rated alongside the numbers" follows sales growth that rose from +14.5% to +17.9%.
+
+Judgement calls that could carry hindsight: none new; the date inherits the SU 2022-2026 calls. The next print is the 2026 results of 18 February 2027.
+
 <!-- end of SU -->
 
 ## AIR (European Aeronautic Defence and Space Company EADS N.V., later Airbus Group and Airbus SE): the hundred-and-sixty-third ticker, in staging, 2008-2026
@@ -111551,6 +111648,33 @@ releases of 2026 say has not been adopted early. If one of the nine missing rele
 
 **A note for a later method version:** the AFM's register lists the company's annual reports back to the one for 2010. They could give the average share counts and tax rates that the ranges 2010-2021 lack. Only the reports from
 2020 on were opened here, and nothing in 2008-2021 was changed.
+
+### AIR 2026 (gap fill): no new fact, one date on the Q3 2026 print
+
+```bash
+python3 retro/build_air.py --weekly 2026-12-21 2026-12-27                    # 1 date, 2026-12-24
+python3 retro/build_air.py --gate-md                                         # GATE.md: to 2026-12-24, the same 122 refused dates
+for c in 2026-12-19 2026-12-28; do python3 retro/tools/firewall.py $c AIR; done
+```
+
+Built on 2026-12-30, to close the week after 2026-12-18. Neither register lists an Airbus document in the gap: at the Dutch regulator (AFM) the latest inside-information release is the nine-month 2026 one (2026-10-28) and
+the latest financial report the half-year one (2026-07-29); at the Spanish one (CNMV) the latest entry under "other relevant information" is the share buyback (2026-11-10), and the "inside information" list ends in February 2021.
+airbus.com was not opened (its terms). No generator is needed; `build_air.py` changes only in the end of the gate list and its docstring. No refused stretch is touched.
+
+- **Facts in force:** the Q3 2026 print (used from 2026-10-29), FY25's €6.61 and the €3.20 dividend. The print's quarter, nine-month and delivery figures, its outlook and the dividend were compared with the two AFM releases again: no difference.
+- **Class and tier unchanged: RICH, AVOID.** The scenarios stand still (BEAR €100, BASE €158, BULL €221, XBULL €269); the price rose 5% towards BULL, which takes Ratio B from 4.62x to 10.20x. The size of that number says only how little is left up to BULL.
+- **What the call rests on:** the multiple, at the 98th percentile of its ten years, on a quarter whose revenues fell 2.0%. None of the 17 variants of `sens_air_2022.py` changes either date's class; 2016 kept at €1.29 makes 2026-12-18 WATCHLIST, nothing else moves a tier.
+
+Checks: the 868 dates built to 2026-12-18 rebuild byte for byte. `retro_tool run` passes on the new date; its warning (2027 to 2029) is the company's own plans. The firewall changes none of the 868 and 869 models before 2026-12-19 and
+2026-12-28, with no planted text. `leak_scan` from 2026-06-25: 0 hits in 761 pairs, positive control 27 of 27. With no new fact there is nothing to verify word for word, to control or to grep for, so `verbatim.py` and the controls were not run;
+`forward_refs` had no fact to scan and `selftext` was not applicable. The model and report were read from top to bottom. The new date has no later close to 2026-12-24, so it has no outcome file.
+
+| Date | Price | P/E (percentile) | Ratio B | Adjusted gap | Class | Tier | Robustness |
+|---|---|---|---|---|---|---|---|
+| 2026-12-18 (before) | €199.48 | 30.2x (94th) | 4.62x | -1.76 | RICH | AVOID | 8 of 8 |
+| 2026-12-24 | €210.20 | 31.8x (98th) | 10.20x | -1.76 | RICH | AVOID | 8 of 8 |
+
+Judgement calls that could carry hindsight: none new; the date inherits the AIR 2022-2026 calls. The note on the buyback still gives its first tranche as running to 23 December 2026, as the company announced it; no document on its end was found.
 
 <!-- end of AIR -->
 

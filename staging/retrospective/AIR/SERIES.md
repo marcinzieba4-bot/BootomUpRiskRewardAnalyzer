@@ -872,3 +872,4 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2026-12-04 | $200.85 | Airbus nine-month 2026 results release | 2.20 | -1.93 | 5.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-11 | $202.60 | Airbus nine-month 2026 results release | 2.20 | -1.93 | 5.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
 | 2026-12-18 | $199.48 | Airbus nine-month 2026 results release | 2.20 | -1.76 | 4.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-12-24 | $210.20 | Airbus nine-month 2026 results release | 2.20 | -1.76 | 10.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
